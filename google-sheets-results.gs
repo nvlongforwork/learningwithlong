@@ -2,7 +2,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 const SHEET_GID = 0;
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'results-sheets-quiz-third-violation-2026-11-19';
+const SCRIPT_VERSION = 'results-sheets-moet-final-score-2026-12-11';
 
 const HEADERS = [
   'STT',
@@ -92,9 +92,12 @@ function addResult_(data) {
   const seconds = Number(data.durationSeconds);
   const eventType = data.eventType || 'result';
   const violationCount = Number(data.violationCount || 0);
+  const isMoet = examName === 'MOET';
+  const testTitle = String(data.testTitle || '').trim().slice(0, 120);
 
-  if (!['MOVERS', 'FLYERS', 'KET'].includes(examName) ||
+  if (!['MOVERS', 'FLYERS', 'KET', 'MOET'].includes(examName) ||
       !studentName || !className ||
+      (isMoet && !testTitle) ||
       !['LISTENING', 'READING', 'FULL TEST', 'QUIZ'].includes(skill) ||
       !['result', 'violation'].includes(eventType) ||
       !Number.isFinite(seconds) || seconds < 0 ||
@@ -105,21 +108,23 @@ function addResult_(data) {
 
   // Ignore early warnings from clients that still send each violation.
   if (eventType === 'violation' && violationCount < 3) return null;
+  // MOET only keeps the final result, including an automatically submitted test.
+  if (isMoet && eventType !== 'result') return null;
 
   const isViolation = eventType === 'violation';
-  const listening = isViolation ? '' : scoreText_(
+  const listening = isMoet || isViolation ? '' : scoreText_(
     data.listeningCorrect, data.listeningTotal,
     skill === 'LISTENING' || skill === 'FULL TEST'
   );
-  const reading = isViolation ? '' : scoreText_(
+  const reading = isMoet || isViolation ? '' : scoreText_(
     data.readingCorrect, data.readingTotal,
     skill === 'READING' || skill === 'FULL TEST'
   );
-  const fullTestTotal = !isViolation && (skill === 'FULL TEST' || skill === 'QUIZ')
+  const fullTestTotal = !isViolation && (isMoet || skill === 'FULL TEST' || skill === 'QUIZ')
     ? scoreText_(data.score, data.total, true)
     : '';
 
-  let skillLabel = skill === 'QUIZ' ? 'TRẮC NGHIỆM' : skill;
+  let skillLabel = isMoet ? 'KẾT QUẢ CUỐI' : skill === 'QUIZ' ? 'TRẮC NGHIỆM' : skill;
   if (violationCount >= 3) {
     skillLabel += ` - VI PHẠM ${violationCount}/3`;
     if (data.autoSubmitted) skillLabel += ' (TỰ NỘP)';
@@ -145,7 +150,7 @@ function addResult_(data) {
     }
 
     const values = [
-      nextStt, examName, skillLabel, studentName, className,
+      nextStt, isMoet ? `MOET - ${testTitle}` : examName, skillLabel, studentName, className,
       listening, reading, fullTestTotal, duration, submittedAt
     ];
     const destination = sheet.getRange(lastRow + 1, 1, 1, HEADERS.length);
