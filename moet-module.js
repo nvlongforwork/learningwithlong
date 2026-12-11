@@ -1,5 +1,6 @@
 // MOET is kept separate so future tests can be added without changing the main app.
 (() => {
+    const MOET_RESULTS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwhQRIMO-KlwU4T0URW7GztTFjhluHsKwmPVlHWRTzT25zzGJ5_02EygyrsQpkgFf2cdA/exec';
     const moet = {
         id: 'moet', name: 'MOET',
         description: 'Đề ôn tập tiếng Anh theo khối lớp 6–9.',
@@ -32,7 +33,7 @@
         const test = grade && grade.subfolders.find(folder => folder.id === testId);
         const testTitle = [grade && grade.name, test && test.name].filter(Boolean).join(' - ') || result.testTitle;
 
-        fetch(RESULTS_WEB_APP_URL, {
+        fetch(MOET_RESULTS_WEB_APP_URL, {
             method: 'POST',
             mode: 'no-cors',
             keepalive: true,
