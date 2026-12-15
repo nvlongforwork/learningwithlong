@@ -1,8 +1,8 @@
 # KET Authentic Tests
 
-This library contains Reading Parts 1–5 from Tests 1–30 of the supplied PDF,
+This library contains Reading Parts 1–5 from Tests 1–55 of the supplied PDFs,
 with the answers checked against the supplied `ANSWER KEY (55 TESTS).docx`.
-The 30 tests contain 900 scored Reading questions in total. Alternative
+The 55 tests contain 1,650 scored Reading questions in total. Alternative
 one-word answers in Part 5 are accepted where the answer key provides them.
 Test 18, question 5, scores option C as directed by the teacher and confirmed
 by the answer key. The printed worked example in Test 30, Part 5, has a
