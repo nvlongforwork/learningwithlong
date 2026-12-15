@@ -1,0 +1,75 @@
+{
+  "type": "reading-test",
+  "title": "Test 5 - Reading",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "School singing practice starts this week. Please don’t arrive later than 1:25, as we must all be ready by 1:30. Thank you.",
+          "options": [
+            "Singing practice starts at 1:25.",
+            "There is no singing practice this week.",
+            "Please arrive early for singing practice."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 2,
+          "question": "You may return games that aren’t opened to the shop and get your money back.\n\nYou can return a game if",
+          "options": [
+            "it doesn’t work.",
+            "you don’t like it.",
+            "you haven’t used it."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 3,
+          "question": "Book club Do you enjoy discussing books with classmates? Yes? Then come along to the book club. To join, contact Mr Sponforth.\n\nSpeak to Mr Sponforth if",
+          "options": [
+            "you are interested in becoming a member of the book club.",
+            "you would like to borrow a book from the club.",
+            "you have read the same book as your classmates."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 4,
+          "question": "Hi Dad. It’s Sam’s birthday, so I want to buy a present. Could you lend me enough to get him something from the bookshop? Thanks! Davey\n\nDavey wants to",
+          "options": [
+            "go shopping with his dad.",
+            "borrow some money.",
+            "ask what to get for Sam."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 5,
+          "question": "HONEY CAFÉ Unfortunately two of our staff are ill today. (We must have at least three to open.) Open at 9 a.m. tomorrow.",
+          "options": [
+            "The café is closed today.",
+            "We are looking for more staff.",
+            "Tomorrow we open at a different time."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 6,
+          "question": "Smitford’s Computer Store Bring us your old laptop* when you get a new one from us and receive £100 off. *must still work",
+          "options": [
+            "We repair old laptops.",
+            "Old laptops are for sale for £100.",
+            "Save money when you buy a new laptop."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
