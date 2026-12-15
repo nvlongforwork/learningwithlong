@@ -96,7 +96,8 @@
         currentMaterialId = 'a2-key';
         currentQuizTheme = material.color;
         currentPartFilter = null;
-        const title = `AUTHENTIC TESTS (${entries.length} Part)`;
+        const title = `AUTHENTIC TESTS · ${entries.map(item =>
+            `${item.test.name} ${item.skill === 'reading' ? 'R' : 'L'}${item.number}`).join(' + ')}`;
         if (reading.length && listening.length) {
             fullTestMode = true;
             askStudentCode({
