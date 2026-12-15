@@ -1,0 +1,75 @@
+{
+  "type": "reading-test",
+  "title": "Test 25 - Reading",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "City Library Reading Competition: Starts at 9 a.m. Finishes at 12 p.m. Open to all students aged between 10 and 17 years old",
+          "options": [
+            "The library is open for three hours.",
+            "Students of all ages can take part in the competition.",
+            "Adults can’t take part in the competition."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 2,
+          "question": "Hi James, Today you can buy two meals for the price of one in the new fast food restaurant. I know that you finish work at 8. Shall we go at 8:30 p.m.? Emma",
+          "options": [
+            "Emma knows that James can’t go out before 8 p.m.",
+            "Emma and James will both have a free meal today.",
+            "Emma wants to meet James in the morning."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 3,
+          "question": "Train Timetable Changes No buses on Saturday and Sunday. There will be two trains an hour for the extra people. Only Platform One will be used this weekend.\n\nWhy have the train times changed?",
+          "options": [
+            "More passengers prefer the train than the bus.",
+            "One platform cannot be used.",
+            "Buses will stop running at the weekend."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 4,
+          "question": "Anna, Please can you tell the teacher I will be late because I missed the bus? I’ll wait for the next one and not walk. Jim",
+          "options": [
+            "Jim will wait for Anna to take the next bus.",
+            "Jim wants Anna to tell the teacher about his delay.",
+            "Jim tells Anna that he will go to school on foot."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 5,
+          "question": "Sweet Shop All chocolate: 50% off Fruit Sweets: £1 for 1kg, or £1.50 for 2kg Special prices: Monday to Wednesday only",
+          "options": [
+            "The offer is available all week.",
+            "2 kilograms of sweets cost £1.50 more than 1 kilogram.",
+            "You can buy chocolate at half its usual price."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 6,
+          "question": "Susan, I lost my school bag with all my books. Our neighbour found it and returned it, but my homework is still at school. It wasn’t in the bag. Marina\n\nWhy did Marina write this message?",
+          "options": [
+            "to ask Susan to help her find her school bag",
+            "to tell Susan what happened to her",
+            "to tell Susan that she has done her homework"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
