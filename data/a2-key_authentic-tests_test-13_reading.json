@@ -70,6 +70,229 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "The Car Guy",
+          "letter": "A",
+          "text": "Not all the films that Joel Bradley was in were successful in his short career as an actor before he became a professional dancer. But this movie was brilliant. Bradley doesn’t only play Mike, the bad guy. He’s also Danny, the policeman who is trying to fi nd Mike. Basically, Mike is the bored manager of a garage, which is losing lots money. Perhaps that doesn’t seem like a comedy story, but believe me – I’ve never laughed so much!"
+        },
+        {
+          "name": "Bookstore",
+          "letter": "B",
+          "text": "Sally Denior wrote this film while she was a teenager, but she had to wait until she was a successful writer and actor herself before it was finally made into a film. By this time, she was too old to play Maria, the 15-year-old girl at the centre of the fi lm. So, instead, Denise Wilkins was chosen as Maria. Some of the comedy is quite strange, and there are so many jokes in it that you’ll hear new ones when you see it for the second or even the third time. A brilliant film - and it improves each time you see it."
+        },
+        {
+          "name": "Instrument",
+          "letter": "C",
+          "text": "Nadia and Louisa were at school together, but never liked each other. When they are about 40, their parents actually married each other, so Nadia and Louisa have to live together in the same house. At first, things are difficult, but before long, they are best mates. This is the film that began the career of world famous movie star Patty Rodriguez, who is brilliant as Nadia."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "Which film doesn’t sound funny, but is?",
+          "answer": "A"
+        },
+        {
+          "num": 8,
+          "question": "Which film is about two people who become friends?",
+          "answer": "C"
+        },
+        {
+          "num": 9,
+          "question": "Which film has a star who doesn’t act any more?",
+          "answer": "A"
+        },
+        {
+          "num": 10,
+          "question": "Which film was the first that a well-known actor was in?",
+          "answer": "C"
+        },
+        {
+          "num": 11,
+          "question": "Which film gets even better when you watch it again?",
+          "answer": "B"
+        },
+        {
+          "num": 12,
+          "question": "Which film has one actor playing two different characters?",
+          "answer": "A"
+        },
+        {
+          "num": 13,
+          "question": "Which film was written by someone who was not able to act in it?",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "The sky at night by Amelia Watkins, 13 I love looking at the stars in the sky at night. But if you’ve never tried it yourself, it might be hard to understand the reason why so many of us love doing this. So let me explain. There are lots of good things about this hobby. First, it’s something that you can do without spending lots of money. Of course, you can buy equipment like a telescope to see the stars more clearly, but it’s also possible to look at the sky just with your eyes. And it’s easy. For the best view of the stars, it needs to be dark. On cold autumn nights, the sky is clearer, so seeing the stars is easier (but wear something warm). Your eyes must get used to the dark, so wait a few minutes. And then you’ll see them! Think about the moon as well. A big bright moon (a ‘full’ moon) may be beautiful, but the extra light means that you can’t see many stars. When no light from the sun reaches the moon, this is called a ‘new’ moon. It makes the sky darker, so the stars look brighter and you’ll notice more. I sometimes look at the stars when I’m on my own, but it gets even better when you’re with others. Some of the best conversations between friends happen under the stars. Children, parents and grandparents can enjoy finding out all about the night sky toget her. So why not try it?",
+      "items": [
+        {
+          "num": 14,
+          "question": "In the first paragraph, Amelia says she has written this article to explain",
+          "options": [
+            "why looking at the night sky is fun.",
+            "how she got interested in looking at the night sky.",
+            "what makes it difficult to learn about the night sky."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 15,
+          "question": "What does Amelia say about equipment for looking at stars?",
+          "options": [
+            "You don’t need to buy any equipment.",
+            "It’s best to wait before buying any equipment.",
+            "If you spend more on equipment, you’ll enjoy it more."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 16,
+          "question": "In the third paragraph, what is Amelia giving advice about?",
+          "options": [
+            "what to do if you cannot see the stars",
+            "what to wear when you look at the stars",
+            "when are the best times to look at the stars"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 17,
+          "question": "What does Amelia explain about the moon?",
+          "options": [
+            "why some people enjoy looking at the moon",
+            "which kind of moon she likes best",
+            "how the moon can make stars easier or harder to see"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 18,
+          "question": "In the final paragraph, what does Amelia say about looking at the night sky?",
+          "options": [
+            "It can be good thing to do on your own.",
+            "It is more fun doing it with other people.",
+            "Young people can teach their families how to do it."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "Ontario Schools Writing Competition Do you enjoy writing short stories? Then why don’t you ...................... our writing competition? We believe it is a good idea for young writers to ...................... their work with others, and to see what others have written. The competition is ...................... to all 10 -18-year-olds who go to school in Ontario. There are three age ...................... : 10 to 12, 13 to 15 and 16 to 18. The best stories in each one will ...................... a prize. For more ...................... , please visit our website: www.ontario.writingcompetition.com",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "arrive",
+            "enter",
+            "go"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "options": [
+            "give",
+            "move",
+            "share"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 21,
+          "options": [
+            "busy",
+            "open",
+            "ready"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 22,
+          "options": [
+            "companies",
+            "groups",
+            "teams"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 23,
+          "options": [
+            "find",
+            "receive",
+            "take"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 24,
+          "options": [
+            "details",
+            "directions",
+            "signs"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 13 · Part 5",
+      "passage": "My favourite hobby: birdwatching By Lucy Walkins, 12 I’m a birdwatcher – someone who loves..........TO.......... watch birds in the wild. Birdwatching became my favourite hobby after my grandma gave ...................... a bird book last year. ...................... loves birdwatching and now I do too! We often go out in ...................... countryside together, and look for birds. My favourite time is spring, because this is ...................... baby birds are born. I also love hearing birds sing, because every kind of bird has ...................... own song. I also have a really cool app. When a bird is singing, the app tells me what kind of bird ...................... is.",
+      "example": {
+        "answer": "TO"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "me"
+        },
+        {
+          "num": 26,
+          "answer": "She"
+        },
+        {
+          "num": 27,
+          "answer": "the"
+        },
+        {
+          "num": 28,
+          "answer": "when"
+        },
+        {
+          "num": 29,
+          "answer": "its / their"
+        },
+        {
+          "num": 30,
+          "answer": "it"
+        }
+      ]
     }
   ]
 }

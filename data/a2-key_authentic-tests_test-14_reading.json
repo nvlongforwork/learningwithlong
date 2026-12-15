@@ -70,6 +70,229 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "Emma",
+          "letter": "A",
+          "text": "My name is Emma and I’m 13. I have three brothers and two sisters and we have to share a lot of things, including bedrooms and clothes, so we often get angry with each other. Last week, we had a big problem with the family meal on Sunday. We each wanted something different. Finally, my mother said that we had to make the dinner oursel ves and, well, the story is about what happened next. We all learnt an important lesson."
+        },
+        {
+          "name": "Holly",
+          "letter": "B",
+          "text": "I’m Holly and I’m 12. I live with my father in a small flat near the school. I wrote about the problems my father has in understanding a 12-year-old girl. He makes strange things for dinner and always gets me strange presents for my birthday. I love sports and stories about space travel, but he bought me a doll last year and a book about horses. My story is about a birthday party which he planned for me and the funny things which happened there."
+        },
+        {
+          "name": "Sophia",
+          "letter": "C",
+          "text": "My name is Sophia. I’m 14 and I live with my parents in a house which is a long way from the school. I have to travel on a train every day with a group of children from the school. We have had many adventures on the journey, and my story is about one of them. Something funny or interesting happens nearly every day, but I chose to write about a frightening thing which happened one day."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "Who comes from a big family?",
+          "answer": "A"
+        },
+        {
+          "num": 8,
+          "question": "Who has a long train journey to school?",
+          "answer": "C"
+        },
+        {
+          "num": 9,
+          "question": "Who has written a funny story?",
+          "answer": "B"
+        },
+        {
+          "num": 10,
+          "question": "Who wrote about a meal with her family?",
+          "answer": "A"
+        },
+        {
+          "num": 11,
+          "question": "Who likes to read about rockets and the planets?",
+          "answer": "B"
+        },
+        {
+          "num": 12,
+          "question": "Whose story teaches us something about family life?",
+          "answer": "A"
+        },
+        {
+          "num": 13,
+          "question": "Whose story is scary?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "My grandmother’s career By Richard Black, age 12 Our English teacher asked us all to write about the working life of a person in our family. I decided to write about my grandmother, Rose, because she is the most interesting person I know. Rose was born over 85 years ago. She grew up in a small village where there were no cars or buses and no train station for miles. There were only bicycles and lots of horses. She didn’t see her first car until she was six. She was walking to the shop in the village when a sudden noise frightened her. She turned to see a car coming into the village very fast. She stopped and looked at this amazing machine. The car drove past her very fast, but suddenly it made a strange noise and stopped. Rose walked up to get a closer look at the car. The driver had the front of the car open. He was looking at the engine, which had wires and pipes all over the place. He kept touching different parts and then, after a few moments, he said, ‘Ah! That’s the problem!’ He pushed something hard, got back in the car and turned the key. The engine started again. As the car drove out of the village, my grandmother said to herself, ‘When I grow up, I’m going to work with cars.’ She finished school and went to college, where she studied mechanical engineering. Then she got a job with a big car company and stayed with them for the whole of her working life. During that time, she was responsible for making several important improvem ents to car engine design. Last week, I went to an airport for the first time and saw a plane take off. As it rose into the air, I made a decision.",
+      "items": [
+        {
+          "num": 14,
+          "question": "Why did Richard choose to write about his grandmother?",
+          "options": [
+            "Because she has had an interesting life.",
+            "Because she is an interesting person.",
+            "Because she is part of his family."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "How did she feel about the first car she saw?",
+          "options": [
+            "It frightened her.",
+            "It was wonderful.",
+            "It was going too fast."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 16,
+          "question": "How did the driver find the problem with the car?",
+          "options": [
+            "He opened the front of the car.",
+            "He got back into the car and started it.",
+            "He touched different parts of the engine."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 17,
+          "question": "What did Richard’s grandmother decide as the car drove away?",
+          "options": [
+            "She wanted a career working with cars.",
+            "She wanted to drive cars in the future.",
+            "She wanted to own a car when she was older."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "What did Rose do during her career?",
+          "options": [
+            "She studied mechanical engineering.",
+            "She improved engine design in several ways.",
+            "She became a mechanic with a top car company."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "Forest Summer Camp Do you want to be a cook when you ...................... school? Perhaps you are interested in being a sports coach? Or you ...................... want to teach young children to speak English. If you are interested in any of these jobs, then Forest Summer Camp is perfe ct for you. We offer six weeks of work this summer. We will pay you to ...................... a better cook, coach or language teacher. Children from six to ten from all over the world ...................... to Forest Summer Camp each year. We teach them to speak English better, and we prepare good food for them every day. We take them to interesting places like castles and palaces, and we ...................... the history of each place. We teach them to play sports – not only kicking, hitting or throwing a ball, but also playing in a .......................",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "go",
+            "leave",
+            "take"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "options": [
+            "might",
+            "can",
+            "could"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 21,
+          "options": [
+            "arrive",
+            "receive",
+            "become"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 22,
+          "options": [
+            "bring",
+            "come",
+            "get"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 23,
+          "options": [
+            "explain",
+            "say",
+            "talk"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 24,
+          "options": [
+            "group",
+            "game",
+            "team"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 14 · Part 5",
+      "passage": "Hi Michael I hope ..........you.......... are well. I’m having a great time here ...................... Kenya. It is very hot ...................... everything is exciting. Yesterday we went ...................... look for big cats – lions and leopards. It was amazing! The guide took us to a lake ...................... we saw a group of lions. I took hundreds of photos. I’ll send ...................... to you later. Tomorrow, we’re going to Mount Kenya, ...................... is the second highest mountain in Africa. More later. Harry",
+      "example": {
+        "answer": "you"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "in"
+        },
+        {
+          "num": 26,
+          "answer": "but"
+        },
+        {
+          "num": 27,
+          "answer": "to"
+        },
+        {
+          "num": 28,
+          "answer": "where"
+        },
+        {
+          "num": 29,
+          "answer": "some / them"
+        },
+        {
+          "num": 30,
+          "answer": "which"
+        }
+      ]
     }
   ]
 }

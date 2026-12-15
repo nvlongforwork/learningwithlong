@@ -70,6 +70,229 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "Air Guitar Competition, Oulu, Finland",
+          "letter": "A",
+          "text": "This festival is for people who love playing the guitar... but without actually having a real guitar in their hands! It all started in Oulu in Finland in 1996. Every year it got bigger and bigger, and now there are even other air guitar festivals like it a cross Europe and Asia. It’s fun, and it’s perfect for photographers, especially if you get a place by the stage, because you’ll have an amazing view of the performance."
+        },
+        {
+          "name": "Cheese Rolling Competition, Cotswolds, England",
+          "letter": "B",
+          "text": "Perhaps you have seen photos of this strange event in the English countryside. Here’s what happens: a large piece of round cheese is pushed down a big hill, and then goes faster and faster. Anyone who wants to must run as fast as they can down the hill beh ind it. This is not easy, and many fall and hurt themselves running down the hill– every year, some are even taken to hospital. The first one to get to the bottom wins. And what do they get? The cheese of course!"
+        },
+        {
+          "name": "Frozen Hair Competition, Yukon, Canada",
+          "letter": "C",
+          "text": "Near Yukon, in the northwest of Canada, there is a natural pool called Takhini Hot Springs. In winter, visitors get into the water, put their head under for a second, and then wait for their wet hair to become ice. When the air temperature is-20 degrees, this doesn’t take long! To enter the competition, you must agree that the staff can come and take your photo. The staff can then use this on the pool’s website to tell more people about Takhini Hot Springs."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "At which competition is there a race?",
+          "answer": "B"
+        },
+        {
+          "num": 8,
+          "question": "Which competition is difficult?",
+          "answer": "B"
+        },
+        {
+          "num": 9,
+          "question": "Which competition is used in adverts?",
+          "answer": "C"
+        },
+        {
+          "num": 10,
+          "question": "Which competition also takes place in other countries?",
+          "answer": "A"
+        },
+        {
+          "num": 11,
+          "question": "At which competition do people do something in a warm place?",
+          "answer": "C"
+        },
+        {
+          "num": 12,
+          "question": "At which competition does the winner get a prize?",
+          "answer": "B"
+        },
+        {
+          "num": 13,
+          "question": "Which competition is good for taking interesting pictures?",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "My job as a science journalist by Danelle Tam, Singapore When I was a child, my hero was the Australian journalist Steve Irwin. I wrote a three -page article about his work with animals. His films were amazing, and made me choose a career like his. When I said I wanted to study Earth Science at university, people said ‘What will you do with your life after studying that?’ Actually I’m already using it, and I haven’t even finished studying yet! I make films and write about science and nature. Lots of people follow me online. I write about things I want to find out about. I always say if I’m not sure about something. And I often write, ‘I’m finding out new stuff, just like you guys!’ People often ask about simple ways to help nature. Some things should be easy, but they aren’t. For example, I hate plastic, because it’s dangerous for animals. But my local supermarket only sells fruit in plastic bags. I’d love to buy it without these, but I can’t. Schools now spend more time telling pupils about wildlife, which I’m happy about. Kids already know what’s dangerous for animals, like pollution and rubbish. I’d like more schools to actually do activities, for example taking kids out to pick up rubbish near their school, to make the world safer for them.",
+      "items": [
+        {
+          "num": 14,
+          "question": "What does Danelle say about the journalist Steve Irwin?",
+          "options": [
+            "She met him when she was younger.",
+            "He is the reason why she became a science journalist.",
+            "He helped her learn to write so well."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "What did people suggest about the university course that Danelle chose?",
+          "options": [
+            "It won’t help her with her career.",
+            "She’ll never complete it.",
+            "It won’t teach her about film-making."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 16,
+          "question": "What is Danelle doing in the third paragraph?",
+          "options": [
+            "explaining that she enjoys learning new things about science",
+            "describing the kind of mistakes she sometimes makes",
+            "showing how she gets new followers"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 17,
+          "question": "Why does Danelle talk about supermarkets?",
+          "options": [
+            "to explain why it is bad to use lots of plastic",
+            "to show that you can’t always help nature",
+            "to say that people buy too many things from them"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 18,
+          "question": "What does Danelle say that schools should do?",
+          "options": [
+            "spend more time teaching about animals and nature",
+            "make children do things that help animals and nature",
+            "teach pupils about things that are bad for animals and nature"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "A family flew to the USA but their dog was sent to Saudi Arabia A dog called Bluebell has completed an international journey of 17,000 kilometres. Bluebell was living in London with an American family, Madison and James Miller, when the Millers decided to go ...................... home to Nashville, Tennessee, USA. They paid a transport company $2,100 to fly their pet from London to Nashville. Unfortunately, staff ...................... a mistake, and Bluebell was put on the ...................... plane. Instead of flying to Nashville, Bluebell was sent to Riyadh in Saudi Arabia. Airline staff in Riyadh ...................... after Bluebell and gave her food and water. Three days later, she ...................... arrived in Nashville, and the Millers collected her from the airport. Staff said they do not understand why this ...................... . However, the Millers are unhappy, and have asked the transport company responsible for organizing the flight for $10,000.",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "away",
+            "back",
+            "out"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "options": [
+            "did",
+            "had",
+            "made"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 21,
+          "options": [
+            "bad",
+            "missing",
+            "wrong"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 22,
+          "options": [
+            "looked",
+            "saw",
+            "watched"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 23,
+          "options": [
+            "immediately",
+            "finally",
+            "slowly"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 24,
+          "options": [
+            "became",
+            "happened",
+            "continued"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 12 · Part 5",
+      "passage": "Hi Mum, This is just a quick message to ..........LET.......... you know that we’ve arrived at the campsite. The bus journey took more ...................... two hours, but I didn’t get bored because I was chatting ...................... my school friends. ...................... are lots of fun activities to do here! For example, we can go swimming in the lake, as ...................... as play beach volleyball. I’m really excited ...................... sleeping in my tent tonight! But I’m glad that I don’t ...................... to get up early in the morning, though. Tomorrow afternoon, our teacher is taking us for a long walk on some forest paths. I can’t wait! Love, Emily",
+      "example": {
+        "answer": "LET"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "than"
+        },
+        {
+          "num": 26,
+          "answer": "with / to"
+        },
+        {
+          "num": 27,
+          "answer": "There"
+        },
+        {
+          "num": 28,
+          "answer": "well"
+        },
+        {
+          "num": 29,
+          "answer": "about"
+        },
+        {
+          "num": 30,
+          "answer": "need / have"
+        }
+      ]
     }
   ]
 }

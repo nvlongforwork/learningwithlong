@@ -70,6 +70,229 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "Dan",
+          "letter": "A",
+          "text": "I always do the same thing. I write each area which will be in the test on a different piece of paper. So, for example, if it’s geography of our country, I write Mountains on one piece of paper and Rivers on another one. Then I put the pieces of paper up a ll around my bedroom and, every time I look at a word, I try to remember all the important points. Then, in the test, I walk round my bedroom in my head to find a piece of information."
+        },
+        {
+          "name": "Paul",
+          "letter": "B",
+          "text": "I use mind maps. I go into my bedroom and take everything off my desk. Then I get a big piece of paper and I write the most important word or phrase, like Geography, in the middle, and I draw a bubble around it. Then I write all the things which are connec ted to that point around it in different colours in bubbles – mountains, rivers, weather. And then I write the important facts for each thing around each bubble – again, I use different colours. When I’m doing the test, I get pictures in my head of all the main words in bubbles, and that helps me to remember the important facts. It really works!"
+        },
+        {
+          "name": "Michael",
+          "letter": "C",
+          "text": "I find that music helps me remember things. I play music all the time when I’m preparing for a test. I choose my favourite songs, then I just play the songs and read and read and read. In the test room, I play them in my head. I can often join a song with important facts. For example, I think, when I was playing that song, I was reading about mountains. Now, what is the highest mountain in my country? And, sometimes, the song helps me remember the facts. Sometimes! It’s not a perfect way of preparing."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "Who uses lots of pieces of paper?",
+          "answer": "A"
+        },
+        {
+          "num": 8,
+          "question": "Who uses important words to remember things?",
+          "answer": "B"
+        },
+        {
+          "num": 9,
+          "question": "Who uses colour to remember things?",
+          "answer": "B"
+        },
+        {
+          "num": 10,
+          "question": "Who uses sound to remember things?",
+          "answer": "C"
+        },
+        {
+          "num": 11,
+          "question": "Whose bedroom is important in preparing for a test?",
+          "answer": "A"
+        },
+        {
+          "num": 12,
+          "question": "Who doesn’t use paper in preparing for a test?",
+          "answer": "C"
+        },
+        {
+          "num": 13,
+          "question": "Whose way of preparing doesn’t always work?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "A young life on the stage Clare White is only 14, but she has already been in 10 plays in London theatres. Clare started acting at the age of 4 in plays at her nursery school. ‘The plays were only for parents, and I couldn’t act well then,’ she told me, ‘but for some reason, the teacher always chose me for the main part.’ It seems that she was tall for her age, so perhaps that was why she was chosen. During her first year at primary school, she was in the school play. As always, she was given the main part. Most of the people who came to watch were parents, and one of those parents was called Mike Brown. He put on plays in London and he was looking for a young child to star in his next show. He thought that Clare was a perfect actor and dancer but, for his show, he needed someone who could sing, so Mike paid for lessons. ‘I wasn’t very good in that first play in London,’ she said, ‘ but I remembered all my words, and I sang my songs quite well.’ The people in the theatre loved her, and someone wrote a very nice piece about her in the newspaper the next day. It was the start of her acting career. ‘It’s hard at times,’ she says. ‘I still have to go to school, so I can only act for a few hours each week during school time. It is a little easier in the school holidays, but it will be very hard next year because I have important exams.’ Perhaps Clare’s life is going to become more difficult. Mike has just asked her if she is interested in doing a Hollywood film this summer.",
+      "items": [
+        {
+          "num": 14,
+          "question": "Why did Clare get the main parts at nursery school?",
+          "options": [
+            "Because the plays were only for parents.",
+            "Maybe because she was a tall girl at 4.",
+            "Because she was good at acting."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "Why did Mike Brown come to see the play in Clare’s first year at primary school?",
+          "options": [
+            "He put on plays in London.",
+            "He was looking for a young child to star in his play.",
+            "His child was at the same school."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 16,
+          "question": "What did Mike Brown pay for?",
+          "options": [
+            "acting lessons",
+            "singing lessons",
+            "dancing lessons"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 17,
+          "question": "How does Clare feel about her first play in London?",
+          "options": [
+            "She didn’t sing very well.",
+            "She didn’t act very well.",
+            "She forgot her words."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 18,
+          "question": "Why will next year be harder than this year for Clare?",
+          "options": [
+            "Because she has to do lessons at the same time as acting.",
+            "Because she has to act during the school holidays.",
+            "Because she has to study for exams."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "Sports Day We had a very good Sports Day last week. The weather was beautiful, and more than 200 parents came to ...................... the boys and girls from the Primary and Junior schools. The day began with a speech by the headteacher. She welcomed everybody and ...................... the programme for the day. Then we had the running races in one part of the sports ......................, and the other events in another part. There were winners for each event, but there were also points for the second and third person, which ...................... to their teams. It was a very close competition, but in the end the Red Team got the most points. The captain of the Red Team ...................... a cup from the headteacher, which the team keeps until the next Sports Day. At the very end of the day, there was a teachers’ football match, which was very funny. Some of the teachers dressed up in strange costumes and they didn’t ...................... the rules properly, which made everyone laugh.",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "watch",
+            "hear",
+            "see"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 20,
+          "options": [
+            "told",
+            "explained",
+            "said"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 21,
+          "options": [
+            "place",
+            "field",
+            "land"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 22,
+          "options": [
+            "went",
+            "came",
+            "gave"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 23,
+          "options": [
+            "had",
+            "became",
+            "received"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 24,
+          "options": [
+            "do",
+            "make",
+            "follow"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 15 · Part 5",
+      "passage": "Hi We’re ..........having.......... a party at my house for my sister’s birthday and my parents said I ...................... invite one person, so I chose you! I hope you’re free that day. It’s next Saturday, ...................... is the 8th, I think, at 3.00 at our house. You needn ’t bring a present ...................... she’ll get hundreds from all our cousins! If the weather’s nice, we will have it in the ......................, but we’ll go ahead even ...................... it’s raining because we’ve got a big living room, as you know. Can you let me know as soon as possible if you’ll be ...................... to come? Sarah",
+      "example": {
+        "answer": "having"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "could"
+        },
+        {
+          "num": 26,
+          "answer": "which"
+        },
+        {
+          "num": 27,
+          "answer": "because"
+        },
+        {
+          "num": 28,
+          "answer": "garden / yard"
+        },
+        {
+          "num": 29,
+          "answer": "if"
+        },
+        {
+          "num": 30,
+          "answer": "able"
+        }
+      ]
     }
   ]
 }

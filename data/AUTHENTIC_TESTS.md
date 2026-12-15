@@ -1,11 +1,12 @@
 # KET Authentic Tests
 
-This library contains Reading Part 1 from Tests 1–30 of the supplied PDF.
-The PDF did not include an answer key; the answers were derived by reading the
-questions. Review them against an official key before using scores for formal
-assessment. No Trainer tests are included.
-For Test 18, question 5, the source also makes option B plausible; option C
-is the single scored answer at the teacher's direction.
+This library contains Reading Parts 1–5 from Tests 1–30 of the supplied PDF,
+with the answers checked against the supplied `ANSWER KEY (55 TESTS).docx`.
+The 30 tests contain 900 scored Reading questions in total. Alternative
+one-word answers in Part 5 are accepted where the answer key provides them.
+Test 18, question 5, scores option C as directed by the teacher and confirmed
+by the answer key. The printed worked example in Test 30, Part 5, has a
+duplicate "to"; the displayed sentence has been corrected.
 
 For each test, add a unique slug and visible name to `a2-key_authentic-tests_manifest.json`:
 

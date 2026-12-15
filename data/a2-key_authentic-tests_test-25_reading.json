@@ -70,6 +70,229 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "Greg",
+          "letter": "A",
+          "text": "I think a lot of people would say that my hobby is quite unusual these days. I collect stamps from all over the world. My hobby started many years ago when my uncle worked in many different countries. He sent letters and postcards to us with beautiful stam ps on them. Also, my grandfather collects stamps and he helps me to make my collection bigger. I learn a lot about different countries because of my stamp collection and it has made me really good at geography. Actually, I am top of my geography class."
+        },
+        {
+          "name": "Susie",
+          "letter": "B",
+          "text": "I only started gardening as a hobby a few months ago. I was watching a TV programme about a family that grow all their own fruit and vegetables and I thought it was a really good idea. I didn’t know it but I am really good at growing things. This month we have lots of salad vegetables and strawberries. Actually, we have too much food so I sell some of it to our neighbours. I am saving the money to buy some beautiful flowers for our garden. Sometimes gardening is really hard work but that’s a good thing because it means that I don’t need to go to the gym."
+        },
+        {
+          "name": "Alex",
+          "letter": "C",
+          "text": "My hobby is snowboarding. I started snowboarding when I was very young. We were on holiday in Switzerland but I didn’t like skiing with the rest of my family. I tried snowboarding instead and loved it. The big problem is that there isn’t much snow where I live so I have to travel a lot and that is very expensive. My parents said I need to save my own money if I want to go snowboarding often, so I think I am going to find a new hobby very soon. But I am a bit sad about that."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "Who says their hobby makes them money?",
+          "answer": "B"
+        },
+        {
+          "num": 8,
+          "question": "Who plans to stop their hobby soon?",
+          "answer": "C"
+        },
+        {
+          "num": 9,
+          "question": "Who has just started doing their hobby?",
+          "answer": "B"
+        },
+        {
+          "num": 10,
+          "question": "Who does their hobby with someone in their family?",
+          "answer": "A"
+        },
+        {
+          "num": 11,
+          "question": "Who pays a lot of money to do their hobby?",
+          "answer": "C"
+        },
+        {
+          "num": 12,
+          "question": "Who says their hobby makes them healthier?",
+          "answer": "B"
+        },
+        {
+          "num": 13,
+          "question": "Who says their hobby helps them with school work?",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "My life as an actor by Tanya Robinson My mother is an actor and my father is a musician. When I was sixteen, I started to work as an ice - cream seller in our local theatre but I always wanted to be an actor. But neither of my parents wanted me to act. They wanted me to go to university and get a job that pays lots of money. When I started primary school, my school didn’t teach drama. My mother didn’t have time to teach me and she said that I couldn’t have lessons at a drama school for children. What she didn’t know was that one of my friends had a drama teacher come to her ho use and her parents let me do the lessons with her. When I went to secondary school my drama teacher, Mrs Burton, said: “I have never seen such a good actor at your age. You could be famous one day.” It was the first time someone made me believe that I could do what I wanted to do. After secondary school I went to drama school. My parents were still not happy with my decision. My father said: “In the future you will wish that you had listened to us.” This made me feel very sad as I wanted my parents to be happy for me. I almost chang ed my mind but I knew acting was the right thing for me to do. Now of course I am famous. I have worked hard but I have also been lucky. Now my whole family agrees that I made all the right decisions when I was younger and my parents are very happy for me.",
+      "items": [
+        {
+          "num": 14,
+          "question": "What did Tanya’s parents hope she would do?",
+          "options": [
+            "become an actor",
+            "get a job in a university",
+            "have a job that would make her rich"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 15,
+          "question": "Tanya had her first acting lessons",
+          "options": [
+            "from her mother.",
+            "with a friend.",
+            "at her primary school."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 16,
+          "question": "Mrs Burton told Tanya",
+          "options": [
+            "to believe in herself because she is good.",
+            "that she will never become a good actor.",
+            "that she should only be an actor if her parents agree."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 17,
+          "question": "Tanya’s father",
+          "options": [
+            "made her feel bad about having acting lessons.",
+            "made her change her plans.",
+            "made her feel happy about her decision."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "What does Tanya say about her family now?",
+          "options": [
+            "They don’t think she is a good actor.",
+            "They are angry that they were wrong.",
+            "They are pleased that she did what she wanted to do."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "The Olympic Games Every four years, 200 or more countries send their best athletes to ...................... part in the Olympic Games. Millions of people from all around the world ...................... the Olympic Games on television. The Olympic Games began more than 2,000 years ...................... . The modern Olympics began in Athens, Greece, in 1896. The number of sports played at the Olympics ...................... from year to year. Some of the most popular Summer Olympic sports are swimming, cycling, volleyball and horse riding. The Winter Olympic sports include ice hockey, ...................... and ski jumping. Personal and team ...................... is the most important part of the Olympics. There is no prize money.",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "try",
+            "take",
+            "turn"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "options": [
+            "watch",
+            "visit",
+            "look"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 21,
+          "options": [
+            "since",
+            "ago",
+            "past"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 22,
+          "options": [
+            "becomes",
+            "improves",
+            "changes"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 23,
+          "options": [
+            "windsurfing",
+            "snowboarding",
+            "sailing"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 24,
+          "options": [
+            "business",
+            "rest",
+            "success"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 25 · Part 5",
+      "passage": "Hi Sally, I’m on holiday with ..........my.......... parents in Bali. The weather is great. I’m ...................... to play beach volleyball later. It is really nice here. The hotel is big and it ...................... got a large swimming pool. I have taken ...................... of photographs which I will show you when I return home. It’s such ...................... shame you couldn’t come with us. I think you’ll like this place ...................... well. Wish you were ...................... . Love, John",
+      "example": {
+        "answer": "my"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "going"
+        },
+        {
+          "num": 26,
+          "answer": "has"
+        },
+        {
+          "num": 27,
+          "answer": "lots"
+        },
+        {
+          "num": 28,
+          "answer": "a"
+        },
+        {
+          "num": 29,
+          "answer": "as"
+        },
+        {
+          "num": 30,
+          "answer": "here"
+        }
+      ]
     }
   ]
 }

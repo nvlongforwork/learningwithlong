@@ -70,6 +70,229 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "Julia",
+          "letter": "A",
+          "text": "Last week, I went to the Cartoon Museum with my mum. It’s a small museum and we had to ask for directions because we got lost on our way there. When we finally got there, we walked around the various exhibitions, including one about the history of cartoons. The best part for me was joining a one-hour drawing class. An artist talked about his work and I did some cartoons of my own. It was a great little museum, but I saw most things, so I’m not planning to return."
+        },
+        {
+          "name": "Becky",
+          "letter": "B",
+          "text": "I visited the Natural History Museum with my dad when I was younger, but this was my first visit on my own. I already knew about some of the stuff at the museum from lessons at school, but I was amazed at how much I enjoyed the exhibitions. My favourite one was the dinosaur exhibition. It was the busiest part of the museum and full of people, but I didn’t mind that. I’ve been several times already, so I don’t think I’ll visit again."
+        },
+        {
+          "name": "Tania",
+          "letter": "C",
+          "text": "I’m so glad my mum took me to the News Museum. It has exhibitions about the news and is different from most other museums because it’s more about events than things. Unfortunately, I didn’t have time to see everything, so I’ve already decided to go back. My favourite part was a special theatre showing short videos of interesting news reports. There was also an exhibition about photo -journalists and their work. I really enjoyed learning how they get such good pictures."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "Who says that not many other museums are like the one she visited?",
+          "answer": "C"
+        },
+        {
+          "num": 8,
+          "question": "Who plans to return to the museum?",
+          "answer": "C"
+        },
+        {
+          "num": 9,
+          "question": "Who says the museum was hard to find?",
+          "answer": "A"
+        },
+        {
+          "num": 10,
+          "question": "Who visited the museum alone?",
+          "answer": "B"
+        },
+        {
+          "num": 11,
+          "question": "Who liked an exhibition about an interesting career?",
+          "answer": "C"
+        },
+        {
+          "num": 12,
+          "question": "Who says she enjoyed taking part in an activity at the museum?",
+          "answer": "A"
+        },
+        {
+          "num": 13,
+          "question": "Who says than one exhibition was more popular than the others?",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "Visiting the Kennedy Space Center in the USA 16-year-old Sophie Timms describes her school trip Earlier this year, my school in England decided to send a group of four students on a trip to the Kennedy Space Center in Florida, USA. I wanted to go but knew that many other students did too. I decided to put my name on the list of interested students and then forgot all about it. A few weeks later, I couldn’t believe it when I heard I was in the group. On the 10th of March, I flew from England to Florida with my classmates Toby, Alice, Chris and our teacher Mr Scott. At the Space Center there was so much to see and do, and we all took lots of photos. Mr Scott planned each day carefully. He also asked me to keep a blog of our experiences and Toby agreed to make a short film. I learnt so much. We met engineers and astronauts who explained a lot about space travel. It was brilliant to be around people who shared my love of space. They were really helpful and told me what I needed to do to get a job with a space project. When I got back to school, I had to give a talk about the trip to the other students. I enjoyed talking about the Space Center and was pleased that everyone liked my photos. I found it quite hard to remember everything I learnt about the planet Mars, howev er! My favourite part was answering students’ questions at the end. It was fun sharing my experiences with everyone.",
+      "items": [
+        {
+          "num": 14,
+          "question": "What do we learn about Sophie in the first paragraph?",
+          "options": [
+            "She was worried about travelling so far.",
+            "She was surprised she was chosen to go on the trip.",
+            "She was pleased that not many students wanted to go on the trip."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "What did Sophie do during the visit?",
+          "options": [
+            "She filmed a video.",
+            "She wrote about the trip.",
+            "She chose the day’s activities."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 16,
+          "question": "What does Sophie say about the engineers she met?",
+          "options": [
+            "They discussed their next trip to space.",
+            "They gave her advice about working on a space project.",
+            "They wanted to change people’s ideas about space travel."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 17,
+          "question": "What is Sophie doing in the last paragraph?",
+          "options": [
+            "describing what happened when she returned",
+            "giving information about an astronaut’s work",
+            "explaining how important her trip was"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "What did Sophie enjoy most about the talk she gave?",
+          "options": [
+            "telling the students about Mars",
+            "showing the students her photos",
+            "answering the students’ questions"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "The white wolf The white wolf, which is also ...................... the Arctic wolf, lives in the Canadian Arctic and northern Greenland. For hundreds of years, people around the world have hunted and killed grey wolves, but because only a few people live near the Arctic, the ...................... still has quite a ...................... number of white wolves. White wolves are smaller than grey ones, and weigh between 45 and 85kg. They live alone or in packs with other wolves and ...................... many kilometresa day to find food. When they are born, wolf pups have dark fur and their eyes are blue, but these ...................... to a yellow-gold colour when the wolves are about 10 weeks old. ...................... , it is possible to find a few adult wolves with blue eyes.",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "described",
+            "called",
+            "known"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "options": [
+            "part",
+            "area",
+            "piece"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 21,
+          "options": [
+            "large",
+            "tall",
+            "full"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 22,
+          "options": [
+            "travel",
+            "pass",
+            "make"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 23,
+          "options": [
+            "take",
+            "change",
+            "become"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 24,
+          "options": [
+            "Especially",
+            "Instead",
+            "However"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 23 · Part 5",
+      "passage": "From: Miklos To: Thank you ..........for.......... agreeing to be my penpal. I would ...................... to improve my English and writing to you will help. Why don’t I tell you a bit about myself? I’m 12, and I live in a flat in Budapest ...................... my parents and my sister Adela. She is a year older ...................... me, and we go to ...................... same school. My hobby is skiing and in winter I ski as much ...................... I can. My parents often take me to Dobogókő, where there is a ski centre. ...................... do you enjoy doing in your free time? Write back and let me know.",
+      "example": {
+        "answer": "for"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "like / love"
+        },
+        {
+          "num": 26,
+          "answer": "with"
+        },
+        {
+          "num": 27,
+          "answer": "than"
+        },
+        {
+          "num": 28,
+          "answer": "the"
+        },
+        {
+          "num": 29,
+          "answer": "as"
+        },
+        {
+          "num": 30,
+          "answer": "What"
+        }
+      ]
     }
   ]
 }

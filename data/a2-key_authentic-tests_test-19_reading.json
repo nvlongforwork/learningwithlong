@@ -70,6 +70,229 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 7,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "reading-match-persons",
+      "persons": [
+        {
+          "name": "Emma",
+          "letter": "A",
+          "text": "I’ve never entered a competition like this beforeand I nearly didn’t enter this time. My friend told me to enter and I thought, ‘Why not?’ I didn’t have any good photos on my phone, so I went out into our garden early one morning and I took hundreds of photos – flowers, trees, birds. I even photographed a bee and a snail! I showed the photos to my parents and they said the best one was the bee. My mother loved the way it was sitting on a flower. I didn’t think I had a chance but I entered and I won first prize."
+        },
+        {
+          "name": "Sally",
+          "letter": "B",
+          "text": "I won the prize last year with a photo of my grandmother, but I didn’t want to photograph a person this time. It took me a long time to decide on a subject. I tried taking some pictures of the river near our house, but I couldn’t get a good photograph. So then I thought about the trees on the way to school. They were beginning to turn red and brown and yellow. They looked beautiful, but the school bus was going so fast that the pictures were awful. Finally, I saw it. There was an old car in a drive and a bird was looking out of the window. It made everyone laugh, and I got second prize for it."
+        },
+        {
+          "name": "Vicky",
+          "letter": "C",
+          "text": "I always enter this competition but I’ve never won anything before, so I’m really pleased. I take photographs all the time of people and things in nature, like leaves and flowers. I choose four or five of my favouritesand then I show them to my friends. I let them decide on the best one. This time, most of them chose a photo of my dog and my cat. They don’t really like each other, but I managed to get a photo of them lying together in front of the fire. I’m proud of my third prize, but I want to get first prize next year."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "question": "Whose friend suggested that she should enter the competition?",
+          "answer": "A"
+        },
+        {
+          "num": 8,
+          "question": "Who won a prize with a photo of her pets?",
+          "answer": "C"
+        },
+        {
+          "num": 9,
+          "question": "Whose friends always choose the photograph which she enters?",
+          "answer": "C"
+        },
+        {
+          "num": 10,
+          "question": "Who won a prize with a funny photograph?",
+          "answer": "B"
+        },
+        {
+          "num": 11,
+          "question": "Who won a prize with a photograph of an insect?",
+          "answer": "A"
+        },
+        {
+          "num": 12,
+          "question": "Whose mother and father chose the photograph to enter?",
+          "answer": "A"
+        },
+        {
+          "num": 13,
+          "question": "Who couldn’t get a good picture of autumn trees?",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "passage": "The most interesting person I’ve ever met Robert talks about his grandfather, Oliver. I love talking to my grandfather about his life. It seems like he has been to every country in the world. I think he has done every job, so he has hundreds of wonderful stories. My grandfather had to leave school at 14 to get a job because his father was out of work. The family lived near the sea and my grandfather got his first job carrying things off the ships. After a few months, one of the people who sailed the ships said, ‘I need a young man to help on my next journey to Brazil.’ My grandfather went with him. His first journey by sea was very long. The ship stopped in Spain and then several places in Africa. H e had many adventures in the cities there. He did all sorts of jobs on the way to Brazil, including cooking and catching fish. He also learnt how to make the engines work. The ship finally arrived in Brazil after three months. When Oliver got to Brazil, he decided that he wanted to stay there for a while, so he got a job on a coffee farm. He clearly learned fast. The man who owned the farm was called Ronaldo and he lived a l ong way away, so after a while, he made Oliver the manager. He had to learn how to run a company very quickly, and he became very good at buying and selling things. One day, Ronaldo told my grandfather that he was too old to travel anymore and he needed someone to look after all his companies, not just the coffee farms all over Brazil. So, at the age of 25, my grandfather became one of the most important businessmen i n South America, Africa and Asia. So that was the beginning of my grandfather’s life. And I want to start my life in the same way.",
+      "items": [
+        {
+          "num": 14,
+          "question": "Why is Robert’s grandfather the most interesting person Robert has met?",
+          "options": [
+            "because he has been to every country in the world",
+            "because he tells interesting stories",
+            "because he has had lots of jobs"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "Where did Oliver have many adventures?",
+          "options": [
+            "in Spain",
+            "in Brazil",
+            "in places in Africa"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 16,
+          "question": "Where did Oliver learn to cook?",
+          "options": [
+            "on the ship",
+            "in Africa",
+            "in Brazil"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 17,
+          "question": "Why did Oliver have to learn to run a company quickly?",
+          "options": [
+            "because the owner lived a long way from the plantation",
+            "because he became a manager very quickly",
+            "because he was a fast learner"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 18,
+          "question": "What did the owner of the coffee farm ask Oliver to do when Oliver was 25?",
+          "options": [
+            "look after all the farms in Brazil",
+            "look after the companies in South America",
+            "look after his companies in three continents"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "grammar-cloze",
+      "passage": "School Teams Would you like to play in one of our school teams and help us win competitions this year? We have teams for football, basketball and baseball. We have ...................... teams for each sport, so there is something for everyone. If you have never played a sport, we teach you the basic rules of the game and how to play it well. After some ...................... we might choose you to play for the school. If you have a lot of experience, you can join a team ....................... Our teams play all the other schools in the city on Saturday mornings. Sometimes we play at our school and sometimes we play on other playing ....................... If we are playing at home, come to the school at 10.00. If we are playing somewhere else, you don’t need ....................... There will be buses to take you to the game. If you are interested, come to the school hall on Wednesday and join one of our sports teams. It’s fun and you learn to work with ...................... people.",
+      "items": [
+        {
+          "num": 19,
+          "options": [
+            "several",
+            "few",
+            "number"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 20,
+          "options": [
+            "day",
+            "time",
+            "age"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 21,
+          "options": [
+            "learn",
+            "immediately",
+            "increase"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 22,
+          "options": [
+            "courts",
+            "grounds",
+            "fields"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 23,
+          "options": [
+            "transport",
+            "trip",
+            "travel"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 24,
+          "options": [
+            "another",
+            "other",
+            "some"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 6,
+      "instructions": "For each question, write the correct answer. Write ONE word for each gap.",
+      "type": "fill-blank-reading",
+      "formTitle": "Test 19 · Part 5",
+      "passage": "To: Julia From: Helen Hi How are you? Sorry I haven’t ..........written.......... for a few days, but I couldn’t get on the internet at first in our new house. But it’s working now, so here I am! The new school is fine but I miss my friends, especially you! As you know, I ...................... worried about riding my bike to school, but actually, I don’t ...................... it at all. It’s ...................... closer than before and it’s easier ...................... I don’t have to get the school bus. The thing ...................... I like best about the new school is the teachers. They are lovely! That’s all for now. I ...................... write again at the weekend. Love Helen",
+      "example": {
+        "answer": "written"
+      },
+      "items": [
+        {
+          "num": 25,
+          "answer": "was"
+        },
+        {
+          "num": 26,
+          "answer": "mind"
+        },
+        {
+          "num": 27,
+          "answer": "much"
+        },
+        {
+          "num": 28,
+          "answer": "because"
+        },
+        {
+          "num": 29,
+          "answer": "that / which"
+        },
+        {
+          "num": 30,
+          "answer": "will / can / shall"
+        }
+      ]
     }
   ]
 }
