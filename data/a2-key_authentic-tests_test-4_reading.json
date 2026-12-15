@@ -1,0 +1,75 @@
+{
+  "type": "reading-test",
+  "title": "Test 4 - Reading",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "COMPUTER GAMES SHOW Buy two tickets and get the third one half price. Hurry! Last few days of offer. Only until the end of the week.",
+          "options": [
+            "There is 30% off all tickets.",
+            "You can save money this week.",
+            "Tickets are only available this week."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "We can only take you on the school trip if your parents have said it’s OK. Please ask them to fill in the form.",
+          "options": [
+            "Parents can come on the trip if they want.",
+            "Pupils must fill in a form and show it to their parents.",
+            "The school can take pupils on the trip if their parents let them go."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 3,
+          "question": "The school’s sports hall is used by all pupils for gym and indoor sports. There is also an outdoor area for hockey and football. This text is",
+          "options": [
+            "describing the sports lessons at the school.",
+            "explaining where you can do sports at the school.",
+            "saying that the pupils at the school are good at sports."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 4,
+          "question": "Jim, Any chance your mum could take me home in the car after school today? I forgot to bring the money for my bus ticket! Mark\n\nWhat does Mark want to do?",
+          "options": [
+            "borrow some money",
+            "travel home with Jim",
+            "invite Jim to visit him"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 5,
+          "question": "How about joining the school singing group? It doesn’t matter if you can’t read music. All staff and pupils welcome! Mondays after lessons at 4 p.m.\n\nWho can join the singing group?",
+          "options": [
+            "anyone at the school",
+            "pupils who have music lessons",
+            "people who can already read music"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 6,
+          "question": "If you are not well and miss a class, please ask a classmate to tell you what was taught. Who is this message for?",
+          "options": [
+            "pupils who are feeling ill",
+            "pupils who couldn’t go to a lesson",
+            "pupils who would like to help their friends"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
