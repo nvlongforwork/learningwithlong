@@ -1,0 +1,75 @@
+{
+  "type": "reading-test",
+  "title": "Test 29 - Reading",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Summer sales 50% discount on all swimsuits From 29th May to 6th June Buy NOW!",
+          "options": [
+            "All swimsuits are half price in June.",
+            "The special offer is only for a few days.",
+            "Everything is on sale for the next two months."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "Starway Coffee Shop Coffees and snacks Monday - Friday from 7 a.m. to 2 p.m. Saturday & Sunday from 7 a.m. to 3 p.m.",
+          "options": [
+            "At the weekend the coffee shop closes one hour earlier.",
+            "The coffee shop opens at the same time every day.",
+            "You can only buy coffee here."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 3,
+          "question": "Cinema tickets Buy one and get one free! Only for students and over 65s",
+          "options": [
+            "Students can buy two tickets for the price of one.",
+            "People over 65 years old pay more to buy a ticket.",
+            "There are free tickets for 65 students."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 4,
+          "question": "Sophia Don’t forget that today is my birthday party. How are you getting to my home? Will your father drive you here? Ah, please tell your brother to come with you if he wants to. Anna",
+          "options": [
+            "Anna has invited both Sophia and her brother to her party.",
+            "Sophia will go to Anna’s home in her brother’s car.",
+            "Sophia’s brother doesn’t want to go to Anna’s party."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "Weekend Job - Car Wash Saturday all day & Sunday mornings. At Jason’s Garage, in Park Road. £5 per hour. Information: Mr Black at: 200 50754",
+          "options": [
+            "You will need to work for the whole weekend.",
+            "If you park your car here, you pay £5 per hour.",
+            "Mr Black can give you details about the job."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 6,
+          "question": "From: Jinnie To: Ms Brown Hello Ms Brown My art classes finish at the end of June. I want to find a job where I can practise my French. Do you know where I can work? I’m looking forward to your reply. Jinnie\n\nWhy did Jinnie write this email?",
+          "options": [
+            "to ask Ms Brown to teach her French",
+            "to ask Ms Brown to help her find a summer job",
+            "to ask Ms Brown to tell her when the art classes finish"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
