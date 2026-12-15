@@ -1,6 +1,9 @@
 # KET Authentic Tests
 
-The library starts empty. Add only actual Authentic Tests here; do not list Trainer tests.
+This library contains Reading Part 1 from Tests 1–30 of the supplied PDF.
+The PDF did not include an answer key; the answers were derived by reading the
+questions. Review them against an official key before using scores for formal
+assessment. No Trainer tests are included.
 
 For each test, add a unique slug and visible name to `a2-key_authentic-tests_manifest.json`:
 
