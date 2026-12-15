@@ -1,0 +1,296 @@
+{
+  "type": "listening-test",
+  "title": "Test 12 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Which is the boy’s bedroom?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-12/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 2,
+          "question": "What does the girl want to buy?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-12/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 3,
+          "question": "What did the man do on his holiday?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-12/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 4,
+          "question": "What does the boy’s mother do?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-12/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "What does the girl want to do with her friends?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-12/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Longnor Activity Centre",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Manager’s name: (0) Mark"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Manager’s phone number:",
+          "prefix": "",
+          "answer": "07302874266"
+        },
+        {
+          "num": 7,
+          "label": "Time to meet after lunch:",
+          "prefix": "",
+          "answer": "1.45",
+          "altAnswers": [
+            "quarter to two"
+          ]
+        },
+        {
+          "num": 8,
+          "label": "First activity:",
+          "prefix": "",
+          "answer": "climbing"
+        },
+        {
+          "num": 9,
+          "label": "Place for supper: (Lake)",
+          "prefix": "",
+          "answer": "Fairbourne"
+        },
+        {
+          "num": 10,
+          "label": "What to take: a",
+          "prefix": "",
+          "answer": "towel"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear a headteacher talking with a girl called Isabel about her work this term.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "The man says Isabel’s teachers are pleased that she",
+          "options": [
+            "works so hard in lessons.",
+            "always does her homework.",
+            "often answers their questions in class."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 12,
+          "question": "Isabel says that she enjoys learning physics because she",
+          "options": [
+            "likes the teacher.",
+            "is getting better at it.",
+            "thinks the subject is interesting."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 13,
+          "question": "Which activity did Isabel choose on her theatre studies course?",
+          "options": [
+            "writing the play",
+            "acting in the play",
+            "making clothes for the actors"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 14,
+          "question": "Why does the headteacher say Isabel should study chemistry?",
+          "options": [
+            "She’s very good at chemistry.",
+            "Chemistry might help her in the future.",
+            "She might do a chemistry course at university."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "How does Isabel feel about her Italian classes?",
+          "options": [
+            "pleased she will still have the same teacher",
+            "surprised that she did well in the exam",
+            "interested what she will learn next term"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear two classmates talking.\nWhat are they doing?",
+          "options": [
+            "giving each other their email addresses",
+            "choosing which email address they want to have",
+            "discussing unusual email addresses"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 17,
+          "question": "You will hear a teacher talking to a boy who is late for a lesson.\nWhat is the teacher talking about?",
+          "options": [
+            "the boy’s reasons for being late today",
+            "how people can make sure they aren’t late",
+            "why it’s important to arrive at the right time"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 18,
+          "question": "You will hear a boy telling his classmate about a book he is reading.\nHow did he get the book?",
+          "options": [
+            "He bought it.",
+            "A friend lent it to him.",
+            "He borrowed it from the library."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 19,
+          "question": "You will hear two friends discussing videos they have just watched.\nWhat are they talking about?",
+          "options": [
+            "how to make a funny cat video",
+            "which cat videos were the funniest",
+            "why cats can be funnier than other animals"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "question": "You will hear a girl telling her parents about a lesson.\nWhat is she doing?",
+          "options": [
+            "explaining why she had to say ‘sorry’ to the teacher",
+            "saying how she feels about the biology exam",
+            "telling a story about a mistake that the teacher made"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear a girl talking to her mother about the science projects that her classmates are going to do. Which project is each person going to do?",
+      "type": "drag-match-letters",
+      "people": [
+        "Tom",
+        "Emma",
+        "Jack",
+        "Louisa",
+        "Alfredo"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "build a home for an animal",
+        "B": "learn about trains",
+        "C": "make a film",
+        "D": "make a model",
+        "E": "speak to a doctor",
+        "F": "study insects",
+        "G": "visit a park",
+        "H": "write an article"
+      },
+      "example": {
+        "person": "Harriet",
+        "answer": ""
+      },
+      "answers": [
+        {
+          "person": "Tom",
+          "answer": "A"
+        },
+        {
+          "person": "Emma",
+          "answer": "G"
+        },
+        {
+          "person": "Jack",
+          "answer": "C"
+        },
+        {
+          "person": "Louisa",
+          "answer": "D"
+        },
+        {
+          "person": "Alfredo",
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

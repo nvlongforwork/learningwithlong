@@ -1,0 +1,293 @@
+{
+  "type": "listening-test",
+  "title": "Test 1 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Where’s the girl going this afternoon?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-1/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "Which is the boy’s new desk?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-1/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 3,
+          "question": "How will they get to their tennis class?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-1/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 4,
+          "question": "Which woman is Laura’s new English teacher?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-1/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 5,
+          "question": "What might Harry do if it rains on Saturday?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-1/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "New music club",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Start date: 15th September"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Day club will meet:",
+          "prefix": "",
+          "answer": "Thursdays"
+        },
+        {
+          "num": 7,
+          "label": "Time: from (to 5 p.m.)",
+          "prefix": "",
+          "answer": "4:20"
+        },
+        {
+          "num": 8,
+          "label": "Teacher’s name: Mr",
+          "prefix": "",
+          "answer": "Taylor"
+        },
+        {
+          "num": 9,
+          "label": "Teacher’s phone number:",
+          "prefix": "",
+          "answer": "0779386521"
+        },
+        {
+          "num": 10,
+          "label": "Place:",
+          "prefix": "",
+          "answer": "library"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Luis talking to his friend Charlotte about a computer game.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Where did Luis first find out about the game?",
+          "options": [
+            "from a game website",
+            "from a school friend",
+            "from a magazine advertisement"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 12,
+          "question": "Charlotte likes the game because",
+          "options": [
+            "it’s funny.",
+            "it’s hard.",
+            "it’s new."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 13,
+          "question": "Who does Luis want to play the game with?",
+          "options": [
+            "his brother",
+            "his granddad",
+            "his cousin"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 14,
+          "question": "How long did Charlotte play the game for last Saturday?",
+          "options": [
+            "forty-five minutes",
+            "one hour",
+            "one hour and thirty minutes"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 15,
+          "question": "Which part of the game does Luis like best?",
+          "options": [
+            "finding food",
+            "building a hut",
+            "crossing the river."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear two friends talking about shopping.\nWhat did the boy buy yesterday?",
+          "options": [
+            "something to wear",
+            "something to eat",
+            "something to read"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 17,
+          "question": "You will hear a teacher talking to a student called Lyn.\nWhy didn’t Lyn come to school yesterday?",
+          "options": [
+            "She was sick.",
+            "She was in a competition.",
+            "She arrived back late from holiday."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 18,
+          "question": "You will hear a boy talking about surfing.\nHow did he learn to surf?",
+          "options": [
+            "by doing a course",
+            "by watching videos",
+            "by practising by himself"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 19,
+          "question": "You will hear a girl talking about her day at school.\nWhich subject did she like best?",
+          "options": [
+            "geography",
+            "English",
+            "biology"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 20,
+          "question": "You will hear two brothers talking about last night.\nWhy did they both sleep badly?",
+          "options": [
+            "Their bedroom was hot.",
+            "There were noises in the street.",
+            "They were excited about going on holiday."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear Lucas talking to his mum about the jobs his friends want to do. What job does each friend want to do?",
+      "type": "drag-match-letters",
+      "people": [
+        "Tyler",
+        "Ava",
+        "Mark",
+        "Victoria",
+        "Bobby"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "actor",
+        "B": "coach",
+        "C": "dentist",
+        "D": "journalist",
+        "E": "mechanic",
+        "F": "pilot",
+        "G": "receptionist",
+        "H": "tour guide"
+      },
+      "example": {
+        "person": "Lucas",
+        "answer": "F"
+      },
+      "answers": [
+        {
+          "person": "Tyler",
+          "answer": "C"
+        },
+        {
+          "person": "Ava",
+          "answer": "H"
+        },
+        {
+          "person": "Mark",
+          "answer": "E"
+        },
+        {
+          "person": "Victoria",
+          "answer": "D"
+        },
+        {
+          "person": "Bobby",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

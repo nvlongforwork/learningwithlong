@@ -1,0 +1,293 @@
+{
+  "type": "listening-test",
+  "title": "Test 3 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "What time does the nature programme start?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-3/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "Who is Diana talking to on her mobile?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-3/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 3,
+          "question": "Where will Henry put his mum’s watch?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-3/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 4,
+          "question": "Why is the girl tired?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-3/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 5,
+          "question": "What will the weather be like on Sunday?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-3/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Football match",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Day: Saturday"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Name of stadium:",
+          "prefix": "",
+          "answer": "Bridge"
+        },
+        {
+          "num": 7,
+          "label": "Bus number:",
+          "prefix": "",
+          "answer": "395"
+        },
+        {
+          "num": 8,
+          "label": "Cost of ticket: £",
+          "prefix": "",
+          "answer": "4.50"
+        },
+        {
+          "num": 9,
+          "label": "Wear:",
+          "prefix": "",
+          "answer": "coat"
+        },
+        {
+          "num": 10,
+          "label": "Bring:",
+          "prefix": "",
+          "answer": "snack"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Hitomi talking to her friend Freddie about her visit to Hardin Castle.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Who did Hitomi go to Hardin Castle with?",
+          "options": [
+            "her classmates",
+            "her family",
+            "her neighbours"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 12,
+          "question": "What was the weather like?",
+          "options": [
+            "cold",
+            "wet",
+            "windy"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 13,
+          "question": "What do Hitomi and Freddie both like best at Hardin Castle?",
+          "options": [
+            "the Queen’s bathroom",
+            "the yellow bedroom",
+            "the dining room"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 14,
+          "question": "Freddie went to the castle because he wanted",
+          "options": [
+            "to learn about history.",
+            "to take photos.",
+            "to find out about birds."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 15,
+          "question": "What’s on at the castle next month?",
+          "options": [
+            "a running race",
+            "an exhibition of old cars",
+            "a painting course"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear a girl talking about a video.\nWhich part of the video didn’t she understand?",
+          "options": [
+            "the beginning",
+            "the middle",
+            "the end"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 17,
+          "question": "You will hear two friends talking about a concert.\nWhat’s the boy’s opinion of the concert?",
+          "options": [
+            "It was boring.",
+            "It was terrible.",
+            "It was unusual."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 18,
+          "question": "You will hear a boy talking to his dad about going to the city centre.\nWhy are they going to the city centre?",
+          "options": [
+            "to meet someone",
+            "to buy something",
+            "to watch something"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 19,
+          "question": "You will hear a teacher talking to his class.\nWhat information is he giving his students?",
+          "options": [
+            "They’re going to start a new project.",
+            "They’re going to have their lesson outside.",
+            "They’re going to have a longer lesson."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "question": "You will hear a boy talking about his sister, Emma.\nWho has Emma married?",
+          "options": [
+            "an artist",
+            "a tour guide",
+            "a cook"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear Angela talking to her uncle about the problems with her old school. What problem was there in each place in the school?",
+      "type": "drag-match-letters",
+      "people": [
+        "cafeteria",
+        "library",
+        "classrooms",
+        "lift",
+        "office"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "crowded",
+        "B": "noisy",
+        "C": "not clean",
+        "D": "not modern",
+        "E": "not useful",
+        "F": "too far",
+        "G": "too small",
+        "H": "too warm"
+      },
+      "example": {
+        "person": "hall",
+        "answer": "F"
+      },
+      "answers": [
+        {
+          "person": "cafeteria",
+          "answer": "B"
+        },
+        {
+          "person": "library",
+          "answer": "C"
+        },
+        {
+          "person": "classrooms",
+          "answer": "D"
+        },
+        {
+          "person": "lift",
+          "answer": "E"
+        },
+        {
+          "person": "office",
+          "answer": "G"
+        }
+      ]
+    }
+  ]
+}

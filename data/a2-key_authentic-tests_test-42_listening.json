@@ -1,0 +1,297 @@
+{
+  "type": "listening-test",
+  "title": "Test 42 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Who is the boy’s sister?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-42/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 2,
+          "question": "Why didn’t the girl go to the school dance?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-42/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 3,
+          "question": "Where’s the girl going first?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-42/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 4,
+          "question": "Which programme will the two friends watch together?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-42/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "Where will the girl go tomorrow?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-42/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Holiday with Sophia",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Time to arrive at Sophia’s house: 1.45 p.m."
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Name of hotel: The",
+          "prefix": "",
+          "answer": "Stafford"
+        },
+        {
+          "num": 7,
+          "label": "Not available at hotel:",
+          "prefix": "",
+          "answer": "bikes"
+        },
+        {
+          "num": 8,
+          "label": "For journey, bring:",
+          "prefix": "",
+          "answer": "book"
+        },
+        {
+          "num": 9,
+          "label": "Weather will be:",
+          "prefix": "",
+          "answer": "cloud",
+          "altAnswers": [
+            "clouds",
+            "cloudy"
+          ]
+        },
+        {
+          "num": 10,
+          "label": "Sophia’s sister’s phone number:",
+          "prefix": "",
+          "answer": "0776 3214"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Maria talking to her friend Alex about visiting a science museum.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Maria went to the museum",
+          "options": [
+            "on Sunday.",
+            "on Monday.",
+            "on Tuesday."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 12,
+          "question": "Alex usually goes to the museum with his",
+          "options": [
+            "class.",
+            "friends.",
+            "family."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 13,
+          "question": "Alex usually travels to the museum",
+          "options": [
+            "by bike.",
+            "by bus.",
+            "on foot."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 14,
+          "question": "What did Maria prefer at the museum?",
+          "options": [
+            "talking to the guide",
+            "watching a video",
+            "making a model"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "In the café, Maria had",
+          "options": [
+            "a cake.",
+            "an ice cream.",
+            "a drink."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear a teacher talking to his students.\nWhat does he tell them?",
+          "options": [
+            "They’ve got less work to do.",
+            "They should do more exercise.",
+            "They’ve got more time to study."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 17,
+          "question": "You will hear a girl, Emily, talking to her mum in the kitchen.\nWhat’s Emily’s mum doing?",
+          "options": [
+            "making a shopping list",
+            "explaining how to cook a dish",
+            "deciding what they’re going to eat"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 18,
+          "question": "You will hear a girl talking to her friend Dan.\nWhat job does Dan’s mum do?",
+          "options": [
+            "She’s a guide.",
+            "She’s a receptionist.",
+            "She’s a shop assistant."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 19,
+          "question": "You will hear a mother and daughter talking together.\nWhat will they do today?",
+          "options": [
+            "visit the hospital",
+            "go to the train station",
+            "buy some stamps"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 20,
+          "question": "You will hear two friends talking about something they did together at the weekend.\nWhat did they do together?",
+          "options": [
+            "visit the countryside",
+            "do a sport",
+            "have a meal"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear Zara telling her friend about the presents she got for her birthday. What present did she get from each person?",
+      "type": "drag-match-letters",
+      "people": [
+        "mum",
+        "brother",
+        "grandma",
+        "sister",
+        "uncle"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "backpack",
+        "B": "basketball",
+        "C": "book",
+        "D": "bracelet",
+        "E": "poster",
+        "F": "scarf",
+        "G": "tablet",
+        "H": "tent"
+      },
+      "example": {
+        "person": "dad",
+        "answer": ""
+      },
+      "answers": [
+        {
+          "person": "mum",
+          "answer": "H"
+        },
+        {
+          "person": "brother",
+          "answer": "E"
+        },
+        {
+          "person": "grandma",
+          "answer": "A"
+        },
+        {
+          "person": "sister",
+          "answer": "F"
+        },
+        {
+          "person": "uncle",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

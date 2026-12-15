@@ -1,0 +1,296 @@
+{
+  "type": "listening-test",
+  "title": "Test 11 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Which is the girl’s mother?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-11/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "What is in the girl’s pencil case?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-11/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 3,
+          "question": "What job does the boy’s father do?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-11/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 4,
+          "question": "What was the problem in the bathroom?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-11/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "Where are the people?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-11/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Grandad’s birthday party",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Date of Grandad’s birthday: 30 April"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Name of hotel: the",
+          "prefix": "",
+          "answer": "Yeovil"
+        },
+        {
+          "num": 7,
+          "label": "Address of hotel: 57 (Road)",
+          "prefix": "",
+          "answer": "Airport"
+        },
+        {
+          "num": 8,
+          "label": "Time to meet there:",
+          "prefix": "",
+          "answer": "4.15",
+          "altAnswers": [
+            "quarter past four"
+          ]
+        },
+        {
+          "num": 9,
+          "label": "Which bus to get:",
+          "prefix": "",
+          "answer": "84"
+        },
+        {
+          "num": 10,
+          "label": "Mum’s work phone number:",
+          "prefix": "",
+          "answer": "0117 238 7922"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear two friends talking about maths.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "How does the girl feel about the talk?",
+          "options": [
+            "pleased that she went to it",
+            "surprised by what the teacher said",
+            "happy that her friends told her about it"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 12,
+          "question": "What does the boy say is difficult to know?",
+          "options": [
+            "how fast he is going",
+            "how far he has travelled",
+            "how long a journey will take"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 13,
+          "question": "The girl didn’t know that maths can be useful for",
+          "options": [
+            "buying paint.",
+            "playing a sport.",
+            "shopping for food."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 14,
+          "question": "Tomorrow, maths will help the boy to decide",
+          "options": [
+            "what temperature to use.",
+            "how much food he needs.",
+            "how long to cook the cake."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "What does the girl say about going to university in the future?",
+          "options": [
+            "It’s too early to think about it.",
+            "She’d like to do a degree in maths.",
+            "Her parents would like her to study maths."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear a boy and his mother talking about a drink.\nWhat does the boy’s mother want to know?",
+          "options": [
+            "what the drink tastes like",
+            "how much sugar is in the drink",
+            "why the boy likes it so much"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 17,
+          "question": "You will hear two classmates talking about a friend called Maria.\nWhat are they interested in?",
+          "options": [
+            "which hairdresser cuts Maria’s hair",
+            "how short Maria’s hair is at the moment",
+            "why Maria changes her hair so often"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 18,
+          "question": "You will hear a boy talking about the gym he goes to.\nWhat does he say about it?",
+          "options": [
+            "Using the exercise machines is boring.",
+            "His favourite exercise machine is too popular.",
+            "Some exercise machines are more useful than others."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 19,
+          "question": "You will hear a girl telling her father about a school trip.\nWhat was the problem on the trip?",
+          "options": [
+            "The coach was late.",
+            "She got lost at the beach.",
+            "Someone was ill during the journey."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 20,
+          "question": "You will hear a school teacher talking to her class.\nWhat subject is the lesson?",
+          "options": [
+            "maths",
+            "history",
+            "geography"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear Sunita telling a friend what presents people gave her for her birthday. What present did each person give her this year?",
+      "type": "drag-match-letters",
+      "people": [
+        "Amelia",
+        "Rajiv",
+        "Daisy",
+        "Uncle Rick",
+        "Grandma"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "bike lights",
+        "B": "book",
+        "C": "chess set",
+        "D": "concert ticket",
+        "E": "jewellery",
+        "F": "rugby ball",
+        "G": "sports shoes",
+        "H": "tennis equipment"
+      },
+      "example": {
+        "person": "Lina",
+        "answer": ""
+      },
+      "answers": [
+        {
+          "person": "Amelia",
+          "answer": "B"
+        },
+        {
+          "person": "Rajiv",
+          "answer": "H"
+        },
+        {
+          "person": "Daisy",
+          "answer": "E"
+        },
+        {
+          "person": "Uncle Rick",
+          "answer": "G"
+        },
+        {
+          "person": "Grandma",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

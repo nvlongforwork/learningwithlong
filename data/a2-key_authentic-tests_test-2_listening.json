@@ -1,0 +1,296 @@
+{
+  "type": "listening-test",
+  "title": "Test 2 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "What are they going to have for lunch?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-2/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 2,
+          "question": "Which family are Emily’s new neighbours?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-2/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 3,
+          "question": "What was Oscar doing when Isabel phoned him?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-2/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 4,
+          "question": "Why didn’t Niesha go to the party?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-2/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "Where’s Oliver’s phone now?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-2/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Zoo visit",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Name of project: Helping"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Animal to draw:",
+          "prefix": "",
+          "answer": "tiger"
+        },
+        {
+          "num": 7,
+          "label": "Time to give animals water: (a.m.)",
+          "prefix": "",
+          "answer": "10:45"
+        },
+        {
+          "num": 8,
+          "label": "Name of baby lion:",
+          "prefix": "",
+          "answer": "Sohatu"
+        },
+        {
+          "num": 9,
+          "label": "Age of oldest dolphin:",
+          "prefix": "",
+          "answer": "37",
+          "altAnswers": [
+            "thirty-seven"
+          ]
+        },
+        {
+          "num": 10,
+          "label": "Get free:",
+          "prefix": "",
+          "answer": "poster"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Jasmine talking to her aunt about a camping trip.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Where did Jasmine and her aunt go swimming?",
+          "options": [
+            "in the sea",
+            "in the river",
+            "in the lake"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 12,
+          "question": "How did Jasmine feel about sleeping in a tent to start with?",
+          "options": [
+            "excited",
+            "afraid",
+            "unhappy"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 13,
+          "question": "What did Jasmine’s aunt like cooking?",
+          "options": [
+            "omelette",
+            "steak",
+            "pasta"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 14,
+          "question": "Jasmine’s aunt thought the campsite",
+          "options": [
+            "needed a shop.",
+            "had good showers.",
+            "was too small."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 15,
+          "question": "Which activity did Jasmine like best?",
+          "options": [
+            "cycling",
+            "fishing",
+            "running"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear a girl, Teresa, talking to her friend.\nWho’s Teresa waiting for?",
+          "options": [
+            "a classmate",
+            "a member of her family",
+            "a teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 17,
+          "question": "You will hear a boy phoning his mother.\nWhy is he phoning her?",
+          "options": [
+            "to ask about something",
+            "to give her some news",
+            "to say sorry for something"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "You will hear two friends talking about a new café.\nHow will they find out where the new café is?",
+          "options": [
+            "They’ll ask another friend.",
+            "They’ll check on the internet.",
+            "They’ll look at a poster."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 19,
+          "question": "You hear a girl and her dad talking about a boat tour.\nWhy do they decide to go on the boat tour today?",
+          "options": [
+            "It’s cheap today.",
+            "The weather’s good.",
+            "They know the guide."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 20,
+          "question": "You will hear a boy, Hugo, talking to his teacher.\nWhat must Hugo do first?",
+          "options": [
+            "help another teacher",
+            "help the school secretary",
+            "help another student"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear a girl talking to her mum about her friends and their hobbies. What hobby does each friend have?",
+      "type": "drag-match-letters",
+      "people": [
+        "Hannah",
+        "Christopher",
+        "Samantha",
+        "Andrew",
+        "Grace"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "acting",
+        "B": "being in a band",
+        "C": "building models",
+        "D": "climbing",
+        "E": "learning languages",
+        "F": "photography",
+        "G": "swimming",
+        "H": "watching movies"
+      },
+      "example": {
+        "person": "Mateo",
+        "answer": "H"
+      },
+      "answers": [
+        {
+          "person": "Hannah",
+          "answer": "B"
+        },
+        {
+          "person": "Christopher",
+          "answer": "E"
+        },
+        {
+          "person": "Samantha",
+          "answer": "G"
+        },
+        {
+          "person": "Andrew",
+          "answer": "A"
+        },
+        {
+          "person": "Grace",
+          "answer": "F"
+        }
+      ]
+    }
+  ]
+}

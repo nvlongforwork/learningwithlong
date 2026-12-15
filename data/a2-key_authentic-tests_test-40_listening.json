@@ -1,0 +1,293 @@
+{
+  "type": "listening-test",
+  "title": "Test 40 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Which photo is the boy showing his mother?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-40/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "Where does the girl’s mother work?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-40/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 3,
+          "question": "What did Helena’s class do in their history lesson?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-40/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 4,
+          "question": "Which new sport is the girl going to do today?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-40/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "What did the boy eat for breakfast?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-40/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Homework",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Day to give to teacher: Friday"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Find out about:",
+          "prefix": "",
+          "answer": "bees"
+        },
+        {
+          "num": 7,
+          "label": "Textbook page:",
+          "prefix": "",
+          "answer": "67"
+        },
+        {
+          "num": 8,
+          "label": "Website address: www. (.com)",
+          "prefix": "",
+          "answer": "nature"
+        },
+        {
+          "num": 9,
+          "label": "Number of words to write:",
+          "prefix": "",
+          "answer": "275"
+        },
+        {
+          "num": 10,
+          "label": "Include:",
+          "prefix": "",
+          "answer": "drawing"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Connie talking to her friend Tom about an activity club in the school holidays.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Connie thinks that the club is best for children aged",
+          "options": [
+            "over 13.",
+            "from 11 to 13.",
+            "as young as 9."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 12,
+          "question": "What does Connie say about the club?",
+          "options": [
+            "All the coaches are friendly.",
+            "The activities can be hard.",
+            "She knows everyone there."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 13,
+          "question": "Which activity is Tom interested in trying?",
+          "options": [
+            "swimming",
+            "playing football",
+            "sailing"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 14,
+          "question": "Connie says Tom needs to take",
+          "options": [
+            "some money.",
+            "a towel.",
+            "his own lunch."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 15,
+          "question": "The shop that sells sports clothes is opposite",
+          "options": [
+            "the cinema.",
+            "the hospital.",
+            "the bank."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear two friends talking about going swimming together.\nWhy doesn’t the girl want to go swimming?",
+          "options": [
+            "She’s too busy.",
+            "She feels ill.",
+            "She’s got no money."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 17,
+          "question": "You will hear two friends talking about a school trip.\nWhere are they going to go on the school trip?",
+          "options": [
+            "to a farm",
+            "to a museum",
+            "to a stadium"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "You will hear a teacher talking to his class.\nWhat’s he talking to them about?",
+          "options": [
+            "changes to their timetable",
+            "a new teacher at the school",
+            "a problem with a classroom"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 19,
+          "question": "You will hear a boy, Oscar, talking about running.\nHow does Oscar feel now?",
+          "options": [
+            "tired",
+            "bored",
+            "worried"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 20,
+          "question": "You will hear a boy, Alex, talking to a friend about a new T-shirt.\nWhy didn’t Alex buy the blue and white T-shirt?",
+          "options": [
+            "It was the wrong size.",
+            "It was too expensive.",
+            "It was the wrong colour."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear two friends, Luke and Claire, discussing plans for a school show. Where will each person put a poster for the show?",
+      "type": "drag-match-letters",
+      "people": [
+        "Claire",
+        "Paul",
+        "James",
+        "Joe",
+        "Karen"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "apartment building",
+        "B": "cafe",
+        "C": "large store",
+        "D": "library",
+        "E": "museum",
+        "F": "post office",
+        "G": "sports centre",
+        "H": "station"
+      },
+      "example": {
+        "person": "Luke",
+        "answer": "E"
+      },
+      "answers": [
+        {
+          "person": "Claire",
+          "answer": "F"
+        },
+        {
+          "person": "Paul",
+          "answer": "G"
+        },
+        {
+          "person": "James",
+          "answer": "C"
+        },
+        {
+          "person": "Joe",
+          "answer": "D"
+        },
+        {
+          "person": "Karen",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

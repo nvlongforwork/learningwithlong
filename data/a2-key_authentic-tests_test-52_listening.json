@@ -1,0 +1,296 @@
+{
+  "type": "listening-test",
+  "title": "Test 52 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "What temperature will the woman use to cook the cake?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-52/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 2,
+          "question": "What did Clara hurt when she played tennis?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-52/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 3,
+          "question": "Which photo did the man take?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-52/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 4,
+          "question": "Which was the woman’s favourite present?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-52/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 5,
+          "question": "What did Tom lose?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-52/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Hockey match",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Name of other team: Tigers"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "Day:",
+          "prefix": "",
+          "answer": "Friday"
+        },
+        {
+          "num": 7,
+          "label": "Name of village:",
+          "prefix": "",
+          "answer": "Ledbury"
+        },
+        {
+          "num": 8,
+          "label": "Travel to village by:",
+          "prefix": "",
+          "answer": "car"
+        },
+        {
+          "num": 9,
+          "label": "Take:",
+          "prefix": "",
+          "answer": "drinks"
+        },
+        {
+          "num": 10,
+          "label": "Time match begins:",
+          "prefix": "",
+          "answer": "8.45",
+          "altAnswers": [
+            "20.45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Sue talking to her friend Peter about a restaurant she went to.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Why didn’t Peter go to the restaurant with Sue?",
+          "options": [
+            "He had to do some work.",
+            "He was too ill.",
+            "He forgot to go."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 12,
+          "question": "How long has the restaurant been open?",
+          "options": [
+            "one year",
+            "two years",
+            "five years"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 13,
+          "question": "What did Sue and her friends eat at the restaurant?",
+          "options": [
+            "steak",
+            "pizza",
+            "pasta"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 14,
+          "question": "What nationality is the chef at the restaurant?",
+          "options": [
+            "American",
+            "Spanish",
+            "Italian"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 15,
+          "question": "What does Peter say about his plans to go to the restaurant?",
+          "options": [
+            "It doesn’t matter which day he goes.",
+            "He’s afraid the restaurant will be too crowded.",
+            "He’d like Sue’s advice about the dishes."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear a man and a woman talking about going shopping.\nWhat will they buy?",
+          "options": [
+            "something to eat",
+            "something to wear",
+            "something to read"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 17,
+          "question": "You will hear a woman leaving a message for a friend.\nWhy is the woman phoning her friend?",
+          "options": [
+            "to change their plans",
+            "to ask to borrow something",
+            "to invite her for a meal"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "You will hear a man telling his sister about meeting someone yesterday.\nWho did he see in town?",
+          "options": [
+            "a colleague",
+            "a neighbour",
+            "an old school friend"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 19,
+          "question": "You will hear two friends making plans for the day.\nWhere do they decide to go?",
+          "options": [
+            "to the forest",
+            "to the river",
+            "to the beach"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 20,
+          "question": "You will hear a city tour guide giving a talk.\nWhy is the museum closed now?",
+          "options": [
+            "A special guest is visiting it.",
+            "Today is a national holiday.",
+            "They are painting it."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear Susan talking to a friend about the sports she does.\nWhich sport does she do with each person now?",
+      "type": "drag-match-letters",
+      "people": [
+        "Daniel",
+        "Amira",
+        "Kelly",
+        "Ryan",
+        "Valerie"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "badminton",
+        "B": "fishing",
+        "C": "football",
+        "D": "golf",
+        "E": "skateboarding",
+        "F": "swimming",
+        "G": "tennis",
+        "H": "volleyball"
+      },
+      "example": {
+        "person": "Elias",
+        "answer": "H"
+      },
+      "answers": [
+        {
+          "person": "Daniel",
+          "answer": "B"
+        },
+        {
+          "person": "Amira",
+          "answer": "F"
+        },
+        {
+          "person": "Kelly",
+          "answer": "E"
+        },
+        {
+          "person": "Ryan",
+          "answer": "D"
+        },
+        {
+          "person": "Valerie",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

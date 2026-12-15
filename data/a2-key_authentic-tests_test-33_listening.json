@@ -1,0 +1,296 @@
+{
+  "type": "listening-test",
+  "title": "Test 33 - Listening",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 5,
+      "instructions": "For each question, choose the correct picture.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "When is the Christmas office party?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-33/part1-q1.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 2,
+          "question": "What will the boy do at the youth club on Fridays?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-33/part1-q2.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 3,
+          "question": "What is the woman going to get her sister for her birthday?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-33/part1-q3.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 4,
+          "question": "Where has the girl left her trainers?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-33/part1-q4.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 5,
+          "question": "How much are the concert tickets?",
+          "image": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/ket-authentic-tests/test-33/part1-q5.webp",
+          "options": [
+            "Hình A",
+            "Hình B",
+            "Hình C"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "Part 2",
+      "questions": 5,
+      "instructions": "For each question, write the correct answer in the gap. Write one word or a number, date or time.",
+      "type": "fill-blank",
+      "formTitle": "Important Meeting",
+      "example": {
+        "label": "Example:",
+        "prefix": "",
+        "answer": "Subject: office design"
+      },
+      "rows": [
+        {
+          "num": 6,
+          "label": "What to prepare:",
+          "prefix": "",
+          "answer": "notes"
+        },
+        {
+          "num": 7,
+          "label": "Meeting will be: (minutes long)",
+          "prefix": "",
+          "answer": "45"
+        },
+        {
+          "num": 8,
+          "label": "Website: www.** ** (.com)",
+          "prefix": "",
+          "answer": "office desks"
+        },
+        {
+          "num": 9,
+          "label": "Call:",
+          "prefix": "",
+          "answer": "Anna"
+        },
+        {
+          "num": 10,
+          "label": "Date of the meeting: (October)",
+          "prefix": "",
+          "answer": "4th",
+          "altAnswers": [
+            "fourth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "Part 3",
+      "questions": 5,
+      "instructions": "You will hear Sammy talking to her boyfriend Joshua about a trip to London.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 11,
+          "question": "Who isn’t going on the trip with Sammy?",
+          "options": [
+            "someone from work",
+            "her boyfriend",
+            "a family member"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 12,
+          "question": "They’ll get there by",
+          "options": [
+            "train.",
+            "plane.",
+            "car."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 13,
+          "question": "Sammy must remember to",
+          "options": [
+            "download a travel guide.",
+            "book a hotel.",
+            "find out more about London transport."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 14,
+          "question": "What did Joshua like most about London?",
+          "options": [
+            "sightseeing",
+            "the food",
+            "the people"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 15,
+          "question": "Joshua tells Sammy that she should worry about",
+          "options": [
+            "the money.",
+            "the crowds.",
+            "the weather."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "Part 4",
+      "questions": 5,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 16,
+          "question": "You will hear a woman talking to her friend about her new boss.\nWhat does the woman like about him?",
+          "options": [
+            "He’s strict.",
+            "He’s funny.",
+            "He’s friendly."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 17,
+          "question": "You will hear a man talking about a basketball match.\nHow did he feel after the match?",
+          "options": [
+            "angry",
+            "excited",
+            "worried"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "question": "You will hear a teacher talking about a lesson.\nWhat has changed?",
+          "options": [
+            "the cost",
+            "the time",
+            "the teacher"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 19,
+          "question": "You will hear a woman talking to her friend about her house.\nWhat’s the problem with the house?",
+          "options": [
+            "its size",
+            "its age",
+            "its cost"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 20,
+          "question": "You will hear a man talking about a job.\nWhy didn’t he get it?",
+          "options": [
+            "He didn’t want it as much as others.",
+            "He didn’t have enough experience.",
+            "He was late for the meeting."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "Part 5",
+      "questions": 5,
+      "instructions": "You will hear Daniel talking to his English teacher about his holiday. Where did he go on each day of the week?",
+      "type": "drag-match-letters",
+      "people": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionLabels": {
+        "A": "old castle",
+        "B": "factory",
+        "C": "bridge",
+        "D": "art exhibition",
+        "E": "theatre",
+        "F": "zoo",
+        "G": "park",
+        "H": "square"
+      },
+      "example": {
+        "person": "Monday",
+        "answer": "C"
+      },
+      "answers": [
+        {
+          "person": "Tuesday",
+          "answer": "A"
+        },
+        {
+          "person": "Wednesday",
+          "answer": "E"
+        },
+        {
+          "person": "Thursday",
+          "answer": "B"
+        },
+        {
+          "person": "Friday",
+          "answer": "H"
+        },
+        {
+          "person": "Saturday",
+          "answer": "G"
+        }
+      ]
+    }
+  ]
+}
