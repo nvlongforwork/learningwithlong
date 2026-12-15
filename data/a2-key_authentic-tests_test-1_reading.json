@@ -1,0 +1,75 @@
+{
+  "type": "reading-test",
+  "title": "Test 1 - Reading",
+  "parts": [
+    {
+      "id": "part1",
+      "title": "Part 1",
+      "questions": 6,
+      "instructions": "For each question, choose the correct answer.",
+      "type": "multiple-choice-abc",
+      "items": [
+        {
+          "num": 1,
+          "question": "Please note: this afternoon’s football class will be tomorrow instead, as Mr Hall is away today.",
+          "options": [
+            "There is no football class today.",
+            "Mr Hall can’t come to the football class tomorrow.",
+            "You can choose to go to the football class today or tomorrow."
+          ],
+          "answer": 0
+        },
+        {
+          "num": 2,
+          "question": "Hi Jane, Have you finished with that book I lent you? It’s just that my brother needs it for a school project. Thanks, Louise",
+          "options": [
+            "Louise is offering to lend Jane a book.",
+            "Louise wants her book back from Jane.",
+            "Louise’s brother has borrowed a book from Jane."
+          ],
+          "answer": 1
+        },
+        {
+          "num": 3,
+          "question": "Picnic area No ball games here – please use the other side of the park.",
+          "options": [
+            "You can buy food somewhere else in the park.",
+            "Please don’t eat while you are playing sport here.",
+            "This is a place for eating and you can’t play football here."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 4,
+          "question": "Museum open from 12. Children must be with an adult.",
+          "options": [
+            "Adults can take children to the museum in the morning.",
+            "Adults with children over 12 will enjoy the museum.",
+            "Children can visit the museum if they are with an adult."
+          ],
+          "answer": 2
+        },
+        {
+          "num": 5,
+          "question": "From: Mrs Monmouth, Head Teacher To: All Pupils and Parents Hello, This week, please don’t use the car to get to school. Coming on foot is healthy and doesn’t take much time. Thanks, Mrs Monmouth\n\nWhy has Mrs Monmouth written this message?",
+          "options": [
+            "to ask pupils to walk to school",
+            "to tell pupils to get to school on time",
+            "to explain about a health problem at school"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 6,
+          "question": "Pedro’s Pizza Bar Buy two pizzas at the same time, and we’ll give you a third one for free! This offer is Mon –Fri only.",
+          "options": [
+            "Pedro’s Pizza Bar isn’t open at weekends.",
+            "The third time you visit, you get a free pizza.",
+            "Three pizzas cost the same as two."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
