@@ -3,23 +3,23 @@ tailwind.config = {
         extend: {
             colors: {
                 'turtle': {
-                    50: '#f0fbfa',
-                    100: '#ccf2ef',
-                    200: '#99e4df',
-                    300: '#66d3cc',
-                    400: '#3fbcba',
-                    500: '#20a1a0',
-                    600: '#178082',
-                    700: '#136768',
-                    800: '#115254',
-                    900: '#0f4446',
+                    50: '#f0f7ff',
+                    100: '#dfeeff',
+                    200: '#b8dbff',
+                    300: '#7abdf5',
+                    400: '#4a9de6',
+                    500: '#2b7ccc',
+                    600: '#1d63ab',
+                    700: '#1a5190',
+                    800: '#1a4476',
+                    900: '#1b3a63',
                 }
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],
             },
             boxShadow: {
-                'soft': '0 10px 40px -10px rgba(32, 161, 160, 0.15)',
+                'soft': '0 10px 40px -10px rgba(43, 124, 204, 0.15)',
             }
         }
     }

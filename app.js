@@ -1,7 +1,7 @@
 // --- Dữ liệu các cấp độ học (Materials) dựa trên yêu cầu ---
 const materialsData = [
-    { id: 'pre-a1-starters', name: 'Pre-A1 Starters', description: 'Trình độ cơ bản nhất cho trẻ em mới bắt đầu.', color: '#FAD544', folders: [{ id: 'i-dictionary', name: 'I Dictionary' }] },
-    { id: 'a1-movers', name: 'A1 Movers', description: 'Bước thứ hai trong hành trình học tiếng Anh.', color: '#A174A6', folders: [
+    { id: 'pre-a1-starters', name: 'Pre-A1 Starters', description: 'Trình độ cơ bản nhất cho trẻ em mới bắt đầu.', color: '#E8A838', folders: [{ id: 'i-dictionary', name: 'I Dictionary' }] },
+    { id: 'a1-movers', name: 'A1 Movers', description: 'Bước thứ hai trong hành trình học tiếng Anh.', color: '#8B5DA0', folders: [
         { id: 'i-dictionary', name: 'I Dictionary' },
         { id: 'collins-for-movers', name: 'Collins for Movers', subfolders: [
             { id: 'test-1', name: 'Test 1', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
@@ -25,7 +25,7 @@ const materialsData = [
             { id: 'test-3', name: 'Test 3', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]}
     ] },
-    { id: 'a2-flyers', name: 'A2 Flyers', description: 'Cấp độ cao nhất trong hệ thống YLE cho trẻ.', color: '#9DC37A', folders: [
+    { id: 'a2-flyers', name: 'A2 Flyers', description: 'Cấp độ cao nhất trong hệ thống YLE cho trẻ.', color: '#5B9A6F', folders: [
         { id: 'i-dictionary', name: 'I Dictionary' },
         { id: 'flyers-1', name: 'Flyers 1', subfolders: [
             { id: 'test-1', name: 'Test 1', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
@@ -50,7 +50,7 @@ const materialsData = [
             { id: 'reading-part-7', name: 'Reading Part 7', partFilter: 'Part 7', partSkill: 'reading' }
         ]}
     ] },
-    { id: 'a2-key', name: 'A2 Key', description: 'Chứng chỉ tiếng Anh tổng quát trình độ A2 (KET).', color: '#008579', folders: [
+    { id: 'a2-key', name: 'A2 Key', description: 'Chứng chỉ tiếng Anh tổng quát trình độ A2 (KET).', color: '#2B7A8C', folders: [
         { id: 'compact-a2-key', name: 'Compact A2 Key for School', subfolders: [
             { id: 'unit-1', name: 'My family, my friends & me' },
             { id: 'unit-2', name: 'In my free time' },
@@ -102,9 +102,9 @@ const materialsData = [
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]}
     ] },
-    { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C41E2F' },
-    { id: 'b2-first', name: 'B2 First', description: 'Chứng minh đủ khả năng làm việc/học tập (FCE).', color: '#008F9C' },
-    { id: 'c1-advanced', name: 'C1 Advanced', description: 'Chứng chỉ trình độ tiếng Anh cao cấp (CAE).', color: '#148DA8' }
+    { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C45341' },
+    { id: 'b2-first', name: 'B2 First', description: 'Chứng minh đủ khả năng làm việc/học tập (FCE).', color: '#4A7FB5' },
+    { id: 'c1-advanced', name: 'C1 Advanced', description: 'Chứng chỉ trình độ tiếng Anh cao cấp (CAE).', color: '#5B5EA6' }
 ];
 
 // Mật khẩu giáo viên cố định theo yêu cầu
@@ -156,11 +156,24 @@ function renderDashboard() {
         // Tạo mã màu bg với opacity
         const bgColorWithOpacity = mat.color + '25';
 
-        // Thêm thuộc tính aspect-square và flex-col để tạo hình vuông bo góc, chữ căn giữa
+        const levelIcons = {
+            'pre-a1-starters': 'fa-star',
+            'a1-movers': 'fa-rocket',
+            'a2-flyers': 'fa-plane',
+            'a2-key': 'fa-key',
+            'b1-preliminary': 'fa-graduation-cap',
+            'b2-first': 'fa-award',
+            'c1-advanced': 'fa-crown'
+        };
+        const icon = levelIcons[mat.id] || 'fa-book';
         const cardHtml = `
-            <a href="#/material/${mat.id}" class="material-card aspect-square flex flex-col justify-center items-center text-center group block bg-white rounded-3xl p-6 border border-slate-100 hover-bounce cursor-pointer relative overflow-hidden shadow-sm" style="--theme-color: ${mat.color}; --theme-bg-color: ${bgColorWithOpacity};">
-                <div class="absolute -right-4 -top-4 w-24 h-24 rounded-full transition-transform group-hover:scale-150 z-0 duration-500 card-bg-decor"></div>
+            <a href="#/material/${mat.id}" class="material-card aspect-square flex flex-col justify-center items-center text-center group block rounded-3xl p-6 hover-bounce cursor-pointer relative overflow-hidden" style="--theme-color: ${mat.color}; --theme-bg-color: ${bgColorWithOpacity};">
+                <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full transition-all group-hover:scale-[1.8] z-0 duration-500 card-bg-decor"></div>
+                <div class="absolute bottom-0 left-0 right-0 h-1.5 transition-all duration-300 group-hover:h-2" style="background: ${mat.color};"></div>
                 <div class="relative z-10 flex flex-col justify-center items-center h-full w-full">
+                    <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 text-2xl transition-all duration-300 card-icon" style="background-color: ${bgColorWithOpacity}; color: ${mat.color};">
+                        <i class="fa-solid ${icon}"></i>
+                    </div>
                     <h3 class="text-xl sm:text-2xl font-bold text-slate-800 mb-2 transition-colors duration-300 card-title">${mat.name}</h3>
                     <p class="text-slate-500 text-sm leading-relaxed">${mat.description}</p>
                 </div>

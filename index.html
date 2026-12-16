@@ -29,10 +29,10 @@
 <body class="text-slate-700 min-h-screen flex flex-col">
 
     <!-- Navbar chung (sẽ ẩn ở màn hình đăng nhập) -->
-    <nav id="main-nav" class="bg-white shadow-sm px-6 py-4 hidden sticky top-0 z-50">
+    <nav id="main-nav" class="bg-white/90 backdrop-blur-md shadow-sm px-6 py-4 hidden sticky top-0 z-50 border-b border-slate-100/50">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
             <div class="flex items-center gap-3 text-turtle-600 font-bold text-xl cursor-pointer hover-bounce" onclick="window.location.hash='#/dashboard'">
-                <div class="bg-turtle-100 p-2 rounded-xl text-turtle-600">
+                <div class="bg-gradient-to-br from-turtle-400 to-turtle-600 p-2.5 rounded-xl text-white shadow-sm">
                     <i class="fa-solid fa-earth-americas"></i>
                 </div>
                 <span>ELM Portal</span>
@@ -49,12 +49,15 @@
 
         <!-- VIEW 1: ĐĂNG NHẬP -->
         <section id="view-login" class="view-section active m-auto w-full max-w-md">
-            <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-soft text-center hover-bounce">
-                <div class="w-20 h-20 bg-turtle-100 rounded-3xl flex items-center justify-center mx-auto mb-6 text-turtle-500 text-4xl shadow-sm rotate-3 hover:rotate-0 transition-transform">
+            <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-soft text-center hover-bounce relative overflow-hidden">
+                <div class="absolute -top-10 -right-10 w-32 h-32 rounded-full bg-turtle-100 opacity-50"></div>
+                <div class="absolute -bottom-8 -left-8 w-24 h-24 rounded-full bg-turtle-50 opacity-60"></div>
+                <div class="relative z-10">
+                <div class="w-20 h-20 bg-gradient-to-br from-turtle-400 to-turtle-600 rounded-3xl flex items-center justify-center mx-auto mb-6 text-white text-4xl shadow-lg shadow-turtle-500/20 rotate-3 hover:rotate-0 transition-transform">
                     <i class="fa-solid fa-book-open-reader"></i>
                 </div>
-                <h1 class="text-2xl sm:text-3xl font-bold text-slate-800 mb-2">ENGLISH LANGUAGE MATERIALS</h1>
-                <p class="text-slate-500 text-sm mb-8">Dành riêng cho giáo viên. Vui lòng nhập mã truy cập.</p>
+                <h1 class="text-2xl sm:text-3xl font-bold text-slate-800 mb-2">ELM PORTAL</h1>
+                <p class="text-slate-500 text-sm mb-8">Hệ thống Tài liệu Tiếng Anh. Vui lòng nhập mã truy cập.</p>
 
                 <form id="login-form" class="space-y-6">
                     <div class="relative">
@@ -75,6 +78,7 @@
                         <i class="fa-solid fa-arrow-right"></i>
                     </button>
                 </form>
+                </div>
             </div>
         </section>
 
