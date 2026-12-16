@@ -84,11 +84,13 @@
         return `${entry.test.name} · ${entry.skill === 'reading' ? 'Reading' : 'Listening'} Part ${entry.number}`;
     }
 
-    function assignmentUrl(ids) {
-        return `${window.location.origin}${window.location.pathname}${base}?selection=${encodeURIComponent(ids.join(','))}`;
+    function assignmentUrl(ids, customName) {
+        let url = `${window.location.origin}${window.location.pathname}${base}?selection=${encodeURIComponent(ids.join(','))}`;
+        if (customName) url += `&name=${encodeURIComponent(customName)}`;
+        return url;
     }
 
-    function startSelected(entries) {
+    function startSelected(entries, customName) {
         const reading = entries.filter(item => item.skill === 'reading').map(item =>
             ({ ...item.part, title: itemLabel(item) }));
         const listening = entries.filter(item => item.skill === 'listening').map(item =>
@@ -96,7 +98,7 @@
         currentMaterialId = 'a2-key';
         currentQuizTheme = material.color;
         currentPartFilter = null;
-        const title = `AUTHENTIC TESTS · ${entries.map(item =>
+        const title = customName || `AUTHENTIC TESTS · ${entries.map(item =>
             `${item.test.name} ${item.skill === 'reading' ? 'R' : 'L'}${item.number}`).join(' + ')}`;
         if (reading.length && listening.length) {
             fullTestMode = true;
@@ -132,7 +134,7 @@
                     container.innerHTML = '<div class="p-8 text-center text-amber-700">Link bài tập không hợp lệ hoặc đề đã được thay đổi.</div>';
                     return;
                 }
-                startSelected(chosen);
+                startSelected(chosen, params.get('name') || '');
             } catch (error) { container.textContent = error.message; }
             return;
         }
@@ -184,6 +186,7 @@
                 : 'min-width:180px; position:fixed; right:24px; top:50%; transform:translateY(-50%); z-index:9999; padding:16px; background:#fff; border:1px solid #e2e8f0; border-radius:16px; box-shadow:0 4px 12px rgba(0,0,0,0.1); display:flex; flex-direction:column; align-items:center; gap:16px;';
             const themeColor = material.color;
             bar.innerHTML = `<span id="authentic-selected-count" class="font-semibold text-center">Đã chọn: 0 Part</span>
+                <input id="authentic-test-name" type="text" placeholder="Đặt tên bài (tuỳ chọn)" class="w-full px-4 py-2.5 border-2 border-slate-200 rounded-xl text-center font-medium focus:outline-none focus:border-slate-400" style="font-size:20px;">
                 <button id="authentic-create-link" disabled class="w-full px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:${themeColor}">Tạo link giao bài</button>
                 <button id="authentic-practice" disabled class="w-full px-5 py-3 rounded-xl bg-green-600 text-white font-bold disabled:opacity-40">Làm thử</button>`;
             document.body.appendChild(bar);
@@ -212,13 +215,15 @@
                     update();
                 };
             });
-            document.getElementById('authentic-practice').onclick = () => { window.location.href = assignmentUrl(selected()); };
+            const getCustomName = () => (document.getElementById('authentic-test-name')?.value || '').trim();
+            document.getElementById('authentic-practice').onclick = () => { window.location.href = assignmentUrl(selected(), getCustomName()); };
             document.getElementById('authentic-create-link').onclick = () => {
                 const ids = selected();
                 if (!ids.length) return;
-                const link = assignmentUrl(ids);
+                const name = getCustomName();
+                const link = assignmentUrl(ids, name);
                 navigator.clipboard?.writeText(link).catch(() => {});
-                Swal.fire({ title: 'Link giao bài', html: `<p class="mb-3">${ids.length} Part đã chọn</p><input id="authentic-assignment-url" class="swal2-input" style="width:90%;margin:0" readonly value="${escapeHtml(link)}">`,
+                Swal.fire({ title: 'Link giao bài', html: `${name ? `<p class="font-bold text-lg mb-1">${escapeHtml(name)}</p>` : ''}<p class="mb-3">${ids.length} Part đã chọn</p><input id="authentic-assignment-url" class="swal2-input" style="width:90%;margin:0" readonly value="${escapeHtml(link)}">`,
                     confirmButtonText: 'Đóng', didOpen: () => document.getElementById('authentic-assignment-url').select() });
             };
         } catch (error) { container.textContent = error.message; }
