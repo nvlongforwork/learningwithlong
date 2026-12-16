@@ -2341,7 +2341,7 @@ function renderAudioScripts(part) {
     return html;
 }
 
-function getListeningWidth() { return currentMaterialId.startsWith('a2-key') ? 'width:75%;max-width:1200px;' : 'width:100%;'; }
+function getListeningWidth() { return 'width:100%;'; }
 
 function renderDragMatch(part) {
     const content = document.getElementById('listening-content');
@@ -2463,7 +2463,7 @@ function renderFillBlank(part) {
 
     formHtml += `</div></div>`;
 
-    const fillBlankWidth = currentMaterialId.startsWith('a2-key') ? 'width:75%;max-width:1200px;' : 'width:66%;max-width:1100px;';
+    const fillBlankWidth = 'width:100%;';
     let html = `<div class="writing-container mx-auto" style="${fillBlankWidth}min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (part.image) {
@@ -3279,7 +3279,7 @@ function renderDefinitionMatch(part) {
     const answers = readingAnswers[activeReadingPart];
     const hasImages = part.wordImages && Object.keys(part.wordImages).length > 0;
 
-    let html = `<div class="writing-container mx-auto" style="width:70%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
 
     if (hasImages) {
@@ -3386,7 +3386,7 @@ function renderConversationChoice(part) {
     const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
     const hasSharedOptions = part.items.length > 0 && part.items.every(it => JSON.stringify(it.options) === JSON.stringify(part.items[0].options));
 
-    let html = `<div class="writing-container mx-auto" style="width:70%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (part.image) {
         html += `<div class="mb-4"><img src="${part.image}" alt="Part 2" class="w-full rounded-2xl shadow-md border"></div>`;
@@ -3509,7 +3509,7 @@ function renderStoryFill(part) {
 
     const allWords = [part.example.word, ...part.wordBank];
     const half = Math.ceil(allWords.length / 2);
-    let html = `<div class="writing-container mx-auto" style="width:70%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>
         <div class="bg-white rounded-2xl p-4 shadow-sm border mb-4">
             <h4 class="font-bold text-slate-600 mb-3" style="font-size:20px;"><i class="fa-solid fa-list mr-1 text-indigo-500"></i><i class="fa-solid fa-spell-check ml-1 mr-1 text-indigo-500"></i> Word box</h4>
@@ -3584,7 +3584,7 @@ function renderGrammarCloze(part) {
     const content = document.getElementById('reading-content');
     const answers = readingAnswers[activeReadingPart];
 
-    let html = `<div class="writing-container mx-auto" style="width:70%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (part.image) {
         html += `<div class="mb-4 resp-col" style="width:65%"><img src="${part.image}" alt="Part 4" class="w-full rounded-xl shadow-md border"></div>`;
@@ -3904,7 +3904,7 @@ function renderFillBlankReading(part) {
     const hasStoryParts = !!part.storyParts;
     const hasPassageInline = !!part.passage;
     const hasLeft = !hasPassageInline && !hasStoryParts && (part.image || part.tableData);
-    let html = `<div class="writing-container mx-auto" style="width:70%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (hasStoryParts) {
         const hasImg = !!part.image;
@@ -3951,7 +3951,7 @@ function renderFillBlankReading(part) {
         if (part.formTitle) {
             html += `<div class="text-center mb-3"><span class="font-bold text-slate-700" style="font-size:20px">${part.formTitle}</span></div>`;
         }
-        html += `<div class="max-w-2xl mx-auto bg-white rounded-2xl p-6 shadow-sm border" style="font-size:20px; line-height:2">
+        html += `<div class="mx-auto bg-white rounded-2xl p-6 shadow-sm border" style="font-size:20px; line-height:2">
             <p class="mb-3">${passageRendered}</p>
         </div>`;
     } else {
@@ -4056,7 +4056,7 @@ function renderWordBoxFill(part) {
 function renderReadingMatchPersons(part) {
     const content = document.getElementById('reading-content');
     const answers = readingAnswers[activeReadingPart];
-    let html = `<div class="writing-container mx-auto" style="width:75%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>
         <div class="resp-row">
             <div class="resp-col shrink-0" style="width:55%">
@@ -4109,7 +4109,7 @@ function renderPictureStoryWrite(part) {
     const content = document.getElementById('reading-content');
     const answers = readingAnswers[activeReadingPart];
     const wordCount = (answers[0] || '').split(/\s+/).filter(w => w).length;
-    let html = `<div class="writing-container mx-auto" style="width:66%;max-width:900px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>
         <div class="flex flex-col gap-4"><div class="w-full">`;
     if (part.storyImage) {
@@ -4296,7 +4296,7 @@ function renderWorkbookListening(part) {
     const isVerticalMCQ = !part.images;
     const isNoticePartOne = !hasPassage && !part.images && !part.audio && /Part 1\b/.test(part.title);
     const isCentered = !hasPassage && !part.images && !isNoticePartOne;
-    let html = `<div class="writing-container mx-auto" style="width:75%;max-width:1200px;min-width:320px;">
+    let html = `<div class="writing-container mx-auto" style="width:100%;min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (hasPassage) {
         const passageHtml = part.passage.replace(/\n\n/g, '</p><p class="mb-3">').replace(/\n/g, '<br>');
@@ -4428,7 +4428,7 @@ function renderWorkbookDragLetters(part) {
     const answers = readingAnswers[activeReadingPart];
     const usedLetters = answers.filter(Boolean);
 
-    let html = `<div class="max-w-4xl mx-auto">
+    let html = `<div class="mx-auto">
         <p class="text-slate-500 italic mb-4 text-sm whitespace-pre-line"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     html += `<div class="resp-row"><div class="resp-col" style="width:60%">
             <div class="bg-white rounded-2xl shadow-sm border overflow-hidden">
@@ -4535,8 +4535,7 @@ function renderWorkbookFillBlank(part) {
                 </div>`;
     });
     formHtml += `</div></div>`;
-    const wrapClass = part.optionsLegend ? 'max-w-4xl mx-auto' : 'max-w-2xl mx-auto';
-    let html = `<div class="${wrapClass}">
+    let html = `<div class="mx-auto">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (part.optionsLegend) {
         html += `<div class="resp-row" style="gap:1.5rem">
