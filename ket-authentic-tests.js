@@ -178,9 +178,13 @@
             const bar = document.createElement('div');
             bar.id = 'authentic-action-bar';
             bar.className = 'fixed right-6 top-1/2 -translate-y-1/2 p-4 bg-white border rounded-2xl shadow-lg flex flex-col items-center gap-4 z-50';
-            bar.style.minWidth = '180px';
+            const isMobile = window.innerWidth < 768;
+            bar.style.cssText = isMobile
+                ? 'position:fixed; bottom:0; left:0; right:0; z-index:9999; padding:16px; background:#fff; border-top:1px solid #e2e8f0; box-shadow:0 -4px 12px rgba(0,0,0,0.1); display:flex; flex-direction:row; align-items:center; gap:12px; flex-wrap:wrap;'
+                : 'min-width:180px; position:fixed; right:24px; top:50%; transform:translateY(-50%); z-index:9999; padding:16px; background:#fff; border:1px solid #e2e8f0; border-radius:16px; box-shadow:0 4px 12px rgba(0,0,0,0.1); display:flex; flex-direction:column; align-items:center; gap:16px;';
+            const themeColor = material.color;
             bar.innerHTML = `<span id="authentic-selected-count" class="font-semibold text-center">Đã chọn: 0 Part</span>
-                <button id="authentic-create-link" disabled class="w-full px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:var(--theme-color)">Tạo link giao bài</button>
+                <button id="authentic-create-link" disabled class="w-full px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:${themeColor}">Tạo link giao bài</button>
                 <button id="authentic-practice" disabled class="w-full px-5 py-3 rounded-xl bg-green-600 text-white font-bold disabled:opacity-40">Làm thử</button>`;
             document.body.appendChild(bar);
             const removeBar = () => { const el = document.getElementById('authentic-action-bar'); if (el) el.remove(); };
