@@ -174,10 +174,10 @@
                         <div class="grid sm:grid-cols-2 md:grid-cols-5 gap-3">${testEntries.map(item => `
                         <label class="flex items-center gap-2 rounded-xl border p-3 cursor-pointer hover:bg-slate-50"><input type="checkbox" class="authentic-part-choice w-5 h-5" value="${escapeHtml(item.id)}"><span>${item.skill === 'reading' ? 'Reading' : 'Listening'} Part ${item.number}</span></label>`).join('')}</div></div>`;
                 }).join('')}</div>
-                <div class="sticky bottom-0 mt-6 p-4 bg-white border rounded-2xl shadow-lg flex items-center gap-4 flex-wrap">
-                    <span id="authentic-selected-count" class="font-semibold">Đã chọn: 0 Part</span>
-                    <button id="authentic-create-link" disabled class="px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:var(--theme-color)">Tạo link giao bài</button>
-                    <button id="authentic-practice" disabled class="px-5 py-3 rounded-xl bg-green-600 text-white font-bold disabled:opacity-40">Làm thử</button>
+                <div id="authentic-action-bar" class="fixed right-6 top-1/2 -translate-y-1/2 p-4 bg-white border rounded-2xl shadow-lg flex flex-col items-center gap-4 z-50" style="min-width:180px">
+                    <span id="authentic-selected-count" class="font-semibold text-center">Đã chọn: 0 Part</span>
+                    <button id="authentic-create-link" disabled class="w-full px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:var(--theme-color)">Tạo link giao bài</button>
+                    <button id="authentic-practice" disabled class="w-full px-5 py-3 rounded-xl bg-green-600 text-white font-bold disabled:opacity-40">Làm thử</button>
                 </div>`;
             const selected = () => [...container.querySelectorAll('.authentic-part-choice:checked')].map(input => input.value);
             const update = () => {
