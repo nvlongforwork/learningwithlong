@@ -184,6 +184,7 @@
                 : 'min-width:180px; position:fixed; right:24px; top:50%; transform:translateY(-50%); z-index:9999; padding:16px; background:#fff; border:1px solid #e2e8f0; border-radius:16px; box-shadow:0 4px 12px rgba(0,0,0,0.1); display:flex; flex-direction:column; align-items:center; gap:16px;';
             const themeColor = material.color;
             bar.innerHTML = `<span id="authentic-selected-count" class="font-semibold text-center">Đã chọn: 0 Part</span>
+                <button id="authentic-select-all" class="w-full px-5 py-3 rounded-xl font-bold border-2" style="border-color:${themeColor}; color:${themeColor}">Chọn tất cả</button>
                 <button id="authentic-create-link" disabled class="w-full px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:${themeColor}">Tạo link giao bài</button>
                 <button id="authentic-practice" disabled class="w-full px-5 py-3 rounded-xl bg-green-600 text-white font-bold disabled:opacity-40">Làm thử</button>`;
             document.body.appendChild(bar);
@@ -191,12 +192,23 @@
             window.addEventListener('hashchange', removeBar, { once: true });
             const selected = () => [...container.querySelectorAll('.authentic-part-choice:checked')].map(input => input.value);
             const update = () => {
-                const count = selected().length;
+                const boxes = [...container.querySelectorAll('.authentic-part-choice')];
+                const count = boxes.filter(cb => cb.checked).length;
                 document.getElementById('authentic-selected-count').textContent = `Đã chọn: ${count} Part`;
                 document.getElementById('authentic-create-link').disabled = !count;
                 document.getElementById('authentic-practice').disabled = !count;
+                const btn = document.getElementById('authentic-select-all');
+                if (btn) btn.textContent = (count === boxes.length && count > 0) ? 'Bỏ chọn tất cả' : 'Chọn tất cả';
             };
             container.querySelectorAll('.authentic-part-choice').forEach(input => input.addEventListener('change', update));
+            document.getElementById('authentic-select-all').onclick = () => {
+                const boxes = [...container.querySelectorAll('.authentic-part-choice')];
+                const allChecked = boxes.every(cb => cb.checked);
+                boxes.forEach(cb => cb.checked = !allChecked);
+                const btn = document.getElementById('authentic-select-all');
+                btn.textContent = allChecked ? 'Chọn tất cả' : 'Bỏ chọn tất cả';
+                update();
+            };
             document.getElementById('authentic-practice').onclick = () => { window.location.href = assignmentUrl(selected()); };
             document.getElementById('authentic-create-link').onclick = () => {
                 const ids = selected();
