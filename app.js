@@ -2341,7 +2341,7 @@ function renderAudioScripts(part) {
     return html;
 }
 
-function getListeningWidth() { return 'width:100%;'; }
+function getListeningWidth() { return currentMaterialId.startsWith('a2-key') ? 'width:75%;max-width:1200px;' : 'width:100%;'; }
 
 function renderDragMatch(part) {
     const content = document.getElementById('listening-content');
@@ -2463,7 +2463,7 @@ function renderFillBlank(part) {
 
     formHtml += `</div></div>`;
 
-    const fillBlankWidth = 'width:100%;';
+    const fillBlankWidth = currentMaterialId.startsWith('a2-key') ? 'width:75%;max-width:1200px;' : 'width:66%;max-width:1100px;';
     let html = `<div class="writing-container mx-auto" style="${fillBlankWidth}min-width:320px;">
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
     if (part.image) {
