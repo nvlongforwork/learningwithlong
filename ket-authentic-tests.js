@@ -170,9 +170,9 @@
             container.innerHTML = `<p class="text-slate-600 mb-4">Chọn các Part từ một hoặc nhiều Test. Mỗi Part giữ nguyên toàn bộ câu hỏi và bài đọc của nó.</p>
                 <div class="space-y-5">${[...new Set(entries.map(item => item.test.id))].map(id => {
                     const testEntries = entries.filter(item => item.test.id === id);
-                    return `<div class="rounded-2xl border bg-white p-5 shadow-sm"><h3 class="font-bold text-xl mb-4">${escapeHtml(testEntries[0].test.name)}</h3>
+                    return `<div class="rounded-2xl border bg-white p-5 shadow-sm"><div class="flex items-center justify-between mb-4"><h3 class="font-bold text-xl">${escapeHtml(testEntries[0].test.name)}</h3><button class="authentic-select-test px-4 py-2 rounded-lg font-semibold border-2" style="border-color:${material.color}; color:${material.color}" data-test-id="${escapeHtml(id)}">Chọn tất cả</button></div>
                         <div class="grid sm:grid-cols-2 md:grid-cols-5 gap-3">${testEntries.map(item => `
-                        <label class="flex items-center gap-2 rounded-xl border p-3 cursor-pointer hover:bg-slate-50"><input type="checkbox" class="authentic-part-choice w-5 h-5" value="${escapeHtml(item.id)}"><span>${item.skill === 'reading' ? 'Reading' : 'Listening'} Part ${item.number}</span></label>`).join('')}</div></div>`;
+                        <label class="flex items-center gap-2 rounded-xl border p-3 cursor-pointer hover:bg-slate-50"><input type="checkbox" class="authentic-part-choice w-5 h-5" value="${escapeHtml(item.id)}" data-test-id="${escapeHtml(item.test.id)}"><span>${item.skill === 'reading' ? 'Reading' : 'Listening'} Part ${item.number}</span></label>`).join('')}</div></div>`;
                 }).join('')}</div>
 `;
             const bar = document.createElement('div');
@@ -184,31 +184,34 @@
                 : 'min-width:180px; position:fixed; right:24px; top:50%; transform:translateY(-50%); z-index:9999; padding:16px; background:#fff; border:1px solid #e2e8f0; border-radius:16px; box-shadow:0 4px 12px rgba(0,0,0,0.1); display:flex; flex-direction:column; align-items:center; gap:16px;';
             const themeColor = material.color;
             bar.innerHTML = `<span id="authentic-selected-count" class="font-semibold text-center">Đã chọn: 0 Part</span>
-                <button id="authentic-select-all" class="w-full px-5 py-3 rounded-xl font-bold border-2" style="border-color:${themeColor}; color:${themeColor}">Chọn tất cả</button>
                 <button id="authentic-create-link" disabled class="w-full px-5 py-3 rounded-xl text-white font-bold disabled:opacity-40" style="background:${themeColor}">Tạo link giao bài</button>
                 <button id="authentic-practice" disabled class="w-full px-5 py-3 rounded-xl bg-green-600 text-white font-bold disabled:opacity-40">Làm thử</button>`;
             document.body.appendChild(bar);
             const removeBar = () => { const el = document.getElementById('authentic-action-bar'); if (el) el.remove(); };
             window.addEventListener('hashchange', removeBar, { once: true });
             const selected = () => [...container.querySelectorAll('.authentic-part-choice:checked')].map(input => input.value);
+            const updateTestBtn = (testId) => {
+                const boxes = [...container.querySelectorAll(`.authentic-part-choice[data-test-id="${testId}"]`)];
+                const btn = container.querySelector(`.authentic-select-test[data-test-id="${testId}"]`);
+                if (btn) btn.textContent = (boxes.length > 0 && boxes.every(cb => cb.checked)) ? 'Bỏ chọn' : 'Chọn tất cả';
+            };
             const update = () => {
-                const boxes = [...container.querySelectorAll('.authentic-part-choice')];
-                const count = boxes.filter(cb => cb.checked).length;
+                const count = selected().length;
                 document.getElementById('authentic-selected-count').textContent = `Đã chọn: ${count} Part`;
                 document.getElementById('authentic-create-link').disabled = !count;
                 document.getElementById('authentic-practice').disabled = !count;
-                const btn = document.getElementById('authentic-select-all');
-                if (btn) btn.textContent = (count === boxes.length && count > 0) ? 'Bỏ chọn tất cả' : 'Chọn tất cả';
             };
-            container.querySelectorAll('.authentic-part-choice').forEach(input => input.addEventListener('change', update));
-            document.getElementById('authentic-select-all').onclick = () => {
-                const boxes = [...container.querySelectorAll('.authentic-part-choice')];
-                const allChecked = boxes.every(cb => cb.checked);
-                boxes.forEach(cb => cb.checked = !allChecked);
-                const btn = document.getElementById('authentic-select-all');
-                btn.textContent = allChecked ? 'Chọn tất cả' : 'Bỏ chọn tất cả';
-                update();
-            };
+            container.querySelectorAll('.authentic-part-choice').forEach(input => input.addEventListener('change', () => { updateTestBtn(input.dataset.testId); update(); }));
+            container.querySelectorAll('.authentic-select-test').forEach(btn => {
+                btn.onclick = () => {
+                    const testId = btn.dataset.testId;
+                    const boxes = [...container.querySelectorAll(`.authentic-part-choice[data-test-id="${testId}"]`)];
+                    const allChecked = boxes.every(cb => cb.checked);
+                    boxes.forEach(cb => cb.checked = !allChecked);
+                    updateTestBtn(testId);
+                    update();
+                };
+            });
             document.getElementById('authentic-practice').onclick = () => { window.location.href = assignmentUrl(selected()); };
             document.getElementById('authentic-create-link').onclick = () => {
                 const ids = selected();
