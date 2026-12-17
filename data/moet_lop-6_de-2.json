@@ -5,160 +5,90 @@
     {
       "type": "multiple-choice-abc",
       "title": "I. Choose the best answer (Q1–14)",
-      "instructions": "Choose the word / phrase (A, B, C or D) that best fits the space or best answers the question. (3.5 pts)",
+      "instructions": "Choose the word / phrase / sentence (A, B, C or D) that best fits the space or best answers the question given in each sentence. (3.5 pts)",
       "items": [
         {
           "num": 1,
-          "question": "Choose the word whose underlined part is pronounced differently: l<u>a</u>ke, pl<u>a</u>ne, m<u>a</u>ke, h<u>a</u>t",
-          "options": [
-            "lake",
-            "plane",
-            "hat",
-            "make"
-          ],
+          "question": "Choose the word whose underlined part is pronounced differently from the others: h<u>ea</u>d, br<u>ea</u>d, m<u>ea</u>t, br<u>ea</u>kfast",
+          "options": ["head", "bread", "meat", "breakfast"],
           "answer": 2
         },
         {
           "num": 2,
-          "question": "Choose the word whose underlined part is pronounced differently: watch<u>es</u>, class<u>es</u>, orang<u>es</u>, lik<u>es</u>",
-          "options": [
-            "likes",
-            "watches",
-            "classes",
-            "oranges"
-          ],
+          "question": "Choose the word whose underlined part is pronounced differently from the others: <u>th</u>is, <u>th</u>ink, <u>th</u>ree, <u>th</u>ank",
+          "options": ["this", "think", "three", "thank"],
           "answer": 0
         },
         {
           "num": 3,
           "question": "Choose the word that has a different stress pattern from the others.",
-          "options": [
-            "kitchen",
-            "cartoon",
-            "garden",
-            "table"
-          ],
+          "options": ["kitchen", "apartment", "bathroom", "sofa"],
           "answer": 1
         },
         {
           "num": 4,
           "question": "Choose the word that has a different stress pattern from the others.",
-          "options": [
-            "eraser",
-            "apartment",
-            "wonderful",
-            "computer"
-          ],
-          "answer": 2
+          "options": ["relax", "enjoy", "invite", "visit"],
+          "answer": 3
         },
         {
           "num": 5,
-          "question": "My favourite ______ at school is English because I want to talk to people from other countries.",
-          "options": [
-            "subject",
-            "uniform",
-            "school bag",
-            "lesson"
-          ],
+          "question": "At Tet, children often get lucky money in red ______.",
+          "options": ["envelopes", "boxes", "bags", "cards"],
           "answer": 0
         },
         {
           "num": 6,
-          "question": "We live in a beautiful house with a big ______ where my mum grows flowers.",
-          "options": [
-            "bedroom",
-            "kitchen",
-            "garden",
-            "bathroom"
-          ],
+          "question": "Fansipan is the highest ______ in Viet Nam.",
+          "options": ["river", "lake", "mountain", "beach"],
           "answer": 2
         },
         {
           "num": 7,
-          "question": "My sister ______ up early every morning to do exercise.",
-          "options": [
-            "get",
-            "gets",
-            "is getting",
-            "getting"
-          ],
+          "question": "My grandmother usually ______ banh chung before Tet.",
+          "options": ["make", "makes", "is making", "making"],
           "answer": 1
         },
         {
           "num": 8,
-          "question": "Look! The children ______ in the park.",
-          "options": [
-            "play",
-            "plays",
-            "are playing",
-            "is playing"
-          ],
+          "question": "\"What ______ you ______ now?\" — \"I'm decorating the house.\"",
+          "options": ["do / do", "does / do", "are / doing", "is / doing"],
           "answer": 2
         },
         {
           "num": 9,
-          "question": "Ha is very ______. She always gets good marks at school.",
-          "options": [
-            "hard-working",
-            "lazy",
-            "talkative",
-            "funny"
-          ],
+          "question": "My friend Hoa talks a lot in class. She is very ______.",
+          "options": ["talkative", "shy", "quiet", "serious"],
           "answer": 0
         },
         {
           "num": 10,
-          "question": "There ______ many trees and flowers in the school garden.",
-          "options": [
-            "is",
-            "am",
-            "be",
-            "are"
-          ],
+          "question": "Mum, can I have ______ apple, please?",
+          "options": ["a", "some", "any", "an"],
           "answer": 3
         },
         {
           "num": 11,
-          "question": "The hospital is ______ the library and the school.",
-          "options": [
-            "opposite",
-            "between",
-            "next",
-            "in front"
-          ],
+          "question": "We can't see the cat because it is ______ the sofa. The sofa is in front of it.",
+          "options": ["on", "behind", "under", "next to"],
           "answer": 1
         },
         {
           "num": 12,
-          "question": "Ha Noi is ______ Ho Chi Minh City, but it is smaller.",
-          "options": [
-            "famous than",
-            "more famous",
-            "famouser than",
-            "more famous than"
-          ],
+          "question": "A city is noisy, but the countryside is quiet. Life in the countryside is ______ than life in a city.",
+          "options": ["peacefuller", "noisier", "more noisy", "more peaceful"],
           "answer": 3
         },
         {
           "num": 13,
-          "question": "Hoa: \"______\" — Linh: \"She is tall and has long hair.\"",
-          "options": [
-            "What does your sister like?",
-            "What does your sister look like?",
-            "What is your sister like?",
-            "Who does your sister look like?"
-          ],
+          "question": "Lan: \"Happy New Year!\" — Nam: \"______\"",
+          "options": ["Yes, please.", "Happy New Year to you, too!", "Not at all.", "No, thanks."],
           "answer": 1
         },
         {
           "num": 14,
-          "question": "Nam: \"Would you like to go to the cinema?\" — Minh: \"______\"",
-          "options": [
-            "No, I don't.",
-            "Yes, it is.",
-            "Yes, I'd love to.",
-            "You're welcome."
-          ],
+          "question": "Minh: \"How about going to the museum this Sunday?\" — Nam: \"______\"",
+          "options": ["Yes, I am.", "No, it isn't.", "That sounds great!", "I'm fine, thanks."],
           "answer": 2
         }
       ],
@@ -167,28 +97,23 @@
     {
       "type": "multiple-choice-abc",
       "title": "II. Signs and Notices (Q15–16)",
-      "instructions": "Look at the sign or the notice. Choose the best answer (A, B, C or D). (0.5 pt)",
+      "instructions": "Look at the sign or the notice. Choose the best answer (A, B, C or D) for questions 15 and 16. (0.5 pt)",
       "items": [
         {
           "num": 15,
-          "question": "Sign: \"NO FOOD OR DRINKS\" — Where can you most probably see this sign?",
+          "question": "Sign: \"DO NOT FEED THE ANIMALS\" — What does the sign mean?",
           "options": [
-            "In a restaurant.",
-            "In a kitchen.",
-            "In a computer room.",
-            "In a dining room."
+            "You can give food to the animals.",
+            "The animals are hungry.",
+            "You must not give food to the animals.",
+            "You can buy animal food here."
           ],
           "answer": 2
         },
         {
           "num": 16,
-          "question": "Notice: \"SCHOOL LIBRARY — Open: Monday to Friday — 7:30 a.m. – 4:30 p.m. — Closed on Saturdays and Sundays\" — When can students visit the library?",
-          "options": [
-            "On Wednesday morning.",
-            "On Saturday afternoon.",
-            "On Sunday morning.",
-            "On public holidays."
-          ],
+          "question": "Notice: \"SCHOOL TET FAIR — Saturday 30th January, 8–11 a.m. — Bring your old books for the book swap!\" — What should students bring to the fair?",
+          "options": ["Old books.", "Lucky money.", "Flowers.", "Food."],
           "answer": 0
         }
       ],
@@ -198,66 +123,36 @@
       "type": "grammar-cloze",
       "title": "III. Cloze passage (Q17–22)",
       "instructions": "Choose the word (A, B, C or D) that best fits each space in the following passage. (1.5 pts)",
-      "passage": "My best friend is Trang. She is in my class. She lives (17) .......... a small house near the school. Her house has a garden (18) .......... many flowers. Every day, we walk to school together. She (19) .......... English and Maths. Right now, she (20) .......... a letter to her pen friend in Japan. Trang is kind and (21) .......... . She always helps me with my homework. I think she is the (22) .......... student in our class.",
+      "passage": "My best friend is Trang. She lives (17) .......... Le Loi Street, near my house. We are (18) .......... the same class at school. Trang has long black hair and big brown eyes. She usually (19) .......... her hair in a ponytail. Today is Sunday, and at the moment we (20) .......... a cake for her mother's birthday. Trang is very (21) .......... and often helps other students with their homework. I feel lucky to have a friend like her, and I hope our (22) .......... will last forever.",
       "items": [
         {
           "num": 17,
-          "options": [
-            "on",
-            "in",
-            "at",
-            "to"
-          ],
+          "options": ["in", "on", "at", "under"],
           "answer": 1
         },
         {
           "num": 18,
-          "options": [
-            "with",
-            "in",
-            "on",
-            "at"
-          ],
+          "options": ["in", "on", "at", "of"],
           "answer": 0
         },
         {
           "num": 19,
-          "options": [
-            "like",
-            "liking",
-            "likes",
-            "is liking"
-          ],
+          "options": ["wear", "wearing", "wears", "to wear"],
           "answer": 2
         },
         {
           "num": 20,
-          "options": [
-            "write",
-            "writes",
-            "writing",
-            "is writing"
-          ],
+          "options": ["make", "makes", "is making", "are making"],
           "answer": 3
         },
         {
           "num": 21,
-          "options": [
-            "friendly",
-            "friend",
-            "unfriendly",
-            "friendship"
-          ],
+          "options": ["kind", "kindly", "kindness", "unkind"],
           "answer": 0
         },
         {
           "num": 22,
-          "options": [
-            "good",
-            "better",
-            "best",
-            "more good"
-          ],
+          "options": ["friendly", "classmate", "friendship", "neighbour"],
           "answer": 2
         }
       ],
@@ -266,64 +161,47 @@
     {
       "type": "multiple-choice-abc",
       "title": "IV. Reading comprehension (Q23–28)",
-      "instructions": "Read the following passage. Decide whether the statements from 23 to 26 are True or False and choose the correct answer for questions 27 and 28. (1.5 pts)",
-      "passage": "<b>TET IN MY FAMILY</b><br><br>My name is Lan. I live in Ha Noi with my family. Tet is the most important holiday in Viet Nam. Before Tet, we clean our house and decorate it with flowers. My mother cooks many traditional dishes such as banh chung and spring rolls.<br><br>On the first day of Tet, we wear new clothes and visit our grandparents. My grandmother gives us lucky money in red envelopes. In the afternoon, we go to the pagoda. I love Tet because I can meet all my relatives and eat delicious food.",
+      "instructions": "Read the following passage about how Minh's family celebrates Tet. Decide whether the statements from 23 to 26 are True or False and choose the correct answer (A, B, C or D) for questions 27 and 28. (1.5 pts)",
+      "passage": "<b>TET IN MY FAMILY</b><br><br>Minh lives with his parents and his little sister in Ha Noi. A week before Tet, his family cleans the house and buys a peach tree. His mother cooks many traditional dishes, and his father hangs red lanterns on the balcony.<br><br>On New Year's Eve, the whole family stays up late to watch fireworks on TV. On the first day of Tet, Minh and his sister wear new clothes and wish their grandparents a long and healthy life. Their grandparents give them lucky money.<br><br>Minh enjoys Tet because he can spend time with his family and does not have to go to school. However, he thinks people should not eat too many sweets during the holiday.",
       "items": [
         {
           "num": 23,
-          "question": "Lan lives in Ha Noi.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "Minh's family buys a peach tree before Tet.",
+          "options": ["True", "False"],
           "answer": 0
         },
         {
           "num": 24,
-          "question": "Lan's family doesn't clean the house before Tet.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "Minh's father cooks traditional dishes.",
+          "options": ["True", "False"],
           "answer": 1
         },
         {
           "num": 25,
-          "question": "Lan's grandfather gives the children lucky money.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "The family goes out to watch fireworks on New Year's Eve.",
+          "options": ["True", "False"],
           "answer": 1
         },
         {
           "num": 26,
-          "question": "Lan loves Tet because she can meet her relatives.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "Minh likes Tet partly because he has a break from school.",
+          "options": ["True", "False"],
           "answer": 0
         },
         {
           "num": 27,
-          "question": "The word \"it\" in paragraph 1 refers to ______.",
-          "options": [
-            "our house",
-            "holiday",
-            "Ha Noi",
-            "Tet"
-          ],
+          "question": "The word \"Their\" in paragraph 2 refers to ______.",
+          "options": ["Minh and his sister", "Minh's parents", "the grandparents", "the neighbours"],
           "answer": 0
         },
         {
           "num": 28,
-          "question": "What does Lan's family do on the first day of Tet?",
+          "question": "What is the main idea of the passage?",
           "options": [
-            "They clean the house.",
-            "They cook banh chung.",
-            "They visit their grandparents.",
-            "They go shopping."
+            "Tet is a boring holiday for Minh.",
+            "Minh lives in the countryside.",
+            "Minh's family prepares for and celebrates Tet together.",
+            "Minh does not like visiting his grandparents."
           ],
           "answer": 2
         }
@@ -337,51 +215,39 @@
       "items": [
         {
           "num": 29,
+          "prompt": "Ha Long Bay is ______ for its thousands of islands. (FAME)",
           "answer": "famous",
-          "altAnswers": [
-            "Famous"
-          ],
-          "prompt": "Ha Long Bay is ______ all over the world. (FAME)"
+          "altAnswers": ["Famous"]
         },
         {
           "num": 30,
+          "prompt": "My new friend is very ______. She has many fun ideas for our class projects. (CREATE)",
           "answer": "creative",
-          "altAnswers": [
-            "Creative"
-          ],
-          "prompt": "She is very ______. She can draw beautiful pictures. (CREATE)"
+          "altAnswers": ["Creative"]
         },
         {
           "num": 31,
+          "prompt": "Tet is a ______ festival in Viet Nam. (TRADITION)",
           "answer": "traditional",
-          "altAnswers": [
-            "Traditional"
-          ],
-          "prompt": "Ao dai is the ______ dress of Vietnamese women. (TRADITION)"
+          "altAnswers": ["Traditional"]
         },
         {
           "num": 32,
+          "prompt": "It is ______ today, so let's go to the beach. (SUN)",
           "answer": "sunny",
-          "altAnswers": [
-            "Sunny"
-          ],
-          "prompt": "It is ______ today. Let's go to the beach! (SUN)"
+          "altAnswers": ["Sunny"]
         },
         {
           "num": 33,
+          "prompt": "My neighbourhood is very ______ because there are many shops and a bus stop near my house. (CONVENIENCE)",
           "answer": "convenient",
-          "altAnswers": [
-            "Convenient"
-          ],
-          "prompt": "Living in the city is very ______ because there are many shops and buses. (CONVENIENCE)"
+          "altAnswers": ["Convenient"]
         },
         {
           "num": 34,
+          "prompt": "Hoa never helps anyone and only thinks about herself. She is very ______. (KIND)",
           "answer": "unkind",
-          "altAnswers": [
-            "Unkind"
-          ],
-          "prompt": "Don't be ______ to your friends. They will be sad. (KIND)"
+          "altAnswers": ["Unkind"]
         }
       ],
       "questions": 6
@@ -389,23 +255,19 @@
     {
       "type": "sentence-transform",
       "title": "VI. Dictionary use (Q35–36)",
-      "instructions": "Look at the entry of the word 'decorate' in a dictionary. Use what you can get from the entry to complete the sentences. (0.5 pt)<br><br><div class=\"bg-white rounded-2xl p-5 border shadow-sm mb-4\" style=\"font-size:20px;line-height:1.8\"><b>decorate</b> /ˈdekəreɪt/ <i>verb</i> (decorates, decorating, decorated)<br>to make something look more attractive by adding things to it<br><i style=\"color:#64748b\">• They decorated the room with flowers.</i><br><br><b>decoration</b> /ˌdekəˈreɪʃn/ <i>noun</i> (plural: decorations)<br>a thing that makes something look more attractive<br><i style=\"color:#64748b\">• The Christmas decorations are beautiful.</i></div>",
+      "instructions": "Look at the entry of the word 'decorate' in a dictionary. Use what you can get from the entry to complete the sentences with NO MORE THAN TWO WORDS. (0.5 pt)<br><br><div class=\"bg-white rounded-2xl p-5 border shadow-sm mb-4\" style=\"font-size:20px;line-height:1.8\"><b>decorate</b> /ˈdekəreɪt/ <i>verb</i> (decorates, decorating, decorated)<br>to make something look more attractive by putting nice things on it<br><i style=\"color:#64748b\">• decorate something with something:</i> <i style=\"color:#64748b\">We decorated the room with flowers.</i><br><br><b>decoration</b> /ˌdekəˈreɪʃn/ <i>noun</i> (plural: decorations)<br>a thing that makes something look more attractive<br><i style=\"color:#64748b\">• Tet decorations: The streets are full of Tet decorations.</i></div>",
       "items": [
         {
           "num": 35,
+          "prompt": "Every year, we ______ our house with peach flowers and red lanterns.",
           "answer": "decorate",
-          "altAnswers": [
-            "Decorate"
-          ],
-          "prompt": "Before Tet, we ______ our house with flowers and lights."
+          "altAnswers": ["Decorate"]
         },
         {
           "num": 36,
+          "prompt": "Before Tet, people hang lanterns and other ______ in the streets.",
           "answer": "decorations",
-          "altAnswers": [
-            "Decorations"
-          ],
-          "prompt": "There are many beautiful ______ in the living room."
+          "altAnswers": ["Decorations"]
         }
       ],
       "questions": 2
@@ -417,38 +279,40 @@
       "items": [
         {
           "num": 37,
-          "prompt": "There are thirty desks in our classroom. → Our classroom ______",
-          "answer": "has thirty desks.",
+          "prompt": "Our classroom has thirty desks. → There ______",
+          "answer": "are thirty desks in our classroom.",
           "altAnswers": [
-            "Our classroom has thirty desks.",
-            "has thirty desks"
+            "There are thirty desks in our classroom.",
+            "are thirty desks in our classroom"
           ]
         },
         {
           "num": 38,
-          "prompt": "The supermarket is in front of the park. → The park is ______",
+          "prompt": "The supermarket is in front of the cinema. → The cinema is ______",
           "answer": "behind the supermarket.",
           "altAnswers": [
-            "The park is behind the supermarket.",
+            "The cinema is behind the supermarket.",
             "behind the supermarket"
           ]
         },
         {
           "num": 39,
-          "prompt": "My hair is longer than Lan's hair. (SHORT) → Lan's hair is ______",
-          "answer": "shorter than my hair.",
+          "prompt": "Lan's hair is longer than Mai's hair. (SHORT) → Mai's hair is ______",
+          "answer": "shorter than Lan's hair.",
           "altAnswers": [
-            "Lan's hair is shorter than my hair.",
-            "shorter than my hair"
+            "Mai's hair is shorter than Lan's hair.",
+            "shorter than Lan's hair",
+            "shorter than Lan's.",
+            "Mai's hair is shorter than Lan's."
           ]
         },
         {
           "num": 40,
-          "prompt": "These are Nam's books. → These books belong ______",
-          "answer": "to Nam.",
+          "prompt": "These books belong to Nam. → These are ______",
+          "answer": "Nam's books.",
           "altAnswers": [
-            "These books belong to Nam.",
-            "to Nam"
+            "These are Nam's books.",
+            "Nam's books"
           ]
         }
       ],

@@ -5,160 +5,95 @@
     {
       "type": "multiple-choice-abc",
       "title": "I. Choose the best answer (Q1–14)",
-      "instructions": "Choose the word / phrase (A, B, C or D) that best fits the space or best answers the question. (3.5 pts)",
+      "instructions": "Choose the word / phrase / sentence (A, B, C or D) that best fits the space or best answers the question given in each sentence. (3.5 pts)",
       "items": [
         {
           "num": 1,
-          "question": "Choose the word whose underlined part is pronounced differently: b<u>i</u>ke, r<u>i</u>de, l<u>i</u>ve, n<u>i</u>ne",
-          "options": [
-            "bike",
-            "ride",
-            "live",
-            "nine"
-          ],
-          "answer": 2
+          "question": "Choose the word whose underlined part is pronounced differently from the others: b<u>u</u>s, p<u>u</u>t, s<u>u</u>n, l<u>u</u>nch",
+          "options": ["bus", "put", "sun", "lunch"],
+          "answer": 1
         },
         {
           "num": 2,
-          "question": "Choose the word whose underlined part is pronounced differently: cook<u>ed</u>, play<u>ed</u>, watch<u>ed</u>, wash<u>ed</u>",
-          "options": [
-            "cooked",
-            "played",
-            "watched",
-            "washed"
-          ],
-          "answer": 1
+          "question": "Choose the word whose underlined part is pronounced differently from the others: k<u>i</u>te, b<u>i</u>ke, f<u>i</u>ve, g<u>i</u>ft",
+          "options": ["kite", "bike", "five", "gift"],
+          "answer": 3
         },
         {
           "num": 3,
           "question": "Choose the word that has a different stress pattern from the others.",
-          "options": [
-            "fantastic",
-            "exciting",
-            "beautiful",
-            "expensive"
-          ],
+          "options": ["desert", "island", "balloon", "river"],
           "answer": 2
         },
         {
           "num": 4,
           "question": "Choose the word that has a different stress pattern from the others.",
-          "options": [
-            "temple",
-            "market",
-            "village",
-            "hotel"
-          ],
+          "options": ["picture", "poster", "cupboard", "machine"],
           "answer": 3
         },
         {
           "num": 5,
-          "question": "We need a ______ to do experiments in Science lessons.",
-          "options": [
-            "laboratory",
-            "library",
-            "playground",
-            "canteen"
-          ],
+          "question": "You should bring a ______ to see the way in a dark cave.",
+          "options": ["torch", "scissors", "sun cream", "plaster"],
           "answer": 0
         },
         {
           "num": 6,
-          "question": "My family lives in a ______ in the countryside. It is small but very comfortable.",
-          "options": [
-            "flat",
-            "hotel",
-            "palace",
-            "cottage"
-          ],
+          "question": "My mother is cooking dinner in the ______.",
+          "options": ["bedroom", "bathroom", "attic", "kitchen"],
           "answer": 3
         },
         {
           "num": 7,
-          "question": "She always ______ her homework before dinner.",
-          "options": [
-            "does",
-            "do",
-            "doing",
-            "is doing"
-          ],
+          "question": "Phong and his friends ______ football every Saturday afternoon.",
+          "options": ["play", "plays", "playing", "are playing"],
           "answer": 0
         },
         {
           "num": 8,
-          "question": "Listen! Someone ______ at the door.",
-          "options": [
-            "knock",
-            "knocks",
-            "is knocking",
-            "are knocking"
-          ],
+          "question": "Listen! Someone ______ the piano in the next room.",
+          "options": ["plays", "play", "is playing", "are playing"],
           "answer": 2
         },
         {
           "num": 9,
-          "question": "My brother is very ______. He talks to everyone and makes friends easily.",
-          "options": [
-            "shy",
-            "quiet",
-            "sociable",
-            "lazy"
-          ],
+          "question": "My uncle is a ______ person. He loves sports and plays tennis every day.",
+          "options": ["lazy", "shy", "sporty", "boring"],
           "answer": 2
         },
         {
           "num": 10,
-          "question": "There ______ a swimming pool and two tennis courts in our school.",
-          "options": [
-            "are",
-            "am",
-            "be",
-            "is"
-          ],
+          "question": "I'd like ______ water, please. I'm thirsty.",
+          "options": ["any", "a", "an", "some"],
           "answer": 3
         },
         {
           "num": 11,
-          "question": "The school is ______ the bank. You can see the bank on the other side of the road.",
-          "options": [
-            "between",
-            "next to",
-            "opposite",
-            "behind"
-          ],
+          "question": "My house is ______ a bakery. The bakery is on the left, and my house is on the right.",
+          "options": ["opposite", "between", "next to", "in front of"],
           "answer": 2
         },
         {
           "num": 12,
-          "question": "My city is ______ than your city. It has more people and more buildings.",
-          "options": [
-            "busier",
-            "busyer",
-            "more busy",
-            "busy"
-          ],
-          "answer": 0
+          "question": "Mount Fansipan is 3,143 metres high. Mount Ba Den is 986 metres high. Mount Ba Den is ______ Mount Fansipan.",
+          "options": ["higher than", "lower than", "more high than", "high than"],
+          "answer": 1
         },
         {
           "num": 13,
-          "question": "Nam: \"What is your neighbourhood like?\" — Hoa: \"______\"",
+          "question": "Tourist: \"Excuse me. How can I get to the post office?\" — Nam: \"______\"",
           "options": [
-            "It's quiet and peaceful.",
-            "I like my neighbourhood.",
-            "It's near a school.",
-            "I live in a neighbourhood."
+            "Go straight and turn left. It's on your right.",
+            "It's a big post office.",
+            "By post.",
+            "Yes, I can."
           ],
           "answer": 0
         },
         {
           "num": 14,
-          "question": "Lan: \"Let's go swimming this afternoon!\" — Minh: \"______\"",
-          "options": [
-            "Yes, I do.",
-            "That's a great idea!",
-            "No, thanks.",
-            "You're welcome."
-          ],
+          "question": "Lan: \"Thank you for helping me with my homework.\" — Hoa: \"______\"",
+          "options": ["Yes, please.", "You're welcome.", "Good idea!", "Me too."],
           "answer": 1
         }
       ],
@@ -167,27 +102,27 @@
     {
       "type": "multiple-choice-abc",
       "title": "II. Signs and Notices (Q15–16)",
-      "instructions": "Look at the sign or the notice. Choose the best answer (A, B, C or D). (0.5 pt)",
+      "instructions": "Look at the sign or the notice. Choose the best answer (A, B, C or D) for questions 15 and 16. (0.5 pt)",
       "items": [
         {
           "num": 15,
-          "question": "Sign: \"DANGER! DEEP WATER\" — What does this sign tell you?",
+          "question": "Sign: \"DANGER! DEEP WATER — NO SWIMMING\" — What does the sign mean?",
           "options": [
             "You can swim here.",
-            "You can drink the water.",
-            "You should be careful.",
-            "The water is not deep."
+            "The water is clean.",
+            "You can go fishing here.",
+            "It is not safe to swim here."
           ],
-          "answer": 2
+          "answer": 3
         },
         {
           "num": 16,
-          "question": "Notice: \"CLASS 6A TRIP TO PHONG NHA CAVE — Date: Saturday, 15th December — Time: 6:00 a.m. — Meeting place: School gate\" — When will the trip take place?",
+          "question": "Notice: \"CLASS 6A TRIP TO PHONG NHA CAVE — Meet at the school gate at 6:30 a.m. — Bring a raincoat and comfortable shoes.\" — What should students bring on the trip?",
           "options": [
-            "On Friday.",
-            "On Saturday.",
-            "On Sunday.",
-            "On Monday."
+            "A torch and a map.",
+            "A raincoat and comfortable shoes.",
+            "Swimming clothes.",
+            "Some lunch money."
           ],
           "answer": 1
         }
@@ -198,66 +133,36 @@
       "type": "grammar-cloze",
       "title": "III. Cloze passage (Q17–22)",
       "instructions": "Choose the word (A, B, C or D) that best fits each space in the following passage. (1.5 pts)",
-      "passage": "Hai lives in the city, but he often visits his grandparents in the countryside. Their house is (17) .......... a quiet village near a river. There is a big garden (18) .......... the house where his grandmother grows vegetables. Every summer, Hai (19) .......... there for two weeks. At the moment, he (20) .......... his grandmother in the kitchen. The countryside is more (21) .......... than the city. Hai loves it because the air is (22) .......... and the people are very kind.",
+      "passage": "My name is Hai. I live in a country house (17) .......... my parents and grandparents. Our house is (18) .......... a river and a rice field. My grandfather (19) .......... up early and works in the garden every morning. At the moment, my parents are feeding the chickens, and my grandmother (20) .......... lunch in the kitchen. The view from our house is really (21) .........., especially at sunset. The air here is clean and (22) .........., so my grandparents are very healthy.",
       "items": [
         {
           "num": 17,
-          "options": [
-            "in",
-            "on",
-            "at",
-            "to"
-          ],
+          "options": ["with", "on", "at", "for"],
           "answer": 0
         },
         {
           "num": 18,
-          "options": [
-            "next",
-            "behind",
-            "opposite",
-            "between"
-          ],
+          "options": ["in", "between", "under", "at"],
           "answer": 1
         },
         {
           "num": 19,
-          "options": [
-            "stay",
-            "stays",
-            "is staying",
-            "staying"
-          ],
-          "answer": 1
+          "options": ["get", "getting", "gets", "is getting"],
+          "answer": 2
         },
         {
           "num": 20,
-          "options": [
-            "help",
-            "helps",
-            "helping",
-            "is helping"
-          ],
+          "options": ["cooks", "cook", "are cooking", "is cooking"],
           "answer": 3
         },
         {
           "num": 21,
-          "options": [
-            "peace",
-            "peaceful",
-            "peacefully",
-            "peacefulness"
-          ],
+          "options": ["beauty", "beautiful", "beautifully", "beautify"],
           "answer": 1
         },
         {
           "num": 22,
-          "options": [
-            "fresh",
-            "polluted",
-            "noisy",
-            "dirty"
-          ],
+          "options": ["fresh", "noisy", "polluted", "crowded"],
           "answer": 0
         }
       ],
@@ -266,64 +171,47 @@
     {
       "type": "multiple-choice-abc",
       "title": "IV. Reading comprehension (Q23–28)",
-      "instructions": "Read the following passage. Decide whether the statements from 23 to 26 are True or False and choose the correct answer for questions 27 and 28. (1.5 pts)",
-      "passage": "<b>A SCHOOL TRIP TO MUI NE</b><br><br>Last month, Class 6B went on a school trip to Mui Ne. They travelled by bus for about five hours. When they arrived, they were very excited because the beach was beautiful.<br><br>On the first day, the students played volleyball on the beach and swam in the sea. In the evening, they had a barbecue and sang songs together. On the second day, they visited the sand dunes and took many photos. The teacher told them about the local culture and history.<br><br>Everyone had a wonderful time. The students want to go back to Mui Ne again next year.",
+      "instructions": "Read the following passage about Nga's school trip to Mui Ne. Decide whether the statements from 23 to 26 are True or False and choose the correct answer (A, B, C or D) for questions 27 and 28. (1.5 pts)",
+      "passage": "<b>A SCHOOL TRIP TO MUI NE</b><br><br>Last summer, Nga and her classmates went on a school trip to Mui Ne. It is famous for its red and white sand dunes. They travelled there by coach and stayed in a small hotel near the beach.<br><br>On the second day, they got up very early to watch the sunrise on the white sand dunes. Their teacher told them to bring hats and plenty of water because it was very hot and there were no trees. Some students rode in jeeps, but Nga chose to slide down the dunes on a plastic board.<br><br>In the evening, they ate fresh seafood and played games on the beach. Nga says it was the best trip of her life, and she wants to visit other natural wonders of Viet Nam.",
       "items": [
         {
           "num": 23,
-          "question": "Class 6B went to Mui Ne by bus.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "Nga went to Mui Ne with her classmates.",
+          "options": ["True", "False"],
           "answer": 0
         },
         {
           "num": 24,
-          "question": "The trip took about three hours by bus.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "They travelled to Mui Ne by train.",
+          "options": ["True", "False"],
           "answer": 1
         },
         {
           "num": 25,
-          "question": "The students visited the sand dunes on the first day.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "There were a lot of trees on the sand dunes.",
+          "options": ["True", "False"],
           "answer": 1
         },
         {
           "num": 26,
-          "question": "Everyone had a wonderful time on the trip.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "question": "Nga did not ride in a jeep on the second day.",
+          "options": ["True", "False"],
           "answer": 0
         },
         {
           "num": 27,
-          "question": "The word \"they\" in paragraph 2 refers to ______.",
-          "options": [
-            "the teachers",
-            "the parents",
-            "the sand dunes",
-            "the students"
-          ],
+          "question": "The word \"she\" in the last paragraph refers to ______.",
+          "options": ["the teacher", "a classmate", "the hotel owner", "Nga"],
           "answer": 3
         },
         {
           "num": 28,
-          "question": "What do the students want to do?",
+          "question": "What is the main idea of the passage?",
           "options": [
-            "Go to a different beach.",
-            "Visit Mui Ne again.",
-            "Stay at school.",
-            "Have a barbecue at school."
+            "The weather in Mui Ne is always cold.",
+            "Nga had an exciting trip to Mui Ne with her class.",
+            "Nga learned how to cook seafood.",
+            "The students did not like the sand dunes."
           ],
           "answer": 1
         }
@@ -337,53 +225,39 @@
       "items": [
         {
           "num": 29,
+          "prompt": "Look at this ______ painting! It has red, yellow and blue. (COLOUR)",
           "answer": "colourful",
-          "altAnswers": [
-            "Colourful",
-            "colorful",
-            "Colorful"
-          ],
-          "prompt": "The flowers in the garden are very ______. (COLOUR)"
+          "altAnswers": ["Colourful", "colorful", "Colorful"]
         },
         {
           "num": 30,
+          "prompt": "The streets in my neighbourhood are very ______ in the rush hour. (CROWD)",
           "answer": "crowded",
-          "altAnswers": [
-            "Crowded"
-          ],
-          "prompt": "The streets are very ______ during the festival. (CROWD)"
+          "altAnswers": ["Crowded"]
         },
         {
           "num": 31,
+          "prompt": "My grandmother often tells us ______ stories about her childhood. (INTEREST)",
           "answer": "interesting",
-          "altAnswers": [
-            "Interesting"
-          ],
-          "prompt": "This book is very ______. I want to read it again. (INTEREST)"
+          "altAnswers": ["Interesting"]
         },
         {
           "num": 32,
+          "prompt": "Don't worry! The dog is ______. It never bites anyone. (FRIEND)",
           "answer": "friendly",
-          "altAnswers": [
-            "Friendly"
-          ],
-          "prompt": "The people in my village are very ______. (FRIEND)"
+          "altAnswers": ["Friendly"]
         },
         {
           "num": 33,
+          "prompt": "Remember to use sun cream. The strong sun can be ______ for your skin. (DANGER)",
           "answer": "dangerous",
-          "altAnswers": [
-            "Dangerous"
-          ],
-          "prompt": "Swimming in the river is ______ because the water is very deep. (DANGER)"
+          "altAnswers": ["Dangerous"]
         },
         {
           "num": 34,
+          "prompt": "This old chair is broken. It is very ______ to sit on. (COMFORT)",
           "answer": "uncomfortable",
-          "altAnswers": [
-            "Uncomfortable"
-          ],
-          "prompt": "This chair is very ______. I don't want to sit on it. (COMFORT)"
+          "altAnswers": ["Uncomfortable"]
         }
       ],
       "questions": 6
@@ -391,23 +265,19 @@
     {
       "type": "sentence-transform",
       "title": "VI. Dictionary use (Q35–36)",
-      "instructions": "Look at the entry of the word 'quiet' in a dictionary. Use what you can get from the entry to complete the sentences. (0.5 pt)<br><br><div class=\"bg-white rounded-2xl p-5 border shadow-sm mb-4\" style=\"font-size:20px;line-height:1.8\"><b>quiet</b> /ˈkwaɪət/ <i>adjective</i> (quieter, quietest)<br>making very little noise; without much activity<br><i style=\"color:#64748b\">• a quiet street / a quiet village</i><br><br><b>quietly</b> /ˈkwaɪətli/ <i>adverb</i><br>in a quiet way<br><i style=\"color:#64748b\">• She spoke quietly.</i></div>",
+      "instructions": "Look at the entry of the word 'quiet' in a dictionary. Use what you can get from the entry to complete the sentences with NO MORE THAN TWO WORDS. (0.5 pt)<br><br><div class=\"bg-white rounded-2xl p-5 border shadow-sm mb-4\" style=\"font-size:20px;line-height:1.8\"><b>quiet</b> /ˈkwaɪət/ <i>adjective</i> (quieter, quietest)<br>1. making very little noise<br><i style=\"color:#64748b\">• Please be quiet. The baby is sleeping.</i><br>2. without many people or much activity<br><i style=\"color:#64748b\">• a quiet street / a quiet village</i><br><br><b>quietly</b> /ˈkwaɪətli/ <i>adverb</i><br><i style=\"color:#64748b\">• She spoke quietly so she didn't wake her brother.</i></div>",
       "items": [
         {
           "num": 35,
+          "prompt": "Students must be ______ in the library.",
           "answer": "quiet",
-          "altAnswers": [
-            "Quiet"
-          ],
-          "prompt": "My neighbourhood is very ______. There is not much traffic here."
+          "altAnswers": ["Quiet"]
         },
         {
           "num": 36,
+          "prompt": "My village is ______ than the city centre because there is not much traffic.",
           "answer": "quieter",
-          "altAnswers": [
-            "Quieter"
-          ],
-          "prompt": "The countryside is ______ than the city."
+          "altAnswers": ["Quieter"]
         }
       ],
       "questions": 2
@@ -419,20 +289,19 @@
       "items": [
         {
           "num": 37,
-          "prompt": "There is a big garden in front of my house. → My house has ______",
-          "answer": "a big garden in front of it.",
+          "prompt": "A big garden is in front of my house. → There is ______",
+          "answer": "a big garden in front of my house.",
           "altAnswers": [
-            "My house has a big garden in front of it.",
-            "a big garden in front.",
-            "a big garden in front of my house."
+            "There is a big garden in front of my house.",
+            "a big garden in front of my house"
           ]
         },
         {
           "num": 38,
-          "prompt": "The bank is on the right of the school. → The school is ______",
+          "prompt": "The bank is on the right of the bakery. → The bakery is ______",
           "answer": "on the left of the bank.",
           "altAnswers": [
-            "The school is on the left of the bank.",
+            "The bakery is on the left of the bank.",
             "on the left of the bank",
             "to the left of the bank.",
             "to the left of the bank"
@@ -449,11 +318,11 @@
         },
         {
           "num": 40,
-          "prompt": "This is my grandmother's cat. → This cat belongs ______",
-          "answer": "to my grandmother.",
+          "prompt": "The cat belongs to my grandmother. → It is my ______",
+          "answer": "grandmother's cat.",
           "altAnswers": [
-            "This cat belongs to my grandmother.",
-            "to my grandmother"
+            "It is my grandmother's cat.",
+            "grandmother's cat"
           ]
         }
       ],
