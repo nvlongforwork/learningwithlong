@@ -10,88 +10,159 @@
         {
           "num": 1,
           "question": "Choose the word whose underlined part is pronounced differently: h<u>o</u>me, c<u>o</u>me, n<u>o</u>se, cl<u>o</u>se",
-          "options": ["home", "come", "nose", "close"],
+          "options": [
+            "home",
+            "come",
+            "nose",
+            "close"
+          ],
           "answer": 1
         },
         {
           "num": 2,
           "question": "Choose the word whose underlined part is pronounced differently: pen<u>s</u>, book<u>s</u>, map<u>s</u>, desk<u>s</u>",
-          "options": ["pens", "books", "maps", "desks"],
+          "options": [
+            "pens",
+            "books",
+            "maps",
+            "desks"
+          ],
           "answer": 0
         },
         {
           "num": 3,
           "question": "Choose the word that has a different stress pattern from the others.",
-          "options": ["museum", "cinema", "pagoda", "computer"],
+          "options": [
+            "museum",
+            "cinema",
+            "pagoda",
+            "computer"
+          ],
           "answer": 1
         },
         {
           "num": 4,
           "question": "Choose the word that has a different stress pattern from the others.",
-          "options": ["between", "behind", "under", "about"],
+          "options": [
+            "between",
+            "behind",
+            "under",
+            "about"
+          ],
           "answer": 2
         },
         {
           "num": 5,
           "question": "We have Maths, English and Science on Monday. I can see that on our ______.",
-          "options": ["uniform", "calculator", "backpack", "timetable"],
+          "options": [
+            "uniform",
+            "calculator",
+            "backpack",
+            "timetable"
+          ],
           "answer": 3
         },
         {
           "num": 6,
           "question": "There is a big ______ behind my house. We grow vegetables and flowers there.",
-          "options": ["garden", "bathroom", "living room", "kitchen"],
+          "options": [
+            "garden",
+            "bathroom",
+            "living room",
+            "kitchen"
+          ],
           "answer": 0
         },
         {
           "num": 7,
           "question": "Mr Nam usually ______ English to Class 6A on Mondays.",
-          "options": ["teach", "teaching", "teaches", "is teaching"],
+          "options": [
+            "teach",
+            "teaching",
+            "teaches",
+            "is teaching"
+          ],
           "answer": 2
         },
         {
           "num": 8,
           "question": "Be quiet! My sister ______ for her test.",
-          "options": ["is studying", "studies", "study", "studied"],
+          "options": [
+            "is studying",
+            "studies",
+            "study",
+            "studied"
+          ],
           "answer": 0
         },
         {
           "num": 9,
           "question": "Minh always works hard and does all his homework. He is very ______.",
-          "options": ["lazy", "talkative", "funny", "hard-working"],
+          "options": [
+            "lazy",
+            "talkative",
+            "funny",
+            "hard-working"
+          ],
           "answer": 3
         },
         {
           "num": 10,
           "question": "Are there ______ posters on the wall of your classroom?",
-          "options": ["some", "a", "an", "any"],
+          "options": [
+            "some",
+            "a",
+            "an",
+            "any"
+          ],
           "answer": 3
         },
         {
           "num": 11,
           "question": "The cinema is ______ the post office. When you stand in front of the post office, you can see the cinema across the street.",
-          "options": ["opposite", "between", "behind", "under"],
+          "options": [
+            "opposite",
+            "between",
+            "behind",
+            "under"
+          ],
           "answer": 0
         },
         {
           "num": 12,
           "question": "My old school had 300 students. My new school has 900 students. My new school is ______ my old school.",
-          "options": ["big than", "biggest", "bigger than", "more big than"],
+          "options": [
+            "big than",
+            "biggest",
+            "bigger than",
+            "more big than"
+          ],
           "answer": 2
         },
         {
           "num": 13,
           "question": "Lan: \"What does your best friend look like?\" — Mai: \"______\"",
-          "options": ["She is kind.", "She has long black hair.", "She likes reading.", "She is in Class 6B."],
+          "options": [
+            "She is kind.",
+            "She has long black hair.",
+            "She likes reading.",
+            "She is in Class 6B."
+          ],
           "answer": 1
         },
         {
           "num": 14,
           "question": "Tom: \"Would you like to come to my birthday party?\" — Nam: \"______\"",
-          "options": ["No, I don't.", "Yes, it is.", "Yes, I'd love to.", "You're welcome."],
+          "options": [
+            "No, I don't.",
+            "Yes, it is.",
+            "Yes, I'd love to.",
+            "You're welcome."
+          ],
           "answer": 2
         }
-      ]
+      ],
+      "questions": 14
     },
     {
       "type": "multiple-choice-abc",
@@ -101,16 +172,27 @@
         {
           "num": 15,
           "question": "Sign: \"PLEASE KEEP QUIET\" — Where can you most probably see this sign?",
-          "options": ["In a playground.", "In a library.", "At a football match.", "At a birthday party."],
+          "options": [
+            "In a playground.",
+            "In a library.",
+            "At a football match.",
+            "At a birthday party."
+          ],
           "answer": 1
         },
         {
           "num": 16,
           "question": "Notice: \"ENGLISH CLUB — This week: Friday, 3 p.m. (NOT Thursday) — Room 204\" — When will the English Club meet this week?",
-          "options": ["On Thursday afternoon.", "On Friday morning.", "On Friday afternoon.", "On Saturday afternoon."],
+          "options": [
+            "On Thursday afternoon.",
+            "On Friday morning.",
+            "On Friday afternoon.",
+            "On Saturday afternoon."
+          ],
           "answer": 2
         }
-      ]
+      ],
+      "questions": 2
     },
     {
       "type": "grammar-cloze",
@@ -118,13 +200,68 @@
       "instructions": "Choose the word (A, B, C or D) that best fits each space in the following passage. (1.5 pts)",
       "passage": "I live in a small town (17) .......... the south of Viet Nam. My neighbourhood is quiet and friendly. There is a market, a park and a temple (18) .......... my street. Every morning, my mother (19) .......... to the market to buy fresh food. Right now, I am writing this email while my father (20) .......... the plants in the garden. The people here are very (21) .......... . They always help each other. The streets are clean, but the air is sometimes (22) .......... because of the heavy traffic.",
       "items": [
-        { "num": 17, "options": ["in", "on", "at", "for"], "answer": 0 },
-        { "num": 18, "options": ["in", "to", "on", "under"], "answer": 2 },
-        { "num": 19, "options": ["go", "going", "is going", "goes"], "answer": 3 },
-        { "num": 20, "options": ["waters", "is watering", "water", "watered"], "answer": 1 },
-        { "num": 21, "options": ["friend", "friendly", "friendship", "unfriendly"], "answer": 1 },
-        { "num": 22, "options": ["fresh", "quiet", "polluted", "peaceful"], "answer": 2 }
-      ]
+        {
+          "num": 17,
+          "options": [
+            "in",
+            "on",
+            "at",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "num": 18,
+          "options": [
+            "in",
+            "to",
+            "on",
+            "under"
+          ],
+          "answer": 2
+        },
+        {
+          "num": 19,
+          "options": [
+            "go",
+            "going",
+            "is going",
+            "goes"
+          ],
+          "answer": 3
+        },
+        {
+          "num": 20,
+          "options": [
+            "waters",
+            "is watering",
+            "water",
+            "watered"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 21,
+          "options": [
+            "friend",
+            "friendly",
+            "friendship",
+            "unfriendly"
+          ],
+          "answer": 1
+        },
+        {
+          "num": 22,
+          "options": [
+            "fresh",
+            "quiet",
+            "polluted",
+            "peaceful"
+          ],
+          "answer": 2
+        }
+      ],
+      "questions": 6
     },
     {
       "type": "multiple-choice-abc",
@@ -135,62 +272,146 @@
         {
           "num": 23,
           "question": "Phong goes to school five days a week.",
-          "options": ["True", "False"],
+          "options": [
+            "True",
+            "False"
+          ],
           "answer": 0
         },
         {
           "num": 24,
           "question": "There is no swimming pool at Phong's school.",
-          "options": ["True", "False"],
+          "options": [
+            "True",
+            "False"
+          ],
           "answer": 1
         },
         {
           "num": 25,
           "question": "Thu lent Phong a ruler on his first day.",
-          "options": ["True", "False"],
+          "options": [
+            "True",
+            "False"
+          ],
           "answer": 1
         },
         {
           "num": 26,
           "question": "Phong likes Science because of the interesting experiments.",
-          "options": ["True", "False"],
+          "options": [
+            "True",
+            "False"
+          ],
           "answer": 0
         },
         {
           "num": 27,
           "question": "The word \"his\" in paragraph 2 refers to ______.",
-          "options": ["Thu", "Khoa", "Phong", "the teacher"],
+          "options": [
+            "Thu",
+            "Khoa",
+            "Phong",
+            "the teacher"
+          ],
           "answer": 1
         },
         {
           "num": 28,
           "question": "What is the main idea of the passage?",
-          "options": ["Phong does not like his new school.", "Phong's school has many computers.", "Thu and Khoa are Phong's teachers.", "Phong had a good start at his new school."],
+          "options": [
+            "Phong does not like his new school.",
+            "Phong's school has many computers.",
+            "Thu and Khoa are Phong's teachers.",
+            "Phong had a good start at his new school."
+          ],
           "answer": 3
         }
-      ]
+      ],
+      "questions": 6
     },
     {
-      "type": "fill-blank",
+      "type": "sentence-transform",
       "title": "V. Word formation (Q29–34)",
       "instructions": "Use the correct form of the word given in each sentence. (1.5 pts)",
       "items": [
-        { "num": 29, "question": "The children are very ______ about the trip to Ha Long Bay. (EXCITE)", "answer": "excited", "altAnswers": ["Excited"] },
-        { "num": 30, "question": "Our neighbourhood is ______ and quiet. (PEACE)", "answer": "peaceful", "altAnswers": ["Peaceful"] },
-        { "num": 31, "question": "Ha Long Bay is a ______ place to visit. (BEAUTY)", "answer": "beautiful", "altAnswers": ["Beautiful"] },
-        { "num": 32, "question": "Be ______ when you cross the road. (CARE)", "answer": "careful", "altAnswers": ["Careful"] },
-        { "num": 33, "question": "My best friend is very ______. He believes in himself and is not afraid to speak in front of the class. (CONFIDENCE)", "answer": "confident", "altAnswers": ["Confident"] },
-        { "num": 34, "question": "Don't be so ______! Wait for your turn in the queue. (PATIENT)", "answer": "impatient", "altAnswers": ["Impatient"] }
-      ]
+        {
+          "num": 29,
+          "answer": "excited",
+          "altAnswers": [
+            "Excited"
+          ],
+          "prompt": "The children are very ______ about the trip to Ha Long Bay. (EXCITE)"
+        },
+        {
+          "num": 30,
+          "answer": "peaceful",
+          "altAnswers": [
+            "Peaceful"
+          ],
+          "prompt": "Our neighbourhood is ______ and quiet. (PEACE)"
+        },
+        {
+          "num": 31,
+          "answer": "beautiful",
+          "altAnswers": [
+            "Beautiful"
+          ],
+          "prompt": "Ha Long Bay is a ______ place to visit. (BEAUTY)"
+        },
+        {
+          "num": 32,
+          "answer": "careful",
+          "altAnswers": [
+            "Careful"
+          ],
+          "prompt": "Be ______ when you cross the road. (CARE)"
+        },
+        {
+          "num": 33,
+          "answer": "confident",
+          "altAnswers": [
+            "Confident"
+          ],
+          "prompt": "My best friend is very ______. He believes in himself and is not afraid to speak in front of the class. (CONFIDENCE)"
+        },
+        {
+          "num": 34,
+          "answer": "impatient",
+          "altAnswers": [
+            "Impatient"
+          ],
+          "prompt": "Don't be so ______! Wait for your turn in the queue. (PATIENT)"
+        }
+      ],
+      "questions": 6
     },
     {
-      "type": "fill-blank",
+      "type": "sentence-transform",
       "title": "VI. Dictionary use (Q35–36)",
       "instructions": "Look at the entry of the word 'tidy' in a dictionary. Use what you can get from the entry to complete the sentences. (0.5 pt)<br><br><b>tidy</b> /ˈtaɪdi/ <i>adjective</i> (tidier, tidiest) — arranged neatly and with everything in order. <i>a tidy room / a tidy desk</i><br><b>tidy</b> <i>verb</i> (tidies, tidying, tidied) — <b>tidy (something) up</b>: to make a place neat by putting things where they belong. <i>Please tidy up your room before dinner.</i>",
       "items": [
-        { "num": 35, "question": "My bedroom is small, but it is always clean and ______.", "answer": "tidy", "altAnswers": ["Tidy"] },
-        { "num": 36, "question": "Look! Lan ______ her desk now.", "answer": "is tidying up", "altAnswers": ["is tidying (up)", "is tidying", "Is tidying up", "Is tidying"] }
-      ]
+        {
+          "num": 35,
+          "answer": "tidy",
+          "altAnswers": [
+            "Tidy"
+          ],
+          "prompt": "My bedroom is small, but it is always clean and ______."
+        },
+        {
+          "num": 36,
+          "answer": "is tidying up",
+          "altAnswers": [
+            "is tidying (up)",
+            "is tidying",
+            "Is tidying up",
+            "Is tidying"
+          ],
+          "prompt": "Look! Lan ______ her desk now."
+        }
+      ],
+      "questions": 2
     },
     {
       "type": "sentence-transform",
@@ -201,27 +422,44 @@
           "num": 37,
           "prompt": "There are four rooms in our flat. → Our flat ______",
           "answer": "has four rooms.",
-          "altAnswers": ["Our flat has four rooms.", "has four rooms"]
+          "altAnswers": [
+            "Our flat has four rooms.",
+            "has four rooms"
+          ]
         },
         {
           "num": 38,
           "prompt": "The bookshelf is on the left of the desk. → The desk is ______",
           "answer": "on the right of the bookshelf.",
-          "altAnswers": ["The desk is on the right of the bookshelf.", "on the right of the bookshelf", "to the right of the bookshelf.", "to the right of the bookshelf"]
+          "altAnswers": [
+            "The desk is on the right of the bookshelf.",
+            "on the right of the bookshelf",
+            "to the right of the bookshelf.",
+            "to the right of the bookshelf"
+          ]
         },
         {
           "num": 39,
           "prompt": "My sister is older than me. (YOUNG) → I am ______",
           "answer": "younger than my sister.",
-          "altAnswers": ["I am younger than my sister.", "younger than my sister"]
+          "altAnswers": [
+            "I am younger than my sister.",
+            "younger than my sister"
+          ]
         },
         {
           "num": 40,
           "prompt": "This is Mr Hung's car. → This car belongs ______",
           "answer": "to Mr Hung.",
-          "altAnswers": ["This car belongs to Mr Hung.", "to Mr Hung", "to Mr. Hung.", "to Mr. Hung"]
+          "altAnswers": [
+            "This car belongs to Mr Hung.",
+            "to Mr Hung",
+            "to Mr. Hung.",
+            "to Mr. Hung"
+          ]
         }
-      ]
+      ],
+      "questions": 4
     }
   ]
 }
