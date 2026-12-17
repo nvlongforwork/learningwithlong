@@ -5,9 +5,19 @@
         id: 'moet', name: 'MOET',
         description: 'Đề ôn tập tiếng Anh theo khối lớp 6–9.',
         color: '#2563EB',
-        folders: [6, 7, 8, 9].map(grade => ({
-            id: `lop-${grade}`, name: `Lớp ${grade}`, subfolders: []
-        }))
+        folders: [
+            {
+                id: 'lop-6', name: 'Lớp 6',
+                subfolders: [
+                    { id: 'de-1', name: 'Đề 1' },
+                    { id: 'de-2', name: 'Đề 2' },
+                    { id: 'de-3', name: 'Đề 3' }
+                ]
+            },
+            { id: 'lop-7', name: 'Lớp 7', subfolders: [] },
+            { id: 'lop-8', name: 'Lớp 8', subfolders: [] },
+            { id: 'lop-9', name: 'Lớp 9', subfolders: [] }
+        ]
     };
     materialsData.push(moet);
 
