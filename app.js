@@ -1541,6 +1541,7 @@ async function openFullscreenQuiz(title, materialId, folderId) {
 }
 
 function openMultipleChoiceQuiz(data, title) {
+    toggleAntiCopy(true);
     quizData = data;
     quizTitle = title;
     quizStartTime = Date.now();
@@ -1870,6 +1871,31 @@ document.addEventListener('visibilitychange', function() {
     handleViolation();
 });
 
+// --- CHỐNG COPY & CHỤP MÀN HÌNH ---
+document.addEventListener('copy', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
+document.addEventListener('cut', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
+document.addEventListener('contextmenu', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
+document.addEventListener('keydown', e => {
+    if (!isTestActive() || isTeacherMode) return;
+    if ((e.ctrlKey || e.metaKey) && ['c','x','a','s','p','u'].includes(e.key.toLowerCase())) e.preventDefault();
+    if (e.key === 'PrintScreen' || e.key === 'Snapshot') { e.preventDefault(); document.body.style.filter = 'blur(30px)'; setTimeout(() => document.body.style.filter = '', 1500); }
+    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c','s'].includes(e.key.toLowerCase())) e.preventDefault();
+    if (e.key === 'F12') e.preventDefault();
+});
+(function antiScreenCapture() {
+    const style = document.createElement('style');
+    style.id = 'anti-copy-style';
+    style.textContent = `
+        .test-no-select { -webkit-user-select: none !important; user-select: none !important; -webkit-touch-callout: none !important; }
+        .test-no-select input, .test-no-select textarea { -webkit-user-select: text !important; user-select: text !important; }
+    `;
+    document.head.appendChild(style);
+})();
+function toggleAntiCopy(on) {
+    const views = ['view-quiz','view-listening','view-reading','view-fulltest'];
+    views.forEach(id => { const el = document.getElementById(id); if (el) el.classList.toggle('test-no-select', on); });
+}
+
 const numberWords = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,thirty:30,forty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90,hundred:100};
 const digitWords = Object.fromEntries(Object.entries(numberWords).map(([k,v])=>[String(v),k]));
 function wordToDigit(s) { return s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/gi, m => String(numberWords[m.toLowerCase()])); }
@@ -1894,6 +1920,7 @@ function enterFullscreen() {
 
 function exitFullscreen() {
     fullscreenActive = false;
+    toggleAntiCopy(false);
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     else if (document.webkitFullscreenElement && document.webkitExitFullscreen) document.webkitExitFullscreen();
 }
@@ -2157,6 +2184,7 @@ async function askStudentCode(data, title, testType) {
 }
 
 function openListeningTest(data, title) {
+    toggleAntiCopy(true);
     listeningData = data;
     listeningAnswers = {};
     activePart = 0;
@@ -3120,6 +3148,7 @@ let readingCanReview = false;
 let readingStartTime = null;
 
 function openReadingTest(data, title) {
+    toggleAntiCopy(true);
     readingData = data;
     readingSubmitted = false;
     readingCanReview = false;
@@ -5177,6 +5206,7 @@ function setupExamAudioRestriction(audioEl, partIdx) {
 }
 
 function openFullTest(lisData, readData, title) {
+    toggleAntiCopy(true);
     ftListeningData = lisData;
     ftReadingData = readData;
     ftActiveSkill = 'listening';
