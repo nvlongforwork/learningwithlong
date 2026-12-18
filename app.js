@@ -699,6 +699,38 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
     }).catch(error => console.error('Không gửi được kết quả:', error));
 }
 
+const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxu-gYux9d5Sb7UH51133GY4hYAFHiigBLu49BtemHQkL5gOJUjejkvkbJgdGJly6Sp_A/exec';
+
+function sendWritingToSheet(testTitle, parts, answers) {
+    if (!currentStudent || isTeacherMode) return;
+    const writings = [];
+    parts.forEach((part, i) => {
+        if (part.type === 'picture-story-write') {
+            writings.push(Array.isArray(answers[i]) ? answers[i].join('\n\n') : (answers[i] || ''));
+        } else if (part.type === 'free-writing') {
+            const ans = answers[i];
+            if (Array.isArray(ans)) {
+                ans.forEach(a => { if (typeof a === 'string' && a.trim()) writings.push(a); });
+            }
+        }
+    });
+    if (!writings.length) return;
+
+    const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
+    fetch(WRITING_WEB_APP_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+            studentCode: currentStudent.code || '',
+            studentName: currentStudent.name || '',
+            exerciseName: materialName + ' - ' + testTitle,
+            writings: writings
+        })
+    }).catch(err => console.error('Không gửi được bài viết:', err));
+}
+
 const shieldThresholds = {
     'pre-a1-starters': {
         reading: [{ shields: 5, score: 21 }, { shields: 4, score: 19 }, { shields: 3, score: 16 }, { shields: 2, score: 13 }],
@@ -4776,6 +4808,8 @@ function doSubmitReading() {
     const totalCorrect = partScores.reduce((s, p) => s + p.correct, 0);
     const totalQuestions = partScores.reduce((s, p) => s + p.total, 0);
     const pct = totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0;
+
+    sendWritingToSheet(readingData.title, readingData.parts, readingAnswers);
 
     const totalColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#eab308' : '#ef4444';
     const readingShields = getShields(currentMaterialId, 'reading', totalCorrect);
