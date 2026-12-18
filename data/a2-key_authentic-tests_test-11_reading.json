@@ -322,142 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "Where do you",
-          "followUp": "Who do you usually play games usually play games? with?",
-          "section": "Part 1 - Playing Games"
+          "question": "Where do you usually play games?",
+          "topic": "Playing Games",
+          "followUp": "Who do you usually play games with?"
         },
         {
           "num": 2,
           "question": "When do you usually play games?",
-          "followUp": "What games do you play at that time?",
-          "section": "Part 1 - Playing Games"
+          "topic": "Playing Games",
+          "followUp": "What games do you play at that time?"
         },
         {
           "num": 3,
-          "question": "Which game would",
-          "followUp": "Why would you like to play you like to play in the future? this game?",
-          "section": "Part 1 - Playing Games"
+          "question": "Which game would you like to play in the future?",
+          "topic": "Playing Games",
+          "followUp": "Why would you like to play this game?"
         },
         {
           "num": 4,
-          "question": "How often do you play computer",
-          "followUp": "What computer game do you like games? best?",
-          "section": "Part 1 - Playing Games"
+          "question": "How often do you play computer games?",
+          "topic": "Playing Games",
+          "followUp": "What computer game do you like best?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who did you play the game A:** Please tell me something about with? a time when you played a game for the first time.",
-          "section": "Part 1 - Playing Games"
+          "question": "Please tell me something about a time when you played a game for the first time.",
+          "topic": "Playing Games",
+          "followUp": "Who did you play the game with?"
         },
         {
           "num": 6,
-          "question": "Who do you usually",
-          "followUp": "What presents do you usually give presents to? give them?",
-          "section": "Part 1 - Presents"
+          "question": "Who do you usually give presents to?",
+          "topic": "Presents",
+          "followUp": "What presents do you usually give them?"
         },
         {
           "num": 7,
           "question": "Where do you like buying presents?",
-          "followUp": "Why do you like buying presents there?",
-          "section": "Part 1 - Presents"
+          "topic": "Presents",
+          "followUp": "Why do you like buying presents there?"
         },
         {
           "num": 8,
-          "question": "When do you usually",
-          "followUp": "Who usually gives you receive presents? presents?",
-          "section": "Part 1 - Presents"
+          "question": "When do you usually receive presents?",
+          "topic": "Presents",
+          "followUp": "Who usually gives you presents?"
         },
         {
           "num": 9,
-          "question": "What do you like giving people as",
-          "followUp": "Why do you like giving these presents? presents?",
-          "section": "Part 1 - Presents"
+          "question": "What do you like giving people as presents?",
+          "topic": "Presents",
+          "followUp": "Why do you like giving these presents?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who gave you this present? B:** Please tell me something about a special present you have received.",
-          "section": "Part 1 - Presents"
+          "question": "Please tell me something about a special present you have received.",
+          "topic": "Presents",
+          "followUp": "Who gave you this present?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different sports. Do you like these different sports? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think playing volleyball is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing volleyball is fun?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Presents"
-        },
-        {
-          "num": 12,
-          "question": "Do you think playing volleyball is",
-          "followUp": "Why do you think playing fun? volleyball is fun?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 13,
+          "num": 2,
           "question": "Do you think running is boring?",
-          "followUp": "Why do you think running is boring?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think running is boring?"
         },
         {
-          "num": 14,
-          "question": "Do you think playing tennis is",
-          "followUp": "Why do you think playing difficult? tennis is difficult?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think playing tennis is difficult?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing tennis is difficult?"
         },
         {
-          "num": 15,
-          "question": "Do you think playing basketball is",
-          "followUp": "Why do you think playing healthy? basketball is healthy?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think playing basketball is healthy?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing basketball is healthy?"
         },
         {
-          "num": 16,
-          "question": "Do you think skateboarding is",
-          "followUp": "What can you do to stay safe dangerous? when skateboarding?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think skateboarding is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe when skateboarding?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer doing",
-          "followUp": "What sport do you do together? sport with your family or with your friends? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer doing sport with your family or with your friends? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you do together?"
         },
         {
-          "num": 18,
-          "question": "Where do you usually do sport?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you like",
-          "followUp": "What sport do you like watching sport on TV? Why or why watching most? not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who do you usually watch sport",
-          "followUp": "with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image11.png){width=\"10.150826771653543in\"",
-          "followUp": "height=\"4.118435039370079in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 12",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you like watching sport on TV? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like watching most?"
         }
       ]
     }

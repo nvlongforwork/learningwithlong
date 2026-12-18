@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "How often do you go",
-          "followUp": "Where do you usually go shopping? shopping?",
-          "section": "Part 1 - Shopping"
+          "question": "How often do you go shopping?",
+          "topic": "Shopping",
+          "followUp": "Where do you usually go shopping?"
         },
         {
           "num": 2,
           "question": "Who buys the food in your family?",
-          "followUp": "What food does this person usually buy?",
-          "section": "Part 1 - Shopping"
+          "topic": "Shopping",
+          "followUp": "What food does this person usually buy?"
         },
         {
           "num": 3,
-          "question": "What kind of things",
-          "followUp": "Why do you like spending do you like to spend money on? money on these things?",
-          "section": "Part 1 - Shopping"
+          "question": "What kind of things do you like to spend money on?",
+          "topic": "Shopping",
+          "followUp": "Why do you like spending money on these things?"
         },
         {
           "num": 4,
           "question": "What do you buy online?",
-          "followUp": "Which website or app do you usually use?",
-          "section": "Part 1 - Shopping"
+          "topic": "Shopping",
+          "followUp": "Which website or app do you usually use?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What did you like most about Please tell me something about an this shop? interesting shop that you have been to.",
-          "section": "Part 1 - Shopping"
+          "question": "Please tell me something about an interesting shop that you have been to.",
+          "topic": "Shopping",
+          "followUp": "What did you like most about this shop?"
         },
         {
           "num": 6,
-          "question": "What do you wear",
-          "followUp": "Why do you wear these when it's raining? clothes?",
-          "section": "Part 1 - The Weather"
+          "question": "What do you wear when it's raining?",
+          "topic": "The Weather",
+          "followUp": "Why do you wear these clothes?"
         },
         {
           "num": 7,
-          "question": "What is the weather usually like on",
-          "followUp": "What do you usually do if the your birthday? weather is good?",
-          "section": "Part 1 - The Weather"
+          "question": "What is the weather usually like on your birthday?",
+          "topic": "The Weather",
+          "followUp": "What do you usually do if the weather is good?"
         },
         {
           "num": 8,
-          "question": "What do you like",
-          "followUp": "Who usually cooks this food eating when the weather is cold? for you?",
-          "section": "Part 1 - The Weather"
+          "question": "What do you like eating when the weather is cold?",
+          "topic": "The Weather",
+          "followUp": "Who usually cooks this food for you?"
         },
         {
           "num": 9,
-          "question": "How often is the weather very hot",
-          "followUp": "What do you do on very hot where you live? days?",
-          "section": "Part 1 - The Weather"
+          "question": "How often is the weather very hot where you live?",
+          "topic": "The Weather",
+          "followUp": "What do you do on very hot days?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Why do you like this kind of Please tell me something about the weather? kind of weather you like.",
-          "section": "Part 1 - The Weather"
+          "question": "Please tell me something about the kind of weather you like.",
+          "topic": "The Weather",
+          "followUp": "Why do you like this kind of weather?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different hobbies. Do you like these different hobbies? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think playing the guitar is easy?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing the guitar is easy?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - The Weather"
-        },
-        {
-          "num": 12,
-          "question": "Do you think playing the guitar is",
-          "followUp": "Why do you think playing the easy? guitar is easy?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 13,
+          "num": 2,
           "question": "Do you think reading is interesting?",
-          "followUp": "Why do you think reading is interesting?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think reading is interesting?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think cooking is difficult?",
-          "followUp": "Why do you think cooking is difficult?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think cooking is difficult?"
         },
         {
-          "num": 15,
-          "question": "Do you think snowboarding is",
-          "followUp": "What can you do to stay safe dangerous? when snowboarding?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think snowboarding is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe when snowboarding?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think painting is popular?",
-          "followUp": "Why do you think painting is popular?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think painting is popular?"
         },
         {
-          "num": 17,
-          "question": "Which is more fun,",
-          "followUp": "What hobby do you like doing doing hobbies alone or with other this way? people? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Which is more fun, doing hobbies alone or with other people? Why?",
+          "phase": "Phase 2",
+          "followUp": "What hobby do you like doing this way?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually do your",
-          "followUp": "hobbies with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "When do you like to",
-          "followUp": "What hobby do you usually do do your hobbies? Why? at this time?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually do your",
-          "followUp": "hobby?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image53.png){width=\"10.207345800524934in\"",
-          "followUp": "height=\"5.955913167104112in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 54",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "When do you like to do your hobbies? Why?",
+          "phase": "Phase 2",
+          "followUp": "What hobby do you usually do at this time?"
         }
       ]
     }

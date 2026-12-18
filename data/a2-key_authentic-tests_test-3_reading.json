@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What seasons are",
-          "followUp": "Which season do you like there during the year in your best? country?",
-          "section": "Part 1 - Different Times Of The Year"
+          "question": "What seasons are there during the year in your country?",
+          "topic": "Different Times Of The Year",
+          "followUp": "Which season do you like best?"
         },
         {
           "num": 2,
-          "question": "Which time of year is special in your",
-          "followUp": "Why is this time of year country? special?",
-          "section": "Part 1 - Different Times Of The Year"
+          "question": "Which time of year is special in your country?",
+          "topic": "Different Times Of The Year",
+          "followUp": "Why is this time of year special?"
         },
         {
           "num": 3,
-          "question": "When are the school",
-          "followUp": "What do you usually do during holidays in your country? the school holidays?",
-          "section": "Part 1 - Different Times Of The Year"
+          "question": "When are the school holidays in your country?",
+          "topic": "Different Times Of The Year",
+          "followUp": "What do you usually do during the school holidays?"
         },
         {
           "num": 4,
-          "question": "What is the weather usually like in",
-          "followUp": "What clothes do you usually December in your country? wear in December?",
-          "section": "Part 1 - Different Times Of The Year"
+          "question": "What is the weather usually like in December in your country?",
+          "topic": "Different Times Of The Year",
+          "followUp": "What clothes do you usually wear in December?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- Why do you like this time of Please tell me something about your the year? favourite time of the year.",
-          "section": "Part 1 - Different Times Of The Year"
+          "question": "Please tell me something about your favourite time of the year.",
+          "topic": "Different Times Of The Year",
+          "followUp": "Why do you like this time of the year?"
         },
         {
           "num": 6,
-          "question": "Who cooks the food",
-          "followUp": "What food does this person in your family? cook well?",
-          "section": "Part 1 - Food"
+          "question": "Who cooks the food in your family?",
+          "topic": "Food",
+          "followUp": "What food does this person cook well?"
         },
         {
           "num": 7,
-          "question": "What kind of food do you eat every",
-          "followUp": "Which food do you like best? week?",
-          "section": "Part 1 - Food"
+          "question": "What kind of food do you eat every week?",
+          "topic": "Food",
+          "followUp": "Which food do you like best?"
         },
         {
           "num": 8,
-          "question": "What are the cafés",
-          "followUp": "Which café do you usually go like in your town? to?",
-          "section": "Part 1 - Food"
+          "question": "What are the cafés like in your town?",
+          "topic": "Food",
+          "followUp": "Which café do you usually go to?"
         },
         {
           "num": 9,
           "question": "Where does your family buy food from?",
-          "followUp": "When does your family usually buy food?",
-          "section": "Part 1 - Food"
+          "topic": "Food",
+          "followUp": "When does your family usually buy food?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Why do you enjoy this meal? Please tell me something about a meal that you enjoy eating.",
-          "section": "Part 1 - Food"
+          "question": "Please tell me something about a meal that you enjoy eating.",
+          "topic": "Food",
+          "followUp": "Why do you enjoy this meal?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different television programmes. Do you like these different types of television programme? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think watching action films on TV is exciting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think action films are exciting?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Food"
+          "num": 2,
+          "question": "Do you think watching the news on TV is sad?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think the news is sad?"
         },
         {
-          "num": 12,
-          "question": "Do you think watching action films on",
-          "followUp": "Why do you think action films TV is exciting? are exciting?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think watching football matches on TV is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think football matches are interesting?"
         },
         {
-          "num": 13,
-          "question": "Do you think watching the news on TV",
-          "followUp": "Why do you think the news is is sad? sad?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think watching singing on TV is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think singing programmes are fun?"
         },
         {
-          "num": 14,
-          "question": "Do you think watching football",
-          "followUp": "Why do you think football matches on TV is interesting? matches are interesting?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think watching programmes about history on TV is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think history programmes are boring?"
         },
         {
-          "num": 15,
-          "question": "Do you think watching singing on TV",
-          "followUp": "Why do you think singing is fun? programmes are fun?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer watching television alone or with other people? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually watch television with?"
         },
         {
-          "num": 16,
-          "question": "Do you think watching programmes",
-          "followUp": "Why do you think history about history on TV is boring? programmes are boring?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer",
-          "followUp": "Who do you usually watch watching television alone or with television with? other people? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "What programmes do you watch",
-          "followUp": "together?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "How much time do you",
-          "followUp": "When do you usually watch spend watching television on television? different days of the week? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "What day do you watch",
-          "followUp": "television the most?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image3.png){width=\"9.964431321084865in\"",
-          "followUp": "height=\"4.318957786526684in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 4",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "How much time do you spend watching television on different days of the week? Why?",
+          "phase": "Phase 2",
+          "followUp": "When do you usually watch television?"
         }
       ]
     }

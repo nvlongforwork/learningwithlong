@@ -4400,8 +4400,9 @@ function renderFreeWriting(part) {
         const minW = part.minWords || 12;
         let currentSection = '';
         part.items.forEach((item, i) => {
-            if (item.section && item.section !== currentSection) {
-                currentSection = item.section;
+            const sectionLabel = item.section || item.topic || item.phase || '';
+            if (sectionLabel && sectionLabel !== currentSection) {
+                currentSection = sectionLabel;
                 html += `<div class="bg-indigo-50 rounded-xl px-4 py-3 mb-3 border border-indigo-200" style="font-size:20px;"><i class="fa-solid fa-comments mr-2 text-indigo-500"></i><b class="text-indigo-700">${currentSection}</b></div>`;
             }
             const wc = (answers[i] || '').trim().split(/\s+/).filter(w => w).length;

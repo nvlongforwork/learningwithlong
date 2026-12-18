@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "When do you like",
-          "followUp": "Why do you like going on going on holiday? holiday at this time?",
-          "section": "Part 1 - Holidays"
+          "question": "When do you like going on holiday?",
+          "topic": "Holidays",
+          "followUp": "Why do you like going on holiday at this time?"
         },
         {
           "num": 2,
-          "question": "How do you usually travel when you go",
-          "followUp": "Who do you usually travel on holiday? with?",
-          "section": "Part 1 - Holidays"
+          "question": "How do you usually travel when you go on holiday?",
+          "topic": "Holidays",
+          "followUp": "Who do you usually travel with?"
         },
         {
           "num": 3,
-          "question": "Who do you go on",
-          "followUp": "What do you enjoy doing holiday with? together?",
-          "section": "Part 1 - Holidays"
+          "question": "Who do you go on holiday with?",
+          "topic": "Holidays",
+          "followUp": "What do you enjoy doing together?"
         },
         {
           "num": 4,
-          "question": "Where do you like to eat when you're",
-          "followUp": "What food do you usually eat on holiday? there?",
-          "section": "Part 1 - Holidays"
+          "question": "Where do you like to eat when you're on holiday?",
+          "topic": "Holidays",
+          "followUp": "What food do you usually eat there?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What did you enjoy most about Please tell me something about your it? last holiday.",
-          "section": "Part 1 - Holidays"
+          "question": "Please tell me something about your last holiday.",
+          "topic": "Holidays",
+          "followUp": "What did you enjoy most about it?"
         },
         {
           "num": 6,
-          "question": "What kind of",
-          "followUp": "Who do you live with? building do you live in?",
-          "section": "Part 1 - Your Home"
+          "question": "What kind of building do you live in?",
+          "topic": "Your Home",
+          "followUp": "Who do you live with?"
         },
         {
           "num": 7,
           "question": "How much time do you spend at home?",
-          "followUp": "What do you usually do there?",
-          "section": "Part 1 - Your Home"
+          "topic": "Your Home",
+          "followUp": "What do you usually do there?"
         },
         {
           "num": 8,
-          "question": "Which room do you",
-          "followUp": "Why do you like this room? like best in your home?",
-          "section": "Part 1 - Your Home"
+          "question": "Which room do you like best in your home?",
+          "topic": "Your Home",
+          "followUp": "Why do you like this room?"
         },
         {
           "num": 9,
           "question": "What do you enjoy doing at home?",
-          "followUp": "Who do you usually do this with?",
-          "section": "Part 1 - Your Home"
+          "topic": "Your Home",
+          "followUp": "Who do you usually do this with?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Which room does your family Please tell me something about the use most? different rooms in your home.",
-          "section": "Part 1 - Your Home"
+          "question": "Please tell me something about the different rooms in your home.",
+          "topic": "Your Home",
+          "followUp": "Which room does your family use most?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different sports. Do you like these different sports? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think playing rugby is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing rugby is dangerous?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Your Home"
-        },
-        {
-          "num": 12,
-          "question": "Do you think playing rugby is",
-          "followUp": "Why do you think playing dangerous? rugby is dangerous?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 13,
+          "num": 2,
           "question": "Do you think swimming is healthy?",
-          "followUp": "Why do you think swimming is healthy?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think swimming is healthy?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think skiing is expensive?",
-          "followUp": "Why do you think skiing is expensive?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think skiing is expensive?"
         },
         {
-          "num": 15,
-          "question": "Do you think playing tennis is",
-          "followUp": "What can you do to get better difficult? at tennis?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think playing tennis is difficult?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to get better at tennis?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think skateboarding is easy?",
-          "followUp": "What can you do to stay safe when skateboarding?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe when skateboarding?"
         },
         {
-          "num": 17,
-          "question": "Which is more fun,",
-          "followUp": "What sport do you like doing doing sport alone or playing in a this way? team? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Which is more fun, doing sport alone or playing in a team? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like doing this way?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually do sport",
-          "followUp": "with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Which do you prefer,",
-          "followUp": "What sport do you like watching sport on TV or in a stadium? watching most? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who do you usually watch",
-          "followUp": "sport with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image51.png){width=\"10.235505249343833in\"",
-          "followUp": "height=\"5.638140857392826in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 52",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which do you prefer, watching sport on TV or in a stadium? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like watching most?"
         }
       ]
     }

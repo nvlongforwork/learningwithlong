@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "Where do you",
-          "followUp": "What music do you listen to usually listen to music? there?",
-          "section": "Part 1 - Music"
+          "question": "Where do you usually listen to music?",
+          "topic": "Music",
+          "followUp": "What music do you listen to there?"
         },
         {
           "num": 2,
-          "question": "Who do you usually listen to music",
-          "followUp": "Why do you like listening to with? music with this person?",
-          "section": "Part 1 - Music"
+          "question": "Who do you usually listen to music with?",
+          "topic": "Music",
+          "followUp": "Why do you like listening to music with this person?"
         },
         {
           "num": 3,
-          "question": "What kind of music",
-          "followUp": "Who is your favourite singer? do you like listening to?",
-          "section": "Part 1 - Music"
+          "question": "What kind of music do you like listening to?",
+          "topic": "Music",
+          "followUp": "Who is your favourite singer?"
         },
         {
           "num": 4,
           "question": "How often do you listen to music?",
-          "followUp": "When do you usually listen to music?",
-          "section": "Part 1 - Music"
+          "topic": "Music",
+          "followUp": "When do you usually listen to music?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Where were you at that time? A:** Please tell me something about a time when you listened to a lot of music.",
-          "section": "Part 1 - Music"
+          "question": "Please tell me something about a time when you listened to a lot of music.",
+          "topic": "Music",
+          "followUp": "Where were you at that time?"
         },
         {
           "num": 6,
-          "question": "How many people are",
-          "followUp": "Who do you live with? there in your family?",
-          "section": "Part 1 - Your Family"
+          "question": "How many people are there in your family?",
+          "topic": "Your Family",
+          "followUp": "Who do you live with?"
         },
         {
           "num": 7,
-          "question": "What do you like doing with your",
-          "followUp": "Where do you usually do this? family?",
-          "section": "Part 1 - Your Family"
+          "question": "What do you like doing with your family?",
+          "topic": "Your Family",
+          "followUp": "Where do you usually do this?"
         },
         {
           "num": 8,
-          "question": "When do you and",
-          "followUp": "What do you usually do your family spend a lot of time together? together?",
-          "section": "Part 1 - Your Family"
+          "question": "When do you and your family spend a lot of time together?",
+          "topic": "Your Family",
+          "followUp": "What do you usually do together?"
         },
         {
           "num": 9,
-          "question": "Who does the most sport in your",
-          "followUp": "What sport does this person family? do?",
-          "section": "Part 1 - Your Family"
+          "question": "Who does the most sport in your family?",
+          "topic": "Your Family",
+          "followUp": "What sport does this person do?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What do you like doing with B:** Please tell me something about this person? a member of your family.",
-          "section": "Part 1 - Your Family"
+          "question": "Please tell me something about a member of your family.",
+          "topic": "Your Family",
+          "followUp": "What do you like doing with this person?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different prizes for an art competition. Do you like these different prizes for an art competition? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think chocolates are a good prize for an art competition?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think chocolates are a good prize?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Your Family"
+          "num": 2,
+          "question": "Do you think a painting is an exciting prize for an art competition?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think a painting is exciting?"
         },
         {
-          "num": 12,
-          "question": "Do you think chocolates are a good",
-          "followUp": "Why do you think chocolates prize for an art competition? are a good prize?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think paints and brushes are a nice prize for an art competition?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with paints and brushes?"
         },
         {
-          "num": 13,
-          "question": "Do you think a painting is an",
-          "followUp": "Why do you think a painting exciting prize for an art is exciting? competition?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think flowers are a fun prize for an art competition?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think flowers are a fun prize?"
         },
         {
-          "num": 14,
-          "question": "Do you think paints and brushes are",
-          "followUp": "What can you do with paints a nice prize for an art competition? and brushes?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think a book is a boring prize for an art competition?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think a book is boring?"
         },
         {
-          "num": 15,
-          "question": "Do you think flowers are a fun prize",
-          "followUp": "Why do you think flowers are for an art competition? a fun prize?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you like visiting art galleries? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What can you see in an art gallery?"
         },
         {
-          "num": 16,
-          "question": "Do you think a book is a boring",
-          "followUp": "Why do you think a book is prize for an art competition? boring?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you like",
-          "followUp": "What can you see in an art visiting art galleries? Why or why gallery? not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Who do you usually visit art",
-          "followUp": "galleries with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you like",
-          "followUp": "What competition would you entering competitions? Why or why like to enter? not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "What prize would you like to",
-          "followUp": "win?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image10.png){width=\"10.076490594925634in\"",
-          "followUp": "height=\"4.142094269466317in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 11",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you like entering competitions? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What competition would you like to enter?"
         }
       ]
     }

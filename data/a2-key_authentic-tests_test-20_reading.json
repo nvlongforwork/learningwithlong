@@ -322,137 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 21,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What time do you",
-          "followUp": "What do you do first after you get up on a weekday? get up?",
-          "section": "Part 1 - Daily Life"
+          "question": "What time do you get up on a weekday?",
+          "topic": "Daily Life",
+          "followUp": "What do you do first after you get up?"
         },
         {
           "num": 2,
           "question": "What do you have for breakfast?",
-          "followUp": "Who do you usually have breakfast with?",
-          "section": "Part 1 - Daily Life"
+          "topic": "Daily Life",
+          "followUp": "Who do you usually have breakfast with?"
         },
         {
           "num": 3,
-          "question": "What time do you",
-          "followUp": "What do you do before you go usually go to bed? to bed?",
-          "section": "Part 1 - Daily Life"
+          "question": "What time do you usually go to bed?",
+          "topic": "Daily Life",
+          "followUp": "What do you do before you go to bed?"
         },
         {
           "num": 4,
-          "question": "What do you usually do in the",
-          "followUp": "Who do you usually spend the evening? evening with?",
-          "section": "Part 1 - Daily Life"
+          "question": "What do you usually do in the evening?",
+          "topic": "Daily Life",
+          "followUp": "Who do you usually spend the evening with?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who did you spend time with? A:** Please tell me something about what you did last weekend.",
-          "section": "Part 1 - Daily Life"
+          "question": "Please tell me something about what you did last weekend.",
+          "topic": "Daily Life",
+          "followUp": "Who did you spend time with?"
         },
         {
           "num": 6,
-          "question": "How much time do",
-          "followUp": "When do you usually do these you spend doing jobs around the jobs? house?",
-          "section": "Part 1 - Chores -- Jobs Around The House"
+          "question": "How much time do you spend doing jobs around the house?",
+          "topic": "Daily Life",
+          "followUp": "When do you usually do these jobs?"
         },
         {
           "num": 7,
-          "question": "Which chore or chores do you like",
-          "followUp": "Why do you like doing them? doing?",
-          "section": "Part 1 - Chores -- Jobs Around The House"
+          "question": "Which chore or chores do you like doing?",
+          "topic": "Daily Life",
+          "followUp": "Why do you like doing them?"
         },
         {
           "num": 8,
-          "question": "Who does chores in",
-          "followUp": "What chores does each person your house? do?",
-          "section": "Part 1 - Chores -- Jobs Around The House"
+          "question": "Who does chores in your house?",
+          "topic": "Daily Life",
+          "followUp": "What chores does each person do?"
         },
         {
           "num": 9,
-          "question": "When did you start helping out",
-          "followUp": "Who taught you how to do these around the house? jobs?",
-          "section": "Part 1 - Chores -- Jobs Around The House"
+          "question": "When did you start helping out around the house?",
+          "topic": "Daily Life",
+          "followUp": "Who taught you how to do these jobs?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "When will you do it? B:** Please tell me what you will do tomorrow to help in the house.",
-          "section": "Part 1 - Chores -- Jobs Around The House"
-        },
+          "question": "Please tell me what you will do tomorrow to help in the house.",
+          "topic": "Daily Life",
+          "followUp": "When will you do it?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different types of food. Do you like these different types of food? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
+          "num": 1,
           "question": "Do you think pasta is nice?",
-          "followUp": "Why do you think pasta is nice?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think pasta is nice?"
         },
         {
-          "num": 12,
-          "question": "Do you think eating fish which is",
-          "followUp": "Why do you think this is a not cooked is a good idea? good or bad idea?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think eating fish which is not cooked is a good idea?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think this is a good or bad idea?"
         },
         {
-          "num": 13,
-          "question": "Do you think fried fish is good for",
-          "followUp": "Why do you think fried fish is you? good or bad for you?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think fried fish is good for you?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think fried fish is good or bad for you?"
         },
         {
-          "num": 14,
-          "question": "Do you think fast food is bad for",
-          "followUp": "Why do you think fast food is you? bad for you?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think fast food is bad for you?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think fast food is bad for you?"
         },
         {
-          "num": 15,
+          "num": 5,
           "question": "Do you think salad is delicious?",
-          "followUp": "What can you do to make a salad delicious?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do to make a salad delicious?"
         },
         {
-          "num": 16,
-          "question": "Do you prefer to",
-          "followUp": "What meal do you like eating eat meat or fish? Why? with it?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer to eat meat or fish? Why?",
+          "phase": "Phase 2",
+          "followUp": "What meal do you like eating with it?"
         },
         {
-          "num": 17,
-          "question": "How often do you eat it?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Which is more fun,",
-          "followUp": "Who do you usually eat with? eating at home or in a restaurant? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "What food do you usually",
-          "followUp": "order?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "![](media/image20.png){width=\"6.894963910761155in\"",
-          "followUp": "height=\"8.668911854768155in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "TEST 21",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which is more fun, eating at home or in a restaurant? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually eat with?"
         }
       ]
     }

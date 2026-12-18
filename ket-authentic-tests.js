@@ -13,7 +13,8 @@
             ),
             { id: 'writing-part-6', name: 'Writing Part 6', skill: 'writing', number: 6 },
             { id: 'writing-part-7', name: 'Writing Part 7', skill: 'writing', number: 7 },
-            { id: 'speaking', name: 'Speaking', skill: 'speaking', number: 0 }
+            { id: 'speaking-part-1', name: 'Speaking Part 1', skill: 'speaking', number: 1 },
+            { id: 'speaking-part-2', name: 'Speaking Part 2', skill: 'speaking', number: 2 }
         ]
     };
     if (!material || material.folders.some(item => item.id === folder.id)) return;
@@ -66,8 +67,10 @@
                         const part = test.reading.parts.find(item => item.title === `Part ${number}`);
                         if (part) entries.push({ id: `${test.id}:writing:${number}`, test, skill: 'writing', number, part });
                     });
-                    const speakingPart = test.reading.parts.find(item => item.title === 'Speaking');
-                    if (speakingPart) entries.push({ id: `${test.id}:speaking:0`, test, skill: 'speaking', number: 0, part: speakingPart });
+                    [1, 2].forEach(number => {
+                        const part = test.reading.parts.find(item => item.title === `Speaking Part ${number}`);
+                        if (part) entries.push({ id: `${test.id}:speaking:${number}`, test, skill: 'speaking', number, part });
+                    });
                 }
             });
             return entries;
@@ -95,7 +98,7 @@
 
     function itemLabel(entry) {
         const skillName = entry.skill === 'reading' ? 'Reading' : entry.skill === 'writing' ? 'Writing' : entry.skill === 'speaking' ? 'Speaking' : 'Listening';
-        return entry.skill === 'speaking' ? `${entry.test.name} · Speaking` : `${entry.test.name} · ${skillName} Part ${entry.number}`;
+        return `${entry.test.name} · ${skillName} Part ${entry.number}`;
     }
 
     function assignmentUrl(ids, customName) {
@@ -113,7 +116,7 @@
         currentQuizTheme = material.color;
         currentPartFilter = null;
         const title = customName || `AUTHENTIC TESTS · ${entries.map(item =>
-            `${item.test.name} ${item.skill === 'reading' ? 'R' : item.skill === 'writing' ? 'W' : item.skill === 'speaking' ? 'S' : 'L'}${item.skill === 'speaking' ? '' : item.number}`).join(' + ')}`;
+            `${item.test.name} ${item.skill === 'reading' ? 'R' : item.skill === 'writing' ? 'W' : item.skill === 'speaking' ? 'S' : 'L'}${item.number}`).join(' + ')}`;
         if (reading.length && listening.length) {
             fullTestMode = true;
             askStudentCode({

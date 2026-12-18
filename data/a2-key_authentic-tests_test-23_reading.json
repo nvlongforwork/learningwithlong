@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What time do you",
-          "followUp": "What do you do first after you usually get up? get up?",
-          "section": "Part 1 - Different Times Of The Day"
+          "question": "What time do you usually get up?",
+          "topic": "Different Times Of The Day",
+          "followUp": "What do you do first after you get up?"
         },
         {
           "num": 2,
-          "question": "How often do you have lunch with",
-          "followUp": "Where do you usually have your friends? lunch together?",
-          "section": "Part 1 - Different Times Of The Day"
+          "question": "How often do you have lunch with your friends?",
+          "topic": "Different Times Of The Day",
+          "followUp": "Where do you usually have lunch together?"
         },
         {
           "num": 3,
-          "question": "Where do you like",
-          "followUp": "Who do you usually go there going after school? with?",
-          "section": "Part 1 - Different Times Of The Day"
+          "question": "Where do you like going after school?",
+          "topic": "Different Times Of The Day",
+          "followUp": "Who do you usually go there with?"
         },
         {
           "num": 4,
-          "question": "Who do you usually talk to in the",
-          "followUp": "What do you usually talk evening? about?",
-          "section": "Part 1 - Different Times Of The Day"
+          "question": "Who do you usually talk to in the evening?",
+          "topic": "Different Times Of The Day",
+          "followUp": "What do you usually talk about?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What did you do that morning? A:** Please tell me something about a morning you spent outdoors.",
-          "section": "Part 1 - Different Times Of The Day"
+          "question": "Please tell me something about a morning you spent outdoors.",
+          "topic": "Different Times Of The Day",
+          "followUp": "What did you do that morning?"
         },
         {
           "num": 6,
-          "question": "What type of shops",
-          "followUp": "What do you usually buy there? do you go to?",
-          "section": "Part 1 - Shopping"
+          "question": "What type of shops do you go to?",
+          "topic": "Shopping",
+          "followUp": "What do you usually buy there?"
         },
         {
           "num": 7,
           "question": "Who do you usually go shopping with?",
-          "followUp": "Why do you like shopping with this person?",
-          "section": "Part 1 - Shopping"
+          "topic": "Shopping",
+          "followUp": "Why do you like shopping with this person?"
         },
         {
           "num": 8,
-          "question": "How often do you go",
-          "followUp": "When do you usually go shopping? shopping?",
-          "section": "Part 1 - Shopping"
+          "question": "How often do you go shopping?",
+          "topic": "Shopping",
+          "followUp": "When do you usually go shopping?"
         },
         {
           "num": 9,
-          "question": "What do you enjoy buying when you go",
-          "followUp": "Why do you enjoy buying these shopping? things?",
-          "section": "Part 1 - Shopping"
+          "question": "What do you enjoy buying when you go shopping?",
+          "topic": "Shopping",
+          "followUp": "Why do you enjoy buying these things?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who did you buy the present B:** Please tell me something about for? a day when you bought a present for someone.",
-          "section": "Part 1 - Shopping"
+          "question": "Please tell me something about a day when you bought a present for someone.",
+          "topic": "Shopping",
+          "followUp": "Who did you buy the present for?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different ways of getting to school. Do you like these different ways of getting to school? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think getting to school by bus is a good idea?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think going by bus is a good idea?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Shopping"
+          "num": 2,
+          "question": "Do you think taking the train to school is expensive?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think taking the train is expensive?"
         },
         {
-          "num": 12,
-          "question": "Do you think getting to school by",
-          "followUp": "Why do you think going by bus bus is a good idea? is a good idea?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think travelling to school by car is comfortable?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think travelling by car is comfortable?"
         },
         {
-          "num": 13,
-          "question": "Do you think taking the train to",
-          "followUp": "Why do you think taking the school is expensive? train is expensive?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think walking to school is fun?",
+          "phase": "Phase 1",
+          "followUp": "What can you do while walking to school?"
         },
         {
-          "num": 14,
-          "question": "Do you think travelling to school by",
-          "followUp": "Why do you think travelling by car is comfortable? car is comfortable?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think going to school by scooter is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe on a scooter?"
         },
         {
-          "num": 15,
-          "question": "Do you think walking to school is",
-          "followUp": "What can you do while walking fun? to school?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you usually travel to school on your own or with friends? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually travel to school with?"
         },
         {
-          "num": 16,
-          "question": "Do you think going to school by",
-          "followUp": "What can you do to stay safe scooter is dangerous? on a scooter?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you usually",
-          "followUp": "Who do you usually travel to travel to school on your own or with school with? friends? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "How do you usually travel to",
-          "followUp": "school?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "What do you do when",
-          "followUp": "What do you usually take with you are on a long, boring journey? you on a long journey? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who do you usually talk to",
-          "followUp": "during the journey?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image23.png){width=\"9.993981846019247in\"",
-          "followUp": "height=\"6.818740157480315in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 24",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "What do you do when you are on a long, boring journey? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you usually take with you on a long journey?"
         }
       ]
     }

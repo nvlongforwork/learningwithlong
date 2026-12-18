@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "When does your",
-          "followUp": "How do you usually travel to school day start? school?",
-          "section": "Part 1 - Your School Day"
+          "question": "When does your school day start?",
+          "topic": "Your School Day",
+          "followUp": "How do you usually travel to school?"
         },
         {
           "num": 2,
-          "question": "Where do you usually have lunch on",
-          "followUp": "Who do you usually have lunch school days? with?",
-          "section": "Part 1 - Your School Day"
+          "question": "Where do you usually have lunch on school days?",
+          "topic": "Your School Day",
+          "followUp": "Who do you usually have lunch with?"
         },
         {
           "num": 3,
-          "question": "How often do you",
-          "followUp": "What do you usually do in your have maths lessons? maths lessons?",
-          "section": "Part 1 - Your School Day"
+          "question": "How often do you have maths lessons?",
+          "topic": "Your School Day",
+          "followUp": "What do you usually do in your maths lessons?"
         },
         {
           "num": 4,
           "question": "What do you usually do after school?",
-          "followUp": "Who do you usually do this with?",
-          "section": "Part 1 - Your School Day"
+          "topic": "Your School Day",
+          "followUp": "Who do you usually do this with?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What homework did you have to A:** Please tell me something about do? a time when you had to do a lot of homework.",
-          "section": "Part 1 - Your School Day"
+          "question": "Please tell me something about a time when you had to do a lot of homework.",
+          "topic": "Your School Day",
+          "followUp": "What homework did you have to do?"
         },
         {
           "num": 6,
-          "question": "When is your",
-          "followUp": "What do you usually do on your birthday? birthday?",
-          "section": "Part 1 - Birthdays"
+          "question": "When is your birthday?",
+          "topic": "Birthdays",
+          "followUp": "What do you usually do on your birthday?"
         },
         {
           "num": 7,
           "question": "What do you eat on your birthday?",
-          "followUp": "Who do you usually eat with?",
-          "section": "Part 1 - Birthdays"
+          "topic": "Birthdays",
+          "followUp": "Who do you usually eat with?"
         },
         {
           "num": 8,
-          "question": "Who do you usually",
-          "followUp": "What do you usually do celebrate your birthday with? together?",
-          "section": "Part 1 - Birthdays"
+          "question": "Who do you usually celebrate your birthday with?",
+          "topic": "Birthdays",
+          "followUp": "What do you usually do together?"
         },
         {
           "num": 9,
-          "question": "Where do you like to spend your",
-          "followUp": "Why do you like spending it birthday? there?",
-          "section": "Part 1 - Birthdays"
+          "question": "Where do you like to spend your birthday?",
+          "topic": "Birthdays",
+          "followUp": "Why do you like spending it there?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What did you do at the B:** Please tell me something about birthday celebration? a time you celebrated a family member's birthday.",
-          "section": "Part 1 - Birthdays"
+          "question": "Please tell me something about a time you celebrated a family member's birthday.",
+          "topic": "Birthdays",
+          "followUp": "What did you do at the birthday celebration?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different ways to learn about art. Do you like these different ways to learn about art? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think going to an art gallery is a good way to learn about art?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think an art gallery is a good way to learn?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Birthdays"
+          "num": 2,
+          "question": "Do you think having art lessons is a fun way to learn about art?",
+          "phase": "Phase 1",
+          "followUp": "What can you do in an art lesson?"
         },
         {
-          "num": 12,
-          "question": "Do you think going to an art gallery",
-          "followUp": "Why do you think an art is a good way to learn about art? gallery is a good way to learn?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think looking online is a boring way to learn about art?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think looking online is boring?"
         },
         {
-          "num": 13,
-          "question": "Do you think having art lessons is a",
-          "followUp": "What can you do in an art fun way to learn about art? lesson?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think reading a book is an interesting way to learn about art?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with an art book?"
         },
         {
-          "num": 14,
-          "question": "Do you think looking online is a",
-          "followUp": "Why do you think looking boring way to learn about art? online is boring?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think using an app is an exciting way to learn about art?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with an art app?"
         },
         {
-          "num": 15,
-          "question": "Do you think reading a book is an",
-          "followUp": "What can you do with an art interesting way to learn about art? book?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer looking at art or doing art? Why?",
+          "phase": "Phase 2",
+          "followUp": "What kind of art do you like?"
         },
         {
-          "num": 16,
-          "question": "Do you think using an app is an",
-          "followUp": "What can you do with an art exciting way to learn about art? app?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer",
-          "followUp": "What kind of art do you like? looking at art or doing art? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "When do you usually look at",
-          "followUp": "or do art?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Would you like to be",
-          "followUp": "What kind of art would you a famous artist? Why or why not? like to make?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "What would you like to paint",
-          "followUp": "or draw?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image13.png){width=\"10.19356517935258in\"",
-          "followUp": "height=\"4.1511843832021in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 14",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Would you like to be a famous artist? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What kind of art would you like to make?"
         }
       ]
     }

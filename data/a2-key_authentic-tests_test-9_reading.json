@@ -322,147 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 23,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What is your",
-          "followUp": "Why do you like this time of favourite time of the year? the year?",
-          "section": "Part 1 - Nature"
+          "question": "What is your favourite time of the year?",
+          "topic": "Nature",
+          "followUp": "Why do you like this time of the year?"
         },
         {
           "num": 2,
-          "question": "How often do you look at the stars in",
-          "followUp": "Where do you usually look at the sky? the stars?",
-          "section": "Part 1 - Nature"
+          "question": "How often do you look at the stars in the sky?",
+          "topic": "Nature",
+          "followUp": "Where do you usually look at the stars?"
         },
         {
           "num": 3,
-          "question": "When do you enjoy",
-          "followUp": "What do you enjoy doing spending time near water? there?",
-          "section": "Part 1 - Nature"
+          "question": "When do you enjoy spending time near water?",
+          "topic": "Nature",
+          "followUp": "What do you enjoy doing there?"
         },
         {
           "num": 4,
-          "question": "Who do you watch programmes about",
-          "followUp": "Which animals do you like animals with? learning about?",
-          "section": "Part 1 - Nature"
+          "question": "Who do you watch programmes about animals with?",
+          "topic": "Nature",
+          "followUp": "Which animals do you like learning about?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What did you do in the park? Please tell me something about a day you spent in a park.",
-          "section": "Part 1 - Nature"
+          "question": "Please tell me something about a day you spent in a park.",
+          "topic": "Nature",
+          "followUp": "What did you do in the park?"
         },
         {
           "num": 6,
-          "question": "What do you enjoy",
-          "followUp": "Why do you enjoy doing this doing with your friends? together?",
-          "section": "Part 1 - Friends"
+          "question": "What do you enjoy doing with your friends?",
+          "topic": "Friends",
+          "followUp": "Why do you enjoy doing this together?"
         },
         {
           "num": 7,
-          "question": "Where do you usually meet your",
-          "followUp": "What do you usually do there? friends?",
-          "section": "Part 1 - Friends"
+          "question": "Where do you usually meet your friends?",
+          "topic": "Friends",
+          "followUp": "What do you usually do there?"
         },
         {
           "num": 8,
-          "question": "How often do you",
-          "followUp": "What do you usually talk chat to your friends online? about?",
-          "section": "Part 1 - Friends"
+          "question": "How often do you chat to your friends online?",
+          "topic": "Friends",
+          "followUp": "What do you usually talk about?"
         },
         {
           "num": 9,
-          "question": "When was the last time you had a meal",
-          "followUp": "Where did you have the meal? with a friend?",
-          "section": "Part 1 - Friends"
+          "question": "When was the last time you had a meal with a friend?",
+          "topic": "Friends",
+          "followUp": "Where did you have the meal?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Why is this person a good Please tell me something about one of friend? your school friends.",
-          "section": "Part 1 - Friends"
+          "question": "Please tell me something about one of your school friends.",
+          "topic": "Friends",
+          "followUp": "Why is this person a good friend?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different jobs people do. Do you like these different jobs? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think working as a pilot is exciting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think working as a pilot is exciting?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Friends"
+          "num": 2,
+          "question": "Do you think working as a musician is fun?",
+          "phase": "Phase 1",
+          "followUp": "What can you do as a musician?"
         },
         {
-          "num": 12,
-          "question": "Do you think working as a pilot is",
-          "followUp": "Why do you think working as a exciting? pilot is exciting?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think working as a doctor is difficult?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think working as a doctor is difficult?"
         },
         {
-          "num": 13,
-          "question": "Do you think working as a musician is",
-          "followUp": "What can you do as a fun? musician?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think working as a cleaner is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think working as a cleaner is boring?"
         },
         {
-          "num": 14,
-          "question": "Do you think working as a doctor is",
-          "followUp": "Why do you think working as a difficult? doctor is difficult?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think working as a teacher is interesting?",
+          "phase": "Phase 1",
+          "followUp": "What can you do as a teacher?"
         },
         {
-          "num": 15,
-          "question": "Do you think working as a cleaner is",
-          "followUp": "Why do you think working as a boring? cleaner is boring?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Would you like to work in a different country in the future? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "Which country would you like to work in?"
         },
         {
-          "num": 16,
-          "question": "Do you think working as a teacher is",
-          "followUp": "What can you do as a teacher? interesting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Would you like to",
-          "followUp": "Which country would you like work in a different country in the to work in? future? Why or why not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "What job would you like to do",
-          "followUp": "there?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you think it's",
-          "followUp": "What would you like to spend good to earn a lot of money in a job? your money on? Why or why not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "What else is important in a",
-          "followUp": "job?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image9.png){width=\"9.271906167979003in\"",
-          "followUp": "height=\"6.953929352580928in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "**\\",
-          "followUp": "**",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 23,
-          "question": "TEST 10",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you think it's good to earn a lot of money in a job? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What would you like to spend your money on?"
         }
       ]
     }

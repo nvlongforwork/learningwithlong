@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "How often do you",
-          "followUp": "Where do you usually meet see your friends? them?",
-          "section": "Part 1 - Friends"
+          "question": "How often do you see your friends?",
+          "topic": "Friends",
+          "followUp": "Where do you usually meet them?"
         },
         {
           "num": 2,
-          "question": "What do you enjoy doing with your",
-          "followUp": "Why do you enjoy doing this friends? together?",
-          "section": "Part 1 - Friends"
+          "question": "What do you enjoy doing with your friends?",
+          "topic": "Friends",
+          "followUp": "Why do you enjoy doing this together?"
         },
         {
           "num": 3,
-          "question": "Where do your",
-          "followUp": "How do you usually travel to friends live? see them?",
-          "section": "Part 1 - Friends"
+          "question": "Where do your friends live?",
+          "topic": "Friends",
+          "followUp": "How do you usually travel to see them?"
         },
         {
           "num": 4,
-          "question": "When do you usually see your",
-          "followUp": "What do you usually do when friends? you meet?",
-          "section": "Part 1 - Friends"
+          "question": "When do you usually see your friends?",
+          "topic": "Friends",
+          "followUp": "What do you usually do when you meet?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Why is this person a good A:** Please tell me something about friend? one of your best friends.",
-          "section": "Part 1 - Friends"
+          "question": "Please tell me something about one of your best friends.",
+          "topic": "Friends",
+          "followUp": "Why is this person a good friend?"
         },
         {
           "num": 6,
-          "question": "What things do you",
-          "followUp": "Why do you like buying these like buying? things?",
-          "section": "Part 1 - Shopping"
+          "question": "What things do you like buying?",
+          "topic": "Shopping",
+          "followUp": "Why do you like buying these things?"
         },
         {
           "num": 7,
           "question": "Where do you usually go shopping?",
-          "followUp": "Who do you usually go shopping with?",
-          "section": "Part 1 - Shopping"
+          "topic": "Shopping",
+          "followUp": "Who do you usually go shopping with?"
         },
         {
           "num": 8,
-          "question": "How often do you go",
-          "followUp": "When do you usually go shopping? shopping?",
-          "section": "Part 1 - Shopping"
+          "question": "How often do you go shopping?",
+          "topic": "Shopping",
+          "followUp": "When do you usually go shopping?"
         },
         {
           "num": 9,
           "question": "Who do you like going shopping with?",
-          "followUp": "What do you usually buy together?",
-          "section": "Part 1 - Shopping"
+          "topic": "Shopping",
+          "followUp": "What do you usually buy together?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Why do you like this shop? B:** Please tell me something about your favourite shop.",
-          "section": "Part 1 - Shopping"
+          "question": "Please tell me something about your favourite shop.",
+          "topic": "Shopping",
+          "followUp": "Why do you like this shop?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different hobbies. Do you like these different hobbies? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think taking photographs is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think taking photographs is fun?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Shopping"
+          "num": 2,
+          "question": "Do you think playing video games is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing video games is interesting?"
         },
         {
-          "num": 12,
-          "question": "Do you think taking photographs is",
-          "followUp": "Why do you think taking fun? photographs is fun?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 13,
-          "question": "Do you think playing video games is",
-          "followUp": "Why do you think playing interesting? video games is interesting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 14,
+          "num": 3,
           "question": "Do you think dancing is useful?",
-          "followUp": "What can you do when you learn to dance?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do when you learn to dance?"
         },
         {
-          "num": 15,
-          "question": "Do you think learning to play the",
-          "followUp": "Why do you think learning to guitar is hard? play the guitar is hard?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think learning to play the guitar is hard?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think learning to play the guitar is hard?"
         },
         {
-          "num": 16,
-          "question": "Do you think collecting stamps is",
-          "followUp": "Why do you think collecting expensive? stamps is expensive?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think collecting stamps is expensive?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think collecting stamps is expensive?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer doing",
-          "followUp": "Who do you usually do your your hobby alone or with friends? hobby with? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer doing your hobby alone or with friends? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually do your hobby with?"
         },
         {
-          "num": 18,
-          "question": "When do you usually do your",
-          "followUp": "hobby?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you prefer doing",
-          "followUp": "Where do you usually do your your hobby indoors or outdoors? Why? hobby?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "What do you need for your",
-          "followUp": "hobby?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image25.png){width=\"9.104116360454944in\"",
-          "followUp": "height=\"6.960892388451444in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 26",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer doing your hobby indoors or outdoors? Why?",
+          "phase": "Phase 2",
+          "followUp": "Where do you usually do your hobby?"
         }
       ]
     }

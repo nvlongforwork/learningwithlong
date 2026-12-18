@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What do you like",
-          "followUp": "Who do you usually do these doing on holiday? activities with?",
-          "section": "Part 1 - Holidays"
+          "question": "What do you like doing on holiday?",
+          "topic": "Holidays",
+          "followUp": "Who do you usually do these activities with?"
         },
         {
           "num": 2,
-          "question": "What do you take photos of when you",
-          "followUp": "Why do you like taking photos go on holiday? of these things?",
-          "section": "Part 1 - Holidays"
+          "question": "What do you take photos of when you go on holiday?",
+          "topic": "Holidays",
+          "followUp": "Why do you like taking photos of these things?"
         },
         {
           "num": 3,
-          "question": "Where do you go on",
-          "followUp": "What do you like doing there? holiday?",
-          "section": "Part 1 - Holidays"
+          "question": "Where do you go on holiday?",
+          "topic": "Holidays",
+          "followUp": "What do you like doing there?"
         },
         {
           "num": 4,
-          "question": "What sort of things do you take on",
-          "followUp": "Why do you need these things? holiday?",
-          "section": "Part 1 - Holidays"
+          "question": "What sort of things do you take on holiday?",
+          "topic": "Holidays",
+          "followUp": "Why do you need these things?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What would you like to do Please tell me something about a there? country you want to visit.",
-          "section": "Part 1 - Holidays"
+          "question": "Please tell me something about a country you want to visit.",
+          "topic": "Holidays",
+          "followUp": "What would you like to do there?"
         },
         {
           "num": 6,
-          "question": "What food do you",
-          "followUp": "Who usually cooks this food? like eating at home?",
-          "section": "Part 1 - Eating In Different Places"
+          "question": "What food do you like eating at home?",
+          "topic": "Eating In Different Places",
+          "followUp": "Who usually cooks this food?"
         },
         {
           "num": 7,
           "question": "How often do you go to a restaurant?",
-          "followUp": "Who do you usually go with?",
-          "section": "Part 1 - Eating In Different Places"
+          "topic": "Eating In Different Places",
+          "followUp": "Who do you usually go with?"
         },
         {
           "num": 8,
-          "question": "When do you go for a",
-          "followUp": "What food do you usually picnic? take?",
-          "section": "Part 1 - Eating In Different Places"
+          "question": "When do you go for a picnic?",
+          "topic": "Eating In Different Places",
+          "followUp": "What food do you usually take?"
         },
         {
           "num": 9,
-          "question": "Where do you eat when you're at",
-          "followUp": "Who do you usually eat with? college or work?",
-          "section": "Part 1 - Eating In Different Places"
+          "question": "Where do you eat when you're at college or work?",
+          "topic": "Eating In Different Places",
+          "followUp": "Who do you usually eat with?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Why was this dinner special? Please tell me something about a special dinner you had with family or friends.",
-          "section": "Part 1 - Eating In Different Places"
-        },
+          "question": "Please tell me something about a special dinner you had with family or friends.",
+          "topic": "Eating In Different Places",
+          "followUp": "Why was this dinner special?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different sports. Do you like these different sports? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Eating In Different Places"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think golf is boring?",
-          "followUp": "Why do you think golf is boring?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think golf is boring?"
         },
         {
-          "num": 13,
+          "num": 2,
           "question": "Do you think football is exciting?",
-          "followUp": "Why do you think football is exciting?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think football is exciting?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think surfing is difficult?",
-          "followUp": "Why do you think surfing is difficult?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think surfing is difficult?"
         },
         {
-          "num": 15,
+          "num": 4,
           "question": "Do you think cycling is dangerous?",
-          "followUp": "What can you do to stay safe when cycling?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe when cycling?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think volleyball is fun?",
-          "followUp": "Why do you think volleyball is fun?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think volleyball is fun?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer",
-          "followUp": "What sport do you like playing playing sports or watching sports? or watching? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer playing sports or watching sports? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like playing or watching?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually play or watch",
-          "followUp": "sports with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Where can you",
-          "followUp": "Which place do you like best for play sport in your area? Why or sport? why not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "How often do you play sport",
-          "followUp": "there?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image52.png){width=\"10.200423228346457in\"",
-          "followUp": "height=\"6.199612860892389in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 53",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Where can you play sport in your area? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "Which place do you like best for sport?"
         }
       ]
     }

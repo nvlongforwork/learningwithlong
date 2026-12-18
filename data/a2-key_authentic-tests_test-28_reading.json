@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What kind of music",
-          "followUp": "Why do you like this kind of do you like? music?",
-          "section": "Part 1 - Music"
+          "question": "What kind of music do you like?",
+          "topic": "Music",
+          "followUp": "Why do you like this kind of music?"
         },
         {
           "num": 2,
-          "question": "What time of the day do you usually",
-          "followUp": "What do you usually do while listen to music? listening to music?",
-          "section": "Part 1 - Music"
+          "question": "What time of the day do you usually listen to music?",
+          "topic": "Music",
+          "followUp": "What do you usually do while listening to music?"
         },
         {
           "num": 3,
-          "question": "Where do you listen",
-          "followUp": "Who do you usually listen to to music? music with?",
-          "section": "Part 1 - Music"
+          "question": "Where do you listen to music?",
+          "topic": "Music",
+          "followUp": "Who do you usually listen to music with?"
         },
         {
           "num": 4,
           "question": "How often do you listen to music?",
-          "followUp": "When do you usually have time to listen to it?",
-          "section": "Part 1 - Music"
+          "topic": "Music",
+          "followUp": "When do you usually have time to listen to it?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What do you like about this A:** Please tell me something about musician? your favourite musician.",
-          "section": "Part 1 - Music"
+          "question": "Please tell me something about your favourite musician.",
+          "topic": "Music",
+          "followUp": "What do you like about this musician?"
         },
         {
           "num": 6,
-          "question": "What do you like",
-          "followUp": "Who do you usually do this doing in your free time? with?",
-          "section": "Part 1 - Hobbies"
+          "question": "What do you like doing in your free time?",
+          "topic": "Hobbies",
+          "followUp": "Who do you usually do this with?"
         },
         {
           "num": 7,
-          "question": "What do you like most about your",
-          "followUp": "Why is this part enjoyable? hobby?",
-          "section": "Part 1 - Hobbies"
+          "question": "What do you like most about your hobby?",
+          "topic": "Hobbies",
+          "followUp": "Why is this part enjoyable?"
         },
         {
           "num": 8,
-          "question": "When do you usually",
-          "followUp": "Where do you usually practise practise your hobby? it?",
-          "section": "Part 1 - Hobbies"
+          "question": "When do you usually practise your hobby?",
+          "topic": "Hobbies",
+          "followUp": "Where do you usually practise it?"
         },
         {
           "num": 9,
           "question": "How long have you had this hobby?",
-          "followUp": "Who helped you start this hobby?",
-          "section": "Part 1 - Hobbies"
+          "topic": "Hobbies",
+          "followUp": "Who helped you start this hobby?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Why would you like to try this B:** Please tell me something about hobby? the hobby you would like to have in the future.",
-          "section": "Part 1 - Hobbies"
+          "question": "Please tell me something about the hobby you would like to have in the future.",
+          "topic": "Hobbies",
+          "followUp": "Why would you like to try this hobby?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show people buying things from different places. Do you enjoy buying things from these different places? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think going to the supermarket is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think going to the supermarket is boring?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Hobbies"
+          "num": 2,
+          "question": "Do you think choosing a mobile phone is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think choosing a mobile phone is interesting?"
         },
         {
-          "num": 12,
-          "question": "Do you think going to the supermarket",
-          "followUp": "Why do you think going to the is boring? supermarket is boring?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think buying things from the market is cheap?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think things at the market are cheap?"
         },
         {
-          "num": 13,
-          "question": "Do you think choosing a mobile phone",
-          "followUp": "Why do you think choosing a is interesting? mobile phone is interesting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 14,
-          "question": "Do you think buying things from the",
-          "followUp": "Why do you think things at market is cheap? the market are cheap?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 15,
+          "num": 4,
           "question": "Do you think buying clothes is fun?",
-          "followUp": "Why do you think buying clothes is fun?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think buying clothes is fun?"
         },
         {
-          "num": 16,
-          "question": "Do you think buying toys for children",
-          "followUp": "What can you do to choose a is easy? good toy?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think buying toys for children is easy?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to choose a good toy?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer going",
-          "followUp": "Who do you usually go shopping alone or with friends? Why? shopping with?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer going shopping alone or with friends? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually go shopping with?"
         },
         {
-          "num": 18,
-          "question": "What do you usually buy",
-          "followUp": "together?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Is it easier to buy",
-          "followUp": "What do you usually buy this things from shops or online? Why? way?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "How often do you buy things",
-          "followUp": "online?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image28.png){width=\"10.167444225721784in\"",
-          "followUp": "height=\"6.683688757655293in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 29",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Is it easier to buy things from shops or online? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you usually buy this way?"
         }
       ]
     }

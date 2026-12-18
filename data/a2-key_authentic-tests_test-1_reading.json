@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What time do you go",
-          "followUp": "How do you go to school? to school each day?",
-          "section": "Part 1 - Your Day At School"
+          "question": "What time do you go to school each day?",
+          "topic": "Your Day At School",
+          "followUp": "How do you go to school?"
         },
         {
           "num": 2,
-          "question": "What is the first thing you do when",
-          "followUp": "Who do you usually talk to you get to school? first?",
-          "section": "Part 1 - Your Day At School"
+          "question": "What is the first thing you do when you get to school?",
+          "topic": "Your Day At School",
+          "followUp": "Who do you usually talk to first?"
         },
         {
           "num": 3,
-          "question": "How many lessons do",
-          "followUp": "Which lesson do you like you have each day? best?",
-          "section": "Part 1 - Your Day At School"
+          "question": "How many lessons do you have each day?",
+          "topic": "Your Day At School",
+          "followUp": "Which lesson do you like best?"
         },
         {
           "num": 4,
           "question": "What time do you finish school?",
-          "followUp": "What do you usually do after school?",
-          "section": "Part 1 - Your Day At School"
+          "topic": "Your Day At School",
+          "followUp": "What do you usually do after school?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What is your favourite place Please tell me something about what at school? you like about your school.",
-          "section": "Part 1 - Your Day At School"
+          "question": "Please tell me something about what you like about your school.",
+          "topic": "Your Day At School",
+          "followUp": "What is your favourite place at school?"
         },
         {
           "num": 6,
-          "question": "How many people are",
-          "followUp": "Who do you live with? there in your family?",
-          "section": "Part 1 - Your Family"
+          "question": "How many people are there in your family?",
+          "topic": "Your Family",
+          "followUp": "Who do you live with?"
         },
         {
           "num": 7,
-          "question": "Who is the oldest person in your",
-          "followUp": "What do you like doing with family? this person?",
-          "section": "Part 1 - Your Family"
+          "question": "Who is the oldest person in your family?",
+          "topic": "Your Family",
+          "followUp": "What do you like doing with this person?"
         },
         {
           "num": 8,
-          "question": "Where do the people",
-          "followUp": "How often do you see them? in your family live?",
-          "section": "Part 1 - Your Family"
+          "question": "Where do the people in your family live?",
+          "topic": "Your Family",
+          "followUp": "How often do you see them?"
         },
         {
           "num": 9,
           "question": "When will you next see your family?",
-          "followUp": "What will you do together?",
-          "section": "Part 1 - Your Family"
+          "topic": "Your Family",
+          "followUp": "What will you do together?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- What special occasion do you Please tell me something about how like best? your family spend time together on special occasions.",
-          "section": "Part 1 - Your Family"
-        },
+          "question": "Please tell me something about how your family spend time together on special occasions.",
+          "topic": "Your Family",
+          "followUp": "What special occasion do you like best?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different places in a town. Do you like these different places in town? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Your Family"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think cinemas are exciting?",
-          "followUp": "Why do you think cinemas are exciting?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think cinemas are exciting?"
         },
         {
-          "num": 13,
-          "question": "Do you think shopping centres are",
-          "followUp": "What can you do at a shopping interesting? centre?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think shopping centres are interesting?",
+          "phase": "Phase 1",
+          "followUp": "What can you do at a shopping centre?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think bus stations are dirty?",
-          "followUp": "Why do you think bus stations are dirty?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think bus stations are dirty?"
         },
         {
-          "num": 15,
+          "num": 4,
           "question": "Do you think museums are boring?",
-          "followUp": "What can you do in a museum?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do in a museum?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think parks are beautiful?",
-          "followUp": "What can you do in a park?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do in a park?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer going",
-          "followUp": "Which place do you visit most back to the same places in your town often? or going to lots of different places? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer going back to the same places in your town or going to lots of different places? Why?",
+          "phase": "Phase 2",
+          "followUp": "Which place do you visit most often?"
         },
         {
-          "num": 18,
-          "question": "What new place would you like",
-          "followUp": "to visit?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Where do you think",
-          "followUp": "What do you do there is the best place in this town to together? meet friends? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "How often do you meet your",
-          "followUp": "friends there?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image1.png){width=\"9.960879265091863in\"",
-          "followUp": "height=\"5.706701662292214in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 2",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Where do you think is the best place in this town to meet friends? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you do there together?"
         }
       ]
     }

@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "How often do you go",
-          "followUp": "Who do you usually go to the to the cinema? cinema with?",
-          "section": "Part 1 - Films"
+          "question": "How often do you go to the cinema?",
+          "topic": "Films",
+          "followUp": "Who do you usually go to the cinema with?"
         },
         {
           "num": 2,
           "question": "Who do you usually watch films with?",
-          "followUp": "What kind of films do you enjoy watching together?",
-          "section": "Part 1 - Films"
+          "topic": "Films",
+          "followUp": "What kind of films do you enjoy watching together?"
         },
         {
           "num": 3,
-          "question": "What kind of films",
-          "followUp": "Why do you like this kind of do you like? film?",
-          "section": "Part 1 - Films"
+          "question": "What kind of films do you like?",
+          "topic": "Films",
+          "followUp": "Why do you like this kind of film?"
         },
         {
           "num": 4,
           "question": "Where do you enjoy watching films?",
-          "followUp": "When do you usually watch films there?",
-          "section": "Part 1 - Films"
+          "topic": "Films",
+          "followUp": "When do you usually watch films there?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What did you like most about Please tell me something about a film the film? you have watched.",
-          "section": "Part 1 - Films"
+          "question": "Please tell me something about a film you have watched.",
+          "topic": "Films",
+          "followUp": "What did you like most about the film?"
         },
         {
           "num": 6,
-          "question": "How do you travel to",
-          "followUp": "Who do you usually travel to school? school with?",
-          "section": "Part 1 - Transport"
+          "question": "How do you travel to school?",
+          "topic": "Transport",
+          "followUp": "Who do you usually travel to school with?"
         },
         {
           "num": 7,
-          "question": "What do you usually do while you are",
-          "followUp": "Why do you like doing this travelling to school? during the journey?",
-          "section": "Part 1 - Transport"
+          "question": "What do you usually do while you are travelling to school?",
+          "topic": "Transport",
+          "followUp": "Why do you like doing this during the journey?"
         },
         {
           "num": 8,
-          "question": "How long is your",
-          "followUp": "What time do you usually journey to school? leave home?",
-          "section": "Part 1 - Transport"
+          "question": "How long is your journey to school?",
+          "topic": "Transport",
+          "followUp": "What time do you usually leave home?"
         },
         {
           "num": 9,
-          "question": "What is the best way to travel around",
-          "followUp": "Why is this the best way? your area?",
-          "section": "Part 1 - Transport"
+          "question": "What is the best way to travel around your area?",
+          "topic": "Transport",
+          "followUp": "Why is this the best way?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- What did you do during the Please tell me something about a long journey? journey you went on.",
-          "section": "Part 1 - Transport"
+          "question": "Please tell me something about a long journey you went on.",
+          "topic": "Transport",
+          "followUp": "What did you do during the journey?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different outdoor activities. Do you like these different outdoor activities? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think swimming in a lake is a good idea?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think swimming in a lake is a good idea?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Transport"
+          "num": 2,
+          "question": "Do you think climbing a mountain is hard?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think climbing a mountain is hard?"
         },
         {
-          "num": 12,
-          "question": "Do you think swimming in a lake is a",
-          "followUp": "Why do you think swimming in good idea? a lake is a good idea?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think spending time in a forest is interesting?",
+          "phase": "Phase 1",
+          "followUp": "What can you do in a forest?"
         },
         {
-          "num": 13,
-          "question": "Do you think climbing a mountain is",
-          "followUp": "Why do you think climbing a hard? mountain is hard?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think having a barbecue at home is great?",
+          "phase": "Phase 1",
+          "followUp": "What can you do at a barbecue?"
         },
         {
-          "num": 14,
-          "question": "Do you think spending time in a",
-          "followUp": "What can you do in a forest? forest is interesting?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think running in a city is healthy?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think running in a city is healthy?"
         },
         {
-          "num": 15,
-          "question": "Do you think having a barbecue at",
-          "followUp": "What can you do at a home is great? barbecue?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer doing activities indoors or outdoors when you have free time? Why?",
+          "phase": "Phase 2",
+          "followUp": "What activity do you like doing there?"
         },
         {
-          "num": 16,
-          "question": "Do you think running in a city is",
-          "followUp": "Why do you think running in a healthy? city is healthy?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer doing",
-          "followUp": "What activity do you like activities indoors or outdoors when doing there? you have free time? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Who do you usually do this",
-          "followUp": "activity with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "When is the best",
-          "followUp": "What outdoor activity do you time for you to do outdoor usually do at this time? activities? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually do",
-          "followUp": "outdoor activities?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image40.png){width=\"10.197732939632546in\"",
-          "followUp": "height=\"5.827275809273841in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 41",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "When is the best time for you to do outdoor activities? Why?",
+          "phase": "Phase 2",
+          "followUp": "What outdoor activity do you usually do at this time?"
         }
       ]
     }

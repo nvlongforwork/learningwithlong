@@ -322,136 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 21,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "Who do you usually",
-          "followUp": "Where do you usually do do sports with? sports together?",
-          "section": "Part 1 - Sports"
+          "question": "Who do you usually do sports with?",
+          "topic": "Sports",
+          "followUp": "Where do you usually do sports together?"
         },
         {
           "num": 2,
-          "question": "What sports do you like doing in",
-          "followUp": "Why do you like doing these winter? sports in winter?",
-          "section": "Part 1 - Sports"
+          "question": "What sports do you like doing in winter?",
+          "topic": "Sports",
+          "followUp": "Why do you like doing these sports in winter?"
         },
         {
           "num": 3,
-          "question": "How often do you",
-          "followUp": "Who do you usually watch watch football on television? football with?",
-          "section": "Part 1 - Sports"
+          "question": "How often do you watch football on television?",
+          "topic": "Sports",
+          "followUp": "Who do you usually watch football with?"
         },
         {
           "num": 4,
           "question": "When do you prefer to do sports?",
-          "followUp": "What sport do you usually do at this time?",
-          "section": "Part 1 - Sports"
+          "topic": "Sports",
+          "followUp": "What sport do you usually do at this time?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- Which school sport do you Please tell me something about the like best? sports that you do at school.",
-          "section": "Part 1 - Sports"
+          "question": "Please tell me something about the sports that you do at school.",
+          "topic": "Sports",
+          "followUp": "Which school sport do you like best?"
         },
         {
           "num": 6,
-          "question": "How often does it",
-          "followUp": "What do you usually do when rain where you live? it rains?",
-          "section": "Part 1 - The Weather"
+          "question": "How often does it rain where you live?",
+          "topic": "The Weather",
+          "followUp": "What do you usually do when it rains?"
         },
         {
           "num": 7,
           "question": "What do you wear in cold weather?",
-          "followUp": "Why do you wear these clothes?",
-          "section": "Part 1 - The Weather"
+          "topic": "The Weather",
+          "followUp": "Why do you wear these clothes?"
         },
         {
           "num": 8,
-          "question": "What kind of weather",
-          "followUp": "Why do you dislike this kind do you like least? of weather?",
-          "section": "Part 1 - The Weather"
+          "question": "What kind of weather do you like least?",
+          "topic": "The Weather",
+          "followUp": "Why do you dislike this kind of weather?"
         },
         {
           "num": 9,
-          "question": "What activities do you enjoy doing",
-          "followUp": "Who do you usually do these when the weather is hot? activities with?",
-          "section": "Part 1 - The Weather"
+          "question": "What activities do you enjoy doing when the weather is hot?",
+          "topic": "The Weather",
+          "followUp": "Who do you usually do these activities with?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- What did you do in this Please tell me something about the weather? weather on your last holiday.",
-          "section": "Part 1 - The Weather"
+          "question": "Please tell me something about the weather on your last holiday.",
+          "topic": "The Weather",
+          "followUp": "What did you do in this weather?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different fun activities. Do you like these different fun activities? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think going to parties is great?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think going to parties is great?"
         },
         {
-          "num": 11,
-          "question": "Do you think going to parties is",
-          "followUp": "Why do you think going to great? parties is great?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 12,
+          "num": 2,
           "question": "Do you think going shopping is cool?",
-          "followUp": "Why do you think going shopping is cool?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think going shopping is cool?"
         },
         {
-          "num": 13,
-          "question": "Do you think going away on holiday",
-          "followUp": "Why do you think going away is special? on holiday is special?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think going away on holiday is special?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think going away on holiday is special?"
         },
         {
-          "num": 14,
-          "question": "Do you think watching cartoons is",
-          "followUp": "Why do you think watching boring? cartoons is boring?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think watching cartoons is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think watching cartoons is boring?"
         },
         {
-          "num": 15,
-          "question": "Do you think going for a long walk",
-          "followUp": "What can you do during a long is healthy? walk?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think going for a long walk is healthy?",
+          "phase": "Phase 1",
+          "followUp": "What can you do during a long walk?"
         },
         {
-          "num": 16,
-          "question": "Which is more fun,",
-          "followUp": "Who do you usually dance or dancing or listening to music? Why? listen to music with?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Which is more fun, dancing or listening to music? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually dance or listen to music with?"
         },
         {
-          "num": 17,
-          "question": "When do you usually do this",
-          "followUp": "activity?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Do you prefer doing",
-          "followUp": "What activities do you like lots of activities or being lazy on doing on holiday? holiday? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Where do you usually spend",
-          "followUp": "your holidays?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "![](media/image41.png){width=\"10.182482502187227in\"",
-          "followUp": "height=\"5.995791776027996in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "TEST 42",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer doing lots of activities or being lazy on holiday? Why?",
+          "phase": "Phase 2",
+          "followUp": "What activities do you like doing on holiday?"
         }
       ]
     }

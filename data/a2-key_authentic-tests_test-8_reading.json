@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "When do you chat to",
-          "followUp": "Who do you chat to most? your friends?",
-          "section": "Part 1 - Chatting To Friends"
+          "question": "When do you chat to your friends?",
+          "topic": "Chatting To Friends",
+          "followUp": "Who do you chat to most?"
         },
         {
           "num": 2,
-          "question": "Where do you usually chat to your",
-          "followUp": "Why do you like chatting friends? there?",
-          "section": "Part 1 - Chatting To Friends"
+          "question": "Where do you usually chat to your friends?",
+          "topic": "Chatting To Friends",
+          "followUp": "Why do you like chatting there?"
         },
         {
           "num": 3,
-          "question": "How often do you",
-          "followUp": "What time do you usually chat chat to your friends? to them?",
-          "section": "Part 1 - Chatting To Friends"
+          "question": "How often do you chat to your friends?",
+          "topic": "Chatting To Friends",
+          "followUp": "What time do you usually chat to them?"
         },
         {
           "num": 4,
-          "question": "What do you chat to your friends",
-          "followUp": "What do you talk about most? about?",
-          "section": "Part 1 - Chatting To Friends"
+          "question": "What do you chat to your friends about?",
+          "topic": "Chatting To Friends",
+          "followUp": "What do you talk about most?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Where were you going? A:** Please tell me something about when you chatted to someone on a journey.",
-          "section": "Part 1 - Chatting To Friends"
+          "question": "Please tell me something about when you chatted to someone on a journey.",
+          "topic": "Chatting To Friends",
+          "followUp": "Where were you going?"
         },
         {
           "num": 6,
-          "question": "Where do you write",
-          "followUp": "What do you usually write the most? there?",
-          "section": "Part 1 - Writing"
+          "question": "Where do you write the most?",
+          "topic": "Writing",
+          "followUp": "What do you usually write there?"
         },
         {
           "num": 7,
-          "question": "What's a good way to contact your",
-          "followUp": "Why is this a good way? friends through writing?",
-          "section": "Part 1 - Writing"
+          "question": "What's a good way to contact your friends through writing?",
+          "topic": "Writing",
+          "followUp": "Why is this a good way?"
         },
         {
           "num": 8,
-          "question": "When do you write",
-          "followUp": "What do you usually write to family members? about?",
-          "section": "Part 1 - Writing"
+          "question": "When do you write to family members?",
+          "topic": "Writing",
+          "followUp": "What do you usually write about?"
         },
         {
           "num": 9,
           "question": "How often do you write emails?",
-          "followUp": "Who do you usually email?",
-          "section": "Part 1 - Writing"
+          "topic": "Writing",
+          "followUp": "Who do you usually email?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What was the story about? B:** Please tell me something about when you wrote a story.",
-          "section": "Part 1 - Writing"
+          "question": "Please tell me something about when you wrote a story.",
+          "topic": "Writing",
+          "followUp": "What was the story about?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different things you can take photos of. Do you like these different things you can take photos of? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think taking photos of flowers is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think taking photos of flowers is interesting?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Writing"
+          "num": 2,
+          "question": "Do you think taking photos of food is nice?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with photos of food?"
         },
         {
-          "num": 12,
-          "question": "Do you think taking photos of",
-          "followUp": "Why do you think taking flowers is interesting? photos of flowers is interesting?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think taking photos of buildings is useful?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think taking photos of buildings is useful?"
         },
         {
-          "num": 13,
-          "question": "Do you think taking photos of food",
-          "followUp": "What can you do with photos is nice? of food?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think taking photos of people is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think taking photos of people is fun?"
         },
         {
-          "num": 14,
-          "question": "Do you think taking photos of",
-          "followUp": "Why do you think taking buildings is useful? photos of buildings is useful?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think taking photos of animals is difficult?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think taking photos of animals is difficult?"
         },
         {
-          "num": 15,
-          "question": "Do you think taking photos of people",
-          "followUp": "Why do you think taking is fun? photos of people is fun?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer taking photos with a camera or with a phone? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you usually take photos of?"
         },
         {
-          "num": 16,
-          "question": "Do you think taking photos of",
-          "followUp": "Why do you think taking animals is difficult? photos of animals is difficult?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer",
-          "followUp": "What do you usually take taking photos with a camera or with photos of? a phone? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "When do you usually take",
-          "followUp": "photos?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you prefer",
-          "followUp": "Who do you usually take taking selfies or group photos of photos with? your family? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually take",
-          "followUp": "family photos?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image8.png){width=\"10.124641294838145in\"",
-          "followUp": "height=\"4.849758311461067in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 9",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer taking selfies or group photos of your family? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually take photos with?"
         }
       ]
     }

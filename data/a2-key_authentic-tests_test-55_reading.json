@@ -322,134 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 21,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "Which part of your",
-          "followUp": "Why do you like this part of home do you like best? your home?",
-          "section": "Part 1 - Your Home"
+          "question": "Which part of your home do you like best?",
+          "topic": "Your Home",
+          "followUp": "Why do you like this part of your home?"
         },
         {
           "num": 2,
           "question": "How many people live in your home?",
-          "followUp": "Who do you live with?",
-          "section": "Part 1 - Your Home"
+          "topic": "Your Home",
+          "followUp": "Who do you live with?"
         },
         {
           "num": 3,
-          "question": "What can you see",
-          "followUp": "What do you like looking at from your bedroom window? most?",
-          "section": "Part 1 - Your Home"
+          "question": "What can you see from your bedroom window?",
+          "topic": "Your Home",
+          "followUp": "What do you like looking at most?"
         },
         {
           "num": 4,
-          "question": "Where do you usually use your",
-          "followUp": "What do you usually do on computer in your home? your computer?",
-          "section": "Part 1 - Your Home"
+          "question": "Where do you usually use your computer in your home?",
+          "topic": "Your Home",
+          "followUp": "What do you usually do on your computer?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What do you usually do in Please tell me something about your this room? living room.",
-          "section": "Part 1 - Your Home"
+          "question": "Please tell me something about your living room.",
+          "topic": "Your Home",
+          "followUp": "What do you usually do in this room?"
         },
         {
           "num": 6,
-          "question": "What do you like",
-          "followUp": "Who do you usually do this doing in your free time? with?",
-          "section": "Part 1 - Free Time"
+          "question": "What do you like doing in your free time?",
+          "topic": "Free Time",
+          "followUp": "Who do you usually do this with?"
         },
         {
           "num": 7,
-          "question": "Who did you spend your free time with",
-          "followUp": "What did you do together? last weekend?",
-          "section": "Part 1 - Free Time"
+          "question": "Who did you spend your free time with last weekend?",
+          "topic": "Free Time",
+          "followUp": "What did you do together?"
         },
         {
           "num": 8,
-          "question": "How often do you go",
-          "followUp": "Who do you usually go with? to the cinema?",
-          "section": "Part 1 - Free Time"
+          "question": "How often do you go to the cinema?",
+          "topic": "Free Time",
+          "followUp": "Who do you usually go with?"
         },
         {
           "num": 9,
           "question": "What type of film do you like best?",
-          "followUp": "Why do you like this type of film?",
-          "section": "Part 1 - Free Time"
+          "topic": "Free Time",
+          "followUp": "Why do you like this type of film?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- When do you usually listen to Please tell me something about the this music? music that you like.",
-          "section": "Part 1 - Free Time"
-        },
+          "question": "Please tell me something about the music that you like.",
+          "topic": "Free Time",
+          "followUp": "When do you usually listen to this music?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different activities to do in the countryside. Do you like these different activities to do in the countryside? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Free Time"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think skiing is exciting?",
-          "followUp": "Why do you think skiing is exciting?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think skiing is exciting?"
         },
         {
-          "num": 13,
+          "num": 2,
           "question": "Do you think going in a boat is fun?",
-          "followUp": "What can you do when you go in a boat?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do when you go in a boat?"
         },
         {
-          "num": 14,
-          "question": "Do you think walking in the",
-          "followUp": "Why do you think walking in countryside is healthy? the countryside is healthy?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think walking in the countryside is healthy?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think walking in the countryside is healthy?"
         },
         {
-          "num": 15,
-          "question": "Do you think swimming in a river is",
-          "followUp": "Why do you think swimming in dangerous? a river is dangerous?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think swimming in a river is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think swimming in a river is dangerous?"
         },
         {
-          "num": 16,
-          "question": "Do you think fishing in a lake is",
-          "followUp": "What can you do while fishing boring? in a lake?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think fishing in a lake is boring?",
+          "phase": "Phase 1",
+          "followUp": "What can you do while fishing in a lake?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer",
-          "followUp": "What do you like doing there? spending time in the countryside or the city? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer spending time in the countryside or the city? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you like doing there?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually spend time",
-          "followUp": "there with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you ever go to",
-          "followUp": "What do you usually do the countryside with your friends? together? Why or why not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "When do you usually go there?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image55.png){width=\"10.075990813648295in\"",
-          "followUp": "height=\"5.496456692913386in\"}",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you ever go to the countryside with your friends? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What do you usually do together?"
         }
       ]
     }

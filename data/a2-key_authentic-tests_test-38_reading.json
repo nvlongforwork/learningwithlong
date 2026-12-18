@@ -322,142 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What kind of films",
-          "followUp": "Why do you like these films? do you like best?",
-          "section": "Part 1 - Cinema"
+          "question": "What kind of films do you like best?",
+          "topic": "Cinema",
+          "followUp": "Why do you like these films?"
         },
         {
           "num": 2,
           "question": "How often do you go to the cinema?",
-          "followUp": "Who do you usually go with?",
-          "section": "Part 1 - Cinema"
+          "topic": "Cinema",
+          "followUp": "Who do you usually go with?"
         },
         {
           "num": 3,
-          "question": "Who is your",
-          "followUp": "What film do you like with favourite actor or actress? this actor or actress?",
-          "section": "Part 1 - Cinema"
+          "question": "Who is your favourite actor or actress?",
+          "topic": "Cinema",
+          "followUp": "What film do you like with this actor or actress?"
         },
         {
           "num": 4,
           "question": "Who do you like watching films with?",
-          "followUp": "Where do you usually watch films together?",
-          "section": "Part 1 - Cinema"
+          "topic": "Cinema",
+          "followUp": "Where do you usually watch films together?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What do you like most about A:** Please tell me something about this film? your favourite film.",
-          "section": "Part 1 - Cinema"
+          "question": "Please tell me something about your favourite film.",
+          "topic": "Cinema",
+          "followUp": "What do you like most about this film?"
         },
         {
           "num": 6,
-          "question": "What is your",
-          "followUp": "Why do you like this animal? favourite animal?",
-          "section": "Part 1 - Animals"
+          "question": "What is your favourite animal?",
+          "topic": "Animals",
+          "followUp": "Why do you like this animal?"
         },
         {
           "num": 7,
-          "question": "What kind of pet would you like to",
-          "followUp": "What would you do with this have? pet?",
-          "section": "Part 1 - Animals"
+          "question": "What kind of pet would you like to have?",
+          "topic": "Animals",
+          "followUp": "What would you do with this pet?"
         },
         {
           "num": 8,
-          "question": "What is the largest",
-          "followUp": "Where did you see this animal you have ever seen? animal?",
-          "section": "Part 1 - Animals"
+          "question": "What is the largest animal you have ever seen?",
+          "topic": "Animals",
+          "followUp": "Where did you see this animal?"
         },
         {
           "num": 9,
           "question": "What animals are you afraid of?",
-          "followUp": "Why are you afraid of them?",
-          "section": "Part 1 - Animals"
+          "topic": "Animals",
+          "followUp": "Why are you afraid of them?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What animals did you see B:** Please tell me something about there? a zoo you have visited.",
-          "section": "Part 1 - Animals"
+          "question": "Please tell me something about a zoo you have visited.",
+          "topic": "Animals",
+          "followUp": "What animals did you see there?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different places to eat. Do you like these different places to eat? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think eating at a fast food restaurant is expensive?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think it is expensive?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Animals"
+          "num": 2,
+          "question": "Do you think eating at your grandparents' house is nice?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think eating there is nice?"
         },
         {
-          "num": 12,
-          "question": "Do you think eating at a fast food",
-          "followUp": "Why do you think it is restaurant is expensive? expensive?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think eating in the countryside is fun?",
+          "phase": "Phase 1",
+          "followUp": "What can you do in the countryside after eating?"
         },
         {
-          "num": 13,
-          "question": "Do you think eating at your",
-          "followUp": "Why do you think eating there grandparents' house is nice? is nice?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think eating at school is cheap?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think eating at school is cheap?"
         },
         {
-          "num": 14,
-          "question": "Do you think eating in the",
-          "followUp": "What can you do in the countryside is fun? countryside after eating?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think eating alone in your bedroom is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think eating alone is boring?"
         },
         {
-          "num": 15,
-          "question": "Do you think eating at school is",
-          "followUp": "Why do you think eating at cheap? school is cheap?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer eating fruit or a dessert after a meal? Why?",
+          "phase": "Phase 2",
+          "followUp": "What fruit or dessert do you like best?"
         },
         {
-          "num": 16,
-          "question": "Do you think eating alone in your",
-          "followUp": "Why do you think eating alone bedroom is boring? is boring?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer eating",
-          "followUp": "What fruit or dessert do you fruit or a dessert after a meal? Why? like best?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "How often do you eat it?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you prefer your",
-          "followUp": "What dish do you like best? own country's food or food from other places? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually eat this",
-          "followUp": "food?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image38.png){width=\"7.000696631671041in\"",
-          "followUp": "height=\"9.325978783902013in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 39",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer your own country's food or food from other places? Why?",
+          "phase": "Phase 2",
+          "followUp": "What dish do you like best?"
         }
       ]
     }

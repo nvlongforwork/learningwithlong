@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What subjects do",
-          "followUp": "Why do you like these you like best? subjects?",
-          "section": "Part 1 - School"
+          "question": "What subjects do you like best?",
+          "topic": "School",
+          "followUp": "Why do you like these subjects?"
         },
         {
           "num": 2,
-          "question": "How many hours of English do you",
-          "followUp": "What do you usually do in your have? English lessons?",
-          "section": "Part 1 - School"
+          "question": "How many hours of English do you have?",
+          "topic": "School",
+          "followUp": "What do you usually do in your English lessons?"
         },
         {
           "num": 3,
-          "question": "How long do you",
-          "followUp": "What do you usually do after spend at school each day? school?",
-          "section": "Part 1 - School"
+          "question": "How long do you spend at school each day?",
+          "topic": "School",
+          "followUp": "What do you usually do after school?"
         },
         {
           "num": 4,
-          "question": "How many different lessons do you",
-          "followUp": "Which lesson do you like best? have each day?",
-          "section": "Part 1 - School"
+          "question": "How many different lessons do you have each day?",
+          "topic": "School",
+          "followUp": "Which lesson do you like best?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "When do you usually do your A:** Please tell me something about homework? the homework which you have to do.",
-          "section": "Part 1 - School"
+          "question": "Please tell me something about the homework which you have to do.",
+          "topic": "School",
+          "followUp": "When do you usually do your homework?"
         },
         {
           "num": 6,
           "question": "Where do you live?",
-          "followUp": "Who do you live with?",
-          "section": "Part 1 - Home"
+          "topic": "Home",
+          "followUp": "Who do you live with?"
         },
         {
           "num": 7,
-          "question": "How many rooms are there in your",
-          "followUp": "Which room do you use most? house?",
-          "section": "Part 1 - Home"
+          "question": "How many rooms are there in your house?",
+          "topic": "Home",
+          "followUp": "Which room do you use most?"
         },
         {
           "num": 8,
-          "question": "Who lives in your",
-          "followUp": "What do you like doing house? together?",
-          "section": "Part 1 - Home"
+          "question": "Who lives in your house?",
+          "topic": "Home",
+          "followUp": "What do you like doing together?"
         },
         {
           "num": 9,
-          "question": "What's your favourite room in your",
-          "followUp": "Why do you like this room? house?",
-          "section": "Part 1 - Home"
+          "question": "What's your favourite room in your house?",
+          "topic": "Home",
+          "followUp": "Why do you like this room?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "When do you usually do this? B:** Please tell me what you like doing when you are at home.",
-          "section": "Part 1 - Home"
+          "question": "Please tell me what you like doing when you are at home.",
+          "topic": "Home",
+          "followUp": "When do you usually do this?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different types of sport. Do you like these different types of sport? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think basketball is easy to play?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think basketball is easy to play?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Home"
-        },
-        {
-          "num": 12,
-          "question": "Do you think basketball is easy to",
-          "followUp": "Why do you think basketball is play? easy to play?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 13,
+          "num": 2,
           "question": "Do you think skiing is dangerous?",
-          "followUp": "Why do you think skiing is dangerous?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think skiing is dangerous?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think snowboarding is fun?",
-          "followUp": "Why do you think snowboarding is fun?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think snowboarding is fun?"
         },
         {
-          "num": 15,
+          "num": 4,
           "question": "Do you think skateboarding is silly?",
-          "followUp": "Why do you think skateboarding is silly?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think skateboarding is silly?"
         },
         {
-          "num": 16,
-          "question": "Do you think mountain biking is",
-          "followUp": "What can you do when you go exciting? mountain biking?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think mountain biking is exciting?",
+          "phase": "Phase 1",
+          "followUp": "What can you do when you go mountain biking?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer to",
-          "followUp": "What sport do you like playing watch sports on television or play or watching? them? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer to watch sports on television or play them? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like playing or watching?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually play or",
-          "followUp": "watch sport with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Which is more fun,",
-          "followUp": "What team sport do you like playing in a team or playing on your playing? own? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually play",
-          "followUp": "sport?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image21.png){width=\"6.904234470691164in\"",
-          "followUp": "height=\"8.532589676290463in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 22",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which is more fun, playing in a team or playing on your own? Why?",
+          "phase": "Phase 2",
+          "followUp": "What team sport do you like playing?"
         }
       ]
     }

@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "How often do you",
-          "followUp": "What do you usually talk text your friends in the evening? about?",
-          "section": "Part 1 - Evenings"
+          "question": "How often do you text your friends in the evening?",
+          "topic": "Evenings",
+          "followUp": "What do you usually talk about?"
         },
         {
           "num": 2,
-          "question": "Who do you spend time with in the",
-          "followUp": "What do you usually do evening? together?",
-          "section": "Part 1 - Evenings"
+          "question": "Who do you spend time with in the evening?",
+          "topic": "Evenings",
+          "followUp": "What do you usually do together?"
         },
         {
           "num": 3,
-          "question": "What do you do after",
-          "followUp": "Who do you usually do this school? with?",
-          "section": "Part 1 - Evenings"
+          "question": "What do you do after school?",
+          "topic": "Evenings",
+          "followUp": "Who do you usually do this with?"
         },
         {
           "num": 4,
-          "question": "Where do you usually spend your",
-          "followUp": "Why do you like spending your evenings? evenings there?",
-          "section": "Part 1 - Evenings"
+          "question": "Where do you usually spend your evenings?",
+          "topic": "Evenings",
+          "followUp": "Why do you like spending your evenings there?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What did you enjoy most that Please tell me something about last evening? Saturday evening.",
-          "section": "Part 1 - Evenings"
+          "question": "Please tell me something about last Saturday evening.",
+          "topic": "Evenings",
+          "followUp": "What did you enjoy most that evening?"
         },
         {
           "num": 6,
-          "question": "What's your",
-          "followUp": "Why do you like this kind of favourite kind of weather? weather?",
-          "section": "Part 1 - The Weather"
+          "question": "What's your favourite kind of weather?",
+          "topic": "The Weather",
+          "followUp": "Why do you like this kind of weather?"
         },
         {
           "num": 7,
-          "question": "What do you eat when the weather is",
-          "followUp": "Who do you usually eat this hot? food with?",
-          "section": "Part 1 - The Weather"
+          "question": "What do you eat when the weather is hot?",
+          "topic": "The Weather",
+          "followUp": "Who do you usually eat this food with?"
         },
         {
           "num": 8,
-          "question": "Where do you go when",
-          "followUp": "What do you usually do there? the weather is colder?",
-          "section": "Part 1 - The Weather"
+          "question": "Where do you go when the weather is colder?",
+          "topic": "The Weather",
+          "followUp": "What do you usually do there?"
         },
         {
           "num": 9,
-          "question": "What do you like doing when the",
-          "followUp": "Who do you usually do this weather is warm? with?",
-          "section": "Part 1 - The Weather"
+          "question": "What do you like doing when the weather is warm?",
+          "topic": "The Weather",
+          "followUp": "Who do you usually do this with?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- What is the weather usually Please tell me something about the like in summer? weather where you live.",
-          "section": "Part 1 - The Weather"
+          "question": "Please tell me something about the weather where you live.",
+          "topic": "The Weather",
+          "followUp": "What is the weather usually like in summer?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different things you do at school. Do you like these different things you do at school? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think doing maths is difficult?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think doing maths is difficult?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - The Weather"
+          "num": 2,
+          "question": "Do you think writing stories is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think writing stories is interesting?"
         },
         {
-          "num": 12,
-          "question": "Do you think doing maths is",
-          "followUp": "Why do you think doing maths difficult? is difficult?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think learning about history is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think learning about history is boring?"
         },
         {
-          "num": 13,
-          "question": "Do you think writing stories is",
-          "followUp": "Why do you think writing interesting? stories is interesting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 14,
-          "question": "Do you think learning about history",
-          "followUp": "Why do you think learning is boring? about history is boring?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 15,
+          "num": 4,
           "question": "Do you think playing music is easy?",
-          "followUp": "What can you do to get better at playing music?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do to get better at playing music?"
         },
         {
-          "num": 16,
-          "question": "Do you think painting pictures is",
-          "followUp": "What can you do with your fun? pictures after you paint them?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think painting pictures is fun?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with your pictures after you paint them?"
         },
         {
-          "num": 17,
-          "question": "Is it useful to",
-          "followUp": "What countries would you like learn about the geography of the to learn about? world at school? Why or why not?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Is it useful to learn about the geography of the world at school? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What countries would you like to learn about?"
         },
         {
-          "num": 18,
-          "question": "What do you enjoy learning",
-          "followUp": "about in geography?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you think it is",
-          "followUp": "What sport do you like important to play sport at school? playing at school? Why or why not?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who do you usually play sport",
-          "followUp": "with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image43.png){width=\"10.160415573053369in\"",
-          "followUp": "height=\"6.18963145231846in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 44",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you think it is important to play sport at school? Why or why not?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like playing at school?"
         }
       ]
     }

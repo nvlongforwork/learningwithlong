@@ -322,142 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What is your",
-          "followUp": "What do you usually do in this favourite subject? lesson?",
-          "section": "Part 1 - School"
+          "question": "What is your favourite subject?",
+          "topic": "School",
+          "followUp": "What do you usually do in this lesson?"
         },
         {
           "num": 2,
-          "question": "What do you like to do during the",
-          "followUp": "Who do you usually spend the break? break with?",
-          "section": "Part 1 - School"
+          "question": "What do you like to do during the break?",
+          "topic": "School",
+          "followUp": "Who do you usually spend the break with?"
         },
         {
           "num": 3,
-          "question": "How do you usually",
-          "followUp": "Who do you usually go to go to school? school with?",
-          "section": "Part 1 - School"
+          "question": "How do you usually go to school?",
+          "topic": "School",
+          "followUp": "Who do you usually go to school with?"
         },
         {
           "num": 4,
           "question": "What time does the lesson start?",
-          "followUp": "What is your first lesson of the day?",
-          "section": "Part 1 - School"
+          "topic": "School",
+          "followUp": "What is your first lesson of the day?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Why do you like this teacher? A:** Please tell me something about your favourite teacher.",
-          "section": "Part 1 - School"
+          "question": "Please tell me something about your favourite teacher.",
+          "topic": "School",
+          "followUp": "Why do you like this teacher?"
         },
         {
           "num": 6,
-          "question": "What is your",
-          "followUp": "When do you usually listen to favourite kind of music? this music?",
-          "section": "Part 1 - Music"
+          "question": "What is your favourite kind of music?",
+          "topic": "Music",
+          "followUp": "When do you usually listen to this music?"
         },
         {
           "num": 7,
           "question": "How often do you listen to music?",
-          "followUp": "Where do you usually listen to it?",
-          "section": "Part 1 - Music"
+          "topic": "Music",
+          "followUp": "Where do you usually listen to it?"
         },
         {
           "num": 8,
-          "question": "When was the last",
-          "followUp": "Who was the music CD for? time you bought a music CD?",
-          "section": "Part 1 - Music"
+          "question": "When was the last time you bought a music CD?",
+          "topic": "Music",
+          "followUp": "Who was the music CD for?"
         },
         {
           "num": 9,
-          "question": "Who is your favourite singer or",
-          "followUp": "Why do you like this singer or band? band?",
-          "section": "Part 1 - Music"
+          "question": "Who is your favourite singer or band?",
+          "topic": "Music",
+          "followUp": "Why do you like this singer or band?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What music did you hear at the B:** Please tell me something about concert? a concert you have been to.",
-          "section": "Part 1 - Music"
+          "question": "Please tell me something about a concert you have been to.",
+          "topic": "Music",
+          "followUp": "What music did you hear at the concert?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different hobbies. Do you like these different types of hobbies? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think riding a horse is difficult?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think riding a horse is difficult?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Music"
+          "num": 2,
+          "question": "Do you think reading books is interesting?",
+          "phase": "Phase 1",
+          "followUp": "What can you learn from books?"
         },
         {
-          "num": 12,
-          "question": "Do you think riding a horse is",
-          "followUp": "Why do you think riding a difficult? horse is difficult?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think playing volleyball is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing volleyball is fun?"
         },
         {
-          "num": 13,
-          "question": "Do you think reading books is",
-          "followUp": "What can you learn from interesting? books?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think listening to music is relaxing?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think listening to music is relaxing?"
         },
         {
-          "num": 14,
-          "question": "Do you think playing volleyball is",
-          "followUp": "Why do you think playing fun? volleyball is fun?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 15,
-          "question": "Do you think listening to music is",
-          "followUp": "Why do you think listening to relaxing? music is relaxing?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 16,
+          "num": 5,
           "question": "Do you think cycling is easy?",
-          "followUp": "Why do you think cycling is easy?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think cycling is easy?"
         },
         {
-          "num": 17,
-          "question": "Do you spend your",
-          "followUp": "What do you usually do there? free time outdoors or indoors? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you spend your free time outdoors or indoors? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you usually do there?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually spend your",
-          "followUp": "free time with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "What would you like",
-          "followUp": "What would you do with it? to have in your house, a swimming pool or a piano? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where would you put it?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image37.png){width=\"7.000726159230096in\"",
-          "followUp": "height=\"9.17834317585302in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 38",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "What would you like to have in your house, a swimming pool or a piano? Why?",
+          "phase": "Phase 2",
+          "followUp": "What would you do with it?"
         }
       ]
     }

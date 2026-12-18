@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "How often do you",
-          "followUp": "When do you usually take take photos? photos?",
-          "section": "Part 1 - Photos"
+          "question": "How often do you take photos?",
+          "topic": "Photos",
+          "followUp": "When do you usually take photos?"
         },
         {
           "num": 2,
           "question": "Who do you share your photos with?",
-          "followUp": "Why do you share your photos with this person?",
-          "section": "Part 1 - Photos"
+          "topic": "Photos",
+          "followUp": "Why do you share your photos with this person?"
         },
         {
           "num": 3,
-          "question": "Who takes the most",
-          "followUp": "What does this person usually photos in your family? take photos of?",
-          "section": "Part 1 - Photos"
+          "question": "Who takes the most photos in your family?",
+          "topic": "Photos",
+          "followUp": "What does this person usually take photos of?"
         },
         {
           "num": 4,
           "question": "What do you usually take photos of?",
-          "followUp": "Why do you like taking photos of these things?",
-          "section": "Part 1 - Photos"
+          "topic": "Photos",
+          "followUp": "Why do you like taking photos of these things?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What makes this photo special Please tell me something about a good to you? photo you have taken.",
-          "section": "Part 1 - Photos"
+          "question": "Please tell me something about a good photo you have taken.",
+          "topic": "Photos",
+          "followUp": "What makes this photo special to you?"
         },
         {
           "num": 6,
-          "question": "What time do you",
-          "followUp": "Who do you usually have usually have dinner? dinner with?",
-          "section": "Part 1 - Food"
+          "question": "What time do you usually have dinner?",
+          "topic": "Food",
+          "followUp": "Who do you usually have dinner with?"
         },
         {
           "num": 7,
           "question": "When do you eat in restaurants?",
-          "followUp": "What food do you usually order there?",
-          "section": "Part 1 - Food"
+          "topic": "Food",
+          "followUp": "What food do you usually order there?"
         },
         {
           "num": 8,
-          "question": "What do you usually",
-          "followUp": "Who do you usually have eat for breakfast? breakfast with?",
-          "section": "Part 1 - Food"
+          "question": "What do you usually eat for breakfast?",
+          "topic": "Food",
+          "followUp": "Who do you usually have breakfast with?"
         },
         {
           "num": 9,
           "question": "Which is your favourite fruit?",
-          "followUp": "Why do you like this fruit?",
-          "section": "Part 1 - Food"
+          "topic": "Food",
+          "followUp": "Why do you like this fruit?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- What do you usually have for Please tell me something about what lunch at school? you eat and drink on school days.",
-          "section": "Part 1 - Food"
+          "question": "Please tell me something about what you eat and drink on school days.",
+          "topic": "Food",
+          "followUp": "What do you usually have for lunch at school?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different things to read. Do you like these different things to read? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think reading newspapers is a good idea?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think reading newspapers is a good idea?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Food"
-        },
-        {
-          "num": 12,
-          "question": "Do you think reading newspapers is a",
-          "followUp": "Why do you think reading good idea? newspapers is a good idea?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 13,
+          "num": 2,
           "question": "Do you think reading comics is easy?",
-          "followUp": "Why do you think reading comics is easy?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think reading comics is easy?"
         },
         {
-          "num": 14,
-          "question": "Do you think reading text messages is",
-          "followUp": "Why do you think reading text fun? messages is fun?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think reading text messages is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think reading text messages is fun?"
         },
         {
-          "num": 15,
-          "question": "Do you think reading cookbooks is",
-          "followUp": "What can you do after reading useful? a cookbook?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think reading cookbooks is useful?",
+          "phase": "Phase 1",
+          "followUp": "What can you do after reading a cookbook?"
         },
         {
-          "num": 16,
-          "question": "Do you think reading maps is",
-          "followUp": "What can you do to understand difficult? a map more easily?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think reading maps is difficult?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to understand a map more easily?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer",
-          "followUp": "What kind of books or films reading a book or watching a film? do you like? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer reading a book or watching a film? Why?",
+          "phase": "Phase 2",
+          "followUp": "What kind of books or films do you like?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually read or",
-          "followUp": "watch films with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "What's the best book",
-          "followUp": "What is the book about? you've ever read? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who would you recommend this",
-          "followUp": "book to?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image46.png){width=\"10.180624453193351in\"",
-          "followUp": "height=\"6.45330271216098in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 47",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "What's the best book you've ever read? Why?",
+          "phase": "Phase 2",
+          "followUp": "What is the book about?"
         }
       ]
     }

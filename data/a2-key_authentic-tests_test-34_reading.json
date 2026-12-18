@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What sport or sports",
-          "followUp": "Why do you enjoy playing do you enjoy playing? these sports?",
-          "section": "Part 1 - Sports"
+          "question": "What sport or sports do you enjoy playing?",
+          "topic": "Sports",
+          "followUp": "Why do you enjoy playing these sports?"
         },
         {
           "num": 2,
           "question": "Who do you like playing sports with?",
-          "followUp": "Where do you usually play together?",
-          "section": "Part 1 - Sports"
+          "topic": "Sports",
+          "followUp": "Where do you usually play together?"
         },
         {
           "num": 3,
-          "question": "Where do you go to",
-          "followUp": "How do you usually get there? play sports?",
-          "section": "Part 1 - Sports"
+          "question": "Where do you go to play sports?",
+          "topic": "Sports",
+          "followUp": "How do you usually get there?"
         },
         {
           "num": 4,
-          "question": "When do you play your sport or",
-          "followUp": "How often do you play them? sports?",
-          "section": "Part 1 - Sports"
+          "question": "When do you play your sport or sports?",
+          "topic": "Sports",
+          "followUp": "How often do you play them?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- What happened at that moment? Please tell me something about the best moment when playing your sport.",
-          "section": "Part 1 - Sports"
+          "question": "Please tell me something about the best moment when playing your sport.",
+          "topic": "Sports",
+          "followUp": "What happened at that moment?"
         },
         {
           "num": 6,
-          "question": "Where did you go for",
-          "followUp": "Who did you go with? your last holiday?",
-          "section": "Part 1 - Holidays"
+          "question": "Where did you go for your last holiday?",
+          "topic": "Holidays",
+          "followUp": "Who did you go with?"
         },
         {
           "num": 7,
-          "question": "How long did it take you to get",
-          "followUp": "How did you travel there? there?",
-          "section": "Part 1 - Holidays"
+          "question": "How long did it take you to get there?",
+          "topic": "Holidays",
+          "followUp": "How did you travel there?"
         },
         {
           "num": 8,
-          "question": "What did you do on",
-          "followUp": "Which activity did you enjoy holiday? most?",
-          "section": "Part 1 - Holidays"
+          "question": "What did you do on holiday?",
+          "topic": "Holidays",
+          "followUp": "Which activity did you enjoy most?"
         },
         {
           "num": 9,
-          "question": "What was the best food you had on",
-          "followUp": "Where did you eat it? holiday?",
-          "section": "Part 1 - Holidays"
+          "question": "What was the best food you had on holiday?",
+          "topic": "Holidays",
+          "followUp": "Where did you eat it?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Why did you enjoy these Please tell me something about the activities? things you enjoyed doing while you were on holiday.",
-          "section": "Part 1 - Holidays"
+          "question": "Please tell me something about the things you enjoyed doing while you were on holiday.",
+          "topic": "Holidays",
+          "followUp": "Why did you enjoy these activities?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different holiday activities. Do you like these different types of holiday activities? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think visiting an island is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think visiting an island is fun?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Holidays"
+          "num": 2,
+          "question": "Do you think climbing mountains is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think climbing mountains is dangerous?"
         },
         {
-          "num": 12,
-          "question": "Do you think visiting an island is",
-          "followUp": "Why do you think visiting an fun? island is fun?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think going for a walk in the countryside is difficult?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think walking in the countryside is difficult?"
         },
         {
-          "num": 13,
-          "question": "Do you think climbing mountains is",
-          "followUp": "Why do you think climbing dangerous? mountains is dangerous?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think going to an art gallery is boring?",
+          "phase": "Phase 1",
+          "followUp": "What can you do at an art gallery?"
         },
         {
-          "num": 14,
-          "question": "Do you think going for a walk in the",
-          "followUp": "Why do you think walking in countryside is difficult? the countryside is difficult?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think swimming in a swimming pool is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think swimming in a swimming pool is interesting?"
         },
         {
-          "num": 15,
-          "question": "Do you think going to an art gallery",
-          "followUp": "What can you do at an art is boring? gallery?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer to go on holiday on your own or with friends? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually go on holiday with?"
         },
         {
-          "num": 16,
-          "question": "Do you think swimming in a swimming",
-          "followUp": "Why do you think swimming in pool is interesting? a swimming pool is interesting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer to go",
-          "followUp": "Who do you usually go on on holiday on your own or with holiday with? friends? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Where do you like going with",
-          "followUp": "them?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you like winter",
-          "followUp": "What do you like doing on or summer holidays? Why? this kind of holiday?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually go for",
-          "followUp": "this kind of holiday?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image34.png){width=\"6.8909722222222225in\"",
-          "followUp": "height=\"8.610110454943133in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 35",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you like winter or summer holidays? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you like doing on this kind of holiday?"
         }
       ]
     }

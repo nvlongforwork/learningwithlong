@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "How many people",
-          "followUp": "Who do you live with? live in your house?",
-          "section": "Part 1 - Your Home"
+          "question": "How many people live in your house?",
+          "topic": "Your Home",
+          "followUp": "Who do you live with?"
         },
         {
           "num": 2,
-          "question": "Which room do you spend the most",
-          "followUp": "What do you usually do in this time in? Why? room?",
-          "section": "Part 1 - Your Home"
+          "question": "Which room do you spend the most time in? Why?",
+          "topic": "Your Home",
+          "followUp": "What do you usually do in this room?"
         },
         {
           "num": 3,
-          "question": "Which is your",
-          "followUp": "What is in your favourite favourite room in the house? Why? room?",
-          "section": "Part 1 - Your Home"
+          "question": "Which is your favourite room in the house? Why?",
+          "topic": "Your Home",
+          "followUp": "What is in your favourite room?"
         },
         {
           "num": 4,
-          "question": "How much do you help around the",
-          "followUp": "What jobs do you usually do at house? home?",
-          "section": "Part 1 - Your Home"
+          "question": "How much do you help around the house?",
+          "topic": "Your Home",
+          "followUp": "What jobs do you usually do at home?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Which room does your family A:** Please tell me about the main use most? rooms in your house.",
-          "section": "Part 1 - Your Home"
+          "question": "Please tell me about the main rooms in your house.",
+          "topic": "Your Home",
+          "followUp": "Which room does your family use most?"
         },
         {
           "num": 6,
-          "question": "Which job do you",
-          "followUp": "What do people do in this job? like best? Why?",
-          "section": "Part 1 - Work And Jobs"
+          "question": "Which job do you like best? Why?",
+          "topic": "Work And Jobs",
+          "followUp": "What do people do in this job?"
         },
         {
           "num": 7,
-          "question": "Which job would you not want to do?",
-          "followUp": "What is difficult about this Why not? job?",
-          "section": "Part 1 - Work And Jobs"
+          "question": "Which job would you not want to do? Why not?",
+          "topic": "Work And Jobs",
+          "followUp": "What is difficult about this job?"
         },
         {
           "num": 8,
-          "question": "What do you want to",
-          "followUp": "Why do you want to do this be in the future? job?",
-          "section": "Part 1 - Work And Jobs"
+          "question": "What do you want to be in the future?",
+          "topic": "Work And Jobs",
+          "followUp": "Why do you want to do this job?"
         },
         {
           "num": 9,
           "question": "Where would you like to work?",
-          "followUp": "Who would you like to work with?",
-          "section": "Part 1 - Work And Jobs"
+          "topic": "Work And Jobs",
+          "followUp": "Who would you like to work with?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What can you do there? B:** Please tell me something about your favourite place of work.",
-          "section": "Part 1 - Work And Jobs"
+          "question": "Please tell me something about your favourite place of work.",
+          "topic": "Work And Jobs",
+          "followUp": "What can you do there?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different types of sports and games. Do you like these different types of sports and games? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think playing football is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing football is fun?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Work And Jobs"
+          "num": 2,
+          "question": "Do you think playing chess is difficult?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to get better at chess?"
         },
         {
-          "num": 12,
-          "question": "Do you think playing football is",
-          "followUp": "Why do you think playing fun? football is fun?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think playing computer games is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think computer games are boring?"
         },
         {
-          "num": 13,
-          "question": "Do you think playing chess is",
-          "followUp": "What can you do to get better difficult? at chess?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think watching baseball is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think watching baseball is interesting?"
         },
         {
-          "num": 14,
-          "question": "Do you think playing computer games",
-          "followUp": "Why do you think computer is boring? games are boring?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think watching basketball is exciting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think watching basketball is exciting?"
         },
         {
-          "num": 15,
-          "question": "Do you think watching baseball is",
-          "followUp": "Why do you think watching interesting? baseball is interesting?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer to play team sports or individual sports? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like playing?"
         },
         {
-          "num": 16,
-          "question": "Do you think watching basketball is",
-          "followUp": "Why do you think watching exciting? basketball is exciting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer to",
-          "followUp": "What sport do you like play team sports or individual playing? sports? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Who do you usually play sport",
-          "followUp": "with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Which is more fun,",
-          "followUp": "What sport do you like playing sports or watching sports? watching? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually play or",
-          "followUp": "watch sport?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image17.png){width=\"7.030875984251969in\"",
-          "followUp": "height=\"8.832694663167103in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 18",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which is more fun, playing sports or watching sports? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like watching?"
         }
       ]
     }

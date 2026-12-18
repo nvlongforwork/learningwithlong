@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What do you like",
-          "followUp": "Why do you like these things? about your home?",
-          "section": "Part 1 - Your Home"
+          "question": "What do you like about your home?",
+          "topic": "Your Home",
+          "followUp": "Why do you like these things?"
         },
         {
           "num": 2,
           "question": "Which room do you spend most time in?",
-          "followUp": "What do you usually do in this room?",
-          "section": "Part 1 - Your Home"
+          "topic": "Your Home",
+          "followUp": "What do you usually do in this room?"
         },
         {
           "num": 3,
-          "question": "In which room do you",
-          "followUp": "Who do you usually have usually have dinner? dinner with?",
-          "section": "Part 1 - Your Home"
+          "question": "In which room do you usually have dinner?",
+          "topic": "Your Home",
+          "followUp": "Who do you usually have dinner with?"
         },
         {
           "num": 4,
-          "question": "Would you prefer to live in a smaller",
-          "followUp": "Why would you prefer this? home?",
-          "section": "Part 1 - Your Home"
+          "question": "Would you prefer to live in a smaller home?",
+          "topic": "Your Home",
+          "followUp": "Why would you prefer this?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- Why do you not like this Please tell me something about the thing? worst thing in your home.",
-          "section": "Part 1 - Your Home"
+          "question": "Please tell me something about the worst thing in your home.",
+          "topic": "Your Home",
+          "followUp": "Why do you not like this thing?"
         },
         {
           "num": 6,
-          "question": "What do you like",
-          "followUp": "Why are they good friends? about your friends?",
-          "section": "Part 1 - Friends"
+          "question": "What do you like about your friends?",
+          "topic": "Friends",
+          "followUp": "Why are they good friends?"
         },
         {
           "num": 7,
           "question": "Where do you usually see them?",
-          "followUp": "What do you usually do there together?",
-          "section": "Part 1 - Friends"
+          "topic": "Friends",
+          "followUp": "What do you usually do there together?"
         },
         {
           "num": 8,
-          "question": "When do you usually",
-          "followUp": "How often do you meet them? see your friends?",
-          "section": "Part 1 - Friends"
+          "question": "When do you usually see your friends?",
+          "topic": "Friends",
+          "followUp": "How often do you meet them?"
         },
         {
           "num": 9,
           "question": "What's your best friend like?",
-          "followUp": "What do you enjoy doing together?",
-          "section": "Part 1 - Friends"
+          "topic": "Friends",
+          "followUp": "What do you enjoy doing together?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- How did you become friends? Please tell me something about one of your friends.",
-          "section": "Part 1 - Friends"
-        },
+          "question": "Please tell me something about one of your friends.",
+          "topic": "Friends",
+          "followUp": "How did you become friends?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different sports. Do you like these different sports? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Friends"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think playing tennis is hard?",
-          "followUp": "Why do you think playing tennis is hard?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing tennis is hard?"
         },
         {
-          "num": 13,
-          "question": "Do you think playing volleyball is",
-          "followUp": "Why do you think playing fun? volleyball is fun?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think playing volleyball is fun?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing volleyball is fun?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think swimming is easy?",
-          "followUp": "Why do you think swimming is easy?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think swimming is easy?"
         },
         {
-          "num": 15,
+          "num": 4,
           "question": "Do you think skiing is dangerous?",
-          "followUp": "What can you do to stay safe when skiing?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe when skiing?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think running is boring?",
-          "followUp": "Why do you think running is boring?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think running is boring?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer doing",
-          "followUp": "What sport do you like doing sports alone or in a team? Why? this way?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer doing sports alone or in a team? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like doing this way?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually do sport",
-          "followUp": "with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you like watching",
-          "followUp": "What sport do you like sports? Why? watching most?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who do you usually watch",
-          "followUp": "sports with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image32.png){width=\"9.164496937882765in\"",
-          "followUp": "height=\"6.866676509186352in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 33",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you like watching sports? Why?",
+          "phase": "Phase 2",
+          "followUp": "What sport do you like watching most?"
         }
       ]
     }

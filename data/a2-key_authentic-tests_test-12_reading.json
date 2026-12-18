@@ -322,142 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What exercise do",
-          "followUp": "Where do you usually do this you like doing to be healthy? exercise?",
-          "section": "Part 1 - Health"
+          "question": "What exercise do you like doing to be healthy?",
+          "topic": "Health",
+          "followUp": "Where do you usually do this exercise?"
         },
         {
           "num": 2,
-          "question": "How often do you go to the",
-          "followUp": "When did you last go to the dentist's? dentist's?",
-          "section": "Part 1 - Health"
+          "question": "How often do you go to the dentist's?",
+          "topic": "Health",
+          "followUp": "When did you last go to the dentist's?"
         },
         {
           "num": 3,
-          "question": "How many hours do",
-          "followUp": "What time do you usually go to you usually sleep at night? bed?",
-          "section": "Part 1 - Health"
+          "question": "How many hours do you usually sleep at night?",
+          "topic": "Health",
+          "followUp": "What time do you usually go to bed?"
         },
         {
           "num": 4,
           "question": "What do you do to relax?",
-          "followUp": "Who do you usually relax with?",
-          "section": "Part 1 - Health"
+          "topic": "Health",
+          "followUp": "Who do you usually relax with?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What healthy food did you eat? A:** Please tell me something about a time you ate a lot of healthy food.",
-          "section": "Part 1 - Health"
+          "question": "Please tell me something about a time you ate a lot of healthy food.",
+          "topic": "Health",
+          "followUp": "What healthy food did you eat?"
         },
         {
           "num": 6,
-          "question": "When is your",
-          "followUp": "How long is this holiday? longest school holiday?",
-          "section": "Part 1 - School Holidays"
+          "question": "When is your longest school holiday?",
+          "topic": "School Holidays",
+          "followUp": "How long is this holiday?"
         },
         {
           "num": 7,
-          "question": "Who do you usually spend time with",
-          "followUp": "What do you usually do in the school holidays? together?",
-          "section": "Part 1 - School Holidays"
+          "question": "Who do you usually spend time with in the school holidays?",
+          "topic": "School Holidays",
+          "followUp": "What do you usually do together?"
         },
         {
           "num": 8,
-          "question": "What do you like",
-          "followUp": "Where do you usually do this? doing in the school holidays?",
-          "section": "Part 1 - School Holidays"
+          "question": "What do you like doing in the school holidays?",
+          "topic": "School Holidays",
+          "followUp": "Where do you usually do this?"
         },
         {
           "num": 9,
-          "question": "How much homework do you have to do",
-          "followUp": "When do you usually do your in school holidays? homework?",
-          "section": "Part 1 - School Holidays"
+          "question": "How much homework do you have to do in school holidays?",
+          "topic": "School Holidays",
+          "followUp": "When do you usually do your homework?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who did you go there with? B:** Please tell me something about a day in the school holidays when you went somewhere nice.",
-          "section": "Part 1 - School Holidays"
+          "question": "Please tell me something about a day in the school holidays when you went somewhere nice.",
+          "topic": "School Holidays",
+          "followUp": "Who did you go there with?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different ways to get information for a geography project. Do you like these different ways to get information for a geography project? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think looking at maps is a good way to get information for a geography project?",
+          "phase": "Phase 1",
+          "followUp": "What can you learn from a map?"
         },
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - School Holidays"
+          "num": 2,
+          "question": "Do you think looking online is a useful way to get information for a geography project?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think looking online is useful?"
         },
         {
-          "num": 12,
-          "question": "Do you think looking at maps is a",
-          "followUp": "What can you learn from a map? good way to get information for a geography project?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think visiting a country is an exciting way to get information for a geography project?",
+          "phase": "Phase 1",
+          "followUp": "What can you do when you visit a country?"
         },
         {
-          "num": 13,
-          "question": "Do you think looking online is a",
-          "followUp": "Why do you think looking useful way to get information for a online is useful? geography project?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think asking people questions is a fun way to get information for a geography project?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think asking people questions is fun?"
         },
         {
-          "num": 14,
-          "question": "Do you think visiting a country is",
-          "followUp": "What can you do when you visit an exciting way to get information a country? for a geography project?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think taking photos is an important way to get information for a geography project?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with the photos?"
         },
         {
-          "num": 15,
-          "question": "Do you think asking people questions",
-          "followUp": "Why do you think asking people is a fun way to get information for questions is fun? a geography project?",
-          "section": "Part 2 - Phase 1"
+          "num": 6,
+          "question": "Do you prefer doing projects alone or with your classmates? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you like doing with your classmates?"
         },
         {
-          "num": 16,
-          "question": "Do you think taking photos is an",
-          "followUp": "What can you do with the important way to get information for photos? a geography project?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 17,
-          "question": "Do you prefer doing",
-          "followUp": "What do you like doing with projects alone or with your your classmates? classmates? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 18,
-          "question": "Who do you usually work with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you prefer",
-          "followUp": "Where do you usually write writing projects on a computer or by your projects? hand on paper? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "When do you usually work on",
-          "followUp": "your projects?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image12.png){width=\"10.143354111986001in\"",
-          "followUp": "height=\"4.14198053368329in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 13",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer writing projects on a computer or by hand on paper? Why?",
+          "phase": "Phase 2",
+          "followUp": "Where do you usually write your projects?"
         }
       ]
     }

@@ -322,142 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What types of food",
-          "followUp": "Why do you like this food? do you like best?",
-          "section": "Part 1 - Food"
+          "question": "What types of food do you like best?",
+          "topic": "Food",
+          "followUp": "Why do you like this food?"
         },
         {
           "num": 2,
           "question": "What is your favourite meal?",
-          "followUp": "Who do you usually have this meal with?",
-          "section": "Part 1 - Food"
+          "topic": "Food",
+          "followUp": "Who do you usually have this meal with?"
         },
         {
           "num": 3,
-          "question": "How often do you go",
-          "followUp": "What food do you usually order to a restaurant with your parents? there?",
-          "section": "Part 1 - Food"
+          "question": "How often do you go to a restaurant with your parents?",
+          "topic": "Food",
+          "followUp": "What food do you usually order there?"
         },
         {
           "num": 4,
           "question": "Do you like hot food?",
-          "followUp": "Why do you like or dislike hot food?",
-          "section": "Part 1 - Food"
+          "topic": "Food",
+          "followUp": "Why do you like or dislike hot food?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who did you go to the A:** Please tell me something about restaurant with? the last time you went to a restaurant for a meal.",
-          "section": "Part 1 - Food"
+          "question": "Please tell me something about the last time you went to a restaurant for a meal.",
+          "topic": "Food",
+          "followUp": "Who did you go to the restaurant with?"
         },
         {
           "num": 6,
-          "question": "How often do you",
-          "followUp": "When do you usually drink it? have cola?",
-          "section": "Part 1 - Drinks"
+          "question": "How often do you have cola?",
+          "topic": "Drinks",
+          "followUp": "When do you usually drink it?"
         },
         {
           "num": 7,
           "question": "What is your favourite drink?",
-          "followUp": "Why do you like this drink?",
-          "section": "Part 1 - Drinks"
+          "topic": "Drinks",
+          "followUp": "Why do you like this drink?"
         },
         {
           "num": 8,
-          "question": "How often do you",
-          "followUp": "Where do you usually drink it? have tea or coffee?",
-          "section": "Part 1 - Drinks"
+          "question": "How often do you have tea or coffee?",
+          "topic": "Drinks",
+          "followUp": "Where do you usually drink it?"
         },
         {
           "num": 9,
-          "question": "Which is your favourite drink at the",
-          "followUp": "Who do you usually have this moment? drink with?",
-          "section": "Part 1 - Drinks"
+          "question": "Which is your favourite drink at the moment?",
+          "topic": "Drinks",
+          "followUp": "Who do you usually have this drink with?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "How much water do you usually B:** Please tell me when you drink drink? water in a normal day.",
-          "section": "Part 1 - Drinks"
-        },
+          "question": "Please tell me when you drink water in a normal day.",
+          "topic": "Drinks",
+          "followUp": "How much water do you usually drink?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different jobs around the house. Do you like doing these different jobs around the house? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Drinks"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think washing up is boring?",
-          "followUp": "Why do you think washing up is boring?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think washing up is boring?"
         },
         {
-          "num": 13,
-          "question": "Do you think watering the garden is",
-          "followUp": "What can you do in the garden fun? after watering it?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think watering the garden is fun?",
+          "phase": "Phase 1",
+          "followUp": "What can you do in the garden after watering it?"
         },
         {
-          "num": 14,
-          "question": "Do you think cleaning the floor is",
-          "followUp": "Why do you think cleaning the easy? floor is easy?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think cleaning the floor is easy?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think cleaning the floor is easy?"
         },
         {
-          "num": 15,
-          "question": "Do you think washing clothes is",
-          "followUp": "Why do you think washing horrible? clothes is horrible?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think washing clothes is horrible?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think washing clothes is horrible?"
         },
         {
-          "num": 16,
-          "question": "Do you think making beds is",
-          "followUp": "What can you do to make your difficult? bed quickly?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think making beds is difficult?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to make your bed quickly?"
         },
         {
-          "num": 17,
-          "question": "Is doing jobs",
-          "followUp": "Who do you usually do jobs together better than doing them around the house with? alone? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Is doing jobs together better than doing them alone? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually do jobs around the house with?"
         },
         {
-          "num": 18,
-          "question": "What jobs do you usually do",
-          "followUp": "together?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Which jobs around",
-          "followUp": "When do you usually do these the house are fun for you? Why? jobs?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who helps you with these jobs?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image19.png){width=\"6.953659230096238in\"",
-          "followUp": "height=\"8.926330927384077in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 20",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which jobs around the house are fun for you? Why?",
+          "phase": "Phase 2",
+          "followUp": "When do you usually do these jobs?"
         }
       ]
     }

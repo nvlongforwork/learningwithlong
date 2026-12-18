@@ -322,142 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What types of TV",
-          "followUp": "Why do you like these programmes do you like best? programmes?",
-          "section": "Part 1 - Entertainment"
+          "question": "What types of TV programmes do you like best?",
+          "topic": "Entertainment",
+          "followUp": "Why do you like these programmes?"
         },
         {
           "num": 2,
           "question": "Who is your favourite TV actor?",
-          "followUp": "Which TV programme is this actor in?",
-          "section": "Part 1 - Entertainment"
+          "topic": "Entertainment",
+          "followUp": "Which TV programme is this actor in?"
         },
         {
           "num": 3,
-          "question": "What kind of music",
-          "followUp": "When do you usually listen to do you like? this music?",
-          "section": "Part 1 - Entertainment"
+          "question": "What kind of music do you like?",
+          "topic": "Entertainment",
+          "followUp": "When do you usually listen to this music?"
         },
         {
           "num": 4,
           "question": "What do you think of rock music?",
-          "followUp": "Why do you like or dislike rock music?",
-          "section": "Part 1 - Entertainment"
+          "topic": "Entertainment",
+          "followUp": "Why do you like or dislike rock music?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who did you watch it with? A:** Please tell me something about the last good TV programme which you watched.",
-          "section": "Part 1 - Entertainment"
+          "question": "Please tell me something about the last good TV programme which you watched.",
+          "topic": "Entertainment",
+          "followUp": "Who did you watch it with?"
         },
         {
           "num": 6,
-          "question": "How much time do",
-          "followUp": "When do you usually play you spend playing sports? sports?",
-          "section": "Part 1 - Sports"
+          "question": "How much time do you spend playing sports?",
+          "topic": "Sports",
+          "followUp": "When do you usually play sports?"
         },
         {
           "num": 7,
           "question": "Which sports do you like best?",
-          "followUp": "Why do you like these sports?",
-          "section": "Part 1 - Sports"
+          "topic": "Sports",
+          "followUp": "Why do you like these sports?"
         },
         {
           "num": 8,
-          "question": "Which is your",
-          "followUp": "Who do you usually play this favourite sport? sport with?",
-          "section": "Part 1 - Sports"
+          "question": "Which is your favourite sport?",
+          "topic": "Sports",
+          "followUp": "Who do you usually play this sport with?"
         },
         {
           "num": 9,
-          "question": "How often do you go to sports",
-          "followUp": "Where do you usually watch events? these events?",
-          "section": "Part 1 - Sports"
+          "question": "How often do you go to sports events?",
+          "topic": "Sports",
+          "followUp": "Where do you usually watch these events?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Who will you play or watch B:** Please tell me what sports you sports with? will play or watch in the next few days.",
-          "section": "Part 1 - Sports"
+          "question": "Please tell me what sports you will play or watch in the next few days.",
+          "topic": "Sports",
+          "followUp": "Who will you play or watch sports with?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different types of sports and games. Do you like these different types of sports and games? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Do you think playing ice hockey is dangerous?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to stay safe when playing ice hockey?"
         },
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Sports"
+          "num": 2,
+          "question": "Do you think playing badminton is interesting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing badminton is interesting?"
         },
         {
-          "num": 12,
-          "question": "Do you think playing ice hockey is",
-          "followUp": "What can you do to stay safe dangerous? when playing ice hockey?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think watching baseball is exciting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think watching baseball is exciting?"
         },
         {
-          "num": 13,
-          "question": "Do you think playing badminton is",
-          "followUp": "Why do you think playing interesting? badminton is interesting?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think playing draughts or checkers is easy?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to get better at draughts or checkers?"
         },
         {
-          "num": 14,
-          "question": "Do you think watching baseball is",
-          "followUp": "Why do you think watching exciting? baseball is exciting?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 15,
-          "question": "Do you think playing draughts or",
-          "followUp": "What can you do to get better checkers is easy? at draughts or checkers?",
-          "section": "Part 2 - Phase 1"
-        },
-        {
-          "num": 16,
+          "num": 5,
           "question": "Do you think games on phones are fun?",
-          "followUp": "Why do you think games on phones are fun?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think games on phones are fun?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer to",
-          "followUp": "Which sport do you like play sports inside or outside? Why? playing there?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer to play sports inside or outside? Why?",
+          "phase": "Phase 2",
+          "followUp": "Which sport do you like playing there?"
         },
         {
-          "num": 18,
-          "question": "Where do you usually play",
-          "followUp": "sports?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Which is more fun,",
-          "followUp": "What board game or sport do playing board games or playing you like best? sports? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Who do you usually play with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image22.png){width=\"6.953062117235346in\"",
-          "followUp": "height=\"8.057754811898512in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 23",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which is more fun, playing board games or playing sports? Why?",
+          "phase": "Phase 2",
+          "followUp": "What board game or sport do you like best?"
         }
       ]
     }

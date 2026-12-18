@@ -322,148 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 23,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What types of",
-          "followUp": "Why do you like these sports? sports do you like best?",
-          "section": "Part 1 - Sports"
+          "question": "What types of sports do you like best?",
+          "topic": "Sports",
+          "followUp": "Why do you like these sports?"
         },
         {
           "num": 2,
           "question": "Who is your favourite sportsperson?",
-          "followUp": "What sport does this person play?",
-          "section": "Part 1 - Sports"
+          "topic": "Sports",
+          "followUp": "What sport does this person play?"
         },
         {
           "num": 3,
-          "question": "How often do you go",
-          "followUp": "Who do you usually go with? to watch a sports event?",
-          "section": "Part 1 - Sports"
+          "question": "How often do you go to watch a sports event?",
+          "topic": "Sports",
+          "followUp": "Who do you usually go with?"
         },
         {
           "num": 4,
           "question": "What do you think of baseball?",
-          "followUp": "Why do you like or dislike baseball?",
-          "section": "Part 1 - Sports"
+          "topic": "Sports",
+          "followUp": "Why do you like or dislike baseball?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What did you enjoy most about A:** Please tell me something about the event? a sports event which you saw in a stadium or on television.",
-          "section": "Part 1 - Sports"
+          "question": "Please tell me something about a sports event which you saw in a stadium or on television.",
+          "topic": "Sports",
+          "followUp": "What did you enjoy most about the event?"
         },
         {
           "num": 6,
-          "question": "How do you usually",
-          "followUp": "Who do you usually travel go to school? with?",
-          "section": "Part 1 - Getting Around Your Town Or City"
+          "question": "How do you usually go to school?",
+          "topic": "Getting Around Your Town Or City",
+          "followUp": "Who do you usually travel with?"
         },
         {
           "num": 7,
-          "question": "What is the traffic like where you",
-          "followUp": "When is the traffic usually live? busy?",
-          "section": "Part 1 - Getting Around Your Town Or City"
+          "question": "What is the traffic like where you live?",
+          "topic": "Getting Around Your Town Or City",
+          "followUp": "When is the traffic usually busy?"
         },
         {
           "num": 8,
-          "question": "How good is the",
-          "followUp": "Which type of public transport public transport in your town or do you use most? city?",
-          "section": "Part 1 - Getting Around Your Town Or City"
+          "question": "How good is the public transport in your town or city?",
+          "topic": "Getting Around Your Town Or City",
+          "followUp": "Which type of public transport do you use most?"
         },
         {
           "num": 9,
           "question": "Why is it good or bad?",
-          "followUp": "What can make it better?",
-          "section": "Part 1 - Getting Around Your Town Or City"
+          "topic": "Getting Around Your Town Or City",
+          "followUp": "What can make it better?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "How will you travel there? B:** Please tell me where you will go in your town or city at the weekend.",
-          "section": "Part 1 - Getting Around Your Town Or City"
-        },
+          "question": "Please tell me where you will go in your town or city at the weekend.",
+          "topic": "Getting Around Your Town Or City",
+          "followUp": "How will you travel there?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different hobbies and interests. Do you like these different hobbies and interests? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Getting Around Your Town Or City"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think reading is interesting?",
-          "followUp": "Why do you think reading is interesting?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think reading is interesting?"
         },
         {
-          "num": 13,
-          "question": "Do you think playing chess is",
-          "followUp": "What can you do to get better difficult? at chess?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think playing chess is difficult?",
+          "phase": "Phase 1",
+          "followUp": "What can you do to get better at chess?"
         },
         {
-          "num": 14,
+          "num": 3,
           "question": "Do you think making models is fun?",
-          "followUp": "Why do you think making models is fun?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think making models is fun?"
         },
         {
-          "num": 15,
+          "num": 4,
           "question": "Do you think cycling is exciting?",
-          "followUp": "What can you do when you go cycling?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do when you go cycling?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think camping is horrible?",
-          "followUp": "Why do you think camping is horrible?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think camping is horrible?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer to",
-          "followUp": "Who do you usually spend your spend your free time alone or with free time with? other people? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer to spend your free time alone or with other people? Why?",
+          "phase": "Phase 2",
+          "followUp": "Who do you usually spend your free time with?"
         },
         {
-          "num": 18,
-          "question": "What do you usually do in",
-          "followUp": "your free time?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Which is more fun,",
-          "followUp": "What games do you like playing games indoors or playing playing? games outdoors? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "Where do you usually play",
-          "followUp": "these games?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image24.png){width=\"6.952617016622922in\"",
-          "followUp": "height=\"8.041967410323709in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "#",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 23,
-          "question": "TEST 25",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Which is more fun, playing games indoors or playing games outdoors? Why?",
+          "phase": "Phase 2",
+          "followUp": "What games do you like playing?"
         }
       ]
     }

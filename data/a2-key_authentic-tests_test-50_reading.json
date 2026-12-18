@@ -322,141 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What month of the",
-          "followUp": "What clothes do you wear in year is the coldest where you live? this month?",
-          "section": "Part 1 - The Weather"
+          "question": "What month of the year is the coldest where you live?",
+          "topic": "The Weather",
+          "followUp": "What clothes do you wear in this month?"
         },
         {
           "num": 2,
           "question": "What do you do when it rains?",
-          "followUp": "Who do you usually spend time with?",
-          "section": "Part 1 - The Weather"
+          "topic": "The Weather",
+          "followUp": "Who do you usually spend time with?"
         },
         {
           "num": 3,
-          "question": "How often does it",
-          "followUp": "What do people do when it snow where you live? snows?",
-          "section": "Part 1 - The Weather"
+          "question": "How often does it snow where you live?",
+          "topic": "The Weather",
+          "followUp": "What do people do when it snows?"
         },
         {
           "num": 4,
-          "question": "What is your favourite type of",
-          "followUp": "Why do you like this kind of weather? weather?",
-          "section": "Part 1 - The Weather"
+          "question": "What is your favourite type of weather?",
+          "topic": "The Weather",
+          "followUp": "Why do you like this kind of weather?"
         },
         {
           "num": 5,
-          "question": "Extended Response -- Where do you usually go? Please tell me something about what you do when the weather is good.",
-          "section": "Part 1 - The Weather"
+          "question": "Please tell me something about what you do when the weather is good.",
+          "topic": "The Weather",
+          "followUp": "Where do you usually go?"
         },
         {
           "num": 6,
-          "question": "How often do you",
-          "followUp": "Where do you usually go by travel by car? car?",
-          "section": "Part 1 - Transport"
+          "question": "How often do you travel by car?",
+          "topic": "Transport",
+          "followUp": "Where do you usually go by car?"
         },
         {
           "num": 7,
-          "question": "Who do you travel to school,",
-          "followUp": "What do you usually talk university or work with? about together?",
-          "section": "Part 1 - Transport"
+          "question": "Who do you travel to school, university or work with?",
+          "topic": "Transport",
+          "followUp": "What do you usually talk about together?"
         },
         {
           "num": 8,
-          "question": "How do you get to",
-          "followUp": "How long does the journey school, university or work? take?",
-          "section": "Part 1 - Transport"
+          "question": "How do you get to school, university or work?",
+          "topic": "Transport",
+          "followUp": "How long does the journey take?"
         },
         {
           "num": 9,
           "question": "Who can ride a bike in your family?",
-          "followUp": "Where does this person usually ride it?",
-          "section": "Part 1 - Transport"
+          "topic": "Transport",
+          "followUp": "Where does this person usually ride it?"
         },
         {
           "num": 10,
-          "question": "Extended Response -- Which type of transport do Please tell me something about people use most? transport in the place where you live.",
-          "section": "Part 1 - Transport"
-        },
+          "question": "Please tell me something about transport in the place where you live.",
+          "topic": "Transport",
+          "followUp": "Which type of transport do people use most?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different free-time activities. Do you like these different free-time activities? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\ **",
-          "section": "Part 1 - Transport"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think dancing is exciting?",
-          "followUp": "Why do you think dancing is exciting?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think dancing is exciting?"
         },
         {
-          "num": 13,
-          "question": "Do you think listening to music is",
-          "followUp": "Why do you think listening to nice? music is nice?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think listening to music is nice?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think listening to music is nice?"
         },
         {
-          "num": 14,
-          "question": "Do you think taking photographs is",
-          "followUp": "What can you do with your interesting? photographs?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think taking photographs is interesting?",
+          "phase": "Phase 1",
+          "followUp": "What can you do with your photographs?"
         },
         {
-          "num": 15,
-          "question": "Do you think playing the piano is",
-          "followUp": "Why do you think playing the boring? piano is boring?",
-          "section": "Part 2 - Phase 1"
+          "num": 4,
+          "question": "Do you think playing the piano is boring?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing the piano is boring?"
         },
         {
-          "num": 16,
+          "num": 5,
           "question": "Do you think riding a bike is fun?",
-          "followUp": "What can you do when you ride a bike?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "What can you do when you ride a bike?"
         },
         {
-          "num": 17,
-          "question": "Do you enjoy doing",
-          "followUp": "What activity do you like free-time activities indoors or doing there? outdoors? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you enjoy doing free-time activities indoors or outdoors? Why?",
+          "phase": "Phase 2",
+          "followUp": "What activity do you like doing there?"
         },
         {
-          "num": 18,
-          "question": "Who do you usually do this",
-          "followUp": "activity with?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you prefer doing",
-          "followUp": "What hobby do you like doing hobbies by yourself or with other this way? people? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "When do you usually do this",
-          "followUp": "hobby?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image50.png){width=\"10.18020450568679in\"",
-          "followUp": "height=\"5.450713035870516in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 51",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer doing hobbies by yourself or with other people? Why?",
+          "phase": "Phase 2",
+          "followUp": "What hobby do you like doing this way?"
         }
       ]
     }

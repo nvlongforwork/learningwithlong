@@ -322,143 +322,124 @@
       ]
     },
     {
-      "id": "speaking",
-      "title": "Speaking",
-      "questions": 22,
-      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "id": "speaking-part-1",
+      "title": "Speaking Part 1",
+      "questions": 10,
+      "instructions": "Answer each question below. Write at least 12 words for each answer.",
       "type": "free-writing",
       "minWords": 12,
       "items": [
         {
           "num": 1,
-          "question": "What kind of books",
-          "followUp": "Why do you enjoy reading do you enjoy reading? these books?",
-          "section": "Part 1 - Books"
+          "question": "What kind of books do you enjoy reading?",
+          "topic": "Books",
+          "followUp": "Why do you enjoy reading these books?"
         },
         {
           "num": 2,
-          "question": "What do you like best about this",
-          "followUp": "Which book of this kind do kind of book? you like best?",
-          "section": "Part 1 - Books"
+          "question": "What do you like best about this kind of book?",
+          "topic": "Books",
+          "followUp": "Which book of this kind do you like best?"
         },
         {
           "num": 3,
-          "question": "Where do you buy",
-          "followUp": "Who do you usually go there books? with?",
-          "section": "Part 1 - Books"
+          "question": "Where do you buy books?",
+          "topic": "Books",
+          "followUp": "Who do you usually go there with?"
         },
         {
           "num": 4,
           "question": "When do you read books?",
-          "followUp": "Where do you usually read them?",
-          "section": "Part 1 - Books"
+          "topic": "Books",
+          "followUp": "Where do you usually read them?"
         },
         {
           "num": 5,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "What did you like most about A:** Please tell me something about this book? the best book you've ever read.",
-          "section": "Part 1 - Books"
+          "question": "Please tell me something about the best book you've ever read.",
+          "topic": "Books",
+          "followUp": "What did you like most about this book?"
         },
         {
           "num": 6,
-          "question": "What do you like to",
-          "followUp": "Why do you like buying these buy when you go shopping? things?",
-          "section": "Part 1 - Shopping"
+          "question": "What do you like to buy when you go shopping?",
+          "topic": "Shopping",
+          "followUp": "Why do you like buying these things?"
         },
         {
           "num": 7,
-          "question": "How much do you usually spend per",
-          "followUp": "Where do you usually buy your month on clothes? clothes?",
-          "section": "Part 1 - Shopping"
+          "question": "How much do you usually spend per month on clothes?",
+          "topic": "Shopping",
+          "followUp": "Where do you usually buy your clothes?"
         },
         {
           "num": 8,
-          "question": "What is the most",
-          "followUp": "Why did you buy it? expensive thing you've ever bought?",
-          "section": "Part 1 - Shopping"
+          "question": "What is the most expensive thing you've ever bought?",
+          "topic": "Shopping",
+          "followUp": "Why did you buy it?"
         },
         {
           "num": 9,
           "question": "Where do you go shopping?",
-          "followUp": "Who do you usually go shopping with?",
-          "section": "Part 1 - Shopping"
+          "topic": "Shopping",
+          "followUp": "Who do you usually go shopping with?"
         },
         {
           "num": 10,
-          "question": "**Extended Response -- Candidate",
-          "followUp": "Where did you buy it? B:** Please describe something nice that you have bought recently.",
-          "section": "Part 1 - Shopping"
-        },
+          "question": "Please describe something nice that you have bought recently.",
+          "topic": "Shopping",
+          "followUp": "Where did you buy it?"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part-2",
+      "title": "Speaking Part 2",
+      "questions": 7,
+      "instructions": "Here are some pictures that show different activities you can do at a party. Do you like these different activities at a party? Say why or why not.\n\nAnswer each question below. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
         {
-          "num": 11,
-          "question": "**\\",
-          "section": "Part 1 - Shopping"
-        },
-        {
-          "num": 12,
+          "num": 1,
           "question": "Do you think dancing is fun?",
-          "followUp": "Why do you think dancing is fun?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think dancing is fun?"
         },
         {
-          "num": 13,
-          "question": "Do you think playing video games is",
-          "followUp": "Why do you think playing exciting? video games is exciting?",
-          "section": "Part 2 - Phase 1"
+          "num": 2,
+          "question": "Do you think playing video games is exciting?",
+          "phase": "Phase 1",
+          "followUp": "Why do you think playing video games is exciting?"
         },
         {
-          "num": 14,
-          "question": "Do you think playing board games is",
-          "followUp": "What can you do when you play interesting? board games?",
-          "section": "Part 2 - Phase 1"
+          "num": 3,
+          "question": "Do you think playing board games is interesting?",
+          "phase": "Phase 1",
+          "followUp": "What can you do when you play board games?"
         },
         {
-          "num": 15,
+          "num": 4,
           "question": "Do you think singing songs is nice?",
-          "followUp": "Why do you think singing songs is nice?",
-          "section": "Part 2 - Phase 1"
+          "phase": "Phase 1",
+          "followUp": "Why do you think singing songs is nice?"
         },
         {
-          "num": 16,
-          "question": "Do you think having a barbecue is",
-          "followUp": "What can you do at a boring? barbecue?",
-          "section": "Part 2 - Phase 1"
+          "num": 5,
+          "question": "Do you think having a barbecue is boring?",
+          "phase": "Phase 1",
+          "followUp": "What can you do at a barbecue?"
         },
         {
-          "num": 17,
-          "question": "Do you prefer to",
-          "followUp": "What can you do there at the have a party at home or in the party? countryside? Why?",
-          "section": "Part 2 - Phase 2"
+          "num": 6,
+          "question": "Do you prefer to have a party at home or in the countryside? Why?",
+          "phase": "Phase 2",
+          "followUp": "What can you do there at the party?"
         },
         {
-          "num": 18,
-          "question": "Who would you invite to the",
-          "followUp": "party?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 19,
-          "question": "Do you prefer",
-          "followUp": "What do you like doing with inviting only a few friends or a lot your guests? of people to your party? Why?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 20,
-          "question": "How many people would you",
-          "followUp": "invite?",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 21,
-          "question": "![](media/image36.png){width=\"6.941185476815398in\"",
-          "followUp": "height=\"8.78073053368329in\"}",
-          "section": "Part 2 - Phase 2"
-        },
-        {
-          "num": 22,
-          "question": "TEST 37",
-          "followUp": "Speaking Full Practice Test (10 mins)",
-          "section": "Part 2 - Phase 2"
+          "num": 7,
+          "question": "Do you prefer inviting only a few friends or a lot of people to your party? Why?",
+          "phase": "Phase 2",
+          "followUp": "What do you like doing with your guests?"
         }
       ]
     }
