@@ -699,7 +699,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
     }).catch(error => console.error('Không gửi được kết quả:', error));
 }
 
-const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxu-gYux9d5Sb7UH51133GY4hYAFHiigBLu49BtemHQkL5gOJUjejkvkbJgdGJly6Sp_A/exec';
+const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyMY4YQZ_CbYK8LQwhALm3Qn9f2zkeJI8x4qb3qkOid4ipiabNHfQAdGLuW6REYf7Dmcw/exec';
 
 function sendWritingToSheet(testTitle, parts, answers) {
     console.log('[Writing Sheet] Bắt đầu gửi. currentStudent:', currentStudent ? currentStudent.name : 'null');
