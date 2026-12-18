@@ -12,8 +12,8 @@
                     { id: 'de-1', name: 'Đề 1' },
                     { id: 'de-2', name: 'Đề 2' },
                     { id: 'de-3', name: 'Đề 3' },
-                    { id: 'de-5', name: 'Đề 5' },
-                    { id: 'de-6', name: 'Đề 6' }
+                    { id: 'de-4', name: 'Đề 4' },
+                    { id: 'de-5', name: 'Đề 5' }
                 ]
             },
             { id: 'lop-7', name: 'Lớp 7', subfolders: [] },
