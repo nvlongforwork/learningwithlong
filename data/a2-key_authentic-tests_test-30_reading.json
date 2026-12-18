@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 30 - Reading",
+  "title": "Test 30 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "as"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Questions 31\n\nYou want to invite your English friend, Hannah, to your birthday party.\n\nWrite her an email.\n\nIn your email:\n\n• invite Hannah to your birthday party\n\n• say when and where it is\n\n• tell her if she should bring anything.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n\n{width=\"6.8909722222222225in\"\nheight=\"2.0027777777777778in\"}\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

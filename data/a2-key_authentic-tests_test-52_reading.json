@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 52 - Reading",
+  "title": "Test 52 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "but / however / although"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "You visited a city in your country last weekend.\n\nWrite an email to your English friend, Alex.\n\nIn your email:\n\n- say which city you visited\n\n- tell Alex how you travelled there\n\n- explain what you did in the city.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\n\nWrite the story shown in the pictures. Write 35 words or more.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.8590277777777777in\"}",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 1 - Reading",
+  "title": "Test 1 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "what"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read this email from your English friend, Francis.\n\nFrom: Francis\nTo:\nSubject: This weekend\n\nHi,\n\nIt's great that you're free to meet me this weekend. I have a few\nquestions. Where is the best place in your town to meet? What would you\nlike to do? And shall I bring anything?\n\nWrite soon!\nFrancis\n\nWrite an email to Francis and answer his questions. Write **25 words or\nmore**.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n{width=\"6.994453193350831in\"\nheight=\"1.5538385826771655in\"}\n\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

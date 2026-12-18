@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 23 - Reading",
+  "title": "Test 23 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "What"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read the email from your English friend, Spencer.\n\nFrom: Spencer\nTo:\n\nI've just got a great new game on my phone. It's called *SurfzUp*.\nWhat's your favourite game on your phone? Why do you like it? How often\ndo you play it?\n\nWrite an email to Spencer and answer the questions.\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.7013888888888888in\"}\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

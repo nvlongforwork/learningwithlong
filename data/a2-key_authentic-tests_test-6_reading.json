@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 6 - Reading",
+  "title": "Test 6 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "on / most"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read the email from your English friend Joe.\n\nHi,\n\nSorry, I know I said I can meet you tomorrow afternoon, but I can't. Can\nwe meet next week instead? When are you free? And where is a good place\nto meet?\n\nCheers,\nJoe\n\nWrite an email to Joe and answer the questions. Write **25 words or\nmore**.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.4840277777777777in\"}\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

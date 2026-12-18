@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 19 - Reading",
+  "title": "Test 19 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "will / can / shall"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "You are going on a school trip to Iceland. Write an email to your\nEnglish friend Bobby.\n\nIn your email:\n\n- tell Bobby how you feel about the trip\n\n- say what clothes you will take with you\n\n- suggest a time to meet at the airport\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.7409722222222221in\"}\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

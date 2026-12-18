@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 49 - Reading",
+  "title": "Test 49 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "but / although / though / however"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read the email from your English friend, Pat.\n\nFrom: Pat\n\nPlease tell me about the picnic on Saturday. What time is it? Where\nshall we meet? What do I need to bring?\n\nPat\n\nWrite an email to Pat and answer the questions.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\n\nWrite the story shown in the pictures.\n\nWrite 35 words or more.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.8576388888888888in\"}",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

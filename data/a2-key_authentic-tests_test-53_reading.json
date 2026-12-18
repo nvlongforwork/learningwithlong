@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 53 - Reading",
+  "title": "Test 53 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "you"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read the email from your English friend, Chris.\n\nFrom: Chris\n\nThanks for inviting me to your party next Saturday. Where will it be?\nWhat time will it start? What do I need to wear?\n\nChris\n\nWrite an email to Chris and answer the questions.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\n\nWrite the story shown in the pictures.\n\nWrite 35 words or more.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.8152777777777778in\"}",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 10 - Reading",
+  "title": "Test 10 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "If / When"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "It is World Book Day tomorrow. You must go to school as a character from\na book. Write an email to your English friend, Sam, about it.\n\nSay:\n\n- which character you are going as\n\n- why you are going as that character\n\n- what you are going to wear.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

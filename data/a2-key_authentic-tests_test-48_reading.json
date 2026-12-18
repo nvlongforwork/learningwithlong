@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 48 - Reading",
+  "title": "Test 48 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "if"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "You took part in a sports competition at the weekend.\n\nWrite an email to your English friend, Robbie.\n\nIn your email:\n\n- say which sport the competition was for\n\n- explain how you felt at the start of the competition\n\n- say how well you did in the competition.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\n\nWrite the story shown in the pictures.\n\nWrite 35 words or more.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.8472222222222223in\"}",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

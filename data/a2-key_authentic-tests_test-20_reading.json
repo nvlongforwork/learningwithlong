@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 20 - Reading",
+  "title": "Test 20 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "when / after"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "You are going to move to a new town where your English friend Alfie\nlives.\nWrite an email to Alfie.\n\nIn your email:\n\n- tell Alfie that you'll move to his town\n\n- explain why you'll move there\n\n- ask Alfie if you can meet\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.7368055555555555in\"}\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

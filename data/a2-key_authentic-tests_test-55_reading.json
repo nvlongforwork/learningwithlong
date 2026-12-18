@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 55 - Reading",
+  "title": "Test 55 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "as"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "You would like to go to the countryside this weekend.\n\nWrite an email to your English friend, Jerry.\n\nIn your email:\n\n- ask Jerry to go with you\n\n- tell Jerry what activities you'll do\n\n- say who else you've asked to come.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\n\nWrite the story shown in the pictures. Write 35 words or more.\n\n{width=\"6.8909722222222225in\"\nheight=\"1.8256944444444445in\"}",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

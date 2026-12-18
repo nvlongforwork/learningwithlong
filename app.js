@@ -3280,7 +3280,7 @@ function openReadingTest(data, title) {
         } else if (part.type === 'picture-story-write') {
             readingAnswers[i] = [''];
         } else if (part.type === 'free-writing') {
-            readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : [];
+            readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : [''];
         } else if (part.type === 'multiple-choice-abc') {
             readingAnswers[i] = part.items.map(() => -1);
         } else if (part.type === 'fill-blank') {
@@ -4376,24 +4376,41 @@ function selectWritingBand(criteriaIdx, band, el) {
 function renderFreeWriting(part) {
     const content = document.getElementById('reading-content');
     const answers = readingAnswers[activeReadingPart];
+    const instrHtml = part.instructions.replace(/\n\n/g, '</p><p class="mb-2">').replace(/\n/g, '<br>');
     let html = `<div class="w-full">
-        <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>`;
-    (part.sampleAnswers || []).forEach((item, i) => {
+        <div class="bg-blue-50 rounded-2xl p-5 border border-blue-200 mb-4" style="font-size:20px;line-height:1.7"><p class="mb-2">${instrHtml}</p></div>`;
+    if (part.sampleAnswers && part.sampleAnswers.length) {
+        part.sampleAnswers.forEach((item, i) => {
+            if (readingSubmitted) {
+                html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3" style="font-size:20px;">
+                    <span class="font-bold text-turtle-600 mr-2">${item.num}.</span>
+                    <span class="text-slate-700">${item.question}</span>
+                    <div class="mt-2 px-3 py-2 rounded-lg bg-blue-50 text-slate-700 font-medium">${answers[i] || '<span class="text-slate-400 italic">—</span>'}</div>
+                    <div class="mt-1 text-sm text-blue-600"><i class="fa-solid fa-lightbulb mr-1"></i> Sample: ${item.sample}</div>
+                </div>`;
+            } else {
+                html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3" style="font-size:20px;">
+                    <span class="font-bold text-turtle-600 mr-2">${item.num}.</span>
+                    <span class="text-slate-700">${item.question}</span>
+                    <input type="text" value="${answers[i] || ''}" oninput="readingAnswers[${activeReadingPart}][${i}]=this.value" placeholder="Write your answer..." class="mt-2 px-3 py-2 border-2 border-slate-200 rounded-lg focus:outline-none focus:border-turtle-400 font-medium" style="font-size:20px;width:100%;max-width:420px;">
+                </div>`;
+            }
+        });
+    } else {
+        const wc = (answers[0] || '').trim().split(/\s+/).filter(w => w).length;
+        const minW = part.minWords || 0;
         if (readingSubmitted) {
-            html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3" style="font-size:20px;">
-                <span class="font-bold text-turtle-600 mr-2">${item.num}.</span>
-                <span class="text-slate-700">${item.question}</span>
-                <div class="mt-2 px-3 py-2 rounded-lg bg-blue-50 text-slate-700 font-medium">${answers[i] || '<span class="text-slate-400 italic">—</span>'}</div>
-                <div class="mt-1 text-sm text-blue-600"><i class="fa-solid fa-lightbulb mr-1"></i> Sample: ${item.sample}</div>
+            html += `<div class="bg-white rounded-xl p-5 border shadow-sm mb-3" style="font-size:20px;">
+                <div class="whitespace-pre-wrap text-slate-700 leading-relaxed">${answers[0] || '<span class="text-slate-400 italic">— Chưa viết —</span>'}</div>
+                <div class="mt-2 text-sm text-slate-500"><i class="fa-solid fa-font mr-1"></i> ${wc} từ</div>
             </div>`;
         } else {
-            html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3" style="font-size:20px;">
-                <span class="font-bold text-turtle-600 mr-2">${item.num}.</span>
-                <span class="text-slate-700">${item.question}</span>
-                <input type="text" value="${answers[i] || ''}" oninput="readingAnswers[${activeReadingPart}][${i}]=this.value" placeholder="Write your answer..." class="mt-2 px-3 py-2 border-2 border-slate-200 rounded-lg focus:outline-none focus:border-turtle-400 font-medium" style="font-size:20px;width:100%;max-width:420px;">
+            html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3">
+                <textarea oninput="readingAnswers[${activeReadingPart}][0]=this.value; const wc=this.value.trim().split(/\\s+/).filter(w=>w).length; this.nextElementSibling.innerHTML='<i class=\\'fa-solid fa-font mr-1\\'></i> '+wc+'/${minW} từ'; this.nextElementSibling.className=wc>=${minW}?'mt-2 text-sm text-green-600 font-medium':'mt-2 text-sm text-orange-500 font-medium'" rows="8" placeholder="Viết bài của bạn tại đây..." class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:outline-none focus:border-turtle-400 font-medium resize-y" style="font-size:20px;line-height:1.7;min-height:200px">${answers[0] || ''}</textarea>
+                <div class="mt-2 text-sm ${wc >= minW ? 'text-green-600 font-medium' : 'text-orange-500 font-medium'}"><i class="fa-solid fa-font mr-1"></i> ${wc}/${minW} từ</div>
             </div>`;
         }
-    });
+    }
     if (readingSubmitted) {
         html += `<button onclick="downloadWritingDoc(readingData.parts[${activeReadingPart}], readingAnswers[${activeReadingPart}])" class="mt-4 w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-md flex items-center justify-center gap-2" style="font-size:20px;">
             <i class="fa-solid fa-file-word"></i> Tải bài viết (Word)
@@ -5380,7 +5397,7 @@ function openFullTest(lisData, readData, title) {
         else if (part.type === 'reading-match-persons') readingAnswers[i] = part.items.map(() => '');
         else if (part.type === 'drag-match-letters') readingAnswers[i] = part.answers.map(() => '');
         else if (part.type === 'picture-story-write') readingAnswers[i] = [''];
-        else if (part.type === 'free-writing') readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : [];
+        else if (part.type === 'free-writing') readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : [''];
         else if (part.type === 'multiple-choice-abc') readingAnswers[i] = part.items.map(() => -1);
         else if (part.type === 'fill-blank') readingAnswers[i] = part.rows.map(() => '');
     });

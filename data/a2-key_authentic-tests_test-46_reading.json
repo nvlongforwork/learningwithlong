@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 46 - Reading",
+  "title": "Test 46 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "there"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read the email from your English friend, Andi.\n\nFrom: Andi\n\nI want to find a good website for listening to music. What is your\nfavourite music website? Why do you like it? How much does it cost to\nuse?\n\nWrite an email to Andi and answer the questions.\n\nWrite 25 words or more.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\n\nWrite the story shown in the pictures.\n\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }

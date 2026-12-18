@@ -1,6 +1,6 @@
 {
   "type": "reading-test",
-  "title": "Test 2 - Reading",
+  "title": "Test 2 - Reading & Writing",
   "parts": [
     {
       "id": "part1",
@@ -291,6 +291,33 @@
         {
           "num": 30,
           "answer": "of"
+        }
+      ]
+    },
+    {
+      "id": "part6",
+      "title": "Part 6",
+      "questions": 1,
+      "instructions": "Read the email from your English friend Sam.\n\nHi,\n\nI want to ask you something. I'm really bored. Can I borrow something to\nread from you? What do you think I will enjoy? And when would you like\nit back?\n\nI hope that's OK. Cheers!\nSam\n\nWrite an email to Sam and answer the questions. Write **25 words or\nmore**.",
+      "type": "free-writing",
+      "minWords": 25,
+      "items": [
+        {
+          "num": 31,
+          "type": "email"
+        }
+      ]
+    },
+    {
+      "id": "part7",
+      "title": "Part 7",
+      "questions": 1,
+      "instructions": "Look at the three pictures.\nWrite the story shown in the pictures.\n{width=\"6.8909722222222225in\"\nheight=\"1.8395833333333333in\"}\n\nWrite 35 words or more.",
+      "type": "picture-story-write",
+      "minWords": 35,
+      "items": [
+        {
+          "num": 32
         }
       ]
     }
