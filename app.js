@@ -2020,9 +2020,18 @@ const numberWords = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eigh
 const digitWords = Object.fromEntries(Object.entries(numberWords).map(([k,v])=>[String(v),k]));
 function wordToDigit(s) { return s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/gi, m => String(numberWords[m.toLowerCase()])); }
 function digitToWord(s) { return s.replace(/\b(\d+)\b/g, m => digitWords[m] || m); }
+function normalizeText(s) {
+    return s.replace(/[\u2018\u2019\u201A\u0060\u00B4]/g, "'")
+            .replace(/[\u201C\u201D\u201E]/g, '"')
+            .replace(/[\u2013\u2014]/g, '-')
+            .replace(/\s+/g, ' ')
+            .toLowerCase().trim();
+}
 function matchAnswer(userAns, correctAns) {
-    const u = userAns.toLowerCase().trim(), c = correctAns.toLowerCase().trim();
+    const u = normalizeText(userAns), c = normalizeText(correctAns);
     if (u === c) return true;
+    const uNoPunct = u.replace(/[.,!?;:]+$/g, ''), cNoPunct = c.replace(/[.,!?;:]+$/g, '');
+    if (uNoPunct === cNoPunct) return true;
     if (wordToDigit(u) === wordToDigit(c)) return true;
     if (digitToWord(u) === c || wordToDigit(u) === c) return true;
     return false;
