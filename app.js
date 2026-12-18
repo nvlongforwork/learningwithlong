@@ -1844,6 +1844,7 @@ function handleViolation() {
             allowOutsideClick: false
         }).then(() => {
             violationDialogOpen = false;
+            dismissLockscreen();
             forceAutoSubmit = true;
             if (document.getElementById('view-fulltest').classList.contains('active') && !ftSubmitted) { doSubmitFullTest(); }
             else if (document.getElementById('view-listening').classList.contains('active') && !listeningSubmitted) { submitListeningTest(); }
@@ -1861,14 +1862,49 @@ function handleViolation() {
             allowOutsideClick: false
         }).then(() => {
             violationDialogOpen = false;
+            document.getElementById('lockscreen-overlay').classList.remove('active');
             enterFullscreen();
         });
     }
 }
 
+function dismissLockscreen() {
+    document.getElementById('lockscreen-overlay').classList.remove('active');
+    document.body.style.filter = '';
+}
+
 document.addEventListener('visibilitychange', function() {
-    if (document.hidden) return;
-    handleViolation();
+    if (!isTestActive() || isTeacherMode) return;
+    if (document.hidden) {
+        document.getElementById('lockscreen-overlay').classList.add('active');
+        document.body.style.filter = 'blur(30px)';
+    } else {
+        document.body.style.filter = '';
+        handleViolation();
+    }
+});
+
+window.addEventListener('blur', function() {
+    if (!isTestActive() || isTeacherMode) return;
+    document.getElementById('lockscreen-overlay').classList.add('active');
+    document.body.style.filter = 'blur(30px)';
+});
+
+window.addEventListener('focus', function() {
+    if (!isTestActive() || isTeacherMode) return;
+    document.body.style.filter = '';
+    if (!violationDialogOpen) handleViolation();
+});
+
+window.addEventListener('pagehide', function(e) {
+    if (isTestActive() && !isTeacherMode) e.preventDefault();
+});
+
+window.addEventListener('beforeunload', function(e) {
+    if (isTestActive() && !isTeacherMode) {
+        e.preventDefault();
+        e.returnValue = '';
+    }
 });
 
 // --- CHỐNG COPY & CHỤP MÀN HÌNH ---
@@ -1921,6 +1957,7 @@ function enterFullscreen() {
 function exitFullscreen() {
     fullscreenActive = false;
     toggleAntiCopy(false);
+    dismissLockscreen();
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     else if (document.webkitFullscreenElement && document.webkitExitFullscreen) document.webkitExitFullscreen();
 }

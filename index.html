@@ -315,6 +315,14 @@
     </section>
 
     <!-- App JavaScript -->
+    <div id="lockscreen-overlay" style="display:none;position:fixed;inset:0;z-index:99999;background:#000;align-items:center;justify-content:center;flex-direction:column;color:#fff;font-size:24px;text-align:center;padding:20px;">
+        <i class="fas fa-lock" style="font-size:64px;margin-bottom:20px;color:#f59e0b;"></i>
+        <p style="font-size:24px;font-weight:bold;margin-bottom:10px;">Quay lại làm bài!</p>
+        <p style="font-size:20px;color:#ccc;">Không được chuyển ứng dụng trong khi làm bài.</p>
+    </div>
+    <style>
+        #lockscreen-overlay.active { display:flex !important; }
+    </style>
     <script src="app.js"></script>
     <script src="moet-module.js"></script>
     <script src="ket-authentic-tests.js"></script>
