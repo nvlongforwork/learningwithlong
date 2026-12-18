@@ -702,7 +702,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxu-gYux9d5Sb7UH51133GY4hYAFHiigBLu49BtemHQkL5gOJUjejkvkbJgdGJly6Sp_A/exec';
 
 function sendWritingToSheet(testTitle, parts, answers) {
-    if (!currentStudent || isTeacherMode) return;
+    if (!currentStudent) return;
     const writings = [];
     parts.forEach((part, i) => {
         if (part.type === 'picture-story-write') {
@@ -717,18 +717,23 @@ function sendWritingToSheet(testTitle, parts, answers) {
     if (!writings.length) return;
 
     const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
+    const payload = JSON.stringify({
+        studentCode: currentStudent.code || '',
+        studentName: currentStudent.name || '',
+        exerciseName: materialName + ' - ' + testTitle,
+        writings: writings
+    });
     fetch(WRITING_WEB_APP_URL, {
         method: 'POST',
-        mode: 'no-cors',
-        keepalive: true,
+        redirect: 'follow',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({
-            studentCode: currentStudent.code || '',
-            studentName: currentStudent.name || '',
-            exerciseName: materialName + ' - ' + testTitle,
-            writings: writings
-        })
-    }).catch(err => console.error('Không gửi được bài viết:', err));
+        body: payload
+    }).then(r => { if (r.ok) console.log('Đã gửi bài viết lên Google Sheet'); else console.error('Lỗi gửi bài viết:', r.status); })
+      .catch(err => {
+        console.error('Fetch failed, trying no-cors fallback:', err);
+        fetch(WRITING_WEB_APP_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: payload })
+            .catch(e2 => console.error('Fallback cũng thất bại:', e2));
+    });
 }
 
 const shieldThresholds = {
