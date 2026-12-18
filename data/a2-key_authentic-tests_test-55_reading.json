@@ -320,6 +320,138 @@
           "num": 32
         }
       ]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "questions": 21,
+      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "Which part of your",
+          "followUp": "Why do you like this part of home do you like best? your home?",
+          "section": "Part 1 - Your Home"
+        },
+        {
+          "num": 2,
+          "question": "How many people live in your home?",
+          "followUp": "Who do you live with?",
+          "section": "Part 1 - Your Home"
+        },
+        {
+          "num": 3,
+          "question": "What can you see",
+          "followUp": "What do you like looking at from your bedroom window? most?",
+          "section": "Part 1 - Your Home"
+        },
+        {
+          "num": 4,
+          "question": "Where do you usually use your",
+          "followUp": "What do you usually do on computer in your home? your computer?",
+          "section": "Part 1 - Your Home"
+        },
+        {
+          "num": 5,
+          "question": "Extended Response -- What do you usually do in Please tell me something about your this room? living room.",
+          "section": "Part 1 - Your Home"
+        },
+        {
+          "num": 6,
+          "question": "What do you like",
+          "followUp": "Who do you usually do this doing in your free time? with?",
+          "section": "Part 1 - Free Time"
+        },
+        {
+          "num": 7,
+          "question": "Who did you spend your free time with",
+          "followUp": "What did you do together? last weekend?",
+          "section": "Part 1 - Free Time"
+        },
+        {
+          "num": 8,
+          "question": "How often do you go",
+          "followUp": "Who do you usually go with? to the cinema?",
+          "section": "Part 1 - Free Time"
+        },
+        {
+          "num": 9,
+          "question": "What type of film do you like best?",
+          "followUp": "Why do you like this type of film?",
+          "section": "Part 1 - Free Time"
+        },
+        {
+          "num": 10,
+          "question": "Extended Response -- When do you usually listen to Please tell me something about the this music? music that you like.",
+          "section": "Part 1 - Free Time"
+        },
+        {
+          "num": 11,
+          "question": "**\\",
+          "section": "Part 1 - Free Time"
+        },
+        {
+          "num": 12,
+          "question": "Do you think skiing is exciting?",
+          "followUp": "Why do you think skiing is exciting?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 13,
+          "question": "Do you think going in a boat is fun?",
+          "followUp": "What can you do when you go in a boat?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 14,
+          "question": "Do you think walking in the",
+          "followUp": "Why do you think walking in countryside is healthy? the countryside is healthy?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 15,
+          "question": "Do you think swimming in a river is",
+          "followUp": "Why do you think swimming in dangerous? a river is dangerous?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 16,
+          "question": "Do you think fishing in a lake is",
+          "followUp": "What can you do while fishing boring? in a lake?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 17,
+          "question": "Do you prefer",
+          "followUp": "What do you like doing there? spending time in the countryside or the city? Why?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 18,
+          "question": "Who do you usually spend time",
+          "followUp": "there with?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 19,
+          "question": "Do you ever go to",
+          "followUp": "What do you usually do the countryside with your friends? together? Why or why not?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 20,
+          "question": "When do you usually go there?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 21,
+          "question": "![](media/image55.png){width=\"10.075990813648295in\"",
+          "followUp": "height=\"5.496456692913386in\"}",
+          "section": "Part 2 - Phase 2"
+        }
+      ]
     }
   ]
 }

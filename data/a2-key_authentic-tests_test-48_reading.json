@@ -320,6 +320,118 @@
           "num": 32
         }
       ]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "questions": 17,
+      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "What do you like doing outdoors in your area?",
+          "followUp": "Who do you usually do this with?",
+          "section": "Part 1 - The Area Where You Live"
+        },
+        {
+          "num": 2,
+          "question": "How do you travel in the area where you live?",
+          "followUp": "Where do you usually go this way?",
+          "section": "Part 1 - The Area Where You Live"
+        },
+        {
+          "num": 3,
+          "question": "Where is the best place to go in the evening in your area?",
+          "followUp": "Why do you like going there?",
+          "section": "Part 1 - The Area Where You Live"
+        },
+        {
+          "num": 4,
+          "question": "What is the traffic like where you live?",
+          "followUp": "When is the traffic usually busy?",
+          "section": "Part 1 - The Area Where You Live"
+        },
+        {
+          "num": 5,
+          "question": "Please tell me something about the people who live near you.",
+          "followUp": "What do you like about your neighbours?",
+          "section": "Part 1 - The Area Where You Live"
+        },
+        {
+          "num": 6,
+          "question": "What kind of clothes do you wear when you do sport?",
+          "followUp": "Why are these clothes good for sport?",
+          "section": "Part 1 - Clothes"
+        },
+        {
+          "num": 7,
+          "question": "Who do you go shopping for clothes with?",
+          "followUp": "Where do you usually go together?",
+          "section": "Part 1 - Clothes"
+        },
+        {
+          "num": 8,
+          "question": "Where do you buy your clothes?",
+          "followUp": "What clothes do you usually buy there?",
+          "section": "Part 1 - Clothes"
+        },
+        {
+          "num": 9,
+          "question": "What clothes do you wear when you are at home?",
+          "followUp": "Why do you like wearing these clothes at home?",
+          "section": "Part 1 - Clothes"
+        },
+        {
+          "num": 10,
+          "question": "Please tell me something about the clothes you wear when you go to parties.",
+          "followUp": "Where do you usually buy your party clothes?",
+          "section": "Part 1 - Clothes"
+        },
+        {
+          "num": 11,
+          "question": "Do you think fruit is healthy? Say why or why not.",
+          "followUp": "Why do you think fruit is healthy?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 12,
+          "question": "Do you think fast food is expensive? Say why or why not.",
+          "followUp": "Why do you think fast food is expensive?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 13,
+          "question": "Do you think cake is nice? Say why or why not.",
+          "followUp": "Why do you think cake is nice?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 14,
+          "question": "Do you think pizza is popular? Say why or why not.",
+          "followUp": "Why do you think pizza is popular?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 15,
+          "question": "Do you think vegetables are boring? Say why or why not.",
+          "followUp": "What can you do to make vegetables more interesting?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 16,
+          "question": "Do you prefer having a large meal or just a snack at lunchtime? Why?",
+          "followUp": "What do you usually eat for lunch?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 17,
+          "question": "Do you prefer eating inside or outside? Why?",
+          "followUp": "Who do you usually eat with?",
+          "section": "Part 2 - Phase 2"
+        }
+      ]
     }
   ]
 }

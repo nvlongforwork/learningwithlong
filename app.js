@@ -3280,7 +3280,7 @@ function openReadingTest(data, title) {
         } else if (part.type === 'picture-story-write') {
             readingAnswers[i] = [''];
         } else if (part.type === 'free-writing') {
-            readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : [''];
+            readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : (part.items ? part.items.map(() => '') : ['']);
         } else if (part.type === 'multiple-choice-abc') {
             readingAnswers[i] = part.items.map(() => -1);
         } else if (part.type === 'fill-blank') {
@@ -4396,6 +4396,33 @@ function renderFreeWriting(part) {
                 </div>`;
             }
         });
+    } else if (part.items && part.items.length) {
+        const minW = part.minWords || 12;
+        let currentSection = '';
+        part.items.forEach((item, i) => {
+            if (item.section && item.section !== currentSection) {
+                currentSection = item.section;
+                html += `<div class="bg-indigo-50 rounded-xl px-4 py-3 mb-3 border border-indigo-200" style="font-size:20px;"><i class="fa-solid fa-comments mr-2 text-indigo-500"></i><b class="text-indigo-700">${currentSection}</b></div>`;
+            }
+            const wc = (answers[i] || '').trim().split(/\s+/).filter(w => w).length;
+            if (readingSubmitted) {
+                html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3" style="font-size:20px;">
+                    <span class="font-bold text-turtle-600 mr-2">${item.num}.</span>
+                    <span class="text-slate-700">${item.question}</span>
+                    ${item.followUp ? '<div class="mt-1 text-slate-500" style="font-size:18px;"><i class="fa-solid fa-arrow-right mr-1"></i> Follow-up: ' + item.followUp + '</div>' : ''}
+                    <div class="mt-2 px-3 py-2 rounded-lg bg-blue-50 text-slate-700 font-medium whitespace-pre-wrap">${answers[i] || '<span class="text-slate-400 italic">—</span>'}</div>
+                    <div class="mt-1 text-sm text-slate-500"><i class="fa-solid fa-font mr-1"></i> ${wc} từ</div>
+                </div>`;
+            } else {
+                html += `<div class="bg-white rounded-xl p-4 border shadow-sm mb-3" style="font-size:20px;">
+                    <span class="font-bold text-turtle-600 mr-2">${item.num}.</span>
+                    <span class="text-slate-700">${item.question}</span>
+                    ${item.followUp ? '<div class="mt-1 text-slate-500" style="font-size:18px;"><i class="fa-solid fa-arrow-right mr-1"></i> Follow-up: ' + item.followUp + '</div>' : ''}
+                    <textarea oninput="readingAnswers[${activeReadingPart}][${i}]=this.value; const wc=this.value.trim().split(/\\s+/).filter(w=>w).length; this.nextElementSibling.innerHTML='<i class=\\'fa-solid fa-font mr-1\\'></i> '+wc+'/${minW} từ'; this.nextElementSibling.className=wc>=${minW}?'mt-2 text-sm text-green-600 font-medium':'mt-2 text-sm text-orange-500 font-medium'" rows="3" placeholder="Write your answer here..." class="mt-2 w-full px-3 py-2 border-2 border-slate-200 rounded-lg focus:outline-none focus:border-turtle-400 font-medium resize-y" style="font-size:20px;line-height:1.6;min-height:80px">${answers[i] || ''}</textarea>
+                    <div class="mt-2 text-sm ${wc >= minW ? 'text-green-600 font-medium' : 'text-orange-500 font-medium'}"><i class="fa-solid fa-font mr-1"></i> ${wc}/${minW} từ</div>
+                </div>`;
+            }
+        });
     } else {
         const wc = (answers[0] || '').trim().split(/\s+/).filter(w => w).length;
         const minW = part.minWords || 0;
@@ -4763,7 +4790,7 @@ function submitReadingTest() {
                 if (wc < part.minWords) shortParts.push({ idx: i, title: part.title || ('Part ' + (i+1)), wc, min: part.minWords });
             } else if (part.type === 'free-writing') {
                 if (Array.isArray(ans)) {
-                    const items = part.sampleAnswers || [];
+                    const items = part.sampleAnswers || part.items || [];
                     ans.forEach((a, j) => {
                         const minW = (items[j] && items[j].minWords) || part.minWords;
                         const wc = (a || '').split(/\s+/).filter(w => w).length;
@@ -5397,7 +5424,7 @@ function openFullTest(lisData, readData, title) {
         else if (part.type === 'reading-match-persons') readingAnswers[i] = part.items.map(() => '');
         else if (part.type === 'drag-match-letters') readingAnswers[i] = part.answers.map(() => '');
         else if (part.type === 'picture-story-write') readingAnswers[i] = [''];
-        else if (part.type === 'free-writing') readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : [''];
+        else if (part.type === 'free-writing') readingAnswers[i] = part.sampleAnswers ? part.sampleAnswers.map(() => '') : (part.items ? part.items.map(() => '') : ['']);
         else if (part.type === 'multiple-choice-abc') readingAnswers[i] = part.items.map(() => -1);
         else if (part.type === 'fill-blank') readingAnswers[i] = part.rows.map(() => '');
     });
@@ -5722,7 +5749,7 @@ function submitFullTest() {
                 if (wc < part.minWords) shortParts.push({ idx: i, title: part.title || ('Part ' + (i+1)), wc, min: part.minWords });
             } else if (part.type === 'free-writing') {
                 if (Array.isArray(ans)) {
-                    const items = part.sampleAnswers || [];
+                    const items = part.sampleAnswers || part.items || [];
                     ans.forEach((a, j) => {
                         const minW = (items[j] && items[j].minWords) || part.minWords;
                         const wc = (a || '').split(/\s+/).filter(w => w).length;

@@ -320,6 +320,145 @@
           "num": 32
         }
       ]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "questions": 22,
+      "instructions": "Answer each question. Write at least 12 words for each answer.",
+      "type": "free-writing",
+      "minWords": 12,
+      "items": [
+        {
+          "num": 1,
+          "question": "What do you usually",
+          "followUp": "Who do you usually have have for breakfast? breakfast with?",
+          "section": "Part 1 - Food"
+        },
+        {
+          "num": 2,
+          "question": "What do you like drinking with your",
+          "followUp": "Why do you like this drink? meals?",
+          "section": "Part 1 - Food"
+        },
+        {
+          "num": 3,
+          "question": "Where do you have",
+          "followUp": "What do you usually eat lunch on weekdays? there?",
+          "section": "Part 1 - Food"
+        },
+        {
+          "num": 4,
+          "question": "When do you usually have dinner?",
+          "followUp": "Who do you usually have dinner with?",
+          "section": "Part 1 - Food"
+        },
+        {
+          "num": 5,
+          "question": "Extended Response -- Where did you eat this food? Please tell me something about the most delicious food you've ever eaten.",
+          "section": "Part 1 - Food"
+        },
+        {
+          "num": 6,
+          "question": "When do you usually",
+          "followUp": "Who do you usually go out go out? with?",
+          "section": "Part 1 - Going Out"
+        },
+        {
+          "num": 7,
+          "question": "What do you like doing when you go",
+          "followUp": "Why do you enjoy doing this? out?",
+          "section": "Part 1 - Going Out"
+        },
+        {
+          "num": 8,
+          "question": "Who do you go out",
+          "followUp": "What do you usually do with? together?",
+          "section": "Part 1 - Going Out"
+        },
+        {
+          "num": 9,
+          "question": "Where do you usually go when you go",
+          "followUp": "Why do you like going there? out?",
+          "section": "Part 1 - Going Out"
+        },
+        {
+          "num": 10,
+          "question": "Extended Response -- Which activity do you like Please tell me something about the best? things you like doing when you go out.",
+          "section": "Part 1 - Going Out"
+        },
+        {
+          "num": 11,
+          "question": "**\\",
+          "section": "Part 1 - Going Out"
+        },
+        {
+          "num": 12,
+          "question": "Do you think beach holidays are",
+          "followUp": "Why do you think beach expensive? holidays are expensive?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 13,
+          "question": "Do you think holidays in the",
+          "followUp": "What can you do in the countryside are boring? countryside?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 14,
+          "question": "Do you think city holidays are",
+          "followUp": "What can you do on a city interesting? holiday?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 15,
+          "question": "Do you think skiing holidays are",
+          "followUp": "Why do you think skiing dangerous? holidays are dangerous?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 16,
+          "question": "Do you think camping holidays are",
+          "followUp": "What can you do on a camping fun? holiday?",
+          "section": "Part 2 - Phase 1"
+        },
+        {
+          "num": 17,
+          "question": "Do you prefer going",
+          "followUp": "Where do you like going with on holiday with your family or with them? your friends? Why?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 18,
+          "question": "What do you enjoy doing with",
+          "followUp": "them?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 19,
+          "question": "Do you prefer winter",
+          "followUp": "What do you usually do during or summer holidays? Why? this kind of holiday?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 20,
+          "question": "Where would you like to go on",
+          "followUp": "your next holiday?",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 21,
+          "question": "![](media/image26.png){width=\"10.033806867891514in\"",
+          "followUp": "height=\"6.916379046369204in\"}",
+          "section": "Part 2 - Phase 2"
+        },
+        {
+          "num": 22,
+          "question": "TEST 27",
+          "followUp": "Speaking Full Practice Test (10 mins)",
+          "section": "Part 2 - Phase 2"
+        }
+      ]
     }
   ]
 }
