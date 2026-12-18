@@ -3,13 +3,17 @@
     const material = materialsData.find(item => item.id === 'a2-key');
     const folder = {
         id: 'authentic-tests', name: 'AUTHENTIC TESTS',
-        subfolders: ['reading', 'listening'].flatMap(skill =>
-            [1, 2, 3, 4, 5].map(number => ({
-                id: `${skill}-part-${number}`,
-                name: `${skill === 'reading' ? 'Reading' : 'Listening'} Part ${number}`,
-                skill, number
-            }))
-        )
+        subfolders: [
+            ...['reading', 'listening'].flatMap(skill =>
+                [1, 2, 3, 4, 5].map(number => ({
+                    id: `${skill}-part-${number}`,
+                    name: `${skill === 'reading' ? 'Reading' : 'Listening'} Part ${number}`,
+                    skill, number
+                }))
+            ),
+            { id: 'writing-part-6', name: 'Writing Part 6', skill: 'writing', number: 6 },
+            { id: 'writing-part-7', name: 'Writing Part 7', skill: 'writing', number: 7 }
+        ]
     };
     if (!material || material.folders.some(item => item.id === folder.id)) return;
     material.folders.push(folder);
@@ -56,6 +60,12 @@
                         if (part) entries.push({ id: `${test.id}:${skill}:${number}`, test, skill, number, part });
                     });
                 });
+                if (test.reading) {
+                    [6, 7].forEach(number => {
+                        const part = test.reading.parts.find(item => item.title === `Part ${number}`);
+                        if (part) entries.push({ id: `${test.id}:writing:${number}`, test, skill: 'writing', number, part });
+                    });
+                }
             });
             return entries;
         })().catch(error => { catalogPromise = null; throw error; });
@@ -81,7 +91,8 @@
     }
 
     function itemLabel(entry) {
-        return `${entry.test.name} · ${entry.skill === 'reading' ? 'Reading' : 'Listening'} Part ${entry.number}`;
+        const skillName = entry.skill === 'reading' ? 'Reading' : entry.skill === 'writing' ? 'Writing' : 'Listening';
+        return `${entry.test.name} · ${skillName} Part ${entry.number}`;
     }
 
     function assignmentUrl(ids, customName) {
@@ -91,7 +102,7 @@
     }
 
     function startSelected(entries, customName) {
-        const reading = entries.filter(item => item.skill === 'reading').map(item =>
+        const reading = entries.filter(item => item.skill === 'reading' || item.skill === 'writing').map(item =>
             ({ ...item.part, title: itemLabel(item) }));
         const listening = entries.filter(item => item.skill === 'listening').map(item =>
             ({ ...item.part, title: itemLabel(item) }));
@@ -99,7 +110,7 @@
         currentQuizTheme = material.color;
         currentPartFilter = null;
         const title = customName || `AUTHENTIC TESTS · ${entries.map(item =>
-            `${item.test.name} ${item.skill === 'reading' ? 'R' : 'L'}${item.number}`).join(' + ')}`;
+            `${item.test.name} ${item.skill === 'reading' ? 'R' : item.skill === 'writing' ? 'W' : 'L'}${item.number}`).join(' + ')}`;
         if (reading.length && listening.length) {
             fullTestMode = true;
             askStudentCode({
@@ -143,7 +154,7 @@
             container.innerHTML = `${isLoggedIn ? `<a href="${base}/create" class="inline-flex items-center gap-2 mb-6 px-6 py-3 rounded-xl text-white font-bold shadow" style="background:var(--theme-color)"><i class="fa-solid fa-list-check"></i>Tạo bài tập để giao</a>` : ''}
                 <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-5">${folder.subfolders.map(item => `
                 <a href="${base}/${item.id}" class="aspect-square rounded-3xl p-5 border border-slate-100 shadow-sm flex flex-col items-center justify-center text-center hover-bounce" style="background:var(--theme-bg-color);color:var(--theme-color)">
-                    <i class="fa-solid ${item.skill === 'reading' ? 'fa-book-open' : 'fa-headphones'} text-4xl mb-3"></i>
+                    <i class="fa-solid ${item.skill === 'reading' ? 'fa-book-open' : item.skill === 'writing' ? 'fa-pen-to-square' : 'fa-headphones'} text-4xl mb-3"></i>
                     <span class="font-bold text-lg">${item.name}</span>
                 </a>`).join('')}</div>`;
             return;
@@ -174,7 +185,7 @@
                     const testEntries = entries.filter(item => item.test.id === id);
                     return `<div class="rounded-2xl border bg-white p-5 shadow-sm"><div class="flex items-center justify-between mb-4"><h3 class="font-bold text-xl">${escapeHtml(testEntries[0].test.name)}</h3><button class="authentic-select-test px-4 py-2 rounded-lg font-semibold border-2" style="border-color:${material.color}; color:${material.color}" data-test-id="${escapeHtml(id)}">Chọn tất cả</button></div>
                         <div class="grid sm:grid-cols-2 md:grid-cols-5 gap-3">${testEntries.map(item => `
-                        <label class="flex items-center gap-2 rounded-xl border p-3 cursor-pointer hover:bg-slate-50"><input type="checkbox" class="authentic-part-choice w-5 h-5" value="${escapeHtml(item.id)}" data-test-id="${escapeHtml(item.test.id)}"><span>${item.skill === 'reading' ? 'Reading' : 'Listening'} Part ${item.number}</span></label>`).join('')}</div></div>`;
+                        <label class="flex items-center gap-2 rounded-xl border p-3 cursor-pointer hover:bg-slate-50"><input type="checkbox" class="authentic-part-choice w-5 h-5" value="${escapeHtml(item.id)}" data-test-id="${escapeHtml(item.test.id)}"><span>${item.skill === 'reading' ? 'Reading' : item.skill === 'writing' ? 'Writing' : 'Listening'} Part ${item.number}</span></label>`).join('')}</div></div>`;
                 }).join('')}</div>
 `;
             const bar = document.createElement('div');
