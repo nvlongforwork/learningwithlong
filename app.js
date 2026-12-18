@@ -700,6 +700,40 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 }
 
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxUH3zZS1eTTQiMzRYCkNP4hGKv5d-yl_mCzvYJolFe1S_iBTBg0_tWAgfzmGzU1Mh-yQ/exec';
+const SPEAKING_WEB_APP_URL = '';
+
+function sendSpeakingToSheet(testTitle, parts, answers, timeStr) {
+    if (!SPEAKING_WEB_APP_URL || !currentStudent) return;
+    const speakingAnswers = [];
+    const speakingQuestions = [];
+    parts.forEach((part, i) => {
+        if (part.type !== 'free-writing' || !part.items || !/speaking/i.test(part.title || '')) return;
+        const ans = answers[i];
+        part.items.forEach((item, j) => {
+            speakingQuestions.push(item.question || '');
+            speakingAnswers.push((Array.isArray(ans) ? ans[j] : '') || '');
+        });
+    });
+    if (!speakingAnswers.length) return;
+
+    const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
+    const now = new Date();
+    const submitTime = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0') + ' ' + String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0') + ':' + String(now.getSeconds()).padStart(2,'0');
+    const payload = JSON.stringify({
+        studentCode: currentStudent.code || '',
+        studentName: currentStudent.name || '',
+        exerciseName: materialName + ' - ' + testTitle,
+        submitTime: submitTime,
+        duration: timeStr || '',
+        answers: speakingAnswers,
+        questions: speakingQuestions
+    });
+    const encoded = encodeURIComponent(payload);
+    if (encoded.length < 7000) {
+        const img = new Image();
+        img.src = SPEAKING_WEB_APP_URL + '?payload=' + encoded;
+    }
+}
 
 function sendWritingToSheet(testTitle, parts, answers, timeStr) {
     if (!currentStudent) return;
@@ -4911,6 +4945,7 @@ function doSubmitReading() {
     const pct = totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0;
 
     sendWritingToSheet(readingData.title, readingData.parts, readingAnswers, timeStr);
+    sendSpeakingToSheet(readingData.title, readingData.parts, readingAnswers, timeStr);
 
     const totalColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#eab308' : '#ef4444';
     const readingShields = getShields(currentMaterialId, 'reading', totalCorrect);
