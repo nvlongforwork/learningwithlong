@@ -700,7 +700,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 }
 
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxUH3zZS1eTTQiMzRYCkNP4hGKv5d-yl_mCzvYJolFe1S_iBTBg0_tWAgfzmGzU1Mh-yQ/exec';
-const SPEAKING_WEB_APP_URL = '';
+const SPEAKING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyxfUjomAK4MXX5SwTzP8vf0-edZSQXrvdzI24prOjLr0wOpYNlxEt7BhNoSBQgBVO6lQ/exec';
 
 function sendSpeakingToSheet(testTitle, parts, answers, timeStr) {
     if (!SPEAKING_WEB_APP_URL || !currentStudent) return;
