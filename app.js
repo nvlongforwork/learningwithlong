@@ -703,24 +703,20 @@ const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxu-gYux9d5
 
 function sendWritingToSheet(testTitle, parts, answers) {
     console.log('[Writing Sheet] Bắt đầu gửi. currentStudent:', currentStudent ? currentStudent.name : 'null');
-    console.log('[Writing Sheet] Số parts:', parts.length, 'Types:', parts.map(p => p.type));
-    if (!currentStudent) { console.log('[Writing Sheet] Không có currentStudent, bỏ qua'); return; }
+    if (!currentStudent) return;
     const writings = [];
     parts.forEach((part, i) => {
         if (part.type === 'picture-story-write') {
-            const text = Array.isArray(answers[i]) ? answers[i].join('\n\n') : (answers[i] || '');
-            console.log('[Writing Sheet] picture-story-write part', i, ':', text.substring(0, 50));
-            writings.push(text);
+            writings.push(Array.isArray(answers[i]) ? answers[i].join('\n\n') : (answers[i] || ''));
         } else if (part.type === 'free-writing') {
             const ans = answers[i];
-            console.log('[Writing Sheet] free-writing part', i, ':', Array.isArray(ans) ? ans.length + ' items' : typeof ans);
             if (Array.isArray(ans)) {
                 ans.forEach(a => { if (typeof a === 'string' && a.trim()) writings.push(a); });
             }
         }
     });
-    console.log('[Writing Sheet] Tổng bài viết:', writings.length);
-    if (!writings.length) { console.log('[Writing Sheet] Không có bài viết nào, bỏ qua'); return; }
+    console.log('[Writing Sheet] Tổng bài viết:', writings.length, '| Types:', parts.map(p => p.type).join(', '));
+    if (!writings.length) return;
 
     const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
     const payload = JSON.stringify({
@@ -729,15 +725,26 @@ function sendWritingToSheet(testTitle, parts, answers) {
         exerciseName: materialName + ' - ' + testTitle,
         writings: writings
     });
-    console.log('[Writing Sheet] Gửi payload:', payload.substring(0, 200));
-    fetch(WRITING_WEB_APP_URL, {
-        method: 'POST',
-        mode: 'no-cors',
-        keepalive: true,
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: payload
-    }).then(() => console.log('[Writing Sheet] Fetch thành công (no-cors)'))
-      .catch(err => console.error('[Writing Sheet] Fetch thất bại:', err));
+    console.log('[Writing Sheet] Payload:', payload.substring(0, 200));
+
+    const iframe = document.createElement('iframe');
+    iframe.name = 'gs_writing_' + Date.now();
+    iframe.style.display = 'none';
+    document.body.appendChild(iframe);
+    const form = document.createElement('form');
+    form.method = 'POST';
+    form.action = WRITING_WEB_APP_URL;
+    form.target = iframe.name;
+    const input = document.createElement('input');
+    input.type = 'hidden';
+    input.name = 'payload';
+    input.value = payload;
+    form.appendChild(input);
+    document.body.appendChild(form);
+    form.submit();
+    console.log('[Writing Sheet] Form submitted to iframe');
+    form.remove();
+    setTimeout(() => { try { iframe.remove(); } catch(e) {} }, 10000);
 }
 
 const shieldThresholds = {
