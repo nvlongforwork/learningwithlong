@@ -702,7 +702,6 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyMY4YQZ_CbYK8LQwhALm3Qn9f2zkeJI8x4qb3qkOid4ipiabNHfQAdGLuW6REYf7Dmcw/exec';
 
 function sendWritingToSheet(testTitle, parts, answers) {
-    console.log('[Writing Sheet] Bắt đầu gửi. currentStudent:', currentStudent ? currentStudent.name : 'null');
     if (!currentStudent) return;
     const writings = [];
     parts.forEach((part, i) => {
@@ -715,7 +714,6 @@ function sendWritingToSheet(testTitle, parts, answers) {
             }
         }
     });
-    console.log('[Writing Sheet] Tổng bài viết:', writings.length, '| Types:', parts.map(p => p.type).join(', '));
     if (!writings.length) return;
 
     const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
@@ -725,26 +723,26 @@ function sendWritingToSheet(testTitle, parts, answers) {
         exerciseName: materialName + ' - ' + testTitle,
         writings: writings
     });
-    console.log('[Writing Sheet] Payload:', payload.substring(0, 200));
 
-    const iframe = document.createElement('iframe');
-    iframe.name = 'gs_writing_' + Date.now();
-    iframe.style.display = 'none';
-    document.body.appendChild(iframe);
-    const form = document.createElement('form');
-    form.method = 'POST';
-    form.action = WRITING_WEB_APP_URL;
-    form.target = iframe.name;
-    const input = document.createElement('input');
-    input.type = 'hidden';
-    input.name = 'payload';
-    input.value = payload;
-    form.appendChild(input);
-    document.body.appendChild(form);
-    form.submit();
-    console.log('[Writing Sheet] Form submitted to iframe');
-    form.remove();
-    setTimeout(() => { try { iframe.remove(); } catch(e) {} }, 10000);
+    const encoded = encodeURIComponent(payload);
+    if (encoded.length < 7000) {
+        const img = new Image();
+        img.src = WRITING_WEB_APP_URL + '?payload=' + encoded;
+    } else {
+        const chunks = [];
+        for (let i = 0; i < writings.length; i++) {
+            const chunkPayload = JSON.stringify({
+                studentCode: currentStudent.code || '',
+                studentName: currentStudent.name || '',
+                exerciseName: materialName + ' - ' + testTitle,
+                writings: [writings[i]],
+                chunkIndex: i + 1,
+                totalChunks: writings.length
+            });
+            const img = new Image();
+            img.src = WRITING_WEB_APP_URL + '?payload=' + encodeURIComponent(chunkPayload);
+        }
+    }
 }
 
 const shieldThresholds = {
