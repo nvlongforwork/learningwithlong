@@ -702,8 +702,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyMY4YQZ_CbYK8LQwhALm3Qn9f2zkeJI8x4qb3qkOid4ipiabNHfQAdGLuW6REYf7Dmcw/exec';
 
 function sendWritingToSheet(testTitle, parts, answers) {
-    alert('[DEBUG] sendWritingToSheet CALLED!\nStudent: ' + (currentStudent ? currentStudent.name : 'null') + '\nParts: ' + parts.map(p => p.type).join(', '));
-    if (!currentStudent) { alert('[DEBUG] Không có currentStudent, bỏ qua'); return; }
+    if (!currentStudent) return;
     const writings = [];
     parts.forEach((part, i) => {
         if (part.type === 'picture-story-write') {
@@ -715,8 +714,7 @@ function sendWritingToSheet(testTitle, parts, answers) {
             }
         }
     });
-    alert('[DEBUG] Số bài viết tìm thấy: ' + writings.length);
-    if (!writings.length) { alert('[DEBUG] Không có bài viết (picture-story-write hoặc free-writing), bỏ qua'); return; }
+    if (!writings.length) return;
 
     const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
     const payload = JSON.stringify({
