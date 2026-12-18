@@ -4735,6 +4735,44 @@ function submitReadingTest() {
         return;
     }
 
+    if (!isTeacherMode && !forceAutoSubmit) {
+        const shortParts = [];
+        readingData.parts.forEach((part, i) => {
+            if (!part.minWords) return;
+            const ans = readingAnswers[i];
+            if (part.type === 'picture-story-write') {
+                const text = Array.isArray(ans) ? ans.join(' ') : (ans || '');
+                const wc = text.split(/\s+/).filter(w => w).length;
+                if (wc < part.minWords) shortParts.push({ idx: i, title: part.title || ('Part ' + (i+1)), wc, min: part.minWords });
+            } else if (part.type === 'free-writing') {
+                if (Array.isArray(ans)) {
+                    const items = part.sampleAnswers || [];
+                    ans.forEach((a, j) => {
+                        const minW = (items[j] && items[j].minWords) || part.minWords;
+                        const wc = (a || '').split(/\s+/).filter(w => w).length;
+                        if (wc < minW) shortParts.push({ idx: i, title: (items[j] && items[j].title) || part.title || ('Part ' + (i+1)), wc, min: minW });
+                    });
+                }
+            }
+        });
+        if (shortParts.length) {
+            const list = shortParts.map(p => `<b>${p.title}</b>: ${p.wc}/${p.min} từ`).join('<br>');
+            Swal.fire({
+                title: 'Chưa đủ số từ!',
+                html: `<p style="font-size:20px">Bạn cần viết thêm:</p><p style="font-size:20px;margin-top:8px">${list}</p>`,
+                icon: 'warning',
+                confirmButtonText: 'Quay lại viết thêm',
+                confirmButtonColor: '#f59e0b',
+                allowOutsideClick: false
+            }).then(() => {
+                activeReadingPart = shortParts[0].idx;
+                renderReadingTabs();
+                renderReadingPart();
+            });
+            return;
+        }
+    }
+
     Swal.fire({
         title: 'Nộp bài?',
         html: `<p style="font-size:20px">Bạn đã trả lời <b>${answeredCount}/${totalQ}</b> câu hỏi.</p>`,
@@ -5654,6 +5692,47 @@ function submitFullTest() {
             }
         });
         return;
+    }
+
+    if (!isTeacherMode && !forceAutoSubmit && ftReadingData) {
+        const shortParts = [];
+        ftReadingData.parts.forEach((part, i) => {
+            if (!part.minWords) return;
+            const ans = readingAnswers[i];
+            if (part.type === 'picture-story-write') {
+                const text = Array.isArray(ans) ? ans.join(' ') : (ans || '');
+                const wc = text.split(/\s+/).filter(w => w).length;
+                if (wc < part.minWords) shortParts.push({ idx: i, title: part.title || ('Part ' + (i+1)), wc, min: part.minWords });
+            } else if (part.type === 'free-writing') {
+                if (Array.isArray(ans)) {
+                    const items = part.sampleAnswers || [];
+                    ans.forEach((a, j) => {
+                        const minW = (items[j] && items[j].minWords) || part.minWords;
+                        const wc = (a || '').split(/\s+/).filter(w => w).length;
+                        if (wc < minW) shortParts.push({ idx: i, title: (items[j] && items[j].title) || part.title || ('Part ' + (i+1)), wc, min: minW });
+                    });
+                }
+            }
+        });
+        if (shortParts.length) {
+            const list = shortParts.map(p => `<b>${p.title}</b>: ${p.wc}/${p.min} từ`).join('<br>');
+            Swal.fire({
+                title: 'Chưa đủ số từ!',
+                html: `<p style="font-size:20px">Bạn cần viết thêm:</p><p style="font-size:20px;margin-top:8px">${list}</p>`,
+                icon: 'warning',
+                confirmButtonText: 'Quay lại viết thêm',
+                confirmButtonColor: '#f59e0b',
+                allowOutsideClick: false
+            }).then(() => {
+                ftActiveSkill = 'reading';
+                ftActivePartIdx = shortParts[0].idx;
+                syncPartIdx();
+                renderFullTestSkillTabs();
+                renderFullTestPartTabs();
+                renderFullTestPart();
+            });
+            return;
+        }
     }
 
     Swal.fire({
