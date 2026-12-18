@@ -701,7 +701,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyMY4YQZ_CbYK8LQwhALm3Qn9f2zkeJI8x4qb3qkOid4ipiabNHfQAdGLuW6REYf7Dmcw/exec';
 
-function sendWritingToSheet(testTitle, parts, answers) {
+function sendWritingToSheet(testTitle, parts, answers, timeStr) {
     if (!currentStudent) return;
     const writings = [];
     parts.forEach((part, i) => {
@@ -717,10 +717,14 @@ function sendWritingToSheet(testTitle, parts, answers) {
     if (!writings.length) return;
 
     const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
+    const now = new Date();
+    const submitTime = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0') + ' ' + String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0') + ':' + String(now.getSeconds()).padStart(2,'0');
     const payload = JSON.stringify({
         studentCode: currentStudent.code || '',
         studentName: currentStudent.name || '',
         exerciseName: materialName + ' - ' + testTitle,
+        submitTime: submitTime,
+        duration: timeStr || '',
         writings: writings
     });
 
@@ -4823,7 +4827,7 @@ function doSubmitReading() {
     const totalQuestions = partScores.reduce((s, p) => s + p.total, 0);
     const pct = totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0;
 
-    sendWritingToSheet(readingData.title, readingData.parts, readingAnswers);
+    sendWritingToSheet(readingData.title, readingData.parts, readingAnswers, timeStr);
 
     const totalColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#eab308' : '#ef4444';
     const readingShields = getShields(currentMaterialId, 'reading', totalCorrect);
