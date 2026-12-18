@@ -702,19 +702,25 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxu-gYux9d5Sb7UH51133GY4hYAFHiigBLu49BtemHQkL5gOJUjejkvkbJgdGJly6Sp_A/exec';
 
 function sendWritingToSheet(testTitle, parts, answers) {
-    if (!currentStudent) return;
+    console.log('[Writing Sheet] Bắt đầu gửi. currentStudent:', currentStudent ? currentStudent.name : 'null');
+    console.log('[Writing Sheet] Số parts:', parts.length, 'Types:', parts.map(p => p.type));
+    if (!currentStudent) { console.log('[Writing Sheet] Không có currentStudent, bỏ qua'); return; }
     const writings = [];
     parts.forEach((part, i) => {
         if (part.type === 'picture-story-write') {
-            writings.push(Array.isArray(answers[i]) ? answers[i].join('\n\n') : (answers[i] || ''));
+            const text = Array.isArray(answers[i]) ? answers[i].join('\n\n') : (answers[i] || '');
+            console.log('[Writing Sheet] picture-story-write part', i, ':', text.substring(0, 50));
+            writings.push(text);
         } else if (part.type === 'free-writing') {
             const ans = answers[i];
+            console.log('[Writing Sheet] free-writing part', i, ':', Array.isArray(ans) ? ans.length + ' items' : typeof ans);
             if (Array.isArray(ans)) {
                 ans.forEach(a => { if (typeof a === 'string' && a.trim()) writings.push(a); });
             }
         }
     });
-    if (!writings.length) return;
+    console.log('[Writing Sheet] Tổng bài viết:', writings.length);
+    if (!writings.length) { console.log('[Writing Sheet] Không có bài viết nào, bỏ qua'); return; }
 
     const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
     const payload = JSON.stringify({
@@ -723,17 +729,15 @@ function sendWritingToSheet(testTitle, parts, answers) {
         exerciseName: materialName + ' - ' + testTitle,
         writings: writings
     });
+    console.log('[Writing Sheet] Gửi payload:', payload.substring(0, 200));
     fetch(WRITING_WEB_APP_URL, {
         method: 'POST',
-        redirect: 'follow',
+        mode: 'no-cors',
+        keepalive: true,
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: payload
-    }).then(r => { if (r.ok) console.log('Đã gửi bài viết lên Google Sheet'); else console.error('Lỗi gửi bài viết:', r.status); })
-      .catch(err => {
-        console.error('Fetch failed, trying no-cors fallback:', err);
-        fetch(WRITING_WEB_APP_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: payload })
-            .catch(e2 => console.error('Fallback cũng thất bại:', e2));
-    });
+    }).then(() => console.log('[Writing Sheet] Fetch thành công (no-cors)'))
+      .catch(err => console.error('[Writing Sheet] Fetch thất bại:', err));
 }
 
 const shieldThresholds = {
