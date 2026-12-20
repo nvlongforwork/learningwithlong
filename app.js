@@ -220,16 +220,25 @@ function renderDetail(pathString) {
     const subfolder = (folder && folder.subfolders) ? folder.subfolders.find(sf => sf.id === subfolderId) : null;
 
     // Xử lý nút Quay lại
-    if (skillId && subfolderId) {
+    const isAssignLink = (window.location.hash || '').startsWith('#/a/');
+    if (isAssignLink) {
+        backBtn.onclick = null;
+        backBtn.innerHTML = '';
+        backBtn.style.display = 'none';
+    } else if (skillId && subfolderId) {
+        backBtn.style.display = '';
         backBtn.onclick = () => window.location.hash = `#/material/${materialId}/${folderId}/${subfolderId}`;
         backBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i> Quay lại';
     } else if (subfolderId) {
+        backBtn.style.display = '';
         backBtn.onclick = () => window.location.hash = `#/material/${materialId}/${folderId}`;
         backBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i> Quay lại';
     } else if (folderId) {
+        backBtn.style.display = '';
         backBtn.onclick = () => window.location.hash = `#/material/${materialId}`;
         backBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i> Quay lại thư mục';
     } else {
+        backBtn.style.display = '';
         backBtn.onclick = () => window.location.hash = '#/dashboard';
         backBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i> Quay lại danh sách';
     }
@@ -461,7 +470,21 @@ function handleRouting() {
     // Ẩn tất cả view trước khi hiển thị view mới
     document.querySelectorAll('.view-section').forEach(el => el.classList.remove('active'));
 
-    if (hash.startsWith('#/material/')) {
+    if (hash.startsWith('#/a/')) {
+        const token = hash.replace('#/a/', '');
+        const info = decodeAssign(token);
+        if (!info || !info.assign) {
+            Swal.fire({ icon: 'error', title: 'Link không hợp lệ', text: 'Link bài tập này không đúng hoặc đã bị thay đổi.', confirmButtonColor: '#20a1a0' });
+        } else {
+            const path = `${info.materialId}/${info.folderId}/${info.subfolderId}?assign=${info.assign}`;
+            renderDetail(path);
+            viewDetail.classList.add('active');
+            if (isLoggedIn) mainNav.classList.remove('hidden');
+            else mainNav.classList.add('hidden');
+        }
+        return;
+    }
+    else if (hash.startsWith('#/material/')) {
         // Route: Chi tiết tài liệu hoặc thư mục
         const path = hash.replace('#/material/', '');
         renderDetail(path);
@@ -1381,7 +1404,7 @@ function handleExerciseClick(idx, event) {
         togglePartExercise(idx, event);
     } else {
         const meta = window._partExerciseMeta;
-        window.location.hash = `/material/${meta.materialId}/${meta.folderId}/${meta.subfolder.id}?assign=${idx}`;
+        window.location.hash = `/a/${encodeAssign(meta.materialId, meta.folderId, meta.subfolder.id, String(idx))}`;
     }
 }
 
@@ -1475,7 +1498,8 @@ function generateAssignmentLink() {
     const sorted = [...sel].sort((a, b) => a - b);
     const names = sorted.map(i => window._partExercises[i].contentName);
     const assignParam = sorted.join(',');
-    const link = `${window.location.origin}${window.location.pathname}#/material/${meta.materialId}/${meta.folderId}/${meta.subfolder.id}?assign=${assignParam}`;
+    const token = encodeAssign(meta.materialId, meta.folderId, meta.subfolder.id, assignParam);
+    const link = `${window.location.origin}${window.location.pathname}#/a/${token}`;
     navigator.clipboard.writeText(link).catch(() => {});
     const nameList = names.map((n, i) => `<div class="flex items-center gap-2 py-1"><span class="bg-slate-100 text-slate-600 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">${i+1}</span><span>${n}</span></div>`).join('');
     Swal.fire({
@@ -1502,7 +1526,7 @@ function startPartPractice() {
     const meta = window._partExerciseMeta;
     const sorted = [...sel].sort((a, b) => a - b);
     const assignParam = sorted.join(',');
-    window.location.hash = `/material/${meta.materialId}/${meta.folderId}/${meta.subfolder.id}?assign=${assignParam}`;
+    window.location.hash = `/a/${encodeAssign(meta.materialId, meta.folderId, meta.subfolder.id, assignParam)}`;
 }
 
 async function loadAssignedExercises(materialId, folderId, folder, subfolder, assignStr, container) {
@@ -2020,6 +2044,27 @@ const numberWords = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eigh
 const digitWords = Object.fromEntries(Object.entries(numberWords).map(([k,v])=>[String(v),k]));
 function wordToDigit(s) { return s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/gi, m => String(numberWords[m.toLowerCase()])); }
 function digitToWord(s) { return s.replace(/\b(\d+)\b/g, m => digitWords[m] || m); }
+const _aM={'pre-a1-starters':'S','a1-movers':'M','a2-flyers':'F','a2-key':'K','b1-preliminary':'B','compact-a2-key':'C','compact-b1-preliminary':'P','moet-6':'V'};
+const _aMR=Object.fromEntries(Object.entries(_aM).map(([k,v])=>[v,k]));
+const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6'};
+const _aFR=Object.fromEntries(Object.entries(_aF).map(([k,v])=>[v,k]));
+const _aSP=[['reading-part-','r'],['listening-part-','l'],['writing-part-','w'],['speaking-part-','s'],['rw-part-','p'],['test-','t'],['unit-','u'],['de-','d']];
+function _aSC(s){for(const[f,c]of _aSP){if(s.startsWith(f))return c+s.slice(f.length);}return s;}
+function _aSD(s){for(const[f,c]of _aSP){if(s.length>c.length&&s.startsWith(c)&&/^\d/.test(s.slice(c.length)))return f+s.slice(c.length);}return s;}
+function encodeAssign(matId,folId,subId,assign){
+    const c=[_aM[matId]||matId,_aF[folId]||folId,_aSC(subId),assign].join('|');
+    return btoa(c).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function decodeAssign(token){
+    try{
+        const p=token.replace(/-/g,'+').replace(/_/g,'/');
+        const d=atob(p+'=='.slice(0,(4-p.length%4)%4));
+        const s=d.split('|');
+        if(s.length<4)return null;
+        return{materialId:_aMR[s[0]]||s[0],folderId:_aFR[s[1]]||s[1],subfolderId:_aSD(s[2]),assign:s[3]};
+    }catch(e){return null;}
+}
+
 function normalizeText(s) {
     return s.replace(/[\u2018\u2019\u201A\u0060\u00B4]/g, "'")
             .replace(/[\u201C\u201D\u201E]/g, '"')
