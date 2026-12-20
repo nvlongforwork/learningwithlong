@@ -2026,18 +2026,62 @@ document.addEventListener('keydown', e => {
     if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c','s'].includes(e.key.toLowerCase())) e.preventDefault();
     if (e.key === 'F12') e.preventDefault();
 });
+document.addEventListener('keyup', e => {
+    if (!isTestActive() || isTeacherMode) return;
+    if (e.key === 'PrintScreen' || e.key === 'Snapshot') {
+        document.body.style.filter = 'blur(30px)';
+        navigator.clipboard.writeText('').catch(() => {});
+        setTimeout(() => document.body.style.filter = '', 2000);
+    }
+});
 (function antiScreenCapture() {
     const style = document.createElement('style');
     style.id = 'anti-copy-style';
     style.textContent = `
         .test-no-select { -webkit-user-select: none !important; user-select: none !important; -webkit-touch-callout: none !important; }
         .test-no-select input, .test-no-select textarea { -webkit-user-select: text !important; user-select: text !important; }
+        .exam-watermark {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: 9998;
+            background-repeat: repeat;
+            opacity: 0.07;
+        }
     `;
     document.head.appendChild(style);
+    const wmDiv = document.createElement('div');
+    wmDiv.id = 'exam-watermark';
+    wmDiv.className = 'exam-watermark';
+    wmDiv.style.display = 'none';
+    document.body.appendChild(wmDiv);
 })();
+function showWatermark() {
+    const wm = document.getElementById('exam-watermark');
+    if (!wm || !currentStudent || isTeacherMode) return;
+    const name = currentStudent.name || '';
+    const code = currentStudent.code || '';
+    const cls = currentStudent.class || '';
+    const text = `${name} - ${cls} - ${code}`;
+    const canvas = document.createElement('canvas');
+    canvas.width = 400; canvas.height = 200;
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0, 0, 400, 200);
+    ctx.font = 'bold 20px Inter, sans-serif';
+    ctx.fillStyle = '#000';
+    ctx.translate(200, 100);
+    ctx.rotate(-25 * Math.PI / 180);
+    ctx.textAlign = 'center';
+    ctx.fillText(text, 0, 0);
+    wm.style.backgroundImage = `url(${canvas.toDataURL()})`;
+    wm.style.display = 'block';
+}
+function hideWatermark() {
+    const wm = document.getElementById('exam-watermark');
+    if (wm) { wm.style.display = 'none'; wm.style.backgroundImage = ''; }
+}
 function toggleAntiCopy(on) {
     const views = ['view-quiz','view-listening','view-reading','view-fulltest'];
     views.forEach(id => { const el = document.getElementById(id); if (el) el.classList.toggle('test-no-select', on); });
+    if (on) showWatermark(); else hideWatermark();
 }
 
 const numberWords = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,thirty:30,forty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90,hundred:100};
