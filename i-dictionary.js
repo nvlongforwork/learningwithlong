@@ -82,57 +82,98 @@ function shuffle(arr) {
 }
 function imgUrl(path) { return IMG_BASE + path; }
 function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+function themeColor() {
+    var el = document.getElementById('view-detail');
+    return (el && el.style.getPropertyValue('--theme-color')) || '#E8A838';
+}
 
 // --- Audio: British English TTS ---
-var _gbVoice = null;
-function _findGBVoice() {
-    if (_gbVoice) return _gbVoice;
-    var voices = speechSynthesis.getVoices();
-    _gbVoice = voices.find(function(v) { return v.lang === 'en-GB' && v.name.indexOf('Female') >= 0; })
-        || voices.find(function(v) { return v.lang === 'en-GB'; })
-        || voices.find(function(v) { return v.lang.indexOf('en') === 0; })
-        || null;
-    return _gbVoice;
-}
-if (typeof speechSynthesis !== 'undefined') {
-    speechSynthesis.onvoiceschanged = function() { _gbVoice = null; _findGBVoice(); };
-}
 function speak(word) {
     if (typeof speechSynthesis === 'undefined') return;
     speechSynthesis.cancel();
     var u = new SpeechSynthesisUtterance(word);
     u.lang = 'en-GB';
     u.rate = 0.9;
-    var v = _findGBVoice();
+    var voices = speechSynthesis.getVoices();
+    var v = voices.find(function(v) { return v.lang === 'en-GB'; }) || voices.find(function(v) { return v.lang.indexOf('en') === 0; });
     if (v) u.voice = v;
     speechSynthesis.speak(u);
 }
-function speakerBtn(word) {
-    return '<button onclick="event.stopPropagation();(function(){if(typeof speechSynthesis===\'undefined\')return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(\'' + esc(word.replace(/'/g, "\\'")) + '\');u.lang=\'en-GB\';u.rate=0.9;speechSynthesis.speak(u)})()" style="background:none;border:none;cursor:pointer;padding:4px 6px;font-size:22px;color:#64748b;vertical-align:middle" title="Nghe ph\u00E1t \u00E2m"><i class="fa-solid fa-volume-high"></i></button>';
+function speakerBtn(word, size) {
+    var sz = size || '24px';
+    return '<button onclick="event.stopPropagation();event.preventDefault();(function(){if(typeof speechSynthesis===\'undefined\')return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(\'' + esc(word.replace(/'/g, "\\'")) + '\');u.lang=\'en-GB\';u.rate=0.9;speechSynthesis.speak(u)})()" style="background:none;border:none;cursor:pointer;padding:4px 8px;font-size:' + sz + ';color:#3b82f6;vertical-align:middle;flex-shrink:0" title="Nghe"><i class="fa-solid fa-volume-high"></i></button>';
 }
-function themeColor() {
-    var el = document.getElementById('view-detail');
-    return (el && el.style.getPropertyValue('--theme-color')) || '#E8A838';
+
+// --- Sound Effects ---
+function playSfx(type) {
+    try {
+        var ctx = new (window.AudioContext || window.webkitAudioContext)();
+        var osc = ctx.createOscillator();
+        var gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        gain.gain.value = 0.3;
+        if (type === 'correct') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(523, ctx.currentTime);
+            osc.frequency.setValueAtTime(659, ctx.currentTime + 0.1);
+            osc.frequency.setValueAtTime(784, ctx.currentTime + 0.2);
+            gain.gain.setValueAtTime(0.3, ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.4);
+            osc.start(ctx.currentTime);
+            osc.stop(ctx.currentTime + 0.4);
+        } else {
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(300, ctx.currentTime);
+            osc.frequency.setValueAtTime(200, ctx.currentTime + 0.15);
+            gain.gain.setValueAtTime(0.2, ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.3);
+            osc.start(ctx.currentTime);
+            osc.stop(ctx.currentTime + 0.3);
+        }
+    } catch(e) {}
 }
+
+// --- Visual Effects ---
+function showEffect(el, isCorrect) {
+    if (!el) return;
+    if (isCorrect) {
+        el.style.transition = 'transform 0.3s, box-shadow 0.3s';
+        el.style.transform = 'scale(1.05)';
+        el.style.boxShadow = '0 0 20px rgba(34,197,94,0.4)';
+        setTimeout(function() { el.style.transform = ''; el.style.boxShadow = ''; }, 500);
+    } else {
+        el.classList.add('shake-anim');
+        setTimeout(function() { el.classList.remove('shake-anim'); }, 500);
+    }
+}
+
+// inject shake animation
+(function() {
+    var st = document.createElement('style');
+    st.textContent = '@keyframes vocab-shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}.shake-anim{animation:vocab-shake 0.4s ease}';
+    document.head.appendChild(st);
+})();
 
 function resultPopup(correct, total, onRetry) {
     var pct = Math.round(correct / total * 100);
     var color = themeColor();
     var emoji = pct >= 80 ? '\uD83C\uDF89' : pct >= 50 ? '\uD83D\uDC4D' : '\uD83D\uDCAA';
     var barColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
+    if (pct >= 80) playSfx('correct');
     Swal.fire({
         html: '<div style="text-align:center;padding:20px 0">'
-            + '<div style="font-size:72px;margin-bottom:12px">' + emoji + '</div>'
-            + '<div style="font-size:28px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
-            + '<div style="font-size:22px;color:#64748b;margin-top:4px">' + pct + '% \u0111\u00FAng</div>'
-            + '<div style="width:100%;height:12px;background:#e2e8f0;border-radius:99px;margin-top:16px;overflow:hidden">'
+            + '<div style="font-size:80px;margin-bottom:12px">' + emoji + '</div>'
+            + '<div style="font-size:32px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
+            + '<div style="font-size:24px;color:#64748b;margin-top:4px">' + pct + '% \u0111\u00FAng</div>'
+            + '<div style="width:100%;height:14px;background:#e2e8f0;border-radius:99px;margin-top:16px;overflow:hidden">'
             + '<div style="width:' + pct + '%;height:100%;background:' + barColor + ';border-radius:99px;transition:width 0.6s"></div>'
             + '</div></div>',
         confirmButtonText: '<i class="fa-solid fa-rotate-right mr-2"></i>L\u00E0m l\u1EA1i',
         confirmButtonColor: color,
         showCancelButton: true,
         cancelButtonText: 'Quay l\u1EA1i',
-        width: 400,
+        width: 420,
         customClass: { popup: 'rounded-3xl' }
     }).then(function(r) { if (r.isConfirmed && onRetry) onRetry(); else window.history.back(); });
 }
@@ -151,31 +192,35 @@ function renderQuiz(words, container) {
 
         var optHtml = '';
         options.forEach(function(o) {
-            optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="padding:16px;border-radius:16px;border:3px solid #e2e8f0;background:white;font-size:22px;font-weight:700;cursor:pointer;transition:all 0.2s">' + esc(o.w) + speakerBtn(o.w) + '</button>';
+            optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="padding:18px 12px;border-radius:18px;border:3px solid #e2e8f0;background:white;font-size:24px;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:center">' + esc(o.w) + '</button>';
         });
 
-        container.innerHTML = '<div style="max-width:600px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="max-width:650px;margin:0 auto;text-align:center">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">'
-            + '<span style="font-size:20px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:20px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
-            + '<img src="' + imgUrl(q.img) + '" style="width:200px;height:200px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;margin:0 auto 24px;display:block;background:white;padding:12px">'
-            + '<div style="font-size:22px;font-weight:700;color:#1e293b;margin-bottom:20px">\u0110\u00E2y l\u00E0 g\u00EC?</div>'
-            + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">' + optHtml + '</div></div>';
+            + '<span style="font-size:22px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
+            + '<span style="font-size:22px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + '<div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:28px">'
+            + '<img src="' + imgUrl(q.img) + '" style="width:220px;height:220px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;background:white;padding:12px">'
+            + speakerBtn(q.w, '32px')
+            + '</div>'
+            + '<div style="font-size:24px;font-weight:700;color:#1e293b;margin-bottom:20px">\u0110\u00E2y l\u00E0 g\u00EC?</div>'
+            + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">' + optHtml + '</div></div>';
 
         container.querySelectorAll('.vocab-opt').forEach(function(btn) {
             btn.onclick = function() {
                 if (answered) return;
                 answered = true;
                 var isCorrect = btn.dataset.word === q.w;
-                if (isCorrect) correct++;
+                if (isCorrect) { correct++; playSfx('correct'); } else { playSfx('wrong'); }
                 btn.style.background = isCorrect ? '#dcfce7' : '#fee2e2';
                 btn.style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
                 btn.style.color = isCorrect ? '#16a34a' : '#dc2626';
+                showEffect(btn, isCorrect);
                 if (!isCorrect) {
                     var correctBtn = container.querySelector('[data-word="' + CSS.escape(q.w) + '"]');
                     if (correctBtn) { correctBtn.style.background = '#dcfce7'; correctBtn.style.borderColor = '#22c55e'; correctBtn.style.color = '#16a34a'; }
                 }
-                setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderQuiz(words, container); }); }, 1200);
+                setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderQuiz(words, container); }); }, 1300);
             };
         });
     }
@@ -186,59 +231,108 @@ function renderQuiz(words, container) {
 function renderMatching(words, container) {
     var items = shuffle(words).slice(0, Math.min(8, words.length));
     var color = themeColor();
-    var selected = null, matched = 0;
+    var pairs = [];
+    var selectedWord = null, selectedImg = null;
 
     function render() {
         var shuffledWords = shuffle(items.slice());
         var shuffledImgs = shuffle(items.slice());
-        var wHtml = '', iHtml = '';
-        shuffledWords.forEach(function(w) {
-            wHtml += '<div class="match-word" data-id="' + esc(w.w) + '" style="padding:14px 18px;border-radius:14px;border:3px solid #e2e8f0;background:white;font-size:22px;font-weight:700;cursor:pointer;text-align:center;transition:all 0.2s">' + esc(w.w) + speakerBtn(w.w) + '</div>';
-        });
-        shuffledImgs.forEach(function(w) {
-            iHtml += '<div class="match-img" data-id="' + esc(w.w) + '" style="padding:8px;border-radius:14px;border:3px solid #e2e8f0;background:white;cursor:pointer;text-align:center;transition:all 0.2s"><img src="' + imgUrl(w.img) + '" style="width:72px;height:72px;object-fit:contain;margin:0 auto;display:block"></div>';
-        });
-        container.innerHTML = '<div style="max-width:700px;margin:0 auto">'
-            + '<div style="text-align:center;margin-bottom:20px"><span style="font-size:22px;font-weight:700;color:#1e293b">N\u1ED1i t\u1EEB v\u1EDBi h\u00ECnh \u1EA3nh</span>'
-            + '<div style="font-size:20px;color:#64748b;margin-top:4px">\u0110\u00E3 n\u1ED1i: <span id="match-count">' + matched + '</span> / ' + items.length + '</div></div>'
-            + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">'
-            + '<div style="display:flex;flex-direction:column;gap:10px">' + wHtml + '</div>'
-            + '<div style="display:flex;flex-direction:column;gap:10px">' + iHtml + '</div>'
-            + '</div></div>';
+        pairs = [];
+        selectedWord = null;
+        selectedImg = null;
 
-        function handleClick(type, el) {
-            if (el.classList.contains('matched')) return;
-            if (selected && selected.type === type) {
-                selected.el.style.borderColor = '#e2e8f0'; selected.el.style.background = 'white';
-                selected = { type: type, el: el, id: el.dataset.id };
-                el.style.borderColor = color; el.style.background = color + '15';
-                return;
-            }
-            if (!selected) {
-                selected = { type: type, el: el, id: el.dataset.id };
-                el.style.borderColor = color; el.style.background = color + '15';
-                return;
-            }
-            if (selected.id === el.dataset.id) {
-                selected.el.style.borderColor = '#22c55e'; selected.el.style.background = '#dcfce7';
-                selected.el.classList.add('matched'); selected.el.style.pointerEvents = 'none'; selected.el.style.opacity = '0.6';
-                el.style.borderColor = '#22c55e'; el.style.background = '#dcfce7';
-                el.classList.add('matched'); el.style.pointerEvents = 'none'; el.style.opacity = '0.6';
-                matched++;
-                document.getElementById('match-count').textContent = matched;
-                selected = null;
-                if (matched === items.length) {
-                    setTimeout(function() { resultPopup(items.length, items.length, function() { matched = 0; selected = null; renderMatching(words, container); }); }, 600);
-                }
-            } else {
-                selected.el.style.borderColor = '#ef4444'; el.style.borderColor = '#ef4444';
-                var prevEl = selected.el;
-                setTimeout(function() { prevEl.style.borderColor = '#e2e8f0'; prevEl.style.background = 'white'; el.style.borderColor = '#e2e8f0'; el.style.background = 'white'; }, 600);
-                selected = null;
-            }
+        var html = '<div style="max-width:750px;margin:0 auto">'
+            + '<div style="text-align:center;margin-bottom:20px"><span style="font-size:24px;font-weight:700;color:#1e293b">N\u1ED1i t\u1EEB v\u1EDBi h\u00ECnh \u1EA3nh</span></div>'
+            + '<div id="match-area" style="display:flex;flex-direction:column;gap:14px">';
+
+        for (var i = 0; i < items.length; i++) {
+            var w = shuffledWords[i];
+            var im = shuffledImgs[i];
+            html += '<div class="match-row" data-idx="' + i + '" style="display:flex;align-items:center;gap:14px">'
+                + '<div class="match-word" data-id="' + esc(w.w) + '" style="flex:1;padding:14px 18px;border-radius:16px;border:3px solid #e2e8f0;background:white;font-size:24px;font-weight:700;cursor:pointer;text-align:center;transition:all 0.2s;min-height:60px;display:flex;align-items:center;justify-content:center;gap:6px">' + esc(w.w) + speakerBtn(w.w, '22px') + '</div>'
+                + '<div style="font-size:28px;color:#cbd5e1;flex-shrink:0"><i class="fa-solid fa-arrows-left-right"></i></div>'
+                + '<div class="match-img" data-id="' + esc(im.w) + '" style="flex:1;padding:10px;border-radius:16px;border:3px solid #e2e8f0;background:white;cursor:pointer;text-align:center;transition:all 0.2s;min-height:60px;display:flex;align-items:center;justify-content:center">'
+                + '<img src="' + imgUrl(im.img) + '" style="width:80px;height:80px;object-fit:contain">'
+                + '</div></div>';
         }
-        container.querySelectorAll('.match-word').forEach(function(el) { el.onclick = function() { handleClick('word', el); }; });
-        container.querySelectorAll('.match-img').forEach(function(el) { el.onclick = function() { handleClick('img', el); }; });
+        html += '</div>'
+            + '<div style="text-align:center;margin-top:24px">'
+            + '<button id="match-submit" style="padding:16px 40px;border-radius:18px;border:none;background:' + color + ';color:white;font-size:24px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane mr-2"></i>N\u1ED9p b\u00E0i</button>'
+            + '</div></div>';
+        container.innerHTML = html;
+
+        var wordEls = container.querySelectorAll('.match-word');
+        var imgEls = container.querySelectorAll('.match-img');
+
+        wordEls.forEach(function(el) {
+            el.onclick = function(e) {
+                if (e.target.closest('button[title]')) return;
+                wordEls.forEach(function(w) { w.style.borderColor = '#e2e8f0'; w.style.background = 'white'; });
+                el.style.borderColor = color; el.style.background = color + '15';
+                selectedWord = el;
+                if (selectedImg) doSwap();
+            };
+        });
+        imgEls.forEach(function(el) {
+            el.onclick = function() {
+                imgEls.forEach(function(im) { im.style.borderColor = '#e2e8f0'; im.style.background = 'white'; });
+                el.style.borderColor = color; el.style.background = color + '15';
+                selectedImg = el;
+                if (selectedWord) doSwap();
+            };
+        });
+
+        function doSwap() {
+            var wordRow = selectedWord.closest('.match-row');
+            var imgRow = selectedImg.closest('.match-row');
+            if (wordRow === imgRow) {
+                selectedWord.style.borderColor = '#e2e8f0'; selectedWord.style.background = 'white';
+                selectedImg.style.borderColor = '#e2e8f0'; selectedImg.style.background = 'white';
+                selectedWord = null; selectedImg = null;
+                return;
+            }
+            var imgInWordRow = wordRow.querySelector('.match-img');
+            var imgInImgRow = imgRow.querySelector('.match-img');
+            var imgHtml1 = imgInWordRow.outerHTML;
+            var imgHtml2 = imgInImgRow.outerHTML;
+            imgInWordRow.outerHTML = imgHtml2;
+            imgInImgRow.outerHTML = imgHtml1;
+
+            wordEls.forEach(function(w) { w.style.borderColor = '#e2e8f0'; w.style.background = 'white'; });
+            container.querySelectorAll('.match-img').forEach(function(im) { im.style.borderColor = '#e2e8f0'; im.style.background = 'white'; });
+            selectedWord = null; selectedImg = null;
+
+            container.querySelectorAll('.match-img').forEach(function(el) {
+                el.onclick = function() {
+                    container.querySelectorAll('.match-img').forEach(function(im) { im.style.borderColor = '#e2e8f0'; im.style.background = 'white'; });
+                    el.style.borderColor = color; el.style.background = color + '15';
+                    selectedImg = el;
+                    if (selectedWord) doSwap();
+                };
+            });
+        }
+
+        document.getElementById('match-submit').onclick = function() {
+            var rows = container.querySelectorAll('.match-row');
+            var correctCount = 0;
+            rows.forEach(function(row) {
+                var wId = row.querySelector('.match-word').dataset.id;
+                var iId = row.querySelector('.match-img').dataset.id;
+                var isCorrect = wId === iId;
+                if (isCorrect) correctCount++;
+                row.querySelector('.match-word').style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
+                row.querySelector('.match-word').style.background = isCorrect ? '#dcfce7' : '#fee2e2';
+                row.querySelector('.match-img').style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
+                row.querySelector('.match-img').style.background = isCorrect ? '#dcfce7' : '#fee2e2';
+                if (isCorrect) playSfx('correct');
+            });
+            if (correctCount < items.length) playSfx('wrong');
+            document.getElementById('match-submit').disabled = true;
+            document.getElementById('match-submit').style.opacity = '0.5';
+            setTimeout(function() {
+                resultPopup(correctCount, items.length, function() { renderMatching(words, container); });
+            }, 1500);
+        };
     }
     render();
 }
@@ -248,67 +342,125 @@ function renderAnagram(words, container) {
     var questions = shuffle(words).slice(0, Math.min(10, words.length));
     var current = 0, correct = 0;
     var color = themeColor();
+    var mustRetype = false;
 
     function showQ() {
         var q = questions[current];
         var letters = shuffle(q.w.split(''));
+        mustRetype = false;
+
         var letHtml = '';
         letters.forEach(function(l, i) {
-            letHtml += '<button class="anagram-letter" data-idx="' + i + '" style="width:48px;height:48px;border-radius:12px;border:3px solid ' + color + ';background:white;font-size:24px;font-weight:800;cursor:pointer;color:' + color + ';transition:all 0.15s">' + esc(l) + '</button>';
+            letHtml += '<div class="anagram-letter" data-idx="' + i + '" data-letter="' + esc(l) + '" draggable="true" style="width:52px;height:52px;border-radius:14px;border:3px solid ' + color + ';background:white;font-size:26px;font-weight:800;cursor:pointer;color:' + color + ';transition:all 0.15s;display:inline-flex;align-items:center;justify-content:center;user-select:none">' + esc(l) + '</div>';
         });
 
-        container.innerHTML = '<div style="max-width:600px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="max-width:650px;margin:0 auto;text-align:center">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">'
-            + '<span style="font-size:20px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:20px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
-            + '<img src="' + imgUrl(q.img) + '" style="width:160px;height:160px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;margin:0 auto 20px;display:block;background:white;padding:12px">'
-            + '<div style="font-size:22px;font-weight:700;color:#1e293b;margin-bottom:16px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
-            + '<div id="anagram-answer" style="min-height:56px;border:3px dashed #cbd5e1;border-radius:16px;padding:12px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center"></div>'
+            + '<span style="font-size:22px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
+            + '<span style="font-size:22px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + '<div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:24px">'
+            + '<img src="' + imgUrl(q.img) + '" style="width:180px;height:180px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;background:white;padding:12px">'
+            + speakerBtn(q.w, '32px')
+            + '</div>'
+            + '<div style="font-size:24px;font-weight:700;color:#1e293b;margin-bottom:16px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
+            + '<div id="anagram-answer" style="min-height:60px;border:3px dashed #cbd5e1;border-radius:18px;padding:12px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center"></div>'
+            + '<div id="anagram-input-wrap" style="display:none;margin-bottom:16px">'
+            + '<input type="text" id="anagram-type-input" autocomplete="off" autocapitalize="none" style="font-size:26px;font-weight:700;padding:14px 20px;border:3px solid ' + color + ';border-radius:16px;text-align:center;width:280px;outline:none" placeholder="">'
+            + '</div>'
             + '<div id="anagram-letters" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px">' + letHtml + '</div>'
-            + '<button id="anagram-clear" style="padding:10px 24px;border-radius:12px;border:2px solid #e2e8f0;background:white;font-size:20px;cursor:pointer;color:#64748b"><i class="fa-solid fa-eraser mr-2"></i>X\u00F3a</button>'
+            + '<div style="display:flex;gap:12px;justify-content:center">'
+            + '<button id="anagram-clear" style="padding:12px 28px;border-radius:14px;border:2px solid #e2e8f0;background:white;font-size:22px;cursor:pointer;color:#64748b"><i class="fa-solid fa-eraser mr-2"></i>X\u00F3a</button>'
+            + '<button id="anagram-submit" style="padding:12px 28px;border-radius:14px;border:none;background:' + color + ';color:white;font-size:22px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane mr-2"></i>N\u1ED9p</button>'
+            + '</div>'
+            + '<div id="anagram-feedback" style="margin-top:16px;font-size:24px;font-weight:700;min-height:40px"></div>'
             + '</div>';
 
         var answerDiv = document.getElementById('anagram-answer');
+        var lettersDiv = document.getElementById('anagram-letters');
+        var feedback = document.getElementById('anagram-feedback');
         var picked = [];
 
-        container.querySelectorAll('.anagram-letter').forEach(function(btn) {
-            btn.onclick = function() {
-                if (btn.disabled) return;
-                btn.disabled = true; btn.style.opacity = '0.3';
-                picked.push({ letter: btn.textContent, idx: btn.dataset.idx, btn: btn });
-                updateAnswer();
+        // Click to pick letter
+        lettersDiv.querySelectorAll('.anagram-letter').forEach(function(el) {
+            el.onclick = function() {
+                if (el.classList.contains('used') || mustRetype) return;
+                el.classList.add('used'); el.style.opacity = '0.3';
+                picked.push({ letter: el.dataset.letter, el: el });
+                renderAnswer();
+            };
+            // Drag support
+            el.ondragstart = function(e) {
+                if (el.classList.contains('used') || mustRetype) { e.preventDefault(); return; }
+                e.dataTransfer.setData('text/plain', el.dataset.idx);
             };
         });
 
-        document.getElementById('anagram-clear').onclick = function() {
-            picked.forEach(function(p) { p.btn.disabled = false; p.btn.style.opacity = '1'; });
-            picked.length = 0;
-            answerDiv.innerHTML = '';
+        answerDiv.ondragover = function(e) { e.preventDefault(); };
+        answerDiv.ondrop = function(e) {
+            e.preventDefault();
+            var idx = e.dataTransfer.getData('text/plain');
+            var el = lettersDiv.querySelector('[data-idx="' + idx + '"]');
+            if (el && !el.classList.contains('used')) {
+                el.classList.add('used'); el.style.opacity = '0.3';
+                picked.push({ letter: el.dataset.letter, el: el });
+                renderAnswer();
+            }
         };
 
-        function updateAnswer() {
-            var word = picked.map(function(p) { return p.letter; }).join('');
+        function renderAnswer() {
             var spans = '';
             picked.forEach(function(p) {
-                spans += '<span style="width:44px;height:44px;border-radius:10px;background:' + color + '20;display:inline-flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:' + color + '">' + p.letter + '</span>';
+                spans += '<span style="width:48px;height:48px;border-radius:12px;background:' + color + '20;display:inline-flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;color:' + color + '">' + p.letter + '</span>';
             });
             answerDiv.innerHTML = spans;
-            if (word.length === q.w.length) {
-                var isCorrect = word.toLowerCase() === q.w.toLowerCase();
-                if (isCorrect) { correct++; speak(q.w); }
-                answerDiv.style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
-                answerDiv.style.background = isCorrect ? '#dcfce7' : '#fee2e2';
-                if (!isCorrect) {
-                    setTimeout(function() {
-                        answerDiv.style.borderColor = '#cbd5e1'; answerDiv.style.background = '';
-                        picked.forEach(function(p) { p.btn.disabled = false; p.btn.style.opacity = '1'; });
-                        picked.length = 0; answerDiv.innerHTML = '';
-                    }, 800);
-                } else {
-                    setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1000);
-                }
-            }
         }
+
+        document.getElementById('anagram-clear').onclick = function() {
+            picked.forEach(function(p) { p.el.classList.remove('used'); p.el.style.opacity = '1'; });
+            picked.length = 0;
+            answerDiv.innerHTML = '';
+            feedback.innerHTML = '';
+            document.getElementById('anagram-input-wrap').style.display = 'none';
+            mustRetype = false;
+        };
+
+        document.getElementById('anagram-submit').onclick = function() {
+            if (mustRetype) {
+                var typed = document.getElementById('anagram-type-input').value.trim().toLowerCase();
+                if (typed === q.w.toLowerCase()) {
+                    playSfx('correct');
+                    feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
+                    setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1000);
+                } else {
+                    playSfx('wrong');
+                    showEffect(document.getElementById('anagram-type-input'), false);
+                    document.getElementById('anagram-type-input').value = '';
+                    document.getElementById('anagram-type-input').focus();
+                    feedback.innerHTML = '<span style="color:#ef4444">Nh\u1EADp l\u1EA1i t\u1EEB \u0111\u00FAng!</span>';
+                }
+                return;
+            }
+            var word = picked.map(function(p) { return p.letter; }).join('');
+            if (word.length !== q.w.length) return;
+            var isCorrect = word.toLowerCase() === q.w.toLowerCase();
+            answerDiv.style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
+            answerDiv.style.background = isCorrect ? '#dcfce7' : '#fee2e2';
+            if (isCorrect) {
+                correct++;
+                playSfx('correct');
+                speak(q.w);
+                feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
+                setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1200);
+            } else {
+                playSfx('wrong');
+                showEffect(answerDiv, false);
+                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! H\u00E3y nh\u1EADp l\u1EA1i t\u1EEB \u0111\u00FAng:</span>';
+                mustRetype = true;
+                document.getElementById('anagram-input-wrap').style.display = 'block';
+                document.getElementById('anagram-type-input').value = '';
+                document.getElementById('anagram-type-input').focus();
+            }
+        };
     }
     showQ();
 }
@@ -318,21 +470,27 @@ function renderTypeAnswer(words, container) {
     var questions = shuffle(words).slice(0, Math.min(10, words.length));
     var current = 0, correct = 0;
     var color = themeColor();
+    var mustRetype = false;
 
     function showQ() {
         var q = questions[current];
         var hint = q.w[0] + '_'.repeat(q.w.length - 1);
-        container.innerHTML = '<div style="max-width:600px;margin:0 auto;text-align:center">'
+        mustRetype = false;
+
+        container.innerHTML = '<div style="max-width:650px;margin:0 auto;text-align:center">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">'
-            + '<span style="font-size:20px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:20px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
-            + '<img src="' + imgUrl(q.img) + '" style="width:200px;height:200px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;margin:0 auto 20px;display:block;background:white;padding:12px">'
-            + '<div style="font-size:20px;color:#94a3b8;margin-bottom:12px;letter-spacing:4px;font-weight:600">' + esc(hint) + '</div>'
-            + '<div style="display:flex;gap:12px;justify-content:center;align-items:center">'
-            + '<input type="text" id="type-input" autocomplete="off" autocapitalize="none" style="font-size:24px;font-weight:700;padding:14px 20px;border:3px solid #e2e8f0;border-radius:16px;text-align:center;width:260px;outline:none;transition:border-color 0.2s" placeholder="">'
-            + '<button id="type-check" style="padding:14px 24px;border-radius:16px;border:none;background:' + color + ';color:white;font-size:22px;font-weight:700;cursor:pointer"><i class="fa-solid fa-check"></i></button>'
+            + '<span style="font-size:22px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
+            + '<span style="font-size:22px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + '<div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:24px">'
+            + '<img src="' + imgUrl(q.img) + '" style="width:220px;height:220px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;background:white;padding:12px">'
+            + speakerBtn(q.w, '32px')
             + '</div>'
-            + '<div id="type-feedback" style="margin-top:16px;font-size:22px;font-weight:700;min-height:36px"></div></div>';
+            + '<div style="font-size:22px;color:#94a3b8;margin-bottom:14px;letter-spacing:5px;font-weight:600">' + esc(hint) + '</div>'
+            + '<div style="display:flex;gap:14px;justify-content:center;align-items:center">'
+            + '<input type="text" id="type-input" autocomplete="off" autocapitalize="none" style="font-size:26px;font-weight:700;padding:16px 20px;border:3px solid #e2e8f0;border-radius:18px;text-align:center;width:280px;outline:none;transition:border-color 0.2s" placeholder="">'
+            + '<button id="type-check" style="padding:16px 28px;border-radius:18px;border:none;background:' + color + ';color:white;font-size:24px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane"></i></button>'
+            + '</div>'
+            + '<div id="type-feedback" style="margin-top:18px;font-size:24px;font-weight:700;min-height:40px"></div></div>';
 
         var input = document.getElementById('type-input');
         var feedback = document.getElementById('type-feedback');
@@ -341,14 +499,42 @@ function renderTypeAnswer(words, container) {
         function checkAnswer() {
             var ans = input.value.trim().toLowerCase();
             if (!ans) return;
+
+            if (mustRetype) {
+                if (ans === q.w.toLowerCase()) {
+                    playSfx('correct');
+                    feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
+                    input.style.borderColor = '#22c55e'; input.style.background = '#dcfce7';
+                    setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }, 1000);
+                } else {
+                    playSfx('wrong');
+                    showEffect(input, false);
+                    input.value = '';
+                    input.focus();
+                    feedback.innerHTML = '<span style="color:#ef4444">Nh\u1EADp l\u1EA1i t\u1EEB: <strong>' + esc(q.w) + '</strong></span>';
+                }
+                return;
+            }
+
             var isCorrect = ans === q.w.toLowerCase();
-            if (isCorrect) correct++;
-            input.style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
-            input.style.background = isCorrect ? '#dcfce7' : '#fee2e2';
-            feedback.innerHTML = isCorrect
-                ? '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>' + speakerBtn(q.w)
-                : '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>\u0110\u00E1p \u00E1n: <strong>' + esc(q.w) + '</strong></span>' + speakerBtn(q.w);
-            setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }, 1500);
+            if (isCorrect) {
+                correct++;
+                playSfx('correct');
+                speak(q.w);
+                showEffect(input, true);
+                input.style.borderColor = '#22c55e'; input.style.background = '#dcfce7';
+                feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
+                setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }, 1300);
+            } else {
+                playSfx('wrong');
+                showEffect(input, false);
+                input.style.borderColor = '#ef4444'; input.style.background = '#fee2e2';
+                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! \u0110\u00E1p \u00E1n: <strong>' + esc(q.w) + '</strong>. H\u00E3y nh\u1EADp l\u1EA1i:</span>';
+                mustRetype = true;
+                input.value = '';
+                input.style.borderColor = '#f59e0b'; input.style.background = '#fffbeb';
+                input.focus();
+            }
         }
         document.getElementById('type-check').onclick = checkAnswer;
         input.onkeydown = function(e) { if (e.key === 'Enter') checkAnswer(); };
@@ -370,17 +556,17 @@ function renderTrueFalse(words, container) {
 
     function showQ() {
         var q = questions[current];
-        container.innerHTML = '<div style="max-width:600px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="max-width:650px;margin:0 auto;text-align:center">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">'
-            + '<span style="font-size:20px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:20px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
-            + '<img src="' + imgUrl(q.img) + '" style="width:200px;height:200px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;margin:0 auto 20px;display:block;background:white;padding:12px">'
-            + '<div style="font-size:28px;font-weight:800;color:#1e293b;margin-bottom:24px">' + esc(q.shownWord) + speakerBtn(q.shownWord) + '</div>'
-            + '<div style="display:flex;gap:16px;justify-content:center">'
-            + '<button class="tf-btn" data-answer="true" style="flex:1;max-width:200px;padding:18px;border-radius:16px;border:3px solid #22c55e;background:#f0fdf4;font-size:24px;font-weight:800;cursor:pointer;color:#16a34a;transition:all 0.2s"><i class="fa-solid fa-check mr-2"></i>TRUE</button>'
-            + '<button class="tf-btn" data-answer="false" style="flex:1;max-width:200px;padding:18px;border-radius:16px;border:3px solid #ef4444;background:#fef2f2;font-size:24px;font-weight:800;cursor:pointer;color:#dc2626;transition:all 0.2s"><i class="fa-solid fa-xmark mr-2"></i>FALSE</button>'
+            + '<span style="font-size:22px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
+            + '<span style="font-size:22px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + '<img src="' + imgUrl(q.img) + '" style="width:220px;height:220px;object-fit:contain;border-radius:24px;border:3px solid #e2e8f0;margin:0 auto 20px;display:block;background:white;padding:12px">'
+            + '<div style="font-size:32px;font-weight:800;color:#1e293b;margin-bottom:28px">' + esc(q.shownWord) + speakerBtn(q.shownWord, '28px') + '</div>'
+            + '<div style="display:flex;gap:18px;justify-content:center">'
+            + '<button class="tf-btn" data-answer="true" style="flex:1;max-width:220px;padding:20px;border-radius:18px;border:3px solid #22c55e;background:#f0fdf4;font-size:26px;font-weight:800;cursor:pointer;color:#16a34a;transition:all 0.2s"><i class="fa-solid fa-check mr-2"></i>TRUE</button>'
+            + '<button class="tf-btn" data-answer="false" style="flex:1;max-width:220px;padding:20px;border-radius:18px;border:3px solid #ef4444;background:#fef2f2;font-size:26px;font-weight:800;cursor:pointer;color:#dc2626;transition:all 0.2s"><i class="fa-solid fa-xmark mr-2"></i>FALSE</button>'
             + '</div>'
-            + '<div id="tf-feedback" style="margin-top:20px;font-size:22px;font-weight:700;min-height:36px"></div></div>';
+            + '<div id="tf-feedback" style="margin-top:22px;font-size:24px;font-weight:700;min-height:40px"></div></div>';
 
         var done = false;
         container.querySelectorAll('.tf-btn').forEach(function(btn) {
@@ -389,10 +575,11 @@ function renderTrueFalse(words, container) {
                 done = true;
                 var userAnswer = btn.dataset.answer === 'true';
                 var isCorrect = userAnswer === q.correct;
-                if (isCorrect) correct++;
-                btn.style.transform = 'scale(1.05)';
+                if (isCorrect) { correct++; playSfx('correct'); } else { playSfx('wrong'); }
+                showEffect(btn, isCorrect);
                 var feedback = document.getElementById('tf-feedback');
                 if (isCorrect) {
+                    btn.style.transform = 'scale(1.08)';
                     feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
                 } else {
                     feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! \u0110\u00E2y l\u00E0 <strong>' + esc(q.actualWord) + '</strong></span>';
@@ -409,20 +596,18 @@ function renderOpenBox(words, container) {
     var color = themeColor();
     var totalBoxes = Math.min(20, words.length);
     var boxWords = shuffle(words).slice(0, totalBoxes);
-    var allPoints = shuffle([100,100,100,100,200,200,200,200,300,300,300,300,400,400,400,500,500,500,100,200]);
-    var points = allPoints.slice(0, totalBoxes);
 
     function setupTeams() {
         var btns = '';
         [2,3,4].forEach(function(n) {
-            btns += '<button class="team-btn" data-teams="' + n + '" style="width:120px;padding:20px;border-radius:20px;border:3px solid ' + color + ';background:white;cursor:pointer;transition:all 0.2s">'
-                + '<div style="font-size:36px;font-weight:800;color:' + color + '">' + n + '</div>'
-                + '<div style="font-size:20px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
+            btns += '<button class="team-btn" data-teams="' + n + '" style="width:130px;padding:22px;border-radius:22px;border:3px solid ' + color + ';background:white;cursor:pointer;transition:all 0.2s">'
+                + '<div style="font-size:40px;font-weight:800;color:' + color + '">' + n + '</div>'
+                + '<div style="font-size:22px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
         });
-        container.innerHTML = '<div style="max-width:600px;margin:0 auto;text-align:center">'
-            + '<div style="font-size:28px;font-weight:800;color:#1e293b;margin-bottom:8px"><i class="fa-solid fa-box-open mr-2" style="color:' + color + '"></i>Open the Box</div>'
-            + '<div style="font-size:20px;color:#64748b;margin-bottom:24px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
-            + '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">' + btns + '</div></div>';
+        container.innerHTML = '<div style="max-width:650px;margin:0 auto;text-align:center">'
+            + '<div style="font-size:32px;font-weight:800;color:#1e293b;margin-bottom:8px"><i class="fa-solid fa-box-open mr-2" style="color:' + color + '"></i>Open the Box</div>'
+            + '<div style="font-size:22px;color:#64748b;margin-bottom:28px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
+            + '<div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">' + btns + '</div></div>';
         container.querySelectorAll('.team-btn').forEach(function(btn) {
             btn.onmouseenter = function() { btn.style.background = color + '15'; };
             btn.onmouseleave = function() { btn.style.background = 'white'; };
@@ -435,25 +620,59 @@ function renderOpenBox(words, container) {
         var teamNamesArr = ['\u0110\u1ED9i 1','\u0110\u1ED9i 2','\u0110\u1ED9i 3','\u0110\u1ED9i 4'].slice(0, teamCount);
         var scores = new Array(teamCount).fill(0);
         var currentTeam = 0, opened = 0;
+        // Randomize points each game
+        var points = [];
+        for (var p = 0; p < totalBoxes; p++) {
+            points.push([100,200,300,400,500][Math.floor(Math.random() * 5)]);
+        }
+        var boxOpened = new Array(totalBoxes).fill(false);
 
         function renderBoard() {
             var sbHtml = '';
             teamNamesArr.forEach(function(name, i) {
                 var bg = i === currentTeam ? teamColors[i] : 'white';
                 var fg = i === currentTeam ? 'white' : teamColors[i];
-                sbHtml += '<div id="ob-team-' + i + '" style="padding:10px 20px;border-radius:14px;border:3px solid ' + teamColors[i] + ';background:' + bg + ';color:' + fg + ';font-size:20px;font-weight:700;min-width:120px;text-align:center;transition:all 0.3s">' + name + ': <span id="ob-score-' + i + '">' + scores[i] + '</span></div>';
+                sbHtml += '<div style="padding:12px 16px;border-radius:16px;border:3px solid ' + teamColors[i] + ';background:' + bg + ';color:' + fg + ';font-size:22px;font-weight:700;min-width:140px;text-align:center;transition:all 0.3s;display:flex;flex-direction:column;align-items:center;gap:6px">'
+                    + '<div>' + name + '</div>'
+                    + '<div style="display:flex;align-items:center;gap:8px">'
+                    + '<button class="score-minus" data-team="' + i + '" style="width:32px;height:32px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center">-</button>'
+                    + '<span id="ob-score-' + i + '" style="font-size:28px;font-weight:800;min-width:50px">' + scores[i] + '</span>'
+                    + '<button class="score-plus" data-team="' + i + '" style="width:32px;height:32px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center">+</button>'
+                    + '</div></div>';
             });
             var boxHtml = '';
             boxWords.forEach(function(w, i) {
-                boxHtml += '<button class="ob-box" data-idx="' + i + '" style="aspect-ratio:1;border-radius:16px;border:3px solid ' + color + ';background:linear-gradient(135deg,' + color + ',' + color + 'dd);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.2s;position:relative"><i class="fa-solid fa-box" style="font-size:28px;color:white"></i><span style="font-size:20px;font-weight:700;color:white;margin-top:4px">' + points[i] + '</span></button>';
+                if (boxOpened[i]) {
+                    boxHtml += '<div style="aspect-ratio:1;border-radius:18px;border:3px solid #e2e8f0;background:#f8fafc;display:flex;align-items:center;justify-content:center;opacity:0.5"><img src="' + imgUrl(w.img) + '" style="width:80%;height:80%;object-fit:contain"></div>';
+                } else {
+                    boxHtml += '<button class="ob-box" data-idx="' + i + '" style="aspect-ratio:1;border-radius:18px;border:3px solid ' + color + ';background:linear-gradient(135deg,' + color + ',' + color + 'dd);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.2s;position:relative;font-size:28px;font-weight:800;color:white">'
+                        + '<i class="fa-solid fa-box" style="font-size:32px"></i>'
+                        + '<span style="font-size:22px;margin-top:4px">' + (i + 1) + '</span></button>';
+                }
             });
-            container.innerHTML = '<div style="max-width:800px;margin:0 auto">'
-                + '<div id="ob-scoreboard" style="display:flex;gap:12px;justify-content:center;margin-bottom:16px;flex-wrap:wrap">' + sbHtml + '</div>'
-                + '<div style="text-align:center;margin-bottom:12px"><span style="font-size:20px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
-                + '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px">' + boxHtml + '</div></div>';
+            container.innerHTML = '<div style="max-width:850px;margin:0 auto">'
+                + '<div style="display:flex;gap:12px;justify-content:center;margin-bottom:16px;flex-wrap:wrap">' + sbHtml + '</div>'
+                + '<div style="text-align:center;margin-bottom:14px"><span style="font-size:22px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
+                + '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">' + boxHtml + '</div></div>';
 
             container.querySelectorAll('.ob-box').forEach(function(btn) {
                 btn.onclick = function() { openBoxQuestion(parseInt(btn.dataset.idx), btn); };
+            });
+            container.querySelectorAll('.score-minus').forEach(function(btn) {
+                btn.onclick = function(e) {
+                    e.stopPropagation();
+                    var ti = parseInt(btn.dataset.team);
+                    scores[ti] = Math.max(0, scores[ti] - 100);
+                    document.getElementById('ob-score-' + ti).textContent = scores[ti];
+                };
+            });
+            container.querySelectorAll('.score-plus').forEach(function(btn) {
+                btn.onclick = function(e) {
+                    e.stopPropagation();
+                    var ti = parseInt(btn.dataset.team);
+                    scores[ti] += 100;
+                    document.getElementById('ob-score-' + ti).textContent = scores[ti];
+                };
             });
         }
 
@@ -462,27 +681,23 @@ function renderOpenBox(words, container) {
             var pt = points[idx];
             var others = shuffle(words.filter(function(x) { return x.w !== w.w; })).slice(0, 3);
             var options = shuffle([w].concat(others));
-
-            btn.style.pointerEvents = 'none';
-            btn.innerHTML = '<img src="' + imgUrl(w.img) + '" style="width:90%;height:90%;object-fit:contain">';
-            btn.style.background = 'white';
-            btn.style.border = '3px solid #e2e8f0';
+            boxOpened[idx] = true;
 
             var optHtml = '';
             options.forEach(function(o) {
-                optHtml += '<button class="ob-opt" data-word="' + esc(o.w) + '" style="padding:14px;border-radius:14px;border:3px solid #e2e8f0;background:white;font-size:22px;font-weight:700;cursor:pointer;transition:all 0.15s">' + esc(o.w) + speakerBtn(o.w) + '</button>';
+                optHtml += '<button class="ob-opt" data-word="' + esc(o.w) + '" style="padding:16px;border-radius:16px;border:3px solid #e2e8f0;background:white;font-size:24px;font-weight:700;cursor:pointer;transition:all 0.15s">' + esc(o.w) + '</button>';
             });
 
             Swal.fire({
                 html: '<div style="text-align:center">'
-                    + '<div style="font-size:20px;color:' + teamColors[currentTeam] + ';font-weight:700;margin-bottom:8px">' + teamNamesArr[currentTeam] + ' \u2014 ' + pt + ' \u0111i\u1EC3m</div>'
-                    + '<img src="' + imgUrl(w.img) + '" style="width:140px;height:140px;object-fit:contain;margin:0 auto 16px;display:block;border-radius:20px;border:3px solid #e2e8f0;background:white;padding:8px">'
-                    + '<div style="font-size:22px;font-weight:700;color:#1e293b;margin-bottom:16px">\u0110\u00E2y l\u00E0 g\u00EC?</div>'
-                    + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px" id="ob-options">' + optHtml + '</div></div>',
+                    + '<div style="font-size:22px;color:' + teamColors[currentTeam] + ';font-weight:700;margin-bottom:10px">' + teamNamesArr[currentTeam] + ' \u2014 ' + pt + ' \u0111i\u1EC3m</div>'
+                    + '<img src="' + imgUrl(w.img) + '" style="width:160px;height:160px;object-fit:contain;margin:0 auto 16px;display:block;border-radius:22px;border:3px solid #e2e8f0;background:white;padding:10px">'
+                    + '<div style="font-size:24px;font-weight:700;color:#1e293b;margin-bottom:16px">\u0110\u00E2y l\u00E0 g\u00EC?</div>'
+                    + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px" id="ob-options">' + optHtml + '</div></div>',
                 showConfirmButton: false,
                 showCloseButton: false,
                 allowOutsideClick: false,
-                width: 450,
+                width: 480,
                 customClass: { popup: 'rounded-3xl' },
                 didOpen: function() {
                     document.querySelectorAll('.ob-opt').forEach(function(optBtn) {
@@ -490,8 +705,10 @@ function renderOpenBox(words, container) {
                             var isCorrect = optBtn.dataset.word === w.w;
                             if (isCorrect) {
                                 scores[currentTeam] += pt;
+                                playSfx('correct');
                                 optBtn.style.background = '#dcfce7'; optBtn.style.borderColor = '#22c55e'; optBtn.style.color = '#16a34a';
                             } else {
+                                playSfx('wrong');
                                 optBtn.style.background = '#fee2e2'; optBtn.style.borderColor = '#ef4444'; optBtn.style.color = '#dc2626';
                                 var correctOpt = document.querySelector('.ob-opt[data-word="' + CSS.escape(w.w) + '"]');
                                 if (correctOpt) { correctOpt.style.background = '#dcfce7'; correctOpt.style.borderColor = '#22c55e'; correctOpt.style.color = '#16a34a'; }
@@ -503,7 +720,7 @@ function renderOpenBox(words, container) {
                                 Swal.close();
                                 if (opened >= totalBoxes) showFinalScores();
                                 else renderBoard();
-                            }, 1200);
+                            }, 1300);
                         };
                     });
                 }
@@ -519,13 +736,13 @@ function renderOpenBox(words, container) {
                 var bdr = winners.indexOf(i) >= 0 ? '#f59e0b' : '#e2e8f0';
                 var bg = winners.indexOf(i) >= 0 ? '#fffbeb' : 'white';
                 var crown = winners.indexOf(i) >= 0 ? '\uD83D\uDC51 ' : '';
-                rows += '<div style="padding:16px 24px;border-radius:16px;border:3px solid ' + bdr + ';background:' + bg + ';display:flex;justify-content:space-between;align-items:center"><span style="font-size:22px;font-weight:700;color:' + teamColors[i] + '">' + crown + teamNamesArr[i] + '</span><span style="font-size:24px;font-weight:800;color:#1e293b">' + s + '</span></div>';
+                rows += '<div style="padding:18px 24px;border-radius:18px;border:3px solid ' + bdr + ';background:' + bg + ';display:flex;justify-content:space-between;align-items:center"><span style="font-size:24px;font-weight:700;color:' + teamColors[i] + '">' + crown + teamNamesArr[i] + '</span><span style="font-size:28px;font-weight:800;color:#1e293b">' + s + '</span></div>';
             });
-            container.innerHTML = '<div style="max-width:600px;margin:0 auto;text-align:center;padding:40px 0">'
-                + '<div style="font-size:72px;margin-bottom:16px">\uD83C\uDFC6</div>'
-                + '<div style="font-size:28px;font-weight:800;color:#1e293b;margin-bottom:24px">K\u1EBFt qu\u1EA3</div>'
-                + '<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px">' + rows + '</div>'
-                + '<button id="ob-replay" style="padding:14px 32px;border-radius:16px;border:none;background:' + color + ';color:white;font-size:22px;font-weight:700;cursor:pointer"><i class="fa-solid fa-rotate-right" style="margin-right:8px"></i>Ch\u01A1i l\u1EA1i</button>'
+            container.innerHTML = '<div style="max-width:650px;margin:0 auto;text-align:center;padding:40px 0">'
+                + '<div style="font-size:80px;margin-bottom:16px">\uD83C\uDFC6</div>'
+                + '<div style="font-size:32px;font-weight:800;color:#1e293b;margin-bottom:24px">K\u1EBFt qu\u1EA3</div>'
+                + '<div style="display:flex;flex-direction:column;gap:14px;margin-bottom:28px">' + rows + '</div>'
+                + '<button id="ob-replay" style="padding:16px 36px;border-radius:18px;border:none;background:' + color + ';color:white;font-size:24px;font-weight:700;cursor:pointer"><i class="fa-solid fa-rotate-right" style="margin-right:8px"></i>Ch\u01A1i l\u1EA1i</button>'
                 + '</div>';
             document.getElementById('ob-replay').onclick = function() { renderOpenBox(words, container); };
         }
@@ -540,7 +757,7 @@ function renderOpenBox(words, container) {
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
     var topic = TOPICS[subfolder.vocabTopic];
     if (!topic) {
-        container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:22px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+        container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:24px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
     var w = topic.words;
@@ -551,7 +768,7 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
         case 'type-answer': renderTypeAnswer(w, container); break;
         case 'open-box': renderOpenBox(w, container); break;
         case 'true-false': renderTrueFalse(w, container); break;
-        default: container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:22px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+        default: container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:24px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
     }
 };
 })();
