@@ -261,21 +261,25 @@ function renderDetail(pathString) {
             quizFolderPath = `${folderId}/${subfolderId}/${skillId}`;
         }
     }
-    // Level 3: subfolder with vocabTopic -> show activity cards
+    // Level 3: subfolder with vocabTopic -> show activity cards (fullscreen)
     else if (subfolderId && subfolder && subfolder.vocabTopic && subfolder.skills) {
         titleText = subfolder.name;
         subtitleText = 'Chọn hoạt động';
-        let html = '<div class="grid grid-cols-2 sm:grid-cols-3 gap-6">';
-        subfolder.skills.forEach(s => {
-            html += `
-                <a href="#/material/${materialId}/${folderId}/${subfolderId}/${s.id}" class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm hover-bounce flex flex-col items-center justify-center text-center cursor-pointer relative overflow-hidden group" style="background-color: var(--theme-bg-color); min-height: 160px;">
-                    <i class="fa-solid ${s.icon || 'fa-gamepad'} text-4xl mb-3 opacity-80" style="color: var(--theme-color);"></i>
-                    <span class="relative z-10 text-lg sm:text-xl font-bold transition-transform group-hover:scale-105" style="color: var(--theme-color);">${s.name}</span>
-                    ${s.description ? `<span class="text-sm text-slate-500 mt-1">${s.description}</span>` : ''}
-                </a>`;
-        });
-        html += '</div>';
-        container.innerHTML = html;
+        if (typeof window.renderDictActivities === 'function') {
+            window.renderDictActivities(materialId, folderId, subfolderId, subfolder);
+        } else {
+            let html = '<div class="grid grid-cols-2 sm:grid-cols-3 gap-6">';
+            subfolder.skills.forEach(s => {
+                html += `
+                    <a href="#/material/${materialId}/${folderId}/${subfolderId}/${s.id}" class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm hover-bounce flex flex-col items-center justify-center text-center cursor-pointer relative overflow-hidden group" style="background-color: var(--theme-bg-color); min-height: 160px;">
+                        <i class="fa-solid ${s.icon || 'fa-gamepad'} text-4xl mb-3 opacity-80" style="color: var(--theme-color);"></i>
+                        <span class="relative z-10 text-lg sm:text-xl font-bold transition-transform group-hover:scale-105" style="color: var(--theme-color);">${s.name}</span>
+                        ${s.description ? `<span class="text-sm text-slate-500 mt-1">${s.description}</span>` : ''}
+                    </a>`;
+            });
+            html += '</div>';
+            container.innerHTML = html;
+        }
     }
     // Level 3: subfolder with skills -> show skills list
     else if (subfolderId && subfolder && subfolder.skills) {
@@ -330,6 +334,12 @@ function renderDetail(pathString) {
             selectedParts = new Set(partIds);
             openMultiPartQuiz(materialId, folderId);
         }
+    }
+    // Level 2: I Dictionary folder -> fullscreen view
+    else if (folderId && folder && folder.subfolders && folderId === 'i-dictionary' && typeof window.renderDictTopics === 'function') {
+        titleText = folder.name;
+        subtitleText = 'Chọn chủ đề';
+        window.renderDictTopics(materialId, folderId, folder);
     }
     // Level 2: folder with subfolders -> show subfolders
     else if (folderId && folder && folder.subfolders) {

@@ -916,6 +916,78 @@ LEVEL_ORDER.forEach(function(matId) {
     });
 });
 
+// --- Fullscreen overlay ---
+var dictOverlay = null;
+var dictContent = null;
+
+function openDictOverlay() {
+    if (dictOverlay) return dictContent;
+    dictOverlay = document.createElement('div');
+    dictOverlay.id = 'dict-fullscreen';
+    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;align-items:center;justify-content:center;overflow:auto';
+    var inner = document.createElement('div');
+    inner.style.cssText = 'width:100%;max-width:calc(100vw - 4cm);aspect-ratio:16/9;display:flex;flex-direction:column;padding:24px;box-sizing:border-box;overflow:auto';
+    dictOverlay.appendChild(inner);
+    dictContent = inner;
+    document.body.appendChild(dictOverlay);
+    return dictContent;
+}
+
+function closeDictOverlay() {
+    if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
+}
+
+window.addEventListener('hashchange', function() {
+    var h = window.location.hash || '';
+    if (h.indexOf('i-dictionary') === -1) closeDictOverlay();
+});
+
+window.renderDictTopics = function(materialId, folderId, folder) {
+    var box = openDictOverlay();
+    var color = themeColor();
+    var subs = folder.subfolders || [];
+    var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">'
+        + '<div style="display:flex;align-items:center;gap:14px">'
+        + '<button onclick="window.location.hash=\'#/material/' + materialId + '\'" style="width:44px;height:44px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#94a3b8;display:flex;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-left"></i></button>'
+        + '<span style="font-size:32px;font-weight:800;color:#1e293b"><i class="fa-solid fa-book-open mr-3" style="color:' + color + '"></i>I Dictionary</span></div>'
+        + '<span style="font-size:22px;color:#94a3b8;font-weight:600">' + subs.length + ' ch\u1EE7 \u0111\u1EC1</span></div>'
+        + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;flex:1;align-content:start">';
+    subs.forEach(function(sf) {
+        var topic = TOPICS[sf.vocabTopic];
+        var icon = topic ? topic.icon : 'fa-folder';
+        var wordCount = topic ? getWordsForLevel(topic, materialId).length : 0;
+        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:24px 16px;border-radius:22px;border:3px solid ' + color + '30;background:' + color + '10;cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;transition:all 0.2s" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 25px ' + color + '25\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'\'">'
+            + '<i class="fa-solid ' + icon + '" style="font-size:36px;color:' + color + '"></i>'
+            + '<span style="font-size:22px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
+            + '<span style="font-size:18px;color:#94a3b8">' + wordCount + ' t\u1EEB</span></a>';
+    });
+    html += '</div>';
+    box.innerHTML = html;
+};
+
+window.renderDictActivities = function(materialId, folderId, subfolderId, subfolder) {
+    var box = openDictOverlay();
+    var color = themeColor();
+    var skills = subfolder.skills || [];
+    var topic = TOPICS[subfolder.vocabTopic];
+    var wordCount = topic ? getWordsForLevel(topic, materialId).length : 0;
+    var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">'
+        + '<div style="display:flex;align-items:center;gap:14px">'
+        + '<button onclick="window.location.hash=\'#/material/' + materialId + '/' + folderId + '\'" style="width:44px;height:44px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#94a3b8;display:flex;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-left"></i></button>'
+        + '<span style="font-size:32px;font-weight:800;color:#1e293b"><i class="fa-solid ' + (topic ? topic.icon : 'fa-folder') + ' mr-3" style="color:' + color + '"></i>' + esc(subfolder.name) + '</span></div>'
+        + '<span style="font-size:22px;color:#94a3b8;font-weight:600">' + wordCount + ' t\u1EEB</span></div>'
+        + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;flex:1;align-content:start">';
+    skills.forEach(function(s) {
+        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:28px 16px;border-radius:22px;border:3px solid ' + color + '30;background:white;cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:all 0.2s" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 25px ' + color + '25\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'\'">'
+            + '<i class="fa-solid ' + (s.icon || 'fa-gamepad') + '" style="font-size:40px;color:' + color + '"></i>'
+            + '<span style="font-size:24px;font-weight:700;color:#1e293b">' + esc(s.name) + '</span>'
+            + (s.description ? '<span style="font-size:20px;color:#94a3b8">' + esc(s.description) + '</span>' : '')
+            + '</a>';
+    });
+    html += '</div>';
+    box.innerHTML = html;
+};
+
 // --- Utilities ---
 function shuffle(arr) {
     var a = arr.slice();
@@ -1676,30 +1748,31 @@ function renderFlashcard(words, container) {
 
 // ========== MAIN ==========
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
+    var box = openDictOverlay();
     var topic = TOPICS[subfolder.vocabTopic];
     if (!topic) {
-        container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
     var allWords = getWordsForLevel(topic, materialId);
     if (allWords.length === 0) {
-        container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
 
     function startActivity(w) {
         switch (activityId) {
-            case 'quiz': renderQuiz(w, container); break;
-            case 'matching': renderMatching(w, container); break;
-            case 'anagram': renderAnagram(w, container); break;
-            case 'type-answer': renderTypeAnswer(w, container); break;
-            case 'open-box': renderOpenBox(w, container); break;
-            case 'true-false': renderTrueFalse(w, container); break;
-            case 'flashcard': renderFlashcard(w, container); break;
-            default: container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+            case 'quiz': renderQuiz(w, box); break;
+            case 'matching': renderMatching(w, box); break;
+            case 'anagram': renderAnagram(w, box); break;
+            case 'type-answer': renderTypeAnswer(w, box); break;
+            case 'open-box': renderOpenBox(w, box); break;
+            case 'true-false': renderTrueFalse(w, box); break;
+            case 'flashcard': renderFlashcard(w, box); break;
+            default: box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
         }
     }
 
-    renderWordPicker(topic, materialId, activityId, container, startActivity);
+    renderWordPicker(topic, materialId, activityId, box, startActivity);
 };
 })();
