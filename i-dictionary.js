@@ -291,7 +291,8 @@ function showEffect(el, isCorrect) {
     var st = document.createElement('style');
     st.textContent = '@keyframes vocab-shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}.shake-anim{animation:vocab-shake 0.4s ease}'
         + '@keyframes vocab-bounce{0%{transform:scale(1)}30%{transform:scale(1.15)}60%{transform:scale(0.95)}100%{transform:scale(1)}}.bounce-anim{animation:vocab-bounce 0.5s ease}'
-        + '@keyframes vocab-glow{0%{box-shadow:0 0 5px rgba(34,197,94,0.3)}50%{box-shadow:0 0 40px rgba(34,197,94,0.6),0 0 80px rgba(34,197,94,0.3)}100%{box-shadow:0 0 5px rgba(34,197,94,0.3)}}.glow-anim{animation:vocab-glow 0.8s ease}';
+        + '@keyframes vocab-glow{0%{box-shadow:0 0 5px rgba(34,197,94,0.3)}50%{box-shadow:0 0 40px rgba(34,197,94,0.6),0 0 80px rgba(34,197,94,0.3)}100%{box-shadow:0 0 5px rgba(34,197,94,0.3)}}.glow-anim{animation:vocab-glow 0.8s ease}'
+        + '.ob-swal-container{z-index:99999!important}';
     document.head.appendChild(st);
 })();
 
@@ -819,7 +820,7 @@ function renderOpenBox(words, container) {
                     + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px" id="ob-options">' + optHtml + '</div></div>',
                 showConfirmButton: false, showCloseButton: false, allowOutsideClick: false,
                 width: 580,
-                customClass: { popup: 'rounded-3xl' },
+                customClass: { popup: 'rounded-3xl', container: 'ob-swal-container' },
                 didOpen: function() {
                     document.getElementById('ob-escape').onclick = function() {
                         boxOpened[idx] = false;
