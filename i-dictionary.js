@@ -741,44 +741,59 @@ function renderOpenBox(words, container) {
         for (var p = 0; p < totalBoxes; p++) points.push([100,200,300,400,500][Math.floor(Math.random() * 5)]);
         var boxOpened = new Array(totalBoxes).fill(false);
 
+        var overlay = document.createElement('div');
+        overlay.id = 'ob-fullscreen';
+        overlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+        document.body.appendChild(overlay);
+
+        function cleanupOverlay() {
+            var el = document.getElementById('ob-fullscreen');
+            if (el) el.remove();
+        }
+
         function renderBoard() {
             var sbHtml = '';
             teamNamesArr.forEach(function(name, i) {
                 var bg = i === currentTeam ? teamColors[i] : 'white';
                 var fg = i === currentTeam ? 'white' : teamColors[i];
-                sbHtml += '<div style="padding:14px 20px;border-radius:20px;border:4px solid ' + teamColors[i] + ';background:' + bg + ';color:' + fg + ';font-size:24px;font-weight:700;min-width:160px;text-align:center;transition:all 0.3s;display:flex;flex-direction:column;align-items:center;gap:8px' + (i === currentTeam ? ';box-shadow:0 4px 20px ' + teamColors[i] + '40' : '') + '">'
-                    + '<div style="font-size:26px">' + name + '</div>'
-                    + '<div style="display:flex;align-items:center;gap:10px">'
-                    + '<button class="score-minus" data-team="' + i + '" style="width:36px;height:36px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center">-</button>'
-                    + '<span id="ob-score-' + i + '" style="font-size:36px;font-weight:800;min-width:60px">' + scores[i] + '</span>'
-                    + '<button class="score-plus" data-team="' + i + '" style="width:36px;height:36px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center">+</button>'
+                sbHtml += '<div style="padding:10px 16px;border-radius:16px;border:3px solid ' + teamColors[i] + ';background:' + bg + ';color:' + fg + ';font-size:20px;font-weight:700;min-width:140px;text-align:center;transition:all 0.3s;display:flex;flex-direction:column;align-items:center;gap:4px' + (i === currentTeam ? ';box-shadow:0 4px 20px ' + teamColors[i] + '40' : '') + '">'
+                    + '<div style="font-size:22px">' + name + '</div>'
+                    + '<div style="display:flex;align-items:center;gap:8px">'
+                    + '<button class="score-minus" data-team="' + i + '" style="width:32px;height:32px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center">-</button>'
+                    + '<span id="ob-score-' + i + '" style="font-size:32px;font-weight:800;min-width:50px">' + scores[i] + '</span>'
+                    + '<button class="score-plus" data-team="' + i + '" style="width:32px;height:32px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center">+</button>'
                     + '</div></div>';
             });
             var boxHtml = '';
             boxWords.forEach(function(w, i) {
                 if (boxOpened[i]) {
-                    boxHtml += '<div style="aspect-ratio:1;border-radius:20px;border:3px solid #c7d2fe;background:#eef2ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px"><img src="' + imgUrl(w.img) + '" style="width:70%;height:55%;object-fit:contain"><span style="font-size:20px;font-weight:700;color:#4f46e5;text-align:center;line-height:1.1">' + esc(w.w) + '</span></div>';
+                    boxHtml += '<div style="border-radius:14px;border:3px solid #c7d2fe;background:#eef2ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px"><img src="' + imgUrl(w.img) + '" style="width:70%;height:50%;object-fit:contain"><span style="font-size:14px;font-weight:700;color:#4f46e5;text-align:center;line-height:1.1">' + esc(w.w) + '</span></div>';
                 } else {
-                    boxHtml += '<button class="ob-box" data-idx="' + i + '" style="aspect-ratio:1;border-radius:20px;border:4px solid ' + color + ';background:linear-gradient(135deg,' + color + ',' + color + 'dd);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.2s;font-weight:800;color:white;box-shadow:0 4px 15px ' + color + '30">'
-                        + '<i class="fa-solid fa-box" style="font-size:40px"></i>'
-                        + '<span style="font-size:28px;margin-top:6px">' + (i + 1) + '</span></button>';
+                    boxHtml += '<button class="ob-box" data-idx="' + i + '" style="border-radius:14px;border:3px solid ' + color + ';background:linear-gradient(135deg,' + color + ',' + color + 'dd);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.2s;font-weight:800;color:white;box-shadow:0 4px 15px ' + color + '30">'
+                        + '<i class="fa-solid fa-box" style="font-size:28px"></i>'
+                        + '<span style="font-size:22px;margin-top:4px">' + (i + 1) + '</span></button>';
                 }
             });
-            var cols = totalBoxes > 25 ? 7 : totalBoxes > 16 ? 6 : 5;
-            container.innerHTML = '<div style="width:100%;max-width:calc(100vw - 4cm);margin:0 auto;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center">'
-                + '<div style="display:flex;gap:14px;justify-content:center;margin-bottom:16px;flex-wrap:wrap">' + sbHtml + '</div>'
-                + '<div style="text-align:center;margin-bottom:12px"><span style="font-size:26px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
-                + '<div style="display:grid;grid-template-columns:repeat(' + cols + ',1fr);gap:10px;flex:1;align-content:start">' + boxHtml + '</div></div>';
+            var cols = totalBoxes > 25 ? 8 : totalBoxes > 16 ? 7 : totalBoxes > 9 ? 6 : 5;
+            var rows = Math.ceil(totalBoxes / cols);
+            overlay.innerHTML = '<div style="display:flex;flex-direction:column;width:100%;height:100%">'
+                + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">'
+                + '<div style="display:flex;gap:12px;flex-wrap:wrap;flex:1;justify-content:center">' + sbHtml + '</div>'
+                + '<button id="ob-exit-btn" style="width:44px;height:44px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#94a3b8;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-left:16px" title="Tho\u00E1t"><i class="fa-solid fa-xmark"></i></button>'
+                + '</div>'
+                + '<div style="text-align:center;margin-bottom:10px"><span style="font-size:24px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
+                + '<div style="display:grid;grid-template-columns:repeat(' + cols + ',1fr);grid-template-rows:repeat(' + rows + ',1fr);gap:8px;flex:1">' + boxHtml + '</div></div>';
 
-            container.querySelectorAll('.ob-box').forEach(function(btn) {
-                btn.onmouseenter = function() { btn.style.transform = 'scale(1.08)'; };
+            document.getElementById('ob-exit-btn').onclick = function() { cleanupOverlay(); };
+            overlay.querySelectorAll('.ob-box').forEach(function(btn) {
+                btn.onmouseenter = function() { btn.style.transform = 'scale(1.06)'; };
                 btn.onmouseleave = function() { btn.style.transform = ''; };
                 btn.onclick = function() { openBoxQuestion(parseInt(btn.dataset.idx)); };
             });
-            container.querySelectorAll('.score-minus').forEach(function(btn) {
+            overlay.querySelectorAll('.score-minus').forEach(function(btn) {
                 btn.onclick = function(e) { e.stopPropagation(); var ti = parseInt(btn.dataset.team); scores[ti] = Math.max(0, scores[ti] - 100); document.getElementById('ob-score-' + ti).textContent = scores[ti]; };
             });
-            container.querySelectorAll('.score-plus').forEach(function(btn) {
+            overlay.querySelectorAll('.score-plus').forEach(function(btn) {
                 btn.onclick = function(e) { e.stopPropagation(); var ti = parseInt(btn.dataset.team); scores[ti] += 100; document.getElementById('ob-score-' + ti).textContent = scores[ti]; };
             });
         }
@@ -847,13 +862,16 @@ function renderOpenBox(words, container) {
                 var crown = winners.indexOf(i) >= 0 ? '\uD83D\uDC51 ' : '';
                 rows += '<div style="padding:22px 28px;border-radius:22px;border:4px solid ' + bdr + ';background:' + bg + ';display:flex;justify-content:space-between;align-items:center"><span style="font-size:30px;font-weight:700;color:' + teamColors[i] + '">' + crown + teamNamesArr[i] + '</span><span style="font-size:36px;font-weight:800;color:#1e293b">' + s + '</span></div>';
             });
-            container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center;padding:48px 0">'
+            overlay.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center;display:flex;flex-direction:column;justify-content:center;height:100%">'
                 + '<div style="font-size:100px;margin-bottom:20px">\uD83C\uDFC6</div>'
                 + '<div style="font-size:40px;font-weight:800;color:#1e293b;margin-bottom:28px">K\u1EBFt qu\u1EA3</div>'
                 + '<div style="display:flex;flex-direction:column;gap:16px;margin-bottom:32px">' + rows + '</div>'
+                + '<div style="display:flex;gap:16px;justify-content:center">'
                 + '<button id="ob-replay" style="padding:20px 44px;border-radius:22px;border:none;background:' + color + ';color:white;font-size:28px;font-weight:700;cursor:pointer;box-shadow:0 4px 20px rgba(0,0,0,0.15)"><i class="fa-solid fa-rotate-right" style="margin-right:10px"></i>Ch\u01A1i l\u1EA1i</button>'
-                + '</div>';
-            document.getElementById('ob-replay').onclick = function() { renderOpenBox(words, container); };
+                + '<button id="ob-close" style="padding:20px 44px;border-radius:22px;border:3px solid #e2e8f0;background:white;color:#64748b;font-size:28px;font-weight:700;cursor:pointer"><i class="fa-solid fa-xmark" style="margin-right:10px"></i>Tho\u00E1t</button>'
+                + '</div></div>';
+            document.getElementById('ob-replay').onclick = function() { cleanupOverlay(); renderOpenBox(words, container); };
+            document.getElementById('ob-close').onclick = function() { cleanupOverlay(); };
         }
         renderBoard();
     }
