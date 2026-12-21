@@ -6,39 +6,132 @@ var IMG_BASE = 'https://raw.githubusercontent.com/nvlongforwork/learningwithlong
 var TOPICS = {
     animals: {
         name: 'Animals', icon: 'fa-paw',
-        words: [
-            {w:'animal',img:'animals/animal.webp',vi:'con v\u1EADt'},
-            {w:'bear',img:'animals/bear.webp',vi:'con g\u1EA5u'},
-            {w:'bee',img:'animals/bee.webp',vi:'con ong'},
-            {w:'bird',img:'animals/bird.webp',vi:'con chim'},
-            {w:'cat',img:'animals/cat.webp',vi:'con m\u00E8o'},
-            {w:'chicken',img:'animals/chicken.webp',vi:'con g\u00E0'},
-            {w:'cow',img:'animals/cow.webp',vi:'con b\u00F2'},
-            {w:'crocodile',img:'animals/crocodile.webp',vi:'con c\u00E1 s\u1EA5u'},
-            {w:'dog',img:'animals/dog.webp',vi:'con ch\u00F3'},
-            {w:'donkey',img:'animals/donkey.webp',vi:'con l\u1EEBa'},
-            {w:'duck',img:'animals/duck.webp',vi:'con v\u1ECBt'},
-            {w:'elephant',img:'animals/elephant.webp',vi:'con voi'},
-            {w:'fish',img:'animals/fish.webp',vi:'con c\u00E1'},
-            {w:'frog',img:'animals/frog.webp',vi:'con \u1EBFch'},
-            {w:'giraffe',img:'animals/giraffe.webp',vi:'h\u01B0\u01A1u cao c\u1ED5'},
-            {w:'goat',img:'animals/goat.webp',vi:'con d\u00EA'},
-            {w:'hippo',img:'animals/hippo.webp',vi:'h\u00E0 m\u00E3'},
-            {w:'horse',img:'animals/horse.webp',vi:'con ng\u1EF1a'},
-            {w:'jellyfish',img:'animals/jellyfish.webp',vi:'con s\u1EE9a'},
-            {w:'lizard',img:'animals/lizard.webp',vi:'con th\u1EB1n l\u1EB1n'},
-            {w:'monkey',img:'animals/monkey.webp',vi:'con kh\u1EC9'},
-            {w:'mouse',img:'animals/mouse.webp',vi:'con chu\u1ED9t'},
-            {w:'pet',img:'animals/pet.webp',vi:'th\u00FA c\u01B0ng'},
-            {w:'polar bear',img:'animals/polar-bear.webp',vi:'g\u1EA5u B\u1EAFc C\u1EF1c'},
-            {w:'sheep',img:'animals/sheep.webp',vi:'con c\u1EEBu'},
-            {w:'snake',img:'animals/snake.webp',vi:'con r\u1EAFn'},
-            {w:'spider',img:'animals/spider.webp',vi:'con nh\u1EC7n'},
-            {w:'tail',img:'animals/tail.webp',vi:'\u0111u\u00F4i'},
-            {w:'tiger',img:'animals/tiger.webp',vi:'con h\u1ED5'},
-            {w:'zebra',img:'animals/zebra.webp',vi:'ng\u1EF1a v\u1EB1n'},
-            {w:'zoo',img:'animals/zoo.webp',vi:'s\u1EDF th\u00FA'}
-        ]
+        levels: {
+            'pre-a1-starters': [
+                {w:'animal',img:'animals/animal.webp',vi:'con v\u1EADt'},
+                {w:'bear',img:'animals/bear.webp',vi:'con g\u1EA5u'},
+                {w:'bee',img:'animals/bee.webp',vi:'con ong'},
+                {w:'bird',img:'animals/bird.webp',vi:'con chim'},
+                {w:'cat',img:'animals/cat.webp',vi:'con m\u00E8o'},
+                {w:'chicken',img:'animals/chicken.webp',vi:'con g\u00E0'},
+                {w:'cow',img:'animals/cow.webp',vi:'con b\u00F2'},
+                {w:'crocodile',img:'animals/crocodile.webp',vi:'con c\u00E1 s\u1EA5u'},
+                {w:'dog',img:'animals/dog.webp',vi:'con ch\u00F3'},
+                {w:'donkey',img:'animals/donkey.webp',vi:'con l\u1EEBa'},
+                {w:'duck',img:'animals/duck.webp',vi:'con v\u1ECBt'},
+                {w:'elephant',img:'animals/elephant.webp',vi:'con voi'},
+                {w:'fish',img:'animals/fish.webp',vi:'con c\u00E1'},
+                {w:'frog',img:'animals/frog.webp',vi:'con \u1EBFch'},
+                {w:'giraffe',img:'animals/giraffe.webp',vi:'h\u01B0\u01A1u cao c\u1ED5'},
+                {w:'goat',img:'animals/goat.webp',vi:'con d\u00EA'},
+                {w:'hippo',img:'animals/hippo.webp',vi:'h\u00E0 m\u00E3'},
+                {w:'horse',img:'animals/horse.webp',vi:'con ng\u1EF1a'},
+                {w:'jellyfish',img:'animals/jellyfish.webp',vi:'con s\u1EE9a'},
+                {w:'lizard',img:'animals/lizard.webp',vi:'con th\u1EB1n l\u1EB1n'},
+                {w:'monkey',img:'animals/monkey.webp',vi:'con kh\u1EC9'},
+                {w:'mouse',img:'animals/mouse.webp',vi:'con chu\u1ED9t'},
+                {w:'pet',img:'animals/pet.webp',vi:'th\u00FA c\u01B0ng'},
+                {w:'polar bear',img:'animals/polar-bear.webp',vi:'g\u1EA5u B\u1EAFc C\u1EF1c'},
+                {w:'sheep',img:'animals/sheep.webp',vi:'con c\u1EEBu'},
+                {w:'snake',img:'animals/snake.webp',vi:'con r\u1EAFn'},
+                {w:'spider',img:'animals/spider.webp',vi:'con nh\u1EC7n'},
+                {w:'tail',img:'animals/tail.webp',vi:'\u0111u\u00F4i'},
+                {w:'tiger',img:'animals/tiger.webp',vi:'con h\u1ED5'},
+                {w:'zebra',img:'animals/zebra.webp',vi:'ng\u1EF1a v\u1EB1n'},
+                {w:'zoo',img:'animals/zoo.webp',vi:'s\u1EDF th\u00FA'}
+            ]
+        }
+    },
+    clothes: {
+        name: 'Clothes', icon: 'fa-shirt',
+        levels: {
+            'pre-a1-starters': [
+                {w:'bag',img:'clothes/bag.webp',vi:'c\u00E1i t\u00FAi'},
+                {w:'baseball cap',img:'clothes/baseball-cap.webp',vi:'m\u0169 l\u01B0\u1EE1i trai'},
+                {w:'boots',img:'clothes/boots.webp',vi:'\u1EE7ng'},
+                {w:'clothes',img:'clothes/clothes.webp',vi:'qu\u1EA7n \u00E1o'},
+                {w:'dress',img:'clothes/dress.webp',vi:'\u0111\u1EA7m/v\u00E1y'},
+                {w:'glasses',img:'clothes/glasses.webp',vi:'k\u00EDnh m\u1EAFt'},
+                {w:'handbag',img:'clothes/handbag.webp',vi:'t\u00FAi x\u00E1ch'},
+                {w:'hat',img:'clothes/hat.webp',vi:'m\u0169/n\u00F3n'},
+                {w:'jacket',img:'clothes/jacket.webp',vi:'\u00E1o kho\u00E1c'},
+                {w:'jeans',img:'clothes/jeans.webp',vi:'qu\u1EA7n jean'},
+                {w:'shirt',img:'clothes/shirt.webp',vi:'\u00E1o s\u01A1 mi'},
+                {w:'shoe',img:'clothes/shoe.webp',vi:'gi\u00E0y'},
+                {w:'shorts',img:'clothes/shorts.webp',vi:'qu\u1EA7n \u0111\u00F9i'},
+                {w:'skirt',img:'clothes/skirt.webp',vi:'ch\u00E2n v\u00E1y'},
+                {w:'sock',img:'clothes/sock.webp',vi:'t\u1EA5t/v\u1EDB'},
+                {w:'trousers',img:'clothes/trousers.webp',vi:'qu\u1EA7n d\u00E0i'},
+                {w:'T-shirt',img:'clothes/t-shirt.webp',vi:'\u00E1o ph\u00F4ng'},
+                {w:'wear',img:'clothes/wear.webp',vi:'m\u1EB7c'}
+            ],
+            'a1-movers': [
+                {w:'coat',img:'clothes/coat.webp',vi:'\u00E1o kho\u00E1c d\u00E0i'},
+                {w:'helmet',img:'clothes/helmet.webp',vi:'m\u0169 b\u1EA3o hi\u1EC3m'},
+                {w:'scarf',img:'clothes/scarf.webp',vi:'kh\u0103n qu\u00E0ng'},
+                {w:'sweater',img:'clothes/sweater.webp',vi:'\u00E1o len'},
+                {w:'swimsuit',img:'clothes/swimsuit.webp',vi:'\u0111\u1ED3 b\u01A1i'}
+            ],
+            'a2-flyers': [
+                {w:'belt',img:'clothes/belt.webp',vi:'th\u1EAFt l\u01B0ng'},
+                {w:'bracelet',img:'clothes/bracelet.webp',vi:'v\u00F2ng tay'},
+                {w:'costume',img:'clothes/costume.webp',vi:'trang ph\u1EE5c'},
+                {w:'crown',img:'clothes/crown.webp',vi:'v\u01B0\u01A1ng mi\u1EC7n'},
+                {w:'glove',img:'clothes/glove.webp',vi:'g\u0103ng tay'},
+                {w:'necklace',img:'clothes/necklace.webp',vi:'v\u00F2ng c\u1ED5'},
+                {w:'pocket',img:'clothes/pocket.webp',vi:'t\u00FAi \u00E1o'},
+                {w:'pyjamas',img:'clothes/pyjamas.webp',vi:'\u0111\u1ED3 ng\u1EE7'},
+                {w:'ring',img:'clothes/ring.webp',vi:'nh\u1EABn'},
+                {w:'spot',img:'clothes/spot.webp',vi:'ch\u1EA5m bi'},
+                {w:'spotted',img:'clothes/spotted.webp',vi:'c\u00F3 ch\u1EA5m bi'},
+                {w:'stripe',img:'clothes/stripe.webp',vi:'s\u1ECDc'},
+                {w:'striped',img:'clothes/striped.webp',vi:'c\u00F3 s\u1ECDc'},
+                {w:'sunglasses',img:'clothes/sunglasses.webp',vi:'k\u00EDnh r\u00E2m'},
+                {w:'trainers',img:'clothes/trainers.webp',vi:'gi\u00E0y th\u1EC3 thao'},
+                {w:'umbrella',img:'clothes/umbrella.webp',vi:'\u00F4/d\u00F9'},
+                {w:'uniform',img:'clothes/uniform.webp',vi:'\u0111\u1ED3ng ph\u1EE5c'}
+            ]
+        }
+    },
+    'body-and-face': {
+        name: 'The Body & Face', icon: 'fa-child',
+        levels: {
+            'pre-a1-starters': [
+                {w:'arm',img:'body-and-face/arm.webp',vi:'c\u00E1nh tay'},
+                {w:'body',img:'body-and-face/body.webp',vi:'c\u01A1 th\u1EC3'},
+                {w:'ear',img:'body-and-face/ear.webp',vi:'tai'},
+                {w:'eye',img:'body-and-face/eye.webp',vi:'m\u1EAFt'},
+                {w:'face',img:'body-and-face/face.webp',vi:'khu\u00F4n m\u1EB7t'},
+                {w:'foot',img:'body-and-face/foot.webp',vi:'b\u00E0n ch\u00E2n'},
+                {w:'hair',img:'body-and-face/hair.webp',vi:'t\u00F3c'},
+                {w:'hand',img:'body-and-face/hand.webp',vi:'b\u00E0n tay'},
+                {w:'head',img:'body-and-face/head.webp',vi:'\u0111\u1EA7u'},
+                {w:'leg',img:'body-and-face/leg.webp',vi:'ch\u00E2n'},
+                {w:'mouth',img:'body-and-face/mouth.webp',vi:'mi\u1EC7ng'},
+                {w:'nose',img:'body-and-face/nose.webp',vi:'m\u0169i'},
+                {w:'smile',img:'body-and-face/smile.webp',vi:'n\u1EE5 c\u01B0\u1EDDi'}
+            ],
+            'a1-movers': [
+                {w:'back',img:'body-and-face/back.webp',vi:'l\u01B0ng'},
+                {w:'beard',img:'body-and-face/beard.webp',vi:'r\u00E2u'},
+                {w:'blonde',img:'body-and-face/blonde.webp',vi:'t\u00F3c v\u00E0ng'},
+                {w:'curly',img:'body-and-face/curly.webp',vi:'t\u00F3c xo\u0103n'},
+                {w:'fair',img:'body-and-face/fair.webp',vi:'t\u00F3c v\u00E0ng nh\u1EA1t'},
+                {w:'fat',img:'body-and-face/fat.webp',vi:'b\u00E9o/m\u1EADp'},
+                {w:'moustache',img:'body-and-face/moustache.webp',vi:'r\u00E2u m\u00E9p'},
+                {w:'neck',img:'body-and-face/neck.webp',vi:'c\u1ED5'},
+                {w:'shoulder',img:'body-and-face/shoulder.webp',vi:'vai'},
+                {w:'stomach',img:'body-and-face/stomach.webp',vi:'b\u1EE5ng/d\u1EA1 d\u00E0y'},
+                {w:'thin',img:'body-and-face/thin.webp',vi:'g\u1EA7y/\u1ED1m'},
+                {w:'tooth',img:'body-and-face/tooth.webp',vi:'r\u0103ng'}
+            ],
+            'a2-flyers': [
+                {w:'elbow',img:'body-and-face/elbow.webp',vi:'khu\u1EF7u tay'},
+                {w:'finger',img:'body-and-face/finger.webp',vi:'ng\u00F3n tay'},
+                {w:'knee',img:'body-and-face/knee.webp',vi:'\u0111\u1EA7u g\u1ED1i'},
+                {w:'toe',img:'body-and-face/toe.webp',vi:'ng\u00F3n ch\u00E2n'}
+            ]
+        }
     }
 };
 
@@ -52,9 +145,21 @@ var ACTIVITIES = [
     { id:'flashcard', name:'Flash Card', icon:'fa-clone', description:'L\u1EADt th\u1EBB h\u1ECDc t\u1EEB' }
 ];
 
+var LEVEL_ORDER = ['pre-a1-starters','a1-movers','a2-flyers'];
+
+function getWordsForLevel(topic, matId) {
+    if (!topic.levels) return [];
+    var idx = LEVEL_ORDER.indexOf(matId);
+    var allWords = [];
+    for (var i = 0; i <= idx; i++) {
+        var lvl = LEVEL_ORDER[i];
+        if (topic.levels[lvl]) allWords = allWords.concat(topic.levels[lvl]);
+    }
+    return allWords;
+}
+
 // --- Setup ---
-var matIds = ['pre-a1-starters','a1-movers','a2-flyers'];
-matIds.forEach(function(matId) {
+LEVEL_ORDER.forEach(function(matId) {
     var mat = materialsData.find(function(m) { return m.id === matId; });
     if (!mat) return;
     var dict = mat.folders.find(function(f) { return f.id === 'i-dictionary'; });
@@ -63,6 +168,8 @@ matIds.forEach(function(matId) {
     Object.keys(TOPICS).forEach(function(topicId) {
         if (dict.subfolders.some(function(sf) { return sf.id === topicId; })) return;
         var topic = TOPICS[topicId];
+        var words = getWordsForLevel(topic, matId);
+        if (words.length === 0) return;
         dict.subfolders.push({
             id: topicId, name: topic.name, vocabTopic: topicId,
             skills: ACTIVITIES.map(function(a) { return {id:a.id,name:a.name,icon:a.icon,description:a.description}; })
@@ -799,7 +906,11 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
         container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
-    var w = topic.words;
+    var w = getWordsForLevel(topic, materialId);
+    if (w.length === 0) {
+        container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+        return;
+    }
     switch (activityId) {
         case 'quiz': renderQuiz(w, container); break;
         case 'matching': renderMatching(w, container); break;
