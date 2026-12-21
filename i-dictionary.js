@@ -1670,7 +1670,7 @@ function openDictOverlay() {
     if (dictOverlay) return dictContent;
     dictOverlay = document.createElement('div');
     dictOverlay.id = 'dict-fullscreen';
-    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;background:#f1f5f9;z-index:999;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
     dictOverlay.style.zoom = String(dictZoom);
     dictOverlay.style.width = (100 / dictZoom) + 'vw';
     dictOverlay.style.height = (100 / dictZoom) + 'vh';
@@ -2411,7 +2411,7 @@ function renderOpenBox(words, container) {
 
         var overlay = document.createElement('div');
         overlay.id = 'ob-fullscreen';
-        overlay.style.cssText = 'position:fixed;top:0;left:0;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+        overlay.style.cssText = 'position:fixed;top:0;left:0;background:#f1f5f9;z-index:999;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
         overlay.style.zoom = String(dictZoom);
         overlay.style.width = (100 / dictZoom) + 'vw';
         overlay.style.height = (100 / dictZoom) + 'vh';
