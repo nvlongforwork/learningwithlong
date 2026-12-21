@@ -1971,26 +1971,52 @@ function renderQuiz(words, container) {
 
 // ========== MATCHING UP ==========
 function renderMatching(words, container) {
-    var items = shuffle(words);
+    var ROUND_SIZE = 10;
+    var allShuffled = shuffle(words);
+    var rounds = [];
+    for (var r = 0; r < allShuffled.length; r += ROUND_SIZE) {
+        rounds.push(allShuffled.slice(r, r + ROUND_SIZE));
+    }
+    var currentRound = 0;
+    var totalCorrect = 0, totalItems = allShuffled.length;
     var color = themeColor();
-    var selectedWord = null, selectedImg = null;
     startTimer();
     enableDictAntiCheat();
 
-    function render() {
+    function renderRound() {
+        var items = rounds[currentRound];
         var shuffledWords = shuffle(items.slice());
         var shuffledImgs = shuffle(items.slice());
-        selectedWord = null; selectedImg = null;
+        var selectedWord = null, selectedImg = null;
+
+        var roundLabel = rounds.length > 1
+            ? ' <span style="font-size:30px;color:#94a3b8;font-weight:600">(Round ' + (currentRound + 1) + '/' + rounds.length + ')</span>'
+            : '';
 
         var html = '<div style="width:100%">'
             + studentInfoBar()
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
             + backBtn()
-            + '<span style="font-size:42px;font-weight:700;color:#1e293b">N\u1ED1i t\u1EEB v\u1EDBi h\u00ECnh \u1EA3nh</span>'
+            + '<span style="font-size:42px;font-weight:700;color:#1e293b">N\u1ed1i t\u1eeb v\u1edbi h\u00ecnh \u1ea3nh' + roundLabel + '</span>'
             + timerHtml()
-            + '</div>'
-            + '<div id="match-area" style="display:flex;flex-direction:column;gap:24px">';
+            + '</div>';
 
+        if (rounds.length > 1) {
+            html += '<div style="display:flex;align-items:center;gap:12px;margin-bottom:18px">';
+            for (var ri = 0; ri < rounds.length; ri++) {
+                var active = ri === currentRound;
+                var done = ri < currentRound;
+                var bg = done ? '#22c55e' : (active ? color : '#e2e8f0');
+                var fg = (done || active) ? 'white' : '#94a3b8';
+                html += '<div style="width:48px;height:48px;border-radius:50%;background:' + bg + ';color:' + fg + ';display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700">'
+                    + (done ? '<i class="fa-solid fa-check"></i>' : (ri + 1))
+                    + '</div>';
+                if (ri < rounds.length - 1) html += '<div style="flex:1;height:4px;background:' + (ri < currentRound ? '#22c55e' : '#e2e8f0') + ';border-radius:2px"></div>';
+            }
+            html += '</div>';
+        }
+
+        html += '<div id="match-area" style="display:flex;flex-direction:column;gap:24px">';
         for (var i = 0; i < items.length; i++) {
             var w = shuffledWords[i];
             var im = shuffledImgs[i];
@@ -2003,7 +2029,7 @@ function renderMatching(words, container) {
         }
         html += '</div>'
             + '<div style="text-align:center;margin-top:42px">'
-            + '<button id="match-submit" style="padding:27px 72px;border-radius:24px;border:none;background:' + color + ';color:white;font-size:42px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-paper-plane mr-2"></i>N\u1ED9p b\u00E0i</button>'
+            + '<button id="match-submit" style="padding:27px 72px;border-radius:24px;border:none;background:' + color + ';color:white;font-size:42px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-paper-plane mr-2"></i>N\u1ed9p b\u00e0i</button>'
             + '</div></div>';
         container.innerHTML = html;
 
@@ -2063,13 +2089,22 @@ function renderMatching(words, container) {
                 row.querySelector('.match-img').style.background = ok ? '#dcfce7' : '#fee2e2';
                 if (ok) showConfetti(row.querySelector('.match-word'));
             });
+            totalCorrect += correctCount;
             if (correctCount < items.length) playSfx('wrong'); else playSfx('correct');
             document.getElementById('match-submit').disabled = true;
             document.getElementById('match-submit').style.opacity = '0.5';
-            setTimeout(function() { resultPopup(correctCount, items.length, function() { renderMatching(words, container); }); }, 1800);
+            setTimeout(function() {
+                if (currentRound < rounds.length - 1) {
+                    currentRound++;
+                    renderRound();
+                    container.scrollTop = 0;
+                } else {
+                    resultPopup(totalCorrect, totalItems, function() { renderMatching(words, container); });
+                }
+            }, 1800);
         };
     }
-    render();
+    renderRound();
 }
 
 // ========== ANAGRAM ==========
