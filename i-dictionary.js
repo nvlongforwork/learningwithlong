@@ -920,6 +920,217 @@ LEVEL_ORDER.forEach(function(matId) {
     });
 });
 
+// --- Student & Anti-cheat ---
+var dictStudent = null;
+var dictTeacherMode = false;
+var dictTimerInterval = null;
+var dictTimerSeconds = 0;
+var dictStudentsData = null;
+var DICT_BYPASS_CODE = '968903';
+var DICT_TEACHER_CODE = '123';
+
+function dictLoadStudents(cb) {
+    if (dictStudentsData) { cb(dictStudentsData); return; }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', './data/students.json');
+    xhr.onload = function() {
+        try { dictStudentsData = JSON.parse(xhr.responseText); } catch(e) { dictStudentsData = null; }
+        cb(dictStudentsData);
+    };
+    xhr.onerror = function() { cb(null); };
+    xhr.send();
+}
+
+function dictFindStudent(data, code) {
+    if (!data || !data.classes) return null;
+    for (var c = 0; c < data.classes.length; c++) {
+        var cls = data.classes[c];
+        for (var s = 0; s < cls.students.length; s++) {
+            if (cls.students[s].code === code) {
+                var st = {};
+                for (var k in cls.students[s]) st[k] = cls.students[s][k];
+                st['class'] = cls.name;
+                return st;
+            }
+        }
+    }
+    return null;
+}
+
+function dictAskCode(onSuccess) {
+    if (sessionStorage.getItem('elm_teacher_mode') === 'true') {
+        dictTeacherMode = true;
+        dictStudent = { name: 'Gi\u00E1o vi\u00EAn', englishName: '', 'class': '', code: DICT_BYPASS_CODE };
+        onSuccess();
+        return;
+    }
+    dictLoadStudents(function(data) {
+        var color = themeColor();
+        Swal.fire({
+            html: '<div style="text-align:center;padding:8px 0">'
+                + '<div style="width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,' + color + ',' + color + 'cc);display:flex;align-items:center;justify-content:center;margin:0 auto 16px"><i class="fa-solid fa-id-card" style="font-size:28px;color:white"></i></div>'
+                + '<div style="font-size:22px;font-weight:800;color:#1e293b;margin-bottom:4px">Nh\u1EADp m\u00E3 h\u1ECDc sinh</div>'
+                + '<div style="font-size:20px;color:#94a3b8">Nh\u1EADp m\u00E3 \u0111\u1EC3 b\u1EAFt \u0111\u1EA7u l\u00E0m b\u00E0i</div></div>',
+            input: 'password',
+            inputPlaceholder: '',
+            inputAttributes: { autocomplete: 'off', style: 'text-align:center;font-size:1.5rem;font-weight:800;letter-spacing:0.15em;padding:14px;border:2px solid #e2e8f0;border-radius:14px' },
+            didOpen: function(popup) {
+                var inp = popup.querySelector('.swal2-input');
+                var wrap = inp.parentElement;
+                wrap.style.position = 'relative';
+                var eyeBtn = document.createElement('button');
+                eyeBtn.type = 'button';
+                eyeBtn.innerHTML = '<i class="fa-solid fa-eye" style="font-size:20px;color:#94a3b8"></i>';
+                eyeBtn.style.cssText = 'position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:4px;z-index:10';
+                eyeBtn.onclick = function() {
+                    var icon = eyeBtn.querySelector('i');
+                    if (inp.type === 'password') { inp.type = 'text'; icon.className = 'fa-solid fa-eye-slash'; }
+                    else { inp.type = 'password'; icon.className = 'fa-solid fa-eye'; }
+                    icon.style.fontSize = '20px'; icon.style.color = '#94a3b8';
+                };
+                wrap.appendChild(eyeBtn);
+            },
+            showCancelButton: true,
+            cancelButtonText: 'Hu\u1EF7',
+            confirmButtonText: '<i class="fa-solid fa-arrow-right" style="margin-right:6px"></i> Ti\u1EBFp t\u1EE5c',
+            confirmButtonColor: color,
+            inputValidator: function(val) {
+                if (!val) return 'Vui l\u00F2ng nh\u1EADp m\u00E3 h\u1ECDc sinh';
+                if (val === DICT_BYPASS_CODE || val === DICT_TEACHER_CODE) return null;
+                var student = dictFindStudent(data, val.trim());
+                if (!student) return 'M\u00E3 h\u1ECDc sinh kh\u00F4ng t\u1ED3n t\u1EA1i';
+            }
+        }).then(function(result) {
+            if (!result.value) { window.history.back(); return; }
+            var code = result.value;
+            if (code === DICT_BYPASS_CODE || code === DICT_TEACHER_CODE) {
+                dictTeacherMode = true;
+                if (code === DICT_BYPASS_CODE) sessionStorage.setItem('elm_teacher_mode', 'true');
+                if (code === DICT_TEACHER_CODE) sessionStorage.setItem('elm_teacher_logged_in', 'true');
+                dictStudent = { name: 'Gi\u00E1o vi\u00EAn', englishName: '', 'class': '', code: code };
+                onSuccess();
+                return;
+            }
+            dictTeacherMode = false;
+            var student = dictFindStudent(data, code.trim());
+            dictStudent = student;
+            var engName = student.englishName ? '<div style="font-size:20px;font-weight:700;color:' + color + ';margin-top:2px">' + esc(student.englishName) + '</div>' : '';
+            var initials = (student.englishName || student.name).charAt(0).toUpperCase();
+            Swal.fire({
+                html: '<div style="text-align:center;padding:10px 0">'
+                    + '<div style="width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,' + color + ',' + color + 'bb);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 24px ' + color + '40;position:relative">'
+                    + '<span style="font-size:36px;font-weight:800;color:white">' + initials + '</span>'
+                    + '<div style="position:absolute;bottom:2px;right:2px;width:24px;height:24px;background:#22c55e;border-radius:50%;border:3px solid white;display:flex;align-items:center;justify-content:center"><i class="fa-solid fa-check" style="font-size:20px;color:white"></i></div></div>'
+                    + '<div style="font-size:24px;font-weight:800;color:#1e293b;margin-bottom:2px">' + esc(student.name) + '</div>'
+                    + engName
+                    + '<div style="display:flex;gap:12px;justify-content:center;margin-top:14px">'
+                    + '<div style="background:linear-gradient(135deg,#f1f5f9,#e2e8f0);padding:8px 18px;border-radius:12px;display:flex;align-items:center;gap:6px"><i class="fa-solid fa-school" style="color:' + color + ';font-size:20px"></i><span style="font-weight:700;color:#334155;font-size:20px">' + esc(student['class']) + '</span></div>'
+                    + '<div style="background:linear-gradient(135deg,#f1f5f9,#e2e8f0);padding:8px 18px;border-radius:12px;display:flex;align-items:center;gap:6px"><i class="fa-solid fa-hashtag" style="color:' + color + ';font-size:20px"></i><span style="font-weight:700;color:#334155;font-size:20px">' + esc(student.code) + '</span></div>'
+                    + '</div></div>',
+                confirmButtonText: '<i class="fa-solid fa-rocket" style="margin-right:6px"></i> B\u1EAFt \u0111\u1EA7u l\u00E0m b\u00E0i',
+                cancelButtonText: '<i class="fa-solid fa-arrow-left" style="margin-right:4px"></i> Quay l\u1EA1i',
+                showCancelButton: true,
+                confirmButtonColor: color,
+                width: 420
+            }).then(function(r) {
+                if (!r.isConfirmed) { dictAskCode(onSuccess); return; }
+                onSuccess();
+            });
+        });
+    });
+}
+
+// --- Timer ---
+function startTimer() {
+    stopTimer();
+    dictTimerSeconds = 0;
+    dictTimerInterval = setInterval(function() {
+        dictTimerSeconds++;
+        var el = document.getElementById('dict-timer');
+        if (el) {
+            var m = Math.floor(dictTimerSeconds / 60);
+            var s = dictTimerSeconds % 60;
+            el.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+        }
+    }, 1000);
+}
+function stopTimer() {
+    if (dictTimerInterval) { clearInterval(dictTimerInterval); dictTimerInterval = null; }
+}
+function timerStr() {
+    var m = Math.floor(dictTimerSeconds / 60);
+    var s = dictTimerSeconds % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+}
+
+// --- Activity header helpers ---
+function backBtn() {
+    return '<button onclick="window.history.back()" style="width:54px;height:54px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:26px;color:#94a3b8;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.2s" title="Tho\u00E1t"><i class="fa-solid fa-arrow-left"></i></button>';
+}
+function timerHtml() {
+    return '<span id="dict-timer" style="font-size:30px;color:#64748b;font-weight:600;display:flex;align-items:center;gap:6px"><i class="fa-solid fa-clock" style="font-size:24px"></i>00:00</span>';
+}
+function counterHtml(correct, wrong) {
+    return '<span style="font-size:30px;font-weight:700;display:flex;align-items:center;gap:16px">'
+        + '<span style="color:#22c55e"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span>'
+        + '<span style="color:#ef4444"><i class="fa-solid fa-xmark mr-1"></i>' + wrong + '</span></span>';
+}
+function activityHeader(qText, correct, wrong, color) {
+    return '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px">'
+        + backBtn()
+        + '<span style="font-size:30px;color:#64748b;font-weight:600">' + qText + '</span>'
+        + timerHtml()
+        + counterHtml(correct, wrong)
+        + '</div>';
+}
+
+// --- Student info bar ---
+function studentInfoBar() {
+    if (!dictStudent || dictTeacherMode) return '';
+    var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
+    return '<div style="display:flex;align-items:center;gap:12px;padding:10px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:16px;font-size:22px">'
+        + '<i class="fa-solid fa-user" style="color:#64748b"></i>'
+        + '<span style="font-weight:700;color:#1e293b">' + esc(dictStudent.name) + eng + '</span>'
+        + (dictStudent['class'] ? '<span style="color:#94a3b8">|</span><span style="color:#64748b">' + esc(dictStudent['class']) + '</span>' : '')
+        + '</div>';
+}
+
+// --- Anti-cheat ---
+function enableDictAntiCheat() {
+    if (dictTeacherMode) return;
+    if (dictOverlay) dictOverlay.classList.add('test-no-select');
+    var wm = document.getElementById('dict-watermark');
+    if (!wm) {
+        wm = document.createElement('div');
+        wm.id = 'dict-watermark';
+        wm.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9998;background-repeat:repeat;opacity:0.07;display:none';
+        document.body.appendChild(wm);
+    }
+    if (dictStudent) {
+        var name = dictStudent.name || '';
+        var code = dictStudent.code || '';
+        var cls = dictStudent['class'] || '';
+        var text = name + ' - ' + cls + ' - ' + code;
+        var canvas = document.createElement('canvas');
+        canvas.width = 400; canvas.height = 200;
+        var ctx = canvas.getContext('2d');
+        ctx.clearRect(0, 0, 400, 200);
+        ctx.font = 'bold 20px Inter, sans-serif';
+        ctx.fillStyle = '#000';
+        ctx.translate(200, 100);
+        ctx.rotate(-25 * Math.PI / 180);
+        ctx.textAlign = 'center';
+        ctx.fillText(text, 0, 0);
+        wm.style.backgroundImage = 'url(' + canvas.toDataURL() + ')';
+        wm.style.display = 'block';
+    }
+}
+function disableDictAntiCheat() {
+    if (dictOverlay) dictOverlay.classList.remove('test-no-select');
+    var wm = document.getElementById('dict-watermark');
+    if (wm) { wm.style.display = 'none'; wm.style.backgroundImage = ''; }
+}
+
 // --- Fullscreen overlay ---
 var dictOverlay = null;
 var dictContent = null;
@@ -1358,12 +1569,10 @@ function renderAnagram(words, container) {
     var questions = shuffle(words);
     var current = 0, correct = 0;
     var color = themeColor();
-    var mustRetype = false;
 
     function showQ() {
         var q = questions[current];
         var letters = shuffle(q.w.split(''));
-        mustRetype = false;
 
         var letHtml = '';
         letters.forEach(function(l, i) {
@@ -1383,8 +1592,8 @@ function renderAnagram(words, container) {
             + '<div style="flex:1;max-width:700px;text-align:center">'
             + '<div style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:30px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
             + '<div id="anagram-answer" style="min-height:100px;border:4px dashed #cbd5e1;border-radius:24px;padding:20px;margin-bottom:30px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center"></div>'
-            + '<div id="anagram-input-wrap" style="display:none;margin-bottom:30px">'
-            + '<input type="text" id="anagram-type-input" autocomplete="off" autocapitalize="none" style="font-size:45px;font-weight:700;padding:24px 36px;border:4px solid ' + color + ';border-radius:24px;text-align:center;width:480px;outline:none" placeholder="">'
+            + '<div style="margin-bottom:24px">'
+            + '<input type="text" id="anagram-type-input" autocomplete="off" autocapitalize="none" style="font-size:42px;font-weight:700;padding:20px 30px;border:4px solid ' + color + '60;border-radius:20px;text-align:center;width:480px;outline:none;transition:border-color 0.2s" placeholder="ho\u1EB7c g\u00F5 t\u1EA1i \u0111\u00E2y...">'
             + '</div>'
             + '<div id="anagram-letters" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:36px">' + letHtml + '</div>'
             + '<div style="display:flex;gap:20px;justify-content:center">'
@@ -1401,13 +1610,13 @@ function renderAnagram(words, container) {
 
         lettersDiv.querySelectorAll('.anagram-letter').forEach(function(el) {
             el.onclick = function() {
-                if (el.classList.contains('used') || mustRetype) return;
+                if (el.classList.contains('used')) return;
                 el.classList.add('used'); el.style.opacity = '0.3';
                 picked.push({ letter: el.dataset.letter, el: el });
                 renderAns();
             };
             el.ondragstart = function(e) {
-                if (el.classList.contains('used') || mustRetype) { e.preventDefault(); return; }
+                if (el.classList.contains('used')) { e.preventDefault(); return; }
                 e.dataTransfer.setData('text/plain', el.dataset.idx);
             };
         });
@@ -1433,21 +1642,32 @@ function renderAnagram(words, container) {
             picked.forEach(function(p) { p.el.classList.remove('used'); p.el.style.opacity = '1'; });
             picked.length = 0; answerDiv.innerHTML = ''; feedback.innerHTML = '';
             answerDiv.style.borderColor = '#cbd5e1'; answerDiv.style.background = '';
-            document.getElementById('anagram-input-wrap').style.display = 'none';
-            mustRetype = false;
+            typeInput.value = ''; typeInput.style.borderColor = color + '60'; typeInput.style.background = '';
         };
 
-        document.getElementById('anagram-submit').onclick = function() {
-            if (mustRetype) {
-                var typed = document.getElementById('anagram-type-input').value.trim().toLowerCase();
+        var typeInput = document.getElementById('anagram-type-input');
+        typeInput.addEventListener('focus', function() { typeInput.style.borderColor = color; });
+        typeInput.addEventListener('blur', function() { typeInput.style.borderColor = color + '60'; });
+        typeInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') document.getElementById('anagram-submit').click();
+        });
+
+        function doSubmit() {
+            var typed = typeInput.value.trim().toLowerCase();
+            if (typed) {
                 if (typed === q.w.toLowerCase()) {
-                    playSfx('correct'); showConfetti(document.getElementById('anagram-type-input'));
-                    feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
-                    setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1000);
+                    correct++; playSfx('correct'); speak(q.w);
+                    typeInput.style.borderColor = '#22c55e'; typeInput.style.background = '#dcfce7';
+                    showConfetti(typeInput);
+                    feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
+                    setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1300);
                 } else {
-                    playSfx('wrong'); showEffect(document.getElementById('anagram-type-input'), false);
-                    document.getElementById('anagram-type-input').value = '';
-                    document.getElementById('anagram-type-input').focus();
+                    playSfx('wrong'); showEffect(typeInput, false);
+                    typeInput.style.borderColor = '#ef4444'; typeInput.style.background = '#fee2e2';
+                    feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
+                    typeInput.value = '';
+                    typeInput.focus();
+                    setTimeout(function() { typeInput.style.borderColor = color + '60'; typeInput.style.background = ''; feedback.innerHTML = ''; }, 1500);
                 }
                 return;
             }
@@ -1463,13 +1683,16 @@ function renderAnagram(words, container) {
             } else {
                 playSfx('wrong'); showEffect(answerDiv, false);
                 answerDiv.style.borderColor = '#ef4444'; answerDiv.style.background = '#fee2e2';
-                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! H\u00E3y nh\u1EADp l\u1EA1i t\u1EEB \u0111\u00FAng:</span>';
-                mustRetype = true;
-                document.getElementById('anagram-input-wrap').style.display = 'block';
-                document.getElementById('anagram-type-input').value = '';
-                document.getElementById('anagram-type-input').focus();
+                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
+                setTimeout(function() {
+                    picked.forEach(function(p) { p.el.classList.remove('used'); p.el.style.opacity = '1'; });
+                    picked.length = 0; answerDiv.innerHTML = '';
+                    answerDiv.style.borderColor = '#cbd5e1'; answerDiv.style.background = '';
+                    feedback.innerHTML = '';
+                }, 1500);
             }
-        };
+        }
+        document.getElementById('anagram-submit').onclick = doSubmit;
     }
     showQ();
 }
