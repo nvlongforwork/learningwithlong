@@ -778,6 +778,10 @@ function getWordsGrouped(topic, matId) {
 
 function renderWordPicker(topic, matId, activityId, container, onStart) {
     var color = themeColor();
+    var topicKey = '';
+    var actId = activityId;
+    var materialId = matId;
+    Object.keys(TOPICS).forEach(function(k) { if (TOPICS[k] === topic) topicKey = k; });
     var groups = getWordsGrouped(topic, matId);
     var allWords = [];
     groups.forEach(function(g) { allWords = allWords.concat(g.words); });
@@ -854,9 +858,16 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
             html += '</div></div>';
         });
 
+        var assignBtn = dictTeacherMode && cnt >= minWords
+            ? '<button id="wp-assign" style="padding:18px 48px;border-radius:22px;border:3px solid ' + color + ';background:white;color:' + color + ';font-size:30px;font-weight:800;cursor:pointer;transition:all 0.2s;letter-spacing:0.5px"><i class="fa-solid fa-share-nodes mr-2"></i>Giao b\u00E0i</button>'
+            : '';
+
         html += '<div style="text-align:center;padding:24px 0;position:sticky;bottom:0;background:linear-gradient(transparent,#f1f5f9 30%)">'
+            + '<div style="display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap">'
             + '<button id="wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:18px 60px;border-radius:22px;border:none;background:' + (cnt >= minWords ? 'linear-gradient(135deg,' + color + ',' + color + 'cc)' : '#cbd5e1') + ';color:white;font-size:30px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:' + (cnt >= minWords ? '0 6px 24px ' + color + '40' : 'none') + ';transition:all 0.2s;letter-spacing:0.5px">'
             + '<i class="fa-solid fa-play mr-2"></i>B\u1EAFt \u0111\u1EA7u (' + cnt + ' t\u1EEB)</button>'
+            + assignBtn
+            + '</div>'
             + (cnt < minWords ? '<div style="font-size:24px;color:#ef4444;margin-top:12px">C\u1EA7n ch\u1ECDn \u00EDt nh\u1EA5t ' + minWords + ' t\u1EEB</div>' : '')
             + '</div></div>';
 
@@ -895,6 +906,31 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
         if (startBtn) startBtn.onclick = function() {
             if (countSelected() < minWords) return;
             onStart(getSelected());
+        };
+
+        var assignBtnEl = document.getElementById('wp-assign');
+        if (assignBtnEl) assignBtnEl.onclick = function() {
+            var selWords = getSelected();
+            var wordKeys = selWords.map(function(w) { return w.w; });
+            var link = generateAssignmentLink(topicKey, materialId, actId, wordKeys);
+            Swal.fire({
+                html: '<div style="text-align:center;padding:16px 0">'
+                    + '<div style="font-size:36px;font-weight:800;color:#1e293b;margin-bottom:16px"><i class="fa-solid fa-share-nodes mr-2" style="color:' + color + '"></i>Link giao b\u00E0i</div>'
+                    + '<div style="font-size:22px;color:#64748b;margin-bottom:20px">' + selWords.length + ' t\u1EEB \u0111\u00E3 ch\u1ECDn</div>'
+                    + '<div style="background:#f1f5f9;border-radius:14px;padding:16px;word-break:break-all;font-size:20px;color:#334155;font-family:monospace;max-height:120px;overflow:auto;user-select:all;border:2px solid #e2e8f0">' + esc(link) + '</div>'
+                    + '</div>',
+                confirmButtonText: '<i class="fa-solid fa-copy mr-2"></i>Sao ch\u00E9p',
+                confirmButtonColor: color,
+                showCancelButton: true,
+                cancelButtonText: '\u0110\u00F3ng',
+                width: 600
+            }).then(function(r) {
+                if (r.isConfirmed) {
+                    navigator.clipboard.writeText(link).then(function() {
+                        Swal.fire({ icon: 'success', title: '\u0110\u00E3 sao ch\u00E9p!', timer: 1500, showConfirmButton: false });
+                    });
+                }
+            });
         };
     }
 
@@ -1190,10 +1226,14 @@ function openDictOverlay() {
 }
 
 function closeDictOverlay() {
+    stopTimer();
+    disableDictAntiCheat();
     if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
     removeZoomControls();
 }
 function resetDictOverlay() {
+    stopTimer();
+    disableDictAntiCheat();
     if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
     return openDictOverlay();
 }
@@ -1382,6 +1422,9 @@ function showEffect(el, isCorrect) {
 })();
 
 function resultPopup(correct, total, onRetry) {
+    stopTimer();
+    disableDictAntiCheat();
+    var timeStr = timerStr();
     var pct = Math.round(correct / total * 100);
     var color = themeColor();
     var emoji = pct >= 80 ? '\uD83C\uDF89' : pct >= 50 ? '\uD83D\uDC4D' : '\uD83D\uDCAA';
@@ -1394,6 +1437,7 @@ function resultPopup(correct, total, onRetry) {
             + '<div style="font-size:54px;margin-bottom:18px">' + stars + '</div>'
             + '<div style="font-size:60px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
             + '<div style="font-size:42px;color:#64748b;margin-top:10px">' + pct + '% \u0111\u00FAng</div>'
+            + '<div style="font-size:30px;color:#94a3b8;margin-top:8px"><i class="fa-solid fa-clock mr-2"></i>' + timeStr + '</div>'
             + '<div style="width:100%;height:24px;background:#e2e8f0;border-radius:99px;margin-top:30px;overflow:hidden">'
             + '<div style="width:' + pct + '%;height:100%;background:' + barColor + ';border-radius:99px;transition:width 0.6s"></div>'
             + '</div></div>',
@@ -1415,8 +1459,10 @@ function progressBar(current, total, color) {
 // ========== QUIZ ==========
 function renderQuiz(words, container) {
     var questions = shuffle(words);
-    var current = 0, correct = 0, answered = false;
+    var current = 0, correct = 0, wrong = 0, answered = false;
     var color = themeColor();
+    startTimer();
+    enableDictAntiCheat();
 
     function showQ() {
         var q = questions[current];
@@ -1430,9 +1476,8 @@ function renderQuiz(words, container) {
         });
 
         container.innerHTML = '<div style="width:100%">'
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
-            + '<span style="font-size:36px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:36px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + studentInfoBar()
+            + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
             + '<div style="flex-shrink:0;text-align:center">'
@@ -1449,7 +1494,7 @@ function renderQuiz(words, container) {
                 if (answered) return;
                 answered = true;
                 var isCorrect = btn.dataset.word === q.w;
-                if (isCorrect) { correct++; playSfx('correct'); } else { playSfx('wrong'); }
+                if (isCorrect) { correct++; playSfx('correct'); } else { wrong++; playSfx('wrong'); }
                 btn.style.background = isCorrect ? '#dcfce7' : '#fee2e2';
                 btn.style.borderColor = isCorrect ? '#22c55e' : '#ef4444';
                 btn.style.color = isCorrect ? '#16a34a' : '#dc2626';
@@ -1473,6 +1518,8 @@ function renderMatching(words, container) {
     var items = shuffle(words);
     var color = themeColor();
     var selectedWord = null, selectedImg = null;
+    startTimer();
+    enableDictAntiCheat();
 
     function render() {
         var shuffledWords = shuffle(items.slice());
@@ -1480,7 +1527,12 @@ function renderMatching(words, container) {
         selectedWord = null; selectedImg = null;
 
         var html = '<div style="width:100%">'
-            + '<div style="text-align:center;margin-bottom:36px"><span style="font-size:42px;font-weight:700;color:#1e293b">N\u1ED1i t\u1EEB v\u1EDBi h\u00ECnh \u1EA3nh</span></div>'
+            + studentInfoBar()
+            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
+            + backBtn()
+            + '<span style="font-size:42px;font-weight:700;color:#1e293b">N\u1ED1i t\u1EEB v\u1EDBi h\u00ECnh \u1EA3nh</span>'
+            + timerHtml()
+            + '</div>'
             + '<div id="match-area" style="display:flex;flex-direction:column;gap:24px">';
 
         for (var i = 0; i < items.length; i++) {
@@ -1567,8 +1619,10 @@ function renderMatching(words, container) {
 // ========== ANAGRAM ==========
 function renderAnagram(words, container) {
     var questions = shuffle(words);
-    var current = 0, correct = 0;
+    var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
+    startTimer();
+    enableDictAntiCheat();
 
     function showQ() {
         var q = questions[current];
@@ -1580,9 +1634,8 @@ function renderAnagram(words, container) {
         });
 
         container.innerHTML = '<div style="width:100%">'
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
-            + '<span style="font-size:36px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:36px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + studentInfoBar()
+            + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
             + '<div style="flex-shrink:0;text-align:center">'
@@ -1607,6 +1660,7 @@ function renderAnagram(words, container) {
         var lettersDiv = document.getElementById('anagram-letters');
         var feedback = document.getElementById('anagram-feedback');
         var picked = [];
+        var wrongThisQ = false;
 
         lettersDiv.querySelectorAll('.anagram-letter').forEach(function(el) {
             el.onclick = function() {
@@ -1656,12 +1710,14 @@ function renderAnagram(words, container) {
             var typed = typeInput.value.trim().toLowerCase();
             if (typed) {
                 if (typed === q.w.toLowerCase()) {
-                    correct++; playSfx('correct'); speak(q.w);
+                    if (!wrongThisQ) correct++;
+                    playSfx('correct'); speak(q.w);
                     typeInput.style.borderColor = '#22c55e'; typeInput.style.background = '#dcfce7';
                     showConfetti(typeInput);
                     feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
                     setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1300);
                 } else {
+                    if (!wrongThisQ) { wrong++; wrongThisQ = true; }
                     playSfx('wrong'); showEffect(typeInput, false);
                     typeInput.style.borderColor = '#ef4444'; typeInput.style.background = '#fee2e2';
                     feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
@@ -1675,12 +1731,14 @@ function renderAnagram(words, container) {
             if (word.length !== q.w.length) return;
             var isCorrect = word.toLowerCase() === q.w.toLowerCase();
             if (isCorrect) {
-                correct++; playSfx('correct'); speak(q.w);
+                if (!wrongThisQ) correct++;
+                playSfx('correct'); speak(q.w);
                 answerDiv.style.borderColor = '#22c55e'; answerDiv.style.background = '#dcfce7';
                 showConfetti(answerDiv);
                 feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
                 setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1300);
             } else {
+                if (!wrongThisQ) { wrong++; wrongThisQ = true; }
                 playSfx('wrong'); showEffect(answerDiv, false);
                 answerDiv.style.borderColor = '#ef4444'; answerDiv.style.background = '#fee2e2';
                 feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
@@ -1700,9 +1758,11 @@ function renderAnagram(words, container) {
 // ========== TYPE THE ANSWER ==========
 function renderTypeAnswer(words, container) {
     var questions = shuffle(words);
-    var current = 0, correct = 0;
+    var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
     var mustRetype = false;
+    startTimer();
+    enableDictAntiCheat();
 
     function showQ() {
         var q = questions[current];
@@ -1710,9 +1770,8 @@ function renderTypeAnswer(words, container) {
         mustRetype = false;
 
         container.innerHTML = '<div style="width:100%">'
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
-            + '<span style="font-size:36px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:36px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + studentInfoBar()
+            + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
             + '<div style="flex-shrink:0;text-align:center">'
@@ -1756,7 +1815,7 @@ function renderTypeAnswer(words, container) {
                 feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
                 setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }, 1300);
             } else {
-                playSfx('wrong'); showEffect(input, false);
+                wrong++; playSfx('wrong'); showEffect(input, false);
                 input.style.borderColor = '#ef4444'; input.style.background = '#fee2e2';
                 feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! \u0110\u00E1p \u00E1n: <strong>' + esc(q.w) + '</strong>. Nh\u1EADp l\u1EA1i:</span>';
                 mustRetype = true;
@@ -1773,18 +1832,19 @@ function renderTypeAnswer(words, container) {
 function renderTrueFalse(words, container) {
     var questions = shuffle(words).map(function(q) {
         if (Math.random() > 0.4) return { img: q.img, shownWord: q.w, correct: true, actualWord: q.w };
-        var wrong = shuffle(words.filter(function(w) { return w.w !== q.w; }))[0];
-        return { img: q.img, shownWord: wrong.w, correct: false, actualWord: q.w };
+        var wrongW = shuffle(words.filter(function(w) { return w.w !== q.w; }))[0];
+        return { img: q.img, shownWord: wrongW.w, correct: false, actualWord: q.w };
     });
-    var current = 0, correct = 0;
+    var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
+    startTimer();
+    enableDictAntiCheat();
 
     function showQ() {
         var q = questions[current];
         container.innerHTML = '<div style="width:100%">'
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
-            + '<span style="font-size:36px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
-            + '<span style="font-size:36px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
+            + studentInfoBar()
+            + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
             + '<div style="flex-shrink:0;text-align:center">'
@@ -1805,7 +1865,7 @@ function renderTrueFalse(words, container) {
                 if (done) return; done = true;
                 var userAnswer = btn.dataset.answer === 'true';
                 var isCorrect = userAnswer === q.correct;
-                if (isCorrect) { correct++; playSfx('correct'); } else { playSfx('wrong'); }
+                if (isCorrect) { correct++; playSfx('correct'); } else { wrong++; playSfx('wrong'); }
                 showEffect(btn, isCorrect);
                 var feedback = document.getElementById('tf-feedback');
                 if (isCorrect) {
@@ -1825,6 +1885,8 @@ function renderOpenBox(words, container) {
     var color = themeColor();
     var totalBoxes = words.length;
     var boxWords = shuffle(words);
+    startTimer();
+    enableDictAntiCheat();
 
     function setupTeams() {
         var btns = '';
@@ -1834,6 +1896,9 @@ function renderOpenBox(words, container) {
                 + '<div style="font-size:39px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
         });
         container.innerHTML = '<div style="width:100%;text-align:center">'
+            + studentInfoBar()
+            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">'
+            + backBtn() + timerHtml() + '</div>'
             + '<div style="font-size:60px;font-weight:800;color:#1e293b;margin-bottom:18px"><i class="fa-solid fa-box-open mr-3" style="color:' + color + '"></i>Open the Box</div>'
             + '<div style="font-size:39px;color:#64748b;margin-bottom:48px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
             + '<div style="display:flex;gap:27px;justify-content:center;flex-wrap:wrap">' + btns + '</div></div>';
@@ -2002,14 +2067,19 @@ function renderFlashcard(words, container) {
     var current = 0;
     var color = themeColor();
     var flipped = false;
+    startTimer();
+    enableDictAntiCheat();
 
     function showCard() {
         var c = cards[current];
         flipped = false;
         container.innerHTML = '<div style="width:100%">'
+            + studentInfoBar()
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
+            + backBtn()
             + '<span style="font-size:36px;color:#64748b;font-weight:600">' + (current+1) + ' / ' + cards.length + '</span>'
-            + '<span style="font-size:36px;color:' + color + ';font-weight:700"><i class="fa-solid fa-clone mr-2"></i>Flash Card</span></div>'
+            + timerHtml()
+            + '</div>'
             + progressBar(current, cards.length, color)
             + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
             + '<div id="fc-card" style="cursor:pointer;perspective:1000px;flex-shrink:0">'
@@ -2045,33 +2115,93 @@ function renderFlashcard(words, container) {
     showCard();
 }
 
+// ========== ASSIGNMENT LINK ==========
+function generateAssignmentLink(topicKey, materialId, activityId, wordKeys) {
+    var base = window.location.origin + window.location.pathname;
+    var params = 'topic=' + encodeURIComponent(topicKey)
+        + '&mat=' + encodeURIComponent(materialId)
+        + '&act=' + encodeURIComponent(activityId)
+        + '&words=' + encodeURIComponent(wordKeys.join(','));
+    return base + '?dict=' + btoa(params);
+}
+
+function checkAssignmentLink() {
+    var search = window.location.search;
+    if (search.indexOf('dict=') === -1) return false;
+    try {
+        var encoded = search.split('dict=')[1].split('&')[0];
+        var decoded = atob(encoded);
+        var params = {};
+        decoded.split('&').forEach(function(p) {
+            var kv = p.split('=');
+            params[kv[0]] = decodeURIComponent(kv[1]);
+        });
+        if (!params.topic || !params.act || !params.words) return false;
+        window._dictAssignment = params;
+        return true;
+    } catch(e) { return false; }
+}
+
+window.handleDictAssignment = function() {
+    var p = window._dictAssignment;
+    if (!p) return;
+    var topic = TOPICS[p.topic];
+    if (!topic) return;
+    var allWords = getWordsForLevel(topic, p.mat || 'pre-a1-starters');
+    var selectedKeys = p.words.split(',');
+    var selectedWords = allWords.filter(function(w) { return selectedKeys.indexOf(w.w) >= 0; });
+    if (selectedWords.length === 0) selectedWords = allWords;
+
+    dictAskCode(function() {
+        var box = resetDictOverlay();
+        switch (p.act) {
+            case 'quiz': renderQuiz(selectedWords, box); break;
+            case 'matching': renderMatching(selectedWords, box); break;
+            case 'anagram': renderAnagram(selectedWords, box); break;
+            case 'type-answer': renderTypeAnswer(selectedWords, box); break;
+            case 'open-box': renderOpenBox(selectedWords, box); break;
+            case 'true-false': renderTrueFalse(selectedWords, box); break;
+            case 'flashcard': renderFlashcard(selectedWords, box); break;
+        }
+    });
+};
+
 // ========== MAIN ==========
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
-    var box = resetDictOverlay();
-    var topic = TOPICS[subfolder.vocabTopic];
-    if (!topic) {
-        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
-        return;
-    }
-    var allWords = getWordsForLevel(topic, materialId);
-    if (allWords.length === 0) {
-        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
-        return;
-    }
-
-    function startActivity(w) {
-        switch (activityId) {
-            case 'quiz': renderQuiz(w, box); break;
-            case 'matching': renderMatching(w, box); break;
-            case 'anagram': renderAnagram(w, box); break;
-            case 'type-answer': renderTypeAnswer(w, box); break;
-            case 'open-box': renderOpenBox(w, box); break;
-            case 'true-false': renderTrueFalse(w, box); break;
-            case 'flashcard': renderFlashcard(w, box); break;
-            default: box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+    dictAskCode(function() {
+        var box = resetDictOverlay();
+        var topic = TOPICS[subfolder.vocabTopic];
+        if (!topic) {
+            box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+            return;
         }
-    }
+        var allWords = getWordsForLevel(topic, materialId);
+        if (allWords.length === 0) {
+            box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+            return;
+        }
 
-    renderWordPicker(topic, materialId, activityId, box, startActivity);
+        function startActivity(w) {
+            switch (activityId) {
+                case 'quiz': renderQuiz(w, box); break;
+                case 'matching': renderMatching(w, box); break;
+                case 'anagram': renderAnagram(w, box); break;
+                case 'type-answer': renderTypeAnswer(w, box); break;
+                case 'open-box': renderOpenBox(w, box); break;
+                case 'true-false': renderTrueFalse(w, box); break;
+                case 'flashcard': renderFlashcard(w, box); break;
+                default: box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+            }
+        }
+
+        renderWordPicker(topic, materialId, activityId, box, startActivity);
+    });
 };
+
+if (checkAssignmentLink()) {
+    window.addEventListener('load', function() {
+        setTimeout(function() { window.handleDictAssignment(); }, 500);
+    });
+}
+
 })();
