@@ -674,6 +674,68 @@ var TOPICS = {
                 {w:'telephone',img:'the-home/telephone.webp',vi:'\u0111i\u1EC7n tho\u1EA1i'}
             ]
         }
+    },
+    'names': {
+        name: 'Names', icon: 'fa-id-badge',
+        levels: {
+            'pre-a1-starters': [
+                {w:'Alex',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Alice',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Anna',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Ben',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Bill',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Dan',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Eva',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Grace',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Hugo',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Jill',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Kim',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Lucy',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Mark',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Matt',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'May',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Nick',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Pat',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Sam',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Sue',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Tom',hint:'boy',vi:'t\u00EAn con trai'}
+            ],
+            'a1-movers': [
+                {w:'Charlie',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Clare',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Daisy',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Fred',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Jack',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Jane',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Jim',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Julia',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Lily',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Mary',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Paul',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Peter',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Sally',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Vicky',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Zoe',hint:'girl',vi:'t\u00EAn con g\u00E1i'}
+            ],
+            'a2-flyers': [
+                {w:'Betty',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'David',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Emma',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Frank',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'George',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Harry',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Helen',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Holly',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Katy',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Michael',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Oliver',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Richard',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Robert',hint:'boy',vi:'t\u00EAn con trai'},
+                {w:'Sarah',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'Sophia',hint:'girl',vi:'t\u00EAn con g\u00E1i'},
+                {w:'William',hint:'boy',vi:'t\u00EAn con trai'}
+            ]
+        }
     }
 };
 
@@ -730,6 +792,15 @@ function shuffle(arr) {
 }
 function imgUrl(path) { return IMG_BASE + path; }
 function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+function hintHtml(w, size) {
+    if (w.img) return '<img src="' + imgUrl(w.img) + '" style="width:' + size + ';height:' + size + ';object-fit:contain">';
+    var icon = w.hint === 'boy' ? 'fa-person' : 'fa-person-dress';
+    var clr = w.hint === 'boy' ? '#3b82f6' : '#ec4899';
+    var label = w.hint === 'boy' ? "A boy's name" : "A girl's name";
+    return '<div style="width:' + size + ';height:' + size + ';border-radius:20px;background:' + clr + '15;border:3px solid ' + clr + '40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">'
+        + '<i class="fa-solid ' + icon + '" style="font-size:' + (parseInt(size)/2.5) + 'px;color:' + clr + '"></i>'
+        + '<span style="font-size:20px;font-weight:700;color:' + clr + '">' + label + '</span></div>';
+}
 function themeColor() {
     var el = document.getElementById('view-detail');
     return (el && el.style.getPropertyValue('--theme-color')) || '#E8A838';
@@ -892,10 +963,10 @@ function renderQuiz(words, container) {
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:32px">'
-            + '<img id="quiz-img" src="' + imgUrl(q.img) + '" style="width:300px;height:300px;object-fit:contain;border-radius:28px;border:4px solid #e2e8f0;background:white;padding:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
+            + '<div id="quiz-img">' + hintHtml(q, '300px') + '</div>'
             + speakerBtn(q.w, '40px')
             + '</div>'
-            + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:24px">What is this?</div>'
+            + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:24px">' + (q.hint ? 'Who is this?' : 'What is this?') + '</div>'
             + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">' + optHtml + '</div></div>';
 
         container.querySelectorAll('.vocab-opt').forEach(function(btn) {
@@ -944,7 +1015,7 @@ function renderMatching(words, container) {
                 + '<div class="match-word" data-id="' + esc(w.w) + '" style="flex:1;padding:18px 20px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:28px;font-weight:700;cursor:pointer;text-align:center;transition:all 0.2s;min-height:70px;display:flex;align-items:center;justify-content:center;gap:8px">' + esc(w.w) + speakerBtn(w.w, '24px') + '</div>'
                 + '<div style="font-size:32px;color:#cbd5e1;flex-shrink:0"><i class="fa-solid fa-arrows-left-right"></i></div>'
                 + '<div class="match-img" data-id="' + esc(im.w) + '" style="flex:1;padding:12px;border-radius:20px;border:3px solid #e2e8f0;background:white;cursor:pointer;text-align:center;transition:all 0.2s;min-height:70px;display:flex;align-items:center;justify-content:center">'
-                + '<img src="' + imgUrl(im.img) + '" style="width:100px;height:100px;object-fit:contain">'
+                + hintHtml(im, '100px')
                 + '</div></div>';
         }
         html += '</div>'
@@ -1041,7 +1112,7 @@ function renderAnagram(words, container) {
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:28px">'
-            + '<img src="' + imgUrl(q.img) + '" style="width:280px;height:280px;object-fit:contain;border-radius:28px;border:4px solid #e2e8f0;background:white;padding:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
+            + hintHtml(q, '280px')
             + speakerBtn(q.w, '40px')
             + '</div>'
             + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:20px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
@@ -1154,7 +1225,7 @@ function renderTypeAnswer(words, container) {
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
             + '<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:28px">'
-            + '<img src="' + imgUrl(q.img) + '" style="width:300px;height:300px;object-fit:contain;border-radius:28px;border:4px solid #e2e8f0;background:white;padding:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
+            + hintHtml(q, '300px')
             + speakerBtn(q.w, '40px')
             + '</div>'
             + '<div style="font-size:26px;color:#94a3b8;margin-bottom:18px;letter-spacing:6px;font-weight:700">' + esc(hint) + '</div>'
@@ -1222,7 +1293,7 @@ function renderTrueFalse(words, container) {
             + '<span style="font-size:24px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
-            + '<img src="' + imgUrl(q.img) + '" style="width:300px;height:300px;object-fit:contain;border-radius:28px;border:4px solid #e2e8f0;margin:0 auto 24px;display:block;background:white;padding:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
+            + '<div style="margin:0 auto 24px;display:flex;justify-content:center">' + hintHtml(q, '300px') + '</div>'
             + '<div style="font-size:40px;font-weight:800;color:#1e293b;margin-bottom:32px">' + esc(q.shownWord) + speakerBtn(q.shownWord, '32px') + '</div>'
             + '<div style="display:flex;gap:20px;justify-content:center">'
             + '<button class="tf-btn" data-answer="true" style="flex:1;max-width:260px;padding:24px;border-radius:22px;border:4px solid #22c55e;background:#f0fdf4;font-size:32px;font-weight:800;cursor:pointer;color:#16a34a;transition:all 0.2s"><i class="fa-solid fa-check mr-2"></i>TRUE</button>'
@@ -1310,7 +1381,7 @@ function renderOpenBox(words, container) {
             var boxHtml = '';
             boxWords.forEach(function(w, i) {
                 if (boxOpened[i]) {
-                    boxHtml += '<div style="border-radius:14px;border:3px solid #c7d2fe;background:#eef2ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px"><img src="' + imgUrl(w.img) + '" style="width:70%;height:50%;object-fit:contain"><span style="font-size:14px;font-weight:700;color:#4f46e5;text-align:center;line-height:1.1">' + esc(w.w) + '</span></div>';
+                    boxHtml += '<div style="border-radius:14px;border:3px solid #c7d2fe;background:#eef2ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px">' + hintHtml(w, '70%') + '<span style="font-size:14px;font-weight:700;color:#4f46e5;text-align:center;line-height:1.1">' + esc(w.w) + '</span></div>';
                 } else {
                     boxHtml += '<button class="ob-box" data-idx="' + i + '" style="border-radius:14px;border:3px solid ' + color + ';background:linear-gradient(135deg,' + color + ',' + color + 'dd);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.2s;font-weight:800;color:white;box-shadow:0 4px 15px ' + color + '30">'
                         + '<i class="fa-solid fa-box" style="font-size:28px"></i>'
@@ -1357,8 +1428,8 @@ function renderOpenBox(words, container) {
                 html: '<div style="text-align:center;position:relative">'
                     + '<button id="ob-escape" style="position:absolute;top:-10px;right:-10px;width:44px;height:44px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#94a3b8;display:flex;align-items:center;justify-content:center;z-index:10;transition:all 0.2s" title="B\u1ECF qua"><i class="fa-solid fa-xmark"></i></button>'
                     + '<div style="font-size:26px;color:' + teamColors[currentTeam] + ';font-weight:700;margin-bottom:12px">' + teamNamesArr[currentTeam] + ' \u2014 ' + pt + ' \u0111i\u1EC3m</div>'
-                    + '<img src="' + imgUrl(w.img) + '" style="width:280px;height:280px;object-fit:contain;margin:0 auto 20px;display:block;border-radius:26px;border:4px solid #e2e8f0;background:white;padding:14px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
-                    + '<div style="font-size:30px;font-weight:700;color:#1e293b;margin-bottom:20px">What is this?</div>'
+                    + '<div style="margin:0 auto 20px;display:flex;justify-content:center">' + hintHtml(w, '280px') + '</div>'
+                    + '<div style="font-size:30px;font-weight:700;color:#1e293b;margin-bottom:20px">' + (w.hint ? 'Who is this?' : 'What is this?') + '</div>'
                     + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px" id="ob-options">' + optHtml + '</div></div>',
                 showConfirmButton: false, showCloseButton: false, allowOutsideClick: false,
                 width: 580,
@@ -1439,14 +1510,14 @@ function renderFlashcard(words, container) {
             + '<div id="fc-card" style="cursor:pointer;perspective:1000px;margin:0 auto 32px">'
             + '<div id="fc-inner" style="position:relative;width:420px;height:420px;margin:0 auto;transition:transform 0.6s;transform-style:preserve-3d">'
             + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:28px;border:4px solid #e2e8f0;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
-            + '<img src="' + imgUrl(c.img) + '" style="width:280px;height:280px;object-fit:contain;margin-bottom:16px">'
-            + '<div style="font-size:24px;color:#94a3b8;font-weight:600"><i class="fa-solid fa-hand-pointer mr-2"></i>Nh\u1EA5n \u0111\u1EC3 l\u1EADt th\u1EBB</div>'
+            + hintHtml(c, '280px')
+            + '<div style="font-size:24px;color:#94a3b8;font-weight:600;margin-top:16px"><i class="fa-solid fa-hand-pointer mr-2"></i>Nh\u1EA5n \u0111\u1EC3 l\u1EADt th\u1EBB</div>'
             + '</div>'
             + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:28px;border:4px solid ' + color + ';background:linear-gradient(135deg,' + color + '10,' + color + '25);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transform:rotateY(180deg)">'
             + '<div style="font-size:48px;font-weight:800;color:#1e293b;margin-bottom:8px">' + esc(c.w) + '</div>'
             + '<div style="font-size:32px;color:#64748b;font-weight:600;margin-bottom:16px">' + esc(c.vi || '') + '</div>'
             + '<div id="fc-speaker" style="font-size:40px;margin-bottom:12px">' + speakerBtn(c.w, '44px') + '</div>'
-            + '<img src="' + imgUrl(c.img) + '" style="width:140px;height:140px;object-fit:contain;opacity:0.7">'
+            + '<div style="opacity:0.7">' + hintHtml(c, '140px') + '</div>'
             + '</div></div></div>'
             + '<div style="display:flex;gap:16px;justify-content:center">'
             + '<button id="fc-prev" style="padding:16px 36px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current === 0 ? ';opacity:0.3;pointer-events:none' : '') + '"><i class="fa-solid fa-arrow-left mr-2"></i>Tr\u01B0\u1EDBc</button>'
