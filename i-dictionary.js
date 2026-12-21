@@ -166,6 +166,212 @@ var TOPICS = {
                 {w:'toe',img:'body-and-face/toe.webp',vi:'ng\u00F3n ch\u00E2n'}
             ]
         }
+    },
+    'food-and-drink': {
+        name: 'Food & Drink', icon: 'fa-utensils',
+        levels: {
+            'pre-a1-starters': [
+                {w:'apple',img:'food-and-drink/apple.webp',vi:'qu\u1EA3 t\u00E1o'},
+                {w:'banana',img:'food-and-drink/banana.webp',vi:'qu\u1EA3 chu\u1ED1i'},
+                {w:'bean',img:'food-and-drink/bean.webp',vi:'\u0111\u1EADu'},
+                {w:'bread',img:'food-and-drink/bread.webp',vi:'b\u00E1nh m\u00EC'},
+                {w:'breakfast',img:'food-and-drink/breakfast.webp',vi:'b\u1EEFa s\u00E1ng'},
+                {w:'burger',img:'food-and-drink/burger.webp',vi:'b\u00E1nh hamburger'},
+                {w:'cake',img:'food-and-drink/cake.webp',vi:'b\u00E1nh ng\u1ECDt'},
+                {w:'sweets',img:'food-and-drink/sweets.webp',vi:'k\u1EB9o'},
+                {w:'carrot',img:'food-and-drink/carrot.webp',vi:'c\u00E0 r\u1ED1t'},
+                {w:'chicken',img:'food-and-drink/chicken.webp',vi:'th\u1ECBt g\u00E0'},
+                {w:'chips',img:'food-and-drink/chips.webp',vi:'khoai t\u00E2y chi\u00EAn'},
+                {w:'chocolate',img:'food-and-drink/chocolate.webp',vi:'s\u00F4c\u00F4la'},
+                {w:'coconut',img:'food-and-drink/coconut.webp',vi:'d\u1EEBa'},
+                {w:'dinner',img:'food-and-drink/dinner.webp',vi:'b\u1EEFa t\u1ED1i'},
+                {w:'drink',img:'food-and-drink/drink.webp',vi:'\u0111\u1ED3 u\u1ED1ng'},
+                {w:'eat',img:'food-and-drink/eat.webp',vi:'\u0103n'},
+                {w:'egg',img:'food-and-drink/egg.webp',vi:'tr\u1EE9ng'},
+                {w:'fish',img:'food-and-drink/fish.webp',vi:'c\u00E1'},
+                {w:'food',img:'food-and-drink/food.webp',vi:'th\u1EE9c \u0103n'},
+                {w:'fruit',img:'food-and-drink/fruit.webp',vi:'tr\u00E1i c\u00E2y'},
+                {w:'grape',img:'food-and-drink/grape.webp',vi:'nho'},
+                {w:'ice cream',img:'food-and-drink/ice-cream.webp',vi:'kem'},
+                {w:'juice',img:'food-and-drink/juice.webp',vi:'n\u01B0\u1EDBc \u00E9p'},
+                {w:'kiwi',img:'food-and-drink/kiwi.webp',vi:'qu\u1EA3 kiwi'},
+                {w:'lemon',img:'food-and-drink/lemon.webp',vi:'chanh v\u00E0ng'},
+                {w:'lemonade',img:'food-and-drink/lemonade.webp',vi:'n\u01B0\u1EDBc chanh'},
+                {w:'lime',img:'food-and-drink/lime.webp',vi:'chanh xanh'},
+                {w:'lunch',img:'food-and-drink/lunch.webp',vi:'b\u1EEFa tr\u01B0a'},
+                {w:'mango',img:'food-and-drink/mango.webp',vi:'xo\u00E0i'},
+                {w:'meat',img:'food-and-drink/meat.webp',vi:'th\u1ECBt'},
+                {w:'meatballs',img:'food-and-drink/meatballs.webp',vi:'th\u1ECBt vi\u00EAn'},
+                {w:'milk',img:'food-and-drink/milk.webp',vi:'s\u1EEFa'},
+                {w:'onion',img:'food-and-drink/onion.webp',vi:'h\u00E0nh t\u00E2y'},
+                {w:'orange',img:'food-and-drink/orange.webp',vi:'cam'},
+                {w:'pea',img:'food-and-drink/pea.webp',vi:'\u0111\u1EADu H\u00E0 Lan'},
+                {w:'pear',img:'food-and-drink/pear.webp',vi:'l\u00EA'},
+                {w:'pie',img:'food-and-drink/pie.webp',vi:'b\u00E1nh n\u01B0\u1EDBng'},
+                {w:'pineapple',img:'food-and-drink/pineapple.webp',vi:'d\u1EE9a'},
+                {w:'potato',img:'food-and-drink/potato.webp',vi:'khoai t\u00E2y'},
+                {w:'rice',img:'food-and-drink/rice.webp',vi:'c\u01A1m/g\u1EA1o'},
+                {w:'sausage',img:'food-and-drink/sausage.webp',vi:'x\u00FAc x\u00EDch'},
+                {w:'tomato',img:'food-and-drink/tomato.webp',vi:'c\u00E0 chua'},
+                {w:'water',img:'food-and-drink/water.webp',vi:'n\u01B0\u1EDBc'},
+                {w:'watermelon',img:'food-and-drink/watermelon.webp',vi:'d\u01B0a h\u1EA5u'}
+            ],
+            'a1-movers': [
+                {w:'bottle',img:'food-and-drink/bottle.webp',vi:'chai'},
+                {w:'bowl',img:'food-and-drink/bowl.webp',vi:'b\u00E1t/t\u00F4'},
+                {w:'cheese',img:'food-and-drink/cheese.webp',vi:'ph\u00F4 mai'},
+                {w:'coffee',img:'food-and-drink/coffee.webp',vi:'c\u00E0 ph\u00EA'},
+                {w:'cup',img:'food-and-drink/cup.webp',vi:'c\u1ED1c/t\u00E1ch'},
+                {w:'glass',img:'food-and-drink/glass.webp',vi:'ly/c\u1ED1c th\u1EE7y tinh'},
+                {w:'hungry',img:'food-and-drink/hungry.webp',vi:'\u0111\u00F3i'},
+                {w:'milkshake',img:'food-and-drink/milkshake.webp',vi:'s\u1EEFa l\u1EAFc'},
+                {w:'noodles',img:'food-and-drink/noodles.webp',vi:'m\u00EC/ph\u1EDF'},
+                {w:'pancake',img:'food-and-drink/pancake.webp',vi:'b\u00E1nh k\u00EAp'},
+                {w:'pasta',img:'food-and-drink/pasta.webp',vi:'m\u00EC \u00DD'},
+                {w:'picnic',img:'food-and-drink/picnic.webp',vi:'d\u00E3 ngo\u1EA1i'},
+                {w:'plate',img:'food-and-drink/plate.webp',vi:'\u0111\u0129a'},
+                {w:'salad',img:'food-and-drink/salad.webp',vi:'salad'},
+                {w:'sandwich',img:'food-and-drink/sandwich.webp',vi:'b\u00E1nh sandwich'},
+                {w:'sauce',img:'food-and-drink/sauce.webp',vi:'n\u01B0\u1EDBc s\u1ED1t'},
+                {w:'soup',img:'food-and-drink/soup.webp',vi:'s\u00FAp'},
+                {w:'tea',img:'food-and-drink/tea.webp',vi:'tr\u00E0'},
+                {w:'thirsty',img:'food-and-drink/thirsty.webp',vi:'kh\u00E1t'},
+                {w:'vegetable',img:'food-and-drink/vegetable.webp',vi:'rau c\u1EE7'}
+            ],
+            'a2-flyers': [
+                {w:'biscuit',img:'food-and-drink/biscuit.webp',vi:'b\u00E1nh quy'},
+                {w:'butter',img:'food-and-drink/butter.webp',vi:'b\u01A1'},
+                {w:'cereal',img:'food-and-drink/cereal.webp',vi:'ng\u0169 c\u1ED1c'},
+                {w:'chopsticks',img:'food-and-drink/chopsticks.webp',vi:'\u0111\u0169a'},
+                {w:'flour',img:'food-and-drink/flour.webp',vi:'b\u1ED9t m\u00EC'},
+                {w:'fork',img:'food-and-drink/fork.webp',vi:'n\u0129a'},
+                {w:'honey',img:'food-and-drink/honey.webp',vi:'m\u1EADt ong'},
+                {w:'jam',img:'food-and-drink/jam.webp',vi:'m\u1EE9t'},
+                {w:'knife',img:'food-and-drink/knife.webp',vi:'dao'},
+                {w:'meal',img:'food-and-drink/meal.webp',vi:'b\u1EEFa \u0103n'},
+                {w:'olives',img:'food-and-drink/olives.webp',vi:'\u00F4 liu'},
+                {w:'pepper',img:'food-and-drink/pepper.webp',vi:'ti\u00EAu'},
+                {w:'piece',img:'food-and-drink/piece.webp',vi:'mi\u1EBFng/ph\u1EA7n'},
+                {w:'pizza',img:'food-and-drink/pizza.webp',vi:'pizza'},
+                {w:'salt',img:'food-and-drink/salt.webp',vi:'mu\u1ED1i'},
+                {w:'smell',img:'food-and-drink/smell.webp',vi:'m\u00F9i/ng\u1EEDi'},
+                {w:'snack',img:'food-and-drink/snack.webp',vi:'\u0111\u1ED3 \u0103n v\u1EB7t'},
+                {w:'spoon',img:'food-and-drink/spoon.webp',vi:'mu\u1ED7ng'},
+                {w:'strawberry',img:'food-and-drink/strawberry.webp',vi:'d\u00E2u t\u00E2y'},
+                {w:'sugar',img:'food-and-drink/sugar.webp',vi:'\u0111\u01B0\u1EDDng'},
+                {w:'taste',img:'food-and-drink/taste.webp',vi:'v\u1ECB/n\u1EBFm'},
+                {w:'yoghurt',img:'food-and-drink/yoghurt.webp',vi:'s\u1EEFa chua'}
+            ]
+        }
+    },
+    'health': {
+        name: 'Health', icon: 'fa-heart-pulse',
+        levels: {
+            'a1-movers': [
+                {w:'cold',img:'health/cold.webp',vi:'c\u1EA3m l\u1EA1nh'},
+                {w:'cough',img:'health/cough.webp',vi:'ho'},
+                {w:'cry',img:'health/cry.webp',vi:'kh\u00F3c'},
+                {w:'dentist',img:'health/dentist.webp',vi:'nha s\u0129'},
+                {w:'doctor',img:'health/doctor.webp',vi:'b\u00E1c s\u0129'},
+                {w:'earache',img:'health/earache.webp',vi:'\u0111au tai'},
+                {w:'fall',img:'health/fall.webp',vi:'ng\u00E3'},
+                {w:'fine',img:'health/fine.webp',vi:'kh\u1ECFe'},
+                {w:'headache',img:'health/headache.webp',vi:'\u0111au \u0111\u1EA7u'},
+                {w:'hospital',img:'health/hospital.webp',vi:'b\u1EC7nh vi\u1EC7n'},
+                {w:'ill',img:'health/ill.webp',vi:'\u1ED1m'},
+                {w:'matter',img:'health/matter.webp',vi:'v\u1EA5n \u0111\u1EC1'},
+                {w:'nurse',img:'health/nurse.webp',vi:'y t\u00E1'},
+                {w:'sick',img:'health/sick.webp',vi:'b\u1ECB b\u1EC7nh'},
+                {w:'stomach ache',img:'health/stomach-ache.webp',vi:'\u0111au b\u1EE5ng'},
+                {w:'temperature',img:'health/temperature.webp',vi:'nhi\u1EC7t \u0111\u1ED9/s\u1ED1t'},
+                {w:'tired',img:'health/tired.webp',vi:'m\u1EC7t'},
+                {w:'toothache',img:'health/toothache.webp',vi:'\u0111au r\u0103ng'}
+            ],
+            'a2-flyers': [
+                {w:'bandage',img:'health/bandage.webp',vi:'b\u0103ng'},
+                {w:"chemist's",img:'health/chemists.webp',vi:'hi\u1EC7u thu\u1ED1c'},
+                {w:'cut',img:'health/cut.webp',vi:'v\u1EBFt c\u1EAFt'},
+                {w:'fall over',img:'health/fall-over.webp',vi:'ng\u00E3 xu\u1ED1ng'},
+                {w:'medicine',img:'health/medicine.webp',vi:'thu\u1ED1c'},
+                {w:'x-ray',img:'health/x-ray.webp',vi:'ch\u1EE5p X-quang'}
+            ]
+        }
+    },
+    'family-and-friends': {
+        name: 'Family & Friends', icon: 'fa-people-group',
+        levels: {
+            'pre-a1-starters': [
+                {w:'baby',img:'family-and-friends/baby.webp',vi:'em b\u00E9'},
+                {w:'boy',img:'family-and-friends/boy.webp',vi:'con trai'},
+                {w:'brother',img:'family-and-friends/brother.webp',vi:'anh/em trai'},
+                {w:'child',img:'family-and-friends/children.webp',vi:'tr\u1EBB em'},
+                {w:'classmate',img:'family-and-friends/classmate.webp',vi:'b\u1EA1n c\u00F9ng l\u1EDBp'},
+                {w:'cousin',img:'family-and-friends/cousin.webp',vi:'anh/ch\u1ECB/em h\u1ECD'},
+                {w:'dad',img:'family-and-friends/dad.webp',vi:'b\u1ED1'},
+                {w:'family',img:'family-and-friends/family.webp',vi:'gia \u0111\u00ECnh'},
+                {w:'father',img:'family-and-friends/father.webp',vi:'cha'},
+                {w:'friend',img:'family-and-friends/friend.webp',vi:'b\u1EA1n'},
+                {w:'girl',img:'family-and-friends/girl.webp',vi:'con g\u00E1i'},
+                {w:'grandfather',img:'family-and-friends/grandfather.webp',vi:'\u00F4ng'},
+                {w:'grandma',img:'family-and-friends/grandma.webp',vi:'b\u00E0'},
+                {w:'grandmother',img:'family-and-friends/grandmother.webp',vi:'b\u00E0'},
+                {w:'grandpa',img:'family-and-friends/grandpa.webp',vi:'\u00F4ng'},
+                {w:'kid',img:'family-and-friends/kid.webp',vi:'\u0111\u1EE9a tr\u1EBB'},
+                {w:'live',img:'family-and-friends/live.webp',vi:'s\u1ED1ng'},
+                {w:'man',img:'family-and-friends/man.webp',vi:'\u0111\u00E0n \u00F4ng'},
+                {w:'mother',img:'family-and-friends/mother.webp',vi:'m\u1EB9'},
+                {w:'mum',img:'family-and-friends/mum.webp',vi:'m\u1EB9'},
+                {w:'old',img:'family-and-friends/old.webp',vi:'gi\u00E0'},
+                {w:'people',img:'family-and-friends/people.webp',vi:'m\u1ECDi ng\u01B0\u1EDDi'},
+                {w:'sister',img:'family-and-friends/sister.webp',vi:'ch\u1ECB/em g\u00E1i'},
+                {w:'woman',img:'family-and-friends/woman.webp',vi:'ph\u1EE5 n\u1EEF'},
+                {w:'young',img:'family-and-friends/young.webp',vi:'tr\u1EBB'}
+            ],
+            'a1-movers': [
+                {w:'aunt',img:'family-and-friends/aunt.webp',vi:'c\u00F4/d\u00EC'},
+                {w:'daughter',img:'family-and-friends/daughter.webp',vi:'con g\u00E1i'},
+                {w:'granddaughter',img:'family-and-friends/granddaughter.webp',vi:'ch\u00E1u g\u00E1i'},
+                {w:'grandparent',img:'family-and-friends/grandparent.webp',vi:'\u00F4ng b\u00E0'},
+                {w:'grandson',img:'family-and-friends/grandson.webp',vi:'ch\u00E1u trai'},
+                {w:'grown-up',img:'family-and-friends/grown-up.webp',vi:'ng\u01B0\u1EDDi l\u1EDBn'},
+                {w:'parent',img:'family-and-friends/parent.webp',vi:'cha m\u1EB9'},
+                {w:'son',img:'family-and-friends/son.webp',vi:'con trai'},
+                {w:'uncle',img:'family-and-friends/uncle.webp',vi:'ch\u00FA/b\u00E1c'}
+            ],
+            'a2-flyers': [
+                {w:'husband',img:'family-and-friends/husband.webp',vi:'ch\u1ED3ng'},
+                {w:'married',img:'family-and-friends/married.webp',vi:'k\u1EBFt h\u00F4n'},
+                {w:'surname',img:'family-and-friends/surname.webp',vi:'h\u1ECD'},
+                {w:'wife',img:'family-and-friends/wife.webp',vi:'v\u1EE3'}
+            ]
+        }
+    },
+    'colours': {
+        name: 'Colours', icon: 'fa-palette',
+        levels: {
+            'pre-a1-starters': [
+                {w:'black',img:'colours/black.webp',vi:'\u0111en'},
+                {w:'blue',img:'colours/blue.webp',vi:'xanh d\u01B0\u01A1ng'},
+                {w:'brown',img:'colours/brown.webp',vi:'n\u00E2u'},
+                {w:'colour',img:'colours/colour.webp',vi:'m\u00E0u s\u1EAFc'},
+                {w:'grey',img:'colours/grey.webp',vi:'x\u00E1m'},
+                {w:'green',img:'colours/green.webp',vi:'xanh l\u00E1'},
+                {w:'orange',img:'colours/orange.webp',vi:'cam'},
+                {w:'pink',img:'colours/pink.webp',vi:'h\u1ED3ng'},
+                {w:'purple',img:'colours/purple.webp',vi:'t\u00EDm'},
+                {w:'red',img:'colours/red.webp',vi:'\u0111\u1ECF'},
+                {w:'white',img:'colours/white.webp',vi:'tr\u1EAFng'},
+                {w:'yellow',img:'colours/yellow.webp',vi:'v\u00E0ng'}
+            ],
+            'a2-flyers': [
+                {w:'gold',img:'colours/gold.webp',vi:'v\u00E0ng kim'},
+                {w:'silver',img:'colours/silver.webp',vi:'b\u1EA1c'},
+                {w:'spot',img:'colours/spot.webp',vi:'ch\u1EA5m/\u0111\u1ED1m'},
+                {w:'spotted',img:'colours/spotted.webp',vi:'c\u00F3 ch\u1EA5m'},
+                {w:'stripe',img:'colours/stripe.webp',vi:'s\u1ECDc'},
+                {w:'striped',img:'colours/striped.webp',vi:'c\u00F3 s\u1ECDc'}
+            ]
+        }
     }
 };
 
