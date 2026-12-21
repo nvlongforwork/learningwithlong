@@ -374,7 +374,6 @@ function renderDetail(pathString) {
                 </button>
             </div>
         </div>`;
-        checkUnitContent(materialId, folderId, unitSubs);
         if (partSubs.length > 0) {
             if (partSubs.length > 1) {
                 html += `<div class="flex items-center justify-between mt-8 mb-4 flex-wrap gap-2">`;
@@ -415,6 +414,7 @@ function renderDetail(pathString) {
             </div>`;
         }
         container.innerHTML = html;
+        checkUnitContent(materialId, folderId, unitSubs);
         if (partSubs.length > 0) {
             loadPartCounts(materialId, folderId, folder);
         }
