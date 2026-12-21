@@ -643,7 +643,7 @@ function renderOpenBox(words, container) {
             var boxHtml = '';
             boxWords.forEach(function(w, i) {
                 if (boxOpened[i]) {
-                    boxHtml += '<div style="aspect-ratio:1;border-radius:18px;border:3px solid #e2e8f0;background:#f8fafc;display:flex;align-items:center;justify-content:center;opacity:0.5"><img src="' + imgUrl(w.img) + '" style="width:80%;height:80%;object-fit:contain"></div>';
+                    boxHtml += '<div style="aspect-ratio:1;border-radius:18px;border:3px solid #c7d2fe;background:#eef2ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px"><img src="' + imgUrl(w.img) + '" style="width:70%;height:60%;object-fit:contain"><span style="font-size:16px;font-weight:700;color:#4f46e5;text-align:center;line-height:1.1">' + esc(w.w) + '</span></div>';
                 } else {
                     boxHtml += '<button class="ob-box" data-idx="' + i + '" style="aspect-ratio:1;border-radius:18px;border:3px solid ' + color + ';background:linear-gradient(135deg,' + color + ',' + color + 'dd);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.2s;position:relative;font-size:28px;font-weight:800;color:white">'
                         + '<i class="fa-solid fa-box" style="font-size:32px"></i>'
