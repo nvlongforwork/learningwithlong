@@ -1315,6 +1315,16 @@ async function checkUnitContent(materialId, folderId, unitSubs) {
     const themeColor = document.getElementById('view-detail').style.getPropertyValue('--theme-color') || '#20a1a0';
     const themeBg = document.getElementById('view-detail').style.getPropertyValue('--theme-bg-color') || '#e6f7f7';
     await Promise.all(unitSubs.map(async sf => {
+        const card = document.querySelector(`[data-unit-id="${sf.id}"]`);
+        if (!card) return;
+        if (sf.vocabTopic) {
+            card.style.opacity = '1';
+            card.style.backgroundColor = themeBg;
+            card.style.borderColor = themeColor + '33';
+            card.querySelector('.unit-card-icon').style.color = themeColor;
+            card.querySelector('.unit-card-text').style.color = themeColor;
+            return;
+        }
         const base = `./data/${materialId}_${folderId}_${sf.id}`;
         const paths = sf.skills
             ? [`${base}_listening.json`, `${base}_reading.json`]
@@ -1322,8 +1332,6 @@ async function checkUnitContent(materialId, folderId, unitSubs) {
         try {
             const results = await Promise.all(paths.map(p => fetch(p, { method: 'HEAD' })));
             const hasContent = results.some(r => r.ok);
-            const card = document.querySelector(`[data-unit-id="${sf.id}"]`);
-            if (!card) return;
             if (hasContent) {
                 card.style.opacity = '1';
                 card.style.backgroundColor = themeBg;

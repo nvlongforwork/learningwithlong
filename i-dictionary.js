@@ -245,7 +245,7 @@ function renderQuiz(words, container) {
             + '<img id="quiz-img" src="' + imgUrl(q.img) + '" style="width:300px;height:300px;object-fit:contain;border-radius:28px;border:4px solid #e2e8f0;background:white;padding:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
             + speakerBtn(q.w, '40px')
             + '</div>'
-            + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:24px">\u0110\u00E2y l\u00E0 g\u00EC?</div>'
+            + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:24px">What is this?</div>'
             + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">' + optHtml + '</div></div>';
 
         container.querySelectorAll('.vocab-opt').forEach(function(btn) {
