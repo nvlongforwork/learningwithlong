@@ -814,46 +814,50 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
         var allChecked = cnt === total;
         var minWords = activityId === 'matching' ? 4 : activityId === 'open-box' ? 6 : 4;
 
+        var lvlColors = {'pre-a1-starters':['#f59e0b','#fef3c7','#92400e'],'a1-movers':['#3b82f6','#dbeafe','#1e40af'],'a2-flyers':['#8b5cf6','#ede9fe','#5b21b6']};
+
         var html = '<div style="width:100%">'
-            + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:30px;flex-wrap:wrap;gap:18px">'
-            + '<div style="font-size:42px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
-            + '<div style="display:flex;align-items:center;gap:18px">'
-            + '<span style="font-size:33px;color:#64748b;font-weight:600">' + cnt + ' / ' + total + ' t\u1EEB</span>'
-            + '<button id="wp-toggle-all" style="padding:15px 30px;border-radius:18px;border:3px solid ' + color + ';background:' + (allChecked ? color : 'white') + ';color:' + (allChecked ? 'white' : color) + ';font-size:30px;font-weight:700;cursor:pointer">'
+            + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:16px">'
+            + '<div style="font-size:36px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
+            + '<div style="display:flex;align-items:center;gap:16px">'
+            + '<span style="font-size:28px;color:#64748b;font-weight:600">' + cnt + ' / ' + total + ' t\u1EEB</span>'
+            + '<button id="wp-toggle-all" style="padding:12px 24px;border-radius:16px;border:2px solid ' + color + ';background:' + (allChecked ? color : 'white') + ';color:' + (allChecked ? 'white' : color) + ';font-size:24px;font-weight:700;cursor:pointer;transition:all 0.2s">'
             + (allChecked ? '<i class="fa-solid fa-square-check mr-1"></i>B\u1ECF ch\u1ECDn t\u1EA5t c\u1EA3' : '<i class="fa-regular fa-square-check mr-1"></i>Ch\u1ECDn t\u1EA5t c\u1EA3') + '</button>'
             + '</div></div>';
 
         groups.forEach(function(g, gIdx) {
-            var lvlColor = g.level === 'pre-a1-starters' ? '#f59e0b' : g.level === 'a1-movers' ? '#3b82f6' : '#8b5cf6';
-            html += '<div style="margin-bottom:30px">'
-                + '<div style="display:flex;align-items:center;gap:15px;margin-bottom:18px">'
-                + '<span style="padding:9px 24px;border-radius:14px;background:' + lvlColor + '20;color:' + lvlColor + ';font-size:33px;font-weight:700">' + esc(g.label) + '</span>'
-                + '<span style="font-size:30px;color:#94a3b8">' + g.words.length + ' t\u1EEB</span>'
-                + '<button class="wp-toggle-group" data-gidx="' + gIdx + '" style="padding:9px 21px;border-radius:14px;border:3px solid ' + lvlColor + '40;background:transparent;color:' + lvlColor + ';font-size:30px;font-weight:600;cursor:pointer">Ch\u1ECDn/B\u1ECF</button>'
+            var lc = lvlColors[g.level] || ['#64748b','#f1f5f9','#334155'];
+            html += '<div style="margin-bottom:28px">'
+                + '<div style="display:flex;align-items:center;gap:14px;margin-bottom:16px">'
+                + '<span style="padding:8px 20px;border-radius:12px;background:' + lc[1] + ';color:' + lc[2] + ';font-size:26px;font-weight:700;border:2px solid ' + lc[0] + '40">' + esc(g.label) + '</span>'
+                + '<span style="font-size:24px;color:#94a3b8;font-weight:600">' + g.words.length + ' t\u1EEB</span>'
+                + '<button class="wp-toggle-group" data-gidx="' + gIdx + '" style="padding:8px 18px;border-radius:12px;border:2px solid ' + lc[0] + '50;background:' + lc[0] + '10;color:' + lc[0] + ';font-size:24px;font-weight:600;cursor:pointer;transition:all 0.2s">Ch\u1ECDn/B\u1ECF</button>'
                 + '</div>'
-                + '<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:15px">';
+                + '<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:12px">';
 
             g.words.forEach(function(w, wIdx) {
                 var idx = globalIdx(gIdx, wIdx);
                 var isOn = selected[idx];
+                var cardBg = isOn ? 'linear-gradient(135deg,' + color + '08,' + color + '18)' : 'white';
+                var cardBorder = isOn ? color : '#e2e8f0';
                 var imgPart = w.img
-                    ? '<img src="' + imgUrl(w.img) + '" style="width:120px;height:120px;object-fit:contain">'
-                    : (w.hint ? '<div style="width:120px;height:120px;border-radius:18px;background:' + (w.hint==='boy'?'#3b82f6':'#ec4899') + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (w.hint==='boy'?'fa-person':'fa-person-dress') + '" style="font-size:54px;color:' + (w.hint==='boy'?'#3b82f6':'#ec4899') + '"></i></div>' : '');
-                html += '<div class="wp-word" data-idx="' + idx + '" style="padding:15px;border-radius:20px;border:4px solid ' + (isOn ? color : '#e2e8f0') + ';background:' + (isOn ? color + '10' : 'white') + ';cursor:pointer;text-align:center;transition:all 0.15s;position:relative">'
-                    + '<div style="position:absolute;top:9px;right:9px;width:39px;height:39px;border-radius:10px;border:3px solid ' + (isOn ? color : '#cbd5e1') + ';background:' + (isOn ? color : 'white') + ';display:flex;align-items:center;justify-content:center">'
-                    + (isOn ? '<i class="fa-solid fa-check" style="color:white;font-size:21px"></i>' : '') + '</div>'
-                    + '<div style="display:flex;justify-content:center;margin-bottom:9px">' + imgPart + '</div>'
-                    + '<div style="font-size:30px;font-weight:700;color:#1e293b;line-height:1.2">' + esc(w.w) + '</div>'
-                    + (w.vi ? '<div style="font-size:27px;color:#94a3b8;margin-top:3px">' + esc(w.vi) + '</div>' : '')
+                    ? '<img src="' + imgUrl(w.img) + '" style="width:100px;height:100px;object-fit:contain;border-radius:12px">'
+                    : (w.hint ? '<div style="width:100px;height:100px;border-radius:14px;background:' + (w.hint==='boy'?'#dbeafe':'#fce7f3') + ';display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (w.hint==='boy'?'fa-person':'fa-person-dress') + '" style="font-size:44px;color:' + (w.hint==='boy'?'#3b82f6':'#ec4899') + '"></i></div>' : '');
+                html += '<div class="wp-word" data-idx="' + idx + '" style="padding:12px;border-radius:16px;border:3px solid ' + cardBorder + ';background:' + cardBg + ';cursor:pointer;text-align:center;transition:all 0.2s;position:relative">'
+                    + '<div style="position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:8px;border:2px solid ' + (isOn ? color : '#cbd5e1') + ';background:' + (isOn ? color : 'white') + ';display:flex;align-items:center;justify-content:center;transition:all 0.2s">'
+                    + (isOn ? '<i class="fa-solid fa-check" style="color:white;font-size:16px"></i>' : '') + '</div>'
+                    + '<div style="display:flex;justify-content:center;margin-bottom:8px">' + imgPart + '</div>'
+                    + '<div style="font-size:24px;font-weight:700;color:#1e293b;line-height:1.2">' + esc(w.w) + '</div>'
+                    + (w.vi ? '<div style="font-size:20px;color:#64748b;margin-top:2px">' + esc(w.vi) + '</div>' : '')
                     + '</div>';
             });
             html += '</div></div>';
         });
 
-        html += '<div style="text-align:center;padding:30px 0;position:sticky;bottom:0;background:linear-gradient(transparent,white 20%)">'
-            + '<button id="wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:27px 90px;border-radius:28px;border:none;background:' + (cnt >= minWords ? color : '#cbd5e1') + ';color:white;font-size:42px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:0 6px 20px ' + (cnt >= minWords ? color + '40' : 'transparent') + ';transition:all 0.2s">'
+        html += '<div style="text-align:center;padding:24px 0;position:sticky;bottom:0;background:linear-gradient(transparent,#f1f5f9 30%)">'
+            + '<button id="wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:18px 60px;border-radius:22px;border:none;background:' + (cnt >= minWords ? 'linear-gradient(135deg,' + color + ',' + color + 'cc)' : '#cbd5e1') + ';color:white;font-size:30px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:' + (cnt >= minWords ? '0 6px 24px ' + color + '40' : 'none') + ';transition:all 0.2s;letter-spacing:0.5px">'
             + '<i class="fa-solid fa-play mr-2"></i>B\u1EAFt \u0111\u1EA7u (' + cnt + ' t\u1EEB)</button>'
-            + (cnt < minWords ? '<div style="font-size:30px;color:#ef4444;margin-top:15px">C\u1EA7n ch\u1ECDn \u00EDt nh\u1EA5t ' + minWords + ' t\u1EEB</div>' : '')
+            + (cnt < minWords ? '<div style="font-size:24px;color:#ef4444;margin-top:12px">C\u1EA7n ch\u1ECDn \u00EDt nh\u1EA5t ' + minWords + ' t\u1EEB</div>' : '')
             + '</div></div>';
 
         container.innerHTML = html;
@@ -949,14 +953,24 @@ function setDictZoom(val) {
 function applyDictZoom() {
     if (!dictOverlay) return;
     dictOverlay.style.zoom = String(dictZoom);
+    dictOverlay.style.width = (100 / dictZoom) + 'vw';
+    dictOverlay.style.height = (100 / dictZoom) + 'vh';
+    var obOverlay = document.getElementById('ob-fullscreen');
+    if (obOverlay) {
+        obOverlay.style.zoom = String(dictZoom);
+        obOverlay.style.width = (100 / dictZoom) + 'vw';
+        obOverlay.style.height = (100 / dictZoom) + 'vh';
+    }
 }
 
 function openDictOverlay() {
     if (dictOverlay) return dictContent;
     dictOverlay = document.createElement('div');
     dictOverlay.id = 'dict-fullscreen';
-    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
     dictOverlay.style.zoom = String(dictZoom);
+    dictOverlay.style.width = (100 / dictZoom) + 'vw';
+    dictOverlay.style.height = (100 / dictZoom) + 'vh';
     dictContent = dictOverlay;
     document.body.appendChild(dictOverlay);
     removeZoomControls();
@@ -988,14 +1002,16 @@ window.renderDictTopics = function(materialId, folderId, folder) {
         + '<span style="font-size:48px;font-weight:800;color:#1e293b"><i class="fa-solid fa-book-open mr-3" style="color:' + color + '"></i>I Dictionary</span></div>'
         + '<span style="font-size:33px;color:#94a3b8;font-weight:600">' + subs.length + ' ch\u1EE7 \u0111\u1EC1</span></div>'
         + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px;flex:1;align-content:start">';
-    subs.forEach(function(sf) {
+    var topicColors = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981','#ef4444','#06b6d4','#f97316','#6366f1','#14b8a6','#e11d48','#84cc16'];
+    subs.forEach(function(sf, si) {
         var topic = TOPICS[sf.vocabTopic];
         var icon = topic ? topic.icon : 'fa-folder';
         var wordCount = topic ? getWordsForLevel(topic, materialId).length : 0;
-        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:36px 24px;border-radius:28px;border:4px solid ' + color + '30;background:' + color + '10;cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 25px ' + color + '25\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'\'">'
-            + '<i class="fa-solid ' + icon + '" style="font-size:54px;color:' + color + '"></i>'
-            + '<span style="font-size:33px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
-            + '<span style="font-size:27px;color:#94a3b8">' + wordCount + ' t\u1EEB</span></a>';
+        var tc = topicColors[si % topicColors.length];
+        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:32px 20px;border-radius:24px;border:3px solid ' + tc + '30;background:linear-gradient(145deg,white,' + tc + '08);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
+            + '<div style="width:72px;height:72px;border-radius:18px;background:' + tc + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + icon + '" style="font-size:36px;color:' + tc + '"></i></div>'
+            + '<span style="font-size:28px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
+            + '<span style="font-size:22px;color:#94a3b8;font-weight:500">' + wordCount + ' t\u1EEB</span></a>';
     });
     html += '</div>';
     box.innerHTML = html;
@@ -1013,11 +1029,13 @@ window.renderDictActivities = function(materialId, folderId, subfolderId, subfol
         + '<span style="font-size:48px;font-weight:800;color:#1e293b"><i class="fa-solid ' + (topic ? topic.icon : 'fa-folder') + ' mr-3" style="color:' + color + '"></i>' + esc(subfolder.name) + '</span></div>'
         + '<span style="font-size:33px;color:#94a3b8;font-weight:600">' + wordCount + ' t\u1EEB</span></div>'
         + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;flex:1;align-content:start">';
-    skills.forEach(function(s) {
-        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:42px 24px;border-radius:28px;border:4px solid ' + color + '30;background:white;cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;transition:all 0.2s" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 25px ' + color + '25\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'\'">'
-            + '<i class="fa-solid ' + (s.icon || 'fa-gamepad') + '" style="font-size:60px;color:' + color + '"></i>'
-            + '<span style="font-size:36px;font-weight:700;color:#1e293b">' + esc(s.name) + '</span>'
-            + (s.description ? '<span style="font-size:30px;color:#94a3b8">' + esc(s.description) + '</span>' : '')
+    var actColors = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981','#ef4444','#06b6d4'];
+    skills.forEach(function(s, si) {
+        var ac = actColors[si % actColors.length];
+        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:36px 20px;border-radius:24px;border:3px solid ' + ac + '30;background:linear-gradient(145deg,white,' + ac + '06);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:all 0.2s;box-shadow:0 2px 12px ' + ac + '12" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + ac + '25\';this.style.borderColor=\'' + ac + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + ac + '12\';this.style.borderColor=\'' + ac + '30\'">'
+            + '<div style="width:80px;height:80px;border-radius:20px;background:' + ac + '12;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (s.icon || 'fa-gamepad') + '" style="font-size:40px;color:' + ac + '"></i></div>'
+            + '<span style="font-size:30px;font-weight:700;color:#1e293b">' + esc(s.name) + '</span>'
+            + (s.description ? '<span style="font-size:24px;color:#94a3b8">' + esc(s.description) + '</span>' : '')
             + '</a>';
     });
     html += '</div>';
@@ -1614,8 +1632,10 @@ function renderOpenBox(words, container) {
 
         var overlay = document.createElement('div');
         overlay.id = 'ob-fullscreen';
-        overlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+        overlay.style.cssText = 'position:fixed;top:0;left:0;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
         overlay.style.zoom = String(dictZoom);
+        overlay.style.width = (100 / dictZoom) + 'vw';
+        overlay.style.height = (100 / dictZoom) + 'vh';
         document.body.appendChild(overlay);
 
         function cleanupOverlay() {
