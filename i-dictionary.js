@@ -1165,17 +1165,20 @@ function renderQuiz(words, container) {
             optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="padding:22px 16px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:28px;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:center">' + esc(o.w) + '</button>';
         });
 
-        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="width:100%">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'
             + '<span style="font-size:24px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:32px">'
-            + '<div id="quiz-img">' + hintHtml(q, '300px') + '</div>'
-            + speakerBtn(q.w, '40px')
+            + '<div style="display:flex;gap:40px;align-items:center;justify-content:center">'
+            + '<div style="flex-shrink:0;text-align:center">'
+            + hintHtml(q, '320px')
+            + '<div style="margin-top:12px">' + speakerBtn(q.w, '40px') + '</div>'
             + '</div>'
-            + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:24px">' + (q.hint ? 'Who is this?' : 'What is this?') + '</div>'
-            + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">' + optHtml + '</div></div>';
+            + '<div style="flex:1;max-width:500px">'
+            + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:24px;text-align:center">' + (q.hint ? 'Who is this?' : 'What is this?') + '</div>'
+            + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">' + optHtml + '</div>'
+            + '</div></div></div>';
 
         container.querySelectorAll('.vocab-opt').forEach(function(btn) {
             btn.onclick = function() {
@@ -1212,7 +1215,7 @@ function renderMatching(words, container) {
         var shuffledImgs = shuffle(items.slice());
         selectedWord = null; selectedImg = null;
 
-        var html = '<div style="max-width:850px;margin:0 auto">'
+        var html = '<div style="width:100%">'
             + '<div style="text-align:center;margin-bottom:24px"><span style="font-size:28px;font-weight:700;color:#1e293b">N\u1ED1i t\u1EEB v\u1EDBi h\u00ECnh \u1EA3nh</span></div>'
             + '<div id="match-area" style="display:flex;flex-direction:column;gap:16px">';
 
@@ -1314,15 +1317,17 @@ function renderAnagram(words, container) {
             letHtml += '<div class="anagram-letter" data-idx="' + i + '" data-letter="' + esc(l) + '" draggable="true" style="width:56px;height:56px;border-radius:16px;border:3px solid ' + color + ';background:white;font-size:30px;font-weight:800;cursor:pointer;color:' + color + ';transition:all 0.15s;display:inline-flex;align-items:center;justify-content:center;user-select:none">' + esc(l) + '</div>';
         });
 
-        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="width:100%">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'
             + '<span style="font-size:24px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:28px">'
-            + hintHtml(q, '280px')
-            + speakerBtn(q.w, '40px')
+            + '<div style="display:flex;gap:40px;align-items:center;justify-content:center">'
+            + '<div style="flex-shrink:0;text-align:center">'
+            + hintHtml(q, '300px')
+            + '<div style="margin-top:12px">' + speakerBtn(q.w, '40px') + '</div>'
             + '</div>'
+            + '<div style="flex:1;max-width:520px;text-align:center">'
             + '<div style="font-size:28px;font-weight:700;color:#1e293b;margin-bottom:20px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
             + '<div id="anagram-answer" style="min-height:68px;border:3px dashed #cbd5e1;border-radius:20px;padding:14px;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center"></div>'
             + '<div id="anagram-input-wrap" style="display:none;margin-bottom:20px">'
@@ -1333,7 +1338,8 @@ function renderAnagram(words, container) {
             + '<button id="anagram-clear" style="padding:14px 32px;border-radius:16px;border:2px solid #e2e8f0;background:white;font-size:24px;cursor:pointer;color:#64748b"><i class="fa-solid fa-eraser mr-2"></i>X\u00F3a</button>'
             + '<button id="anagram-submit" style="padding:14px 32px;border-radius:16px;border:none;background:' + color + ';color:white;font-size:24px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-paper-plane mr-2"></i>N\u1ED9p</button>'
             + '</div>'
-            + '<div id="anagram-feedback" style="margin-top:20px;font-size:28px;font-weight:700;min-height:44px"></div></div>';
+            + '<div id="anagram-feedback" style="margin-top:20px;font-size:28px;font-weight:700;min-height:44px"></div>'
+            + '</div></div></div>';
 
         var answerDiv = document.getElementById('anagram-answer');
         var lettersDiv = document.getElementById('anagram-letters');
@@ -1427,21 +1433,24 @@ function renderTypeAnswer(words, container) {
         var hint = q.w[0] + '_'.repeat(q.w.length - 1);
         mustRetype = false;
 
-        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="width:100%">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'
             + '<span style="font-size:24px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:28px">'
-            + hintHtml(q, '300px')
-            + speakerBtn(q.w, '40px')
+            + '<div style="display:flex;gap:40px;align-items:center;justify-content:center">'
+            + '<div style="flex-shrink:0;text-align:center">'
+            + hintHtml(q, '320px')
+            + '<div style="margin-top:12px">' + speakerBtn(q.w, '40px') + '</div>'
             + '</div>'
+            + '<div style="flex:1;max-width:500px;text-align:center">'
             + '<div style="font-size:26px;color:#94a3b8;margin-bottom:18px;letter-spacing:6px;font-weight:700">' + esc(hint) + '</div>'
             + '<div style="display:flex;gap:16px;justify-content:center;align-items:center">'
             + '<input type="text" id="type-input" autocomplete="off" autocapitalize="none" style="font-size:30px;font-weight:700;padding:18px 24px;border:3px solid #e2e8f0;border-radius:20px;text-align:center;width:320px;outline:none;transition:border-color 0.2s" placeholder="">'
             + '<button id="type-check" style="padding:18px 32px;border-radius:20px;border:none;background:' + color + ';color:white;font-size:28px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-paper-plane"></i></button>'
             + '</div>'
-            + '<div id="type-feedback" style="margin-top:22px;font-size:28px;font-weight:700;min-height:44px"></div></div>';
+            + '<div id="type-feedback" style="margin-top:22px;font-size:28px;font-weight:700;min-height:44px"></div>'
+            + '</div></div></div>';
 
         var input = document.getElementById('type-input');
         var feedback = document.getElementById('type-feedback');
@@ -1496,18 +1505,23 @@ function renderTrueFalse(words, container) {
 
     function showQ() {
         var q = questions[current];
-        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="width:100%">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'
             + '<span style="font-size:24px;color:#64748b;font-weight:600">C\u00E2u ' + (current+1) + ' / ' + questions.length + '</span>'
             + '<span style="font-size:24px;color:#22c55e;font-weight:700"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span></div>'
             + progressBar(current, questions.length, color)
-            + '<div style="margin:0 auto 24px;display:flex;justify-content:center">' + hintHtml(q, '300px') + '</div>'
+            + '<div style="display:flex;gap:40px;align-items:center;justify-content:center">'
+            + '<div style="flex-shrink:0;text-align:center">'
+            + hintHtml(q, '320px')
+            + '</div>'
+            + '<div style="flex:1;max-width:500px;text-align:center">'
             + '<div style="font-size:40px;font-weight:800;color:#1e293b;margin-bottom:32px">' + esc(q.shownWord) + speakerBtn(q.shownWord, '32px') + '</div>'
             + '<div style="display:flex;gap:20px;justify-content:center">'
             + '<button class="tf-btn" data-answer="true" style="flex:1;max-width:260px;padding:24px;border-radius:22px;border:4px solid #22c55e;background:#f0fdf4;font-size:32px;font-weight:800;cursor:pointer;color:#16a34a;transition:all 0.2s"><i class="fa-solid fa-check mr-2"></i>TRUE</button>'
             + '<button class="tf-btn" data-answer="false" style="flex:1;max-width:260px;padding:24px;border-radius:22px;border:4px solid #ef4444;background:#fef2f2;font-size:32px;font-weight:800;cursor:pointer;color:#dc2626;transition:all 0.2s"><i class="fa-solid fa-xmark mr-2"></i>FALSE</button>'
             + '</div>'
-            + '<div id="tf-feedback" style="margin-top:26px;font-size:28px;font-weight:700;min-height:44px"></div></div>';
+            + '<div id="tf-feedback" style="margin-top:26px;font-size:28px;font-weight:700;min-height:44px"></div>'
+            + '</div></div></div>';
 
         var done = false;
         container.querySelectorAll('.tf-btn').forEach(function(btn) {
@@ -1543,7 +1557,7 @@ function renderOpenBox(words, container) {
                 + '<div style="font-size:48px;font-weight:800;color:' + color + '">' + n + '</div>'
                 + '<div style="font-size:26px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
         });
-        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="width:100%;text-align:center">'
             + '<div style="font-size:40px;font-weight:800;color:#1e293b;margin-bottom:12px"><i class="fa-solid fa-box-open mr-3" style="color:' + color + '"></i>Open the Box</div>'
             + '<div style="font-size:26px;color:#64748b;margin-bottom:32px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
             + '<div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap">' + btns + '</div></div>';
@@ -1684,7 +1698,7 @@ function renderOpenBox(words, container) {
                 var crown = winners.indexOf(i) >= 0 ? '\uD83D\uDC51 ' : '';
                 rows += '<div style="padding:22px 28px;border-radius:22px;border:4px solid ' + bdr + ';background:' + bg + ';display:flex;justify-content:space-between;align-items:center"><span style="font-size:30px;font-weight:700;color:' + teamColors[i] + '">' + crown + teamNamesArr[i] + '</span><span style="font-size:36px;font-weight:800;color:#1e293b">' + s + '</span></div>';
             });
-            overlay.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center;display:flex;flex-direction:column;justify-content:center;height:100%">'
+            overlay.innerHTML = '<div style="width:100%;text-align:center;display:flex;flex-direction:column;justify-content:center;height:100%">'
                 + '<div style="font-size:100px;margin-bottom:20px">\uD83C\uDFC6</div>'
                 + '<div style="font-size:40px;font-weight:800;color:#1e293b;margin-bottom:28px">K\u1EBFt qu\u1EA3</div>'
                 + '<div style="display:flex;flex-direction:column;gap:16px;margin-bottom:32px">' + rows + '</div>'
@@ -1710,13 +1724,14 @@ function renderFlashcard(words, container) {
     function showCard() {
         var c = cards[current];
         flipped = false;
-        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+        container.innerHTML = '<div style="width:100%">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'
             + '<span style="font-size:24px;color:#64748b;font-weight:600">' + (current+1) + ' / ' + cards.length + '</span>'
             + '<span style="font-size:24px;color:' + color + ';font-weight:700"><i class="fa-solid fa-clone mr-2"></i>Flash Card</span></div>'
             + progressBar(current, cards.length, color)
-            + '<div id="fc-card" style="cursor:pointer;perspective:1000px;margin:0 auto 32px">'
-            + '<div id="fc-inner" style="position:relative;width:420px;height:420px;margin:0 auto;transition:transform 0.6s;transform-style:preserve-3d">'
+            + '<div style="display:flex;gap:40px;align-items:center;justify-content:center">'
+            + '<div id="fc-card" style="cursor:pointer;perspective:1000px;flex-shrink:0">'
+            + '<div id="fc-inner" style="position:relative;width:420px;height:420px;transition:transform 0.6s;transform-style:preserve-3d">'
             + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:28px;border:4px solid #e2e8f0;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
             + hintHtml(c, '280px')
             + '<div style="font-size:24px;color:#94a3b8;font-weight:600;margin-top:16px"><i class="fa-solid fa-hand-pointer mr-2"></i>Nh\u1EA5n \u0111\u1EC3 l\u1EADt th\u1EBB</div>'
@@ -1727,11 +1742,12 @@ function renderFlashcard(words, container) {
             + '<div id="fc-speaker" style="font-size:40px;margin-bottom:12px">' + speakerBtn(c.w, '44px') + '</div>'
             + '<div style="opacity:0.7">' + hintHtml(c, '140px') + '</div>'
             + '</div></div></div>'
-            + '<div style="display:flex;gap:16px;justify-content:center">'
-            + '<button id="fc-prev" style="padding:16px 36px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current === 0 ? ';opacity:0.3;pointer-events:none' : '') + '"><i class="fa-solid fa-arrow-left mr-2"></i>Tr\u01B0\u1EDBc</button>'
-            + '<button id="fc-flip" style="padding:16px 36px;border-radius:20px;border:none;background:' + color + ';color:white;font-size:26px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-rotate mr-2"></i>L\u1EADt th\u1EBB</button>'
-            + '<button id="fc-next" style="padding:16px 36px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current >= cards.length - 1 ? ';opacity:0.3;pointer-events:none' : '') + '">Ti\u1EBFp<i class="fa-solid fa-arrow-right ml-2"></i></button>'
-            + '</div></div>';
+            + '<div style="flex:1;max-width:400px;display:flex;flex-direction:column;gap:16px;align-items:center">'
+            + '<button id="fc-flip" style="width:100%;padding:20px 36px;border-radius:20px;border:none;background:' + color + ';color:white;font-size:28px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-rotate mr-2"></i>L\u1EADt th\u1EBB</button>'
+            + '<div style="display:flex;gap:16px;width:100%">'
+            + '<button id="fc-prev" style="flex:1;padding:16px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current === 0 ? ';opacity:0.3;pointer-events:none' : '') + '"><i class="fa-solid fa-arrow-left mr-2"></i>Tr\u01B0\u1EDBc</button>'
+            + '<button id="fc-next" style="flex:1;padding:16px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current >= cards.length - 1 ? ';opacity:0.3;pointer-events:none' : '') + '">Ti\u1EBFp<i class="fa-solid fa-arrow-right ml-2"></i></button>'
+            + '</div></div></div></div>';
 
         function flipCard() {
             flipped = !flipped;
