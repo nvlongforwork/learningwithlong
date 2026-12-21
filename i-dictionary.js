@@ -924,17 +924,18 @@ function openDictOverlay() {
     if (dictOverlay) return dictContent;
     dictOverlay = document.createElement('div');
     dictOverlay.id = 'dict-fullscreen';
-    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;align-items:center;justify-content:center;overflow:auto';
-    var inner = document.createElement('div');
-    inner.style.cssText = 'width:100%;max-width:calc(100vw - 4cm);aspect-ratio:16/9;display:flex;flex-direction:column;padding:24px;box-sizing:border-box;overflow:auto';
-    dictOverlay.appendChild(inner);
-    dictContent = inner;
+    dictOverlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+    dictContent = dictOverlay;
     document.body.appendChild(dictOverlay);
     return dictContent;
 }
 
 function closeDictOverlay() {
     if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
+}
+function resetDictOverlay() {
+    if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
+    return openDictOverlay();
 }
 
 window.addEventListener('hashchange', function() {
@@ -943,7 +944,7 @@ window.addEventListener('hashchange', function() {
 });
 
 window.renderDictTopics = function(materialId, folderId, folder) {
-    var box = openDictOverlay();
+    var box = resetDictOverlay();
     var color = themeColor();
     var subs = folder.subfolders || [];
     var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">'
@@ -966,7 +967,7 @@ window.renderDictTopics = function(materialId, folderId, folder) {
 };
 
 window.renderDictActivities = function(materialId, folderId, subfolderId, subfolder) {
-    var box = openDictOverlay();
+    var box = resetDictOverlay();
     var color = themeColor();
     var skills = subfolder.skills || [];
     var topic = TOPICS[subfolder.vocabTopic];
@@ -1748,7 +1749,7 @@ function renderFlashcard(words, container) {
 
 // ========== MAIN ==========
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
-    var box = openDictOverlay();
+    var box = resetDictOverlay();
     var topic = TOPICS[subfolder.vocabTopic];
     if (!topic) {
         box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
