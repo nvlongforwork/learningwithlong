@@ -919,19 +919,54 @@ LEVEL_ORDER.forEach(function(matId) {
 // --- Fullscreen overlay ---
 var dictOverlay = null;
 var dictContent = null;
+var dictZoom = parseFloat(localStorage.getItem('dict_zoom') || '1');
+
+function buildZoomControls() {
+    var bar = document.createElement('div');
+    bar.id = 'dict-zoom-bar';
+    bar.style.cssText = 'position:fixed;bottom:24px;right:24px;z-index:9995;display:flex;align-items:center;gap:8px;background:white;border-radius:20px;padding:8px 12px;box-shadow:0 4px 20px rgba(0,0,0,0.15);border:2px solid #e2e8f0';
+    bar.innerHTML = '<button id="dz-minus" style="width:44px;height:44px;border-radius:50%;border:2px solid #e2e8f0;background:white;cursor:pointer;font-size:24px;font-weight:800;color:#64748b;display:flex;align-items:center;justify-content:center">−</button>'
+        + '<span id="dz-label" style="font-size:20px;font-weight:700;color:#1e293b;min-width:52px;text-align:center">' + Math.round(dictZoom * 100) + '%</span>'
+        + '<button id="dz-plus" style="width:44px;height:44px;border-radius:50%;border:2px solid #e2e8f0;background:white;cursor:pointer;font-size:24px;font-weight:800;color:#64748b;display:flex;align-items:center;justify-content:center">+</button>';
+    document.body.appendChild(bar);
+    document.getElementById('dz-minus').onclick = function() { setDictZoom(dictZoom - 0.1); };
+    document.getElementById('dz-plus').onclick = function() { setDictZoom(dictZoom + 0.1); };
+}
+
+function removeZoomControls() {
+    var bar = document.getElementById('dict-zoom-bar');
+    if (bar) bar.remove();
+}
+
+function setDictZoom(val) {
+    dictZoom = Math.round(Math.max(0.5, Math.min(2.0, val)) * 10) / 10;
+    try { localStorage.setItem('dict_zoom', String(dictZoom)); } catch(e) {}
+    applyDictZoom();
+    var label = document.getElementById('dz-label');
+    if (label) label.textContent = Math.round(dictZoom * 100) + '%';
+}
+
+function applyDictZoom() {
+    if (!dictOverlay) return;
+    dictOverlay.style.zoom = String(dictZoom);
+}
 
 function openDictOverlay() {
     if (dictOverlay) return dictContent;
     dictOverlay = document.createElement('div');
     dictOverlay.id = 'dict-fullscreen';
     dictOverlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+    dictOverlay.style.zoom = String(dictZoom);
     dictContent = dictOverlay;
     document.body.appendChild(dictOverlay);
+    removeZoomControls();
+    buildZoomControls();
     return dictContent;
 }
 
 function closeDictOverlay() {
     if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
+    removeZoomControls();
 }
 function resetDictOverlay() {
     if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
@@ -1580,6 +1615,7 @@ function renderOpenBox(words, container) {
         var overlay = document.createElement('div');
         overlay.id = 'ob-fullscreen';
         overlay.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:#f1f5f9;z-index:9990;display:flex;flex-direction:column;padding:2cm;box-sizing:border-box;overflow:auto';
+        overlay.style.zoom = String(dictZoom);
         document.body.appendChild(overlay);
 
         function cleanupOverlay() {
