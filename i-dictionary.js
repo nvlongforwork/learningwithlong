@@ -1262,6 +1262,14 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
         return result;
     }
 
+    function getSelectedIndices() {
+        var result = [];
+        for (var i = 0; i < allWords.length; i++) {
+            if (selected[i]) result.push(i);
+        }
+        return result;
+    }
+
     function countSelected() {
         var c = 0;
         for (var k in selected) if (selected[k]) c++;
@@ -1367,8 +1375,8 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
         var assignBtnEl = document.getElementById('wp-assign');
         if (assignBtnEl) assignBtnEl.onclick = function() {
             var selWords = getSelected();
-            var wordKeys = selWords.map(function(w) { return w.w; });
-            var link = generateAssignmentLink(topicKey, materialId, actId, wordKeys);
+            var indices = getSelectedIndices();
+            var link = generateAssignmentLink(topicKey, materialId, actId, indices, allWords.length);
             Swal.fire({
                 html: '<div style="text-align:center;padding:16px 0">'
                     + '<div style="font-size:36px;font-weight:800;color:#1e293b;margin-bottom:16px"><i class="fa-solid fa-share-nodes mr-2" style="color:' + color + '"></i>Link giao b\u00E0i</div>'
@@ -2607,12 +2615,45 @@ function renderFlashcard(words, container) {
 }
 
 // ========== ASSIGNMENT LINK ==========
-function generateAssignmentLink(topicKey, materialId, activityId, wordKeys) {
+function compressIndices(indices) {
+    if (indices.length === 0) return '';
+    indices.sort(function(a, b) { return a - b; });
+    var ranges = [];
+    var start = indices[0], end = indices[0];
+    for (var i = 1; i < indices.length; i++) {
+        if (indices[i] === end + 1) {
+            end = indices[i];
+        } else {
+            ranges.push(start === end ? '' + start : start + '-' + end);
+            start = end = indices[i];
+        }
+    }
+    ranges.push(start === end ? '' + start : start + '-' + end);
+    return ranges.join(',');
+}
+
+function decompressIndices(str) {
+    if (!str) return [];
+    var result = [];
+    str.split(',').forEach(function(part) {
+        if (part.indexOf('-') >= 0) {
+            var se = part.split('-');
+            for (var i = parseInt(se[0]); i <= parseInt(se[1]); i++) result.push(i);
+        } else {
+            result.push(parseInt(part));
+        }
+    });
+    return result;
+}
+
+function generateAssignmentLink(topicKey, materialId, activityId, indices, totalCount) {
     var base = window.location.origin + window.location.pathname;
     var params = 'topic=' + encodeURIComponent(topicKey)
         + '&mat=' + encodeURIComponent(materialId)
-        + '&act=' + encodeURIComponent(activityId)
-        + '&words=' + encodeURIComponent(wordKeys.join(','));
+        + '&act=' + encodeURIComponent(activityId);
+    if (indices.length < totalCount) {
+        params += '&idx=' + compressIndices(indices);
+    }
     return base + '?dict=' + btoa(params);
 }
 
@@ -2627,7 +2668,8 @@ function checkAssignmentLink() {
             var kv = p.split('=');
             params[kv[0]] = decodeURIComponent(kv[1]);
         });
-        if (!params.topic || !params.act || !params.words) return false;
+        if (!params.topic || !params.act) return false;
+        if (!params.words && !params.idx && params.idx !== '') return false;
         window._dictAssignment = params;
         return true;
     } catch(e) { return false; }
@@ -2639,8 +2681,20 @@ window.handleDictAssignment = function() {
     var topic = TOPICS[p.topic];
     if (!topic) return;
     var allWords = getWordsForLevel(topic, p.mat || 'pre-a1-starters');
-    var selectedKeys = p.words.split(',');
-    var selectedWords = allWords.filter(function(w) { return selectedKeys.indexOf(w.w) >= 0; });
+    var selectedWords;
+    if (p.idx !== undefined) {
+        var indices = decompressIndices(p.idx);
+        if (indices.length === 0) {
+            selectedWords = allWords;
+        } else {
+            selectedWords = indices.map(function(i) { return allWords[i]; }).filter(Boolean);
+        }
+    } else if (p.words) {
+        var selectedKeys = p.words.split(',');
+        selectedWords = allWords.filter(function(w) { return selectedKeys.indexOf(w.w) >= 0; });
+    } else {
+        selectedWords = allWords;
+    }
     if (selectedWords.length === 0) selectedWords = allWords;
 
     dictAskCode(function() {
