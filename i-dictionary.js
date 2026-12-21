@@ -39,6 +39,40 @@ var TOPICS = {
                 {w:'tiger',img:'animals/tiger.webp',vi:'con h\u1ED5'},
                 {w:'zebra',img:'animals/zebra.webp',vi:'ng\u1EF1a v\u1EB1n'},
                 {w:'zoo',img:'animals/zoo.webp',vi:'s\u1EDF th\u00FA'}
+            ],
+            'a1-movers': [
+                {w:'bat',img:'animals/bat.webp',vi:'con d\u01A1i'},
+                {w:'cage',img:'animals/cage.webp',vi:'l\u1ED3ng/chu\u1ED3ng'},
+                {w:'dolphin',img:'animals/dolphin.webp',vi:'c\u00E1 heo'},
+                {w:'fly',img:'animals/fly.webp',vi:'con ru\u1ED3i'},
+                {w:'kangaroo',img:'animals/kangaroo.webp',vi:'chu\u1ED9t t\u00FAi'},
+                {w:'kitten',img:'animals/kitten.webp',vi:'m\u00E8o con'},
+                {w:'lion',img:'animals/lion.webp',vi:'s\u01B0 t\u1EED'},
+                {w:'panda',img:'animals/panda.webp',vi:'g\u1EA5u tr\u00FAc'},
+                {w:'parrot',img:'animals/parrot.webp',vi:'con v\u1EB9t'},
+                {w:'penguin',img:'animals/penguin.webp',vi:'ch\u00EDm c\u00E1nh c\u1EE5t'},
+                {w:'puppy',img:'animals/puppy.webp',vi:'ch\u00F3 con'},
+                {w:'rabbit',img:'animals/rabbit.webp',vi:'con th\u1ECF'},
+                {w:'shark',img:'animals/shark.webp',vi:'c\u00E1 m\u1EADp'},
+                {w:'snail',img:'animals/snail.webp',vi:'con \u1ED1c s\u00EAn'},
+                {w:'whale',img:'animals/whale.webp',vi:'c\u00E1 voi'}
+            ],
+            'a2-flyers': [
+                {w:'beetle',img:'animals/beetle.webp',vi:'con b\u1ECD'},
+                {w:'butterfly',img:'animals/butterfly.webp',vi:'con b\u01B0\u1EDBm'},
+                {w:'camel',img:'animals/camel.webp',vi:'con l\u1EA1c \u0111\u00E0'},
+                {w:'creature',img:'animals/creature.webp',vi:'sinh v\u1EADt'},
+                {w:'dinosaur',img:'animals/dinosaur.webp',vi:'kh\u1EE7ng long'},
+                {w:'eagle',img:'animals/eagle.webp',vi:'\u0111\u1EA1i b\u00E0ng'},
+                {w:'extinct',img:'animals/extinct.webp',vi:'tuy\u1EC7t ch\u1EE7ng'},
+                {w:'fur',img:'animals/fur.webp',vi:'l\u00F4ng th\u00FA'},
+                {w:'insect',img:'animals/insect.webp',vi:'c\u00F4n tr\u00F9ng'},
+                {w:'nest',img:'animals/nest.webp',vi:'t\u1ED5 chim'},
+                {w:'octopus',img:'animals/octopus.webp',vi:'b\u1EA1ch tu\u1ED9c'},
+                {w:'swan',img:'animals/swan.webp',vi:'thi\u00EAn nga'},
+                {w:'tortoise',img:'animals/tortoise.webp',vi:'r\u00F9a c\u1EA1n'},
+                {w:'wild',img:'animals/wild.webp',vi:'hoang d\u00E3'},
+                {w:'wing',img:'animals/wing.webp',vi:'c\u00E1nh'}
             ]
         }
     },
