@@ -7,37 +7,37 @@ var TOPICS = {
     animals: {
         name: 'Animals', icon: 'fa-paw',
         words: [
-            {w:'animal',img:'animals/animal.webp'},
-            {w:'bear',img:'animals/bear.webp'},
-            {w:'bee',img:'animals/bee.webp'},
-            {w:'bird',img:'animals/bird.webp'},
-            {w:'cat',img:'animals/cat.webp'},
-            {w:'chicken',img:'animals/chicken.webp'},
-            {w:'cow',img:'animals/cow.webp'},
-            {w:'crocodile',img:'animals/crocodile.webp'},
-            {w:'dog',img:'animals/dog.webp'},
-            {w:'donkey',img:'animals/donkey.webp'},
-            {w:'duck',img:'animals/duck.webp'},
-            {w:'elephant',img:'animals/elephant.webp'},
-            {w:'fish',img:'animals/fish.webp'},
-            {w:'frog',img:'animals/frog.webp'},
-            {w:'giraffe',img:'animals/giraffe.webp'},
-            {w:'goat',img:'animals/goat.webp'},
-            {w:'hippo',img:'animals/hippo.webp'},
-            {w:'horse',img:'animals/horse.webp'},
-            {w:'jellyfish',img:'animals/jellyfish.webp'},
-            {w:'lizard',img:'animals/lizard.webp'},
-            {w:'monkey',img:'animals/monkey.webp'},
-            {w:'mouse',img:'animals/mouse.webp'},
-            {w:'pet',img:'animals/pet.webp'},
-            {w:'polar bear',img:'animals/polar-bear.webp'},
-            {w:'sheep',img:'animals/sheep.webp'},
-            {w:'snake',img:'animals/snake.webp'},
-            {w:'spider',img:'animals/spider.webp'},
-            {w:'tail',img:'animals/tail.webp'},
-            {w:'tiger',img:'animals/tiger.webp'},
-            {w:'zebra',img:'animals/zebra.webp'},
-            {w:'zoo',img:'animals/zoo.webp'}
+            {w:'animal',img:'animals/animal.webp',vi:'con v\u1EADt'},
+            {w:'bear',img:'animals/bear.webp',vi:'con g\u1EA5u'},
+            {w:'bee',img:'animals/bee.webp',vi:'con ong'},
+            {w:'bird',img:'animals/bird.webp',vi:'con chim'},
+            {w:'cat',img:'animals/cat.webp',vi:'con m\u00E8o'},
+            {w:'chicken',img:'animals/chicken.webp',vi:'con g\u00E0'},
+            {w:'cow',img:'animals/cow.webp',vi:'con b\u00F2'},
+            {w:'crocodile',img:'animals/crocodile.webp',vi:'con c\u00E1 s\u1EA5u'},
+            {w:'dog',img:'animals/dog.webp',vi:'con ch\u00F3'},
+            {w:'donkey',img:'animals/donkey.webp',vi:'con l\u1EEBa'},
+            {w:'duck',img:'animals/duck.webp',vi:'con v\u1ECBt'},
+            {w:'elephant',img:'animals/elephant.webp',vi:'con voi'},
+            {w:'fish',img:'animals/fish.webp',vi:'con c\u00E1'},
+            {w:'frog',img:'animals/frog.webp',vi:'con \u1EBFch'},
+            {w:'giraffe',img:'animals/giraffe.webp',vi:'h\u01B0\u01A1u cao c\u1ED5'},
+            {w:'goat',img:'animals/goat.webp',vi:'con d\u00EA'},
+            {w:'hippo',img:'animals/hippo.webp',vi:'h\u00E0 m\u00E3'},
+            {w:'horse',img:'animals/horse.webp',vi:'con ng\u1EF1a'},
+            {w:'jellyfish',img:'animals/jellyfish.webp',vi:'con s\u1EE9a'},
+            {w:'lizard',img:'animals/lizard.webp',vi:'con th\u1EB1n l\u1EB1n'},
+            {w:'monkey',img:'animals/monkey.webp',vi:'con kh\u1EC9'},
+            {w:'mouse',img:'animals/mouse.webp',vi:'con chu\u1ED9t'},
+            {w:'pet',img:'animals/pet.webp',vi:'th\u00FA c\u01B0ng'},
+            {w:'polar bear',img:'animals/polar-bear.webp',vi:'g\u1EA5u B\u1EAFc C\u1EF1c'},
+            {w:'sheep',img:'animals/sheep.webp',vi:'con c\u1EEBu'},
+            {w:'snake',img:'animals/snake.webp',vi:'con r\u1EAFn'},
+            {w:'spider',img:'animals/spider.webp',vi:'con nh\u1EC7n'},
+            {w:'tail',img:'animals/tail.webp',vi:'\u0111u\u00F4i'},
+            {w:'tiger',img:'animals/tiger.webp',vi:'con h\u1ED5'},
+            {w:'zebra',img:'animals/zebra.webp',vi:'ng\u1EF1a v\u1EB1n'},
+            {w:'zoo',img:'animals/zoo.webp',vi:'s\u1EDF th\u00FA'}
         ]
     }
 };
@@ -48,7 +48,8 @@ var ACTIVITIES = [
     { id:'anagram', name:'Anagram', icon:'fa-shuffle', description:'S\u1EAFp x\u1EBFp ch\u1EEF c\u00E1i' },
     { id:'type-answer', name:'Type the Answer', icon:'fa-keyboard', description:'G\u00F5 t\u1EEB \u0111\u00FAng' },
     { id:'open-box', name:'Open the Box', icon:'fa-box-open', description:'Ch\u01A1i theo \u0111\u1ED9i' },
-    { id:'true-false', name:'True / False', icon:'fa-check-double', description:'\u0110\u00FAng hay Sai?' }
+    { id:'true-false', name:'True / False', icon:'fa-check-double', description:'\u0110\u00FAng hay Sai?' },
+    { id:'flashcard', name:'Flash Card', icon:'fa-clone', description:'L\u1EADt th\u1EBB h\u1ECDc t\u1EEB' }
 ];
 
 // --- Setup ---
@@ -220,7 +221,7 @@ function progressBar(current, total, color) {
 
 // ========== QUIZ ==========
 function renderQuiz(words, container) {
-    var questions = shuffle(words).slice(0, Math.min(10, words.length));
+    var questions = shuffle(words);
     var current = 0, correct = 0, answered = false;
     var color = themeColor();
 
@@ -273,7 +274,7 @@ function renderQuiz(words, container) {
 
 // ========== MATCHING UP ==========
 function renderMatching(words, container) {
-    var items = shuffle(words).slice(0, Math.min(8, words.length));
+    var items = shuffle(words);
     var color = themeColor();
     var selectedWord = null, selectedImg = null;
 
@@ -369,7 +370,7 @@ function renderMatching(words, container) {
 
 // ========== ANAGRAM ==========
 function renderAnagram(words, container) {
-    var questions = shuffle(words).slice(0, Math.min(10, words.length));
+    var questions = shuffle(words);
     var current = 0, correct = 0;
     var color = themeColor();
     var mustRetype = false;
@@ -487,7 +488,7 @@ function renderAnagram(words, container) {
 
 // ========== TYPE THE ANSWER ==========
 function renderTypeAnswer(words, container) {
-    var questions = shuffle(words).slice(0, Math.min(10, words.length));
+    var questions = shuffle(words);
     var current = 0, correct = 0;
     var color = themeColor();
     var mustRetype = false;
@@ -556,8 +557,7 @@ function renderTypeAnswer(words, container) {
 
 // ========== TRUE / FALSE ==========
 function renderTrueFalse(words, container) {
-    var total = Math.min(10, words.length);
-    var questions = shuffle(words).slice(0, total).map(function(q) {
+    var questions = shuffle(words).map(function(q) {
         if (Math.random() > 0.4) return { img: q.img, shownWord: q.w, correct: true, actualWord: q.w };
         var wrong = shuffle(words.filter(function(w) { return w.w !== q.w; }))[0];
         return { img: q.img, shownWord: wrong.w, correct: false, actualWord: q.w };
@@ -604,8 +604,8 @@ function renderTrueFalse(words, container) {
 // ========== OPEN THE BOX ==========
 function renderOpenBox(words, container) {
     var color = themeColor();
-    var totalBoxes = Math.min(20, words.length);
-    var boxWords = shuffle(words).slice(0, totalBoxes);
+    var totalBoxes = words.length;
+    var boxWords = shuffle(words);
 
     function setupTeams() {
         var btns = '';
@@ -660,7 +660,7 @@ function renderOpenBox(words, container) {
             container.innerHTML = '<div style="max-width:950px;margin:0 auto">'
                 + '<div style="display:flex;gap:14px;justify-content:center;margin-bottom:20px;flex-wrap:wrap">' + sbHtml + '</div>'
                 + '<div style="text-align:center;margin-bottom:16px"><span style="font-size:26px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
-                + '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px">' + boxHtml + '</div></div>';
+                + '<div style="display:grid;grid-template-columns:repeat(' + (totalBoxes > 25 ? 7 : totalBoxes > 16 ? 6 : 5) + ',1fr);gap:14px">' + boxHtml + '</div></div>';
 
             container.querySelectorAll('.ob-box').forEach(function(btn) {
                 btn.onmouseenter = function() { btn.style.transform = 'scale(1.08)'; };
@@ -745,6 +745,53 @@ function renderOpenBox(words, container) {
     setupTeams();
 }
 
+// ========== FLASH CARD ==========
+function renderFlashcard(words, container) {
+    var cards = shuffle(words);
+    var current = 0;
+    var color = themeColor();
+    var flipped = false;
+
+    function showCard() {
+        var c = cards[current];
+        flipped = false;
+        container.innerHTML = '<div style="max-width:750px;margin:0 auto;text-align:center">'
+            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'
+            + '<span style="font-size:24px;color:#64748b;font-weight:600">' + (current+1) + ' / ' + cards.length + '</span>'
+            + '<span style="font-size:24px;color:' + color + ';font-weight:700"><i class="fa-solid fa-clone mr-2"></i>Flash Card</span></div>'
+            + progressBar(current, cards.length, color)
+            + '<div id="fc-card" style="cursor:pointer;perspective:1000px;margin:0 auto 32px">'
+            + '<div id="fc-inner" style="position:relative;width:420px;height:420px;margin:0 auto;transition:transform 0.6s;transform-style:preserve-3d">'
+            + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:28px;border:4px solid #e2e8f0;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
+            + '<img src="' + imgUrl(c.img) + '" style="width:280px;height:280px;object-fit:contain;margin-bottom:16px">'
+            + '<div style="font-size:24px;color:#94a3b8;font-weight:600"><i class="fa-solid fa-hand-pointer mr-2"></i>Nh\u1EA5n \u0111\u1EC3 l\u1EADt th\u1EBB</div>'
+            + '</div>'
+            + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:28px;border:4px solid ' + color + ';background:linear-gradient(135deg,' + color + '10,' + color + '25);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transform:rotateY(180deg)">'
+            + '<div style="font-size:48px;font-weight:800;color:#1e293b;margin-bottom:8px">' + esc(c.w) + '</div>'
+            + '<div style="font-size:32px;color:#64748b;font-weight:600;margin-bottom:16px">' + esc(c.vi || '') + '</div>'
+            + '<div id="fc-speaker" style="font-size:40px;margin-bottom:12px">' + speakerBtn(c.w, '44px') + '</div>'
+            + '<img src="' + imgUrl(c.img) + '" style="width:140px;height:140px;object-fit:contain;opacity:0.7">'
+            + '</div></div></div>'
+            + '<div style="display:flex;gap:16px;justify-content:center">'
+            + '<button id="fc-prev" style="padding:16px 36px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current === 0 ? ';opacity:0.3;pointer-events:none' : '') + '"><i class="fa-solid fa-arrow-left mr-2"></i>Tr\u01B0\u1EDBc</button>'
+            + '<button id="fc-flip" style="padding:16px 36px;border-radius:20px;border:none;background:' + color + ';color:white;font-size:26px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-rotate mr-2"></i>L\u1EADt th\u1EBB</button>'
+            + '<button id="fc-next" style="padding:16px 36px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:26px;font-weight:700;cursor:pointer;color:#64748b;transition:all 0.2s' + (current >= cards.length - 1 ? ';opacity:0.3;pointer-events:none' : '') + '">Ti\u1EBFp<i class="fa-solid fa-arrow-right ml-2"></i></button>'
+            + '</div></div>';
+
+        function flipCard() {
+            flipped = !flipped;
+            var inner = document.getElementById('fc-inner');
+            if (inner) inner.style.transform = flipped ? 'rotateY(180deg)' : '';
+            if (flipped) speak(c.w);
+        }
+        document.getElementById('fc-card').onclick = flipCard;
+        document.getElementById('fc-flip').onclick = flipCard;
+        document.getElementById('fc-prev').onclick = function() { if (current > 0) { current--; showCard(); } };
+        document.getElementById('fc-next').onclick = function() { if (current < cards.length - 1) { current++; showCard(); } };
+    }
+    showCard();
+}
+
 // ========== MAIN ==========
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
     var topic = TOPICS[subfolder.vocabTopic];
@@ -760,6 +807,7 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
         case 'type-answer': renderTypeAnswer(w, container); break;
         case 'open-box': renderOpenBox(w, container); break;
         case 'true-false': renderTrueFalse(w, container); break;
+        case 'flashcard': renderFlashcard(w, container); break;
         default: container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
     }
 };
