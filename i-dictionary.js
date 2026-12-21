@@ -814,7 +814,7 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
         var allChecked = cnt === total;
         var minWords = activityId === 'matching' ? 4 : activityId === 'open-box' ? 6 : 4;
 
-        var html = '<div style="max-width:900px;margin:0 auto">'
+        var html = '<div style="width:100%">'
             + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px">'
             + '<div style="font-size:28px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
             + '<div style="display:flex;align-items:center;gap:12px">'
@@ -831,7 +831,7 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
                 + '<span style="font-size:20px;color:#94a3b8">' + g.words.length + ' t\u1EEB</span>'
                 + '<button class="wp-toggle-group" data-gidx="' + gIdx + '" style="padding:6px 14px;border-radius:10px;border:2px solid ' + lvlColor + '40;background:transparent;color:' + lvlColor + ';font-size:20px;font-weight:600;cursor:pointer">Ch\u1ECDn/B\u1ECF</button>'
                 + '</div>'
-                + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px">';
+                + '<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:10px">';
 
             g.words.forEach(function(w, wIdx) {
                 var idx = globalIdx(gIdx, wIdx);
