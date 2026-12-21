@@ -751,6 +751,8 @@ var ACTIVITIES = [
 
 var LEVEL_ORDER = ['pre-a1-starters','a1-movers','a2-flyers'];
 
+var LEVEL_LABELS = {'pre-a1-starters':'Starters','a1-movers':'Movers','a2-flyers':'Flyers'};
+
 function getWordsForLevel(topic, matId) {
     if (!topic.levels) return [];
     var idx = LEVEL_ORDER.indexOf(matId);
@@ -760,6 +762,139 @@ function getWordsForLevel(topic, matId) {
         if (topic.levels[lvl]) allWords = allWords.concat(topic.levels[lvl]);
     }
     return allWords;
+}
+
+function getWordsGrouped(topic, matId) {
+    var idx = LEVEL_ORDER.indexOf(matId);
+    var groups = [];
+    for (var i = 0; i <= idx; i++) {
+        var lvl = LEVEL_ORDER[i];
+        if (topic.levels[lvl] && topic.levels[lvl].length > 0) {
+            groups.push({ level: lvl, label: LEVEL_LABELS[lvl] || lvl, words: topic.levels[lvl] });
+        }
+    }
+    return groups;
+}
+
+function renderWordPicker(topic, matId, activityId, container, onStart) {
+    var color = themeColor();
+    var groups = getWordsGrouped(topic, matId);
+    var allWords = [];
+    groups.forEach(function(g) { allWords = allWords.concat(g.words); });
+    var selected = {};
+    allWords.forEach(function(w, i) { selected[i] = true; });
+
+    function globalIdx(gIdx, wIdx) {
+        var offset = 0;
+        for (var g = 0; g < gIdx; g++) offset += groups[g].words.length;
+        return offset + wIdx;
+    }
+
+    function getSelected() {
+        var result = [];
+        var offset = 0;
+        groups.forEach(function(g) {
+            g.words.forEach(function(w, i) {
+                if (selected[offset + i]) result.push(w);
+            });
+            offset += g.words.length;
+        });
+        return result;
+    }
+
+    function countSelected() {
+        var c = 0;
+        for (var k in selected) if (selected[k]) c++;
+        return c;
+    }
+
+    function render() {
+        var cnt = countSelected();
+        var total = allWords.length;
+        var allChecked = cnt === total;
+        var minWords = activityId === 'matching' ? 4 : activityId === 'open-box' ? 6 : 4;
+
+        var html = '<div style="max-width:900px;margin:0 auto">'
+            + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px">'
+            + '<div style="font-size:28px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
+            + '<div style="display:flex;align-items:center;gap:12px">'
+            + '<span style="font-size:22px;color:#64748b;font-weight:600">' + cnt + ' / ' + total + ' t\u1EEB</span>'
+            + '<button id="wp-toggle-all" style="padding:10px 20px;border-radius:14px;border:2px solid ' + color + ';background:' + (allChecked ? color : 'white') + ';color:' + (allChecked ? 'white' : color) + ';font-size:20px;font-weight:700;cursor:pointer">'
+            + (allChecked ? '<i class="fa-solid fa-square-check mr-1"></i>B\u1ECF ch\u1ECDn t\u1EA5t c\u1EA3' : '<i class="fa-regular fa-square-check mr-1"></i>Ch\u1ECDn t\u1EA5t c\u1EA3') + '</button>'
+            + '</div></div>';
+
+        groups.forEach(function(g, gIdx) {
+            var lvlColor = g.level === 'pre-a1-starters' ? '#f59e0b' : g.level === 'a1-movers' ? '#3b82f6' : '#8b5cf6';
+            html += '<div style="margin-bottom:20px">'
+                + '<div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">'
+                + '<span style="padding:6px 16px;border-radius:10px;background:' + lvlColor + '20;color:' + lvlColor + ';font-size:22px;font-weight:700">' + esc(g.label) + '</span>'
+                + '<span style="font-size:20px;color:#94a3b8">' + g.words.length + ' t\u1EEB</span>'
+                + '<button class="wp-toggle-group" data-gidx="' + gIdx + '" style="padding:6px 14px;border-radius:10px;border:2px solid ' + lvlColor + '40;background:transparent;color:' + lvlColor + ';font-size:20px;font-weight:600;cursor:pointer">Ch\u1ECDn/B\u1ECF</button>'
+                + '</div>'
+                + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px">';
+
+            g.words.forEach(function(w, wIdx) {
+                var idx = globalIdx(gIdx, wIdx);
+                var isOn = selected[idx];
+                var imgPart = w.img
+                    ? '<img src="' + imgUrl(w.img) + '" style="width:80px;height:80px;object-fit:contain">'
+                    : (w.hint ? '<div style="width:80px;height:80px;border-radius:14px;background:' + (w.hint==='boy'?'#3b82f6':'#ec4899') + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (w.hint==='boy'?'fa-person':'fa-person-dress') + '" style="font-size:36px;color:' + (w.hint==='boy'?'#3b82f6':'#ec4899') + '"></i></div>' : '');
+                html += '<div class="wp-word" data-idx="' + idx + '" style="padding:10px;border-radius:16px;border:3px solid ' + (isOn ? color : '#e2e8f0') + ';background:' + (isOn ? color + '10' : 'white') + ';cursor:pointer;text-align:center;transition:all 0.15s;position:relative">'
+                    + '<div style="position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:7px;border:2px solid ' + (isOn ? color : '#cbd5e1') + ';background:' + (isOn ? color : 'white') + ';display:flex;align-items:center;justify-content:center">'
+                    + (isOn ? '<i class="fa-solid fa-check" style="color:white;font-size:14px"></i>' : '') + '</div>'
+                    + '<div style="display:flex;justify-content:center;margin-bottom:6px">' + imgPart + '</div>'
+                    + '<div style="font-size:20px;font-weight:700;color:#1e293b;line-height:1.2">' + esc(w.w) + '</div>'
+                    + (w.vi ? '<div style="font-size:18px;color:#94a3b8;margin-top:2px">' + esc(w.vi) + '</div>' : '')
+                    + '</div>';
+            });
+            html += '</div></div>';
+        });
+
+        html += '<div style="text-align:center;padding:20px 0;position:sticky;bottom:0;background:linear-gradient(transparent,white 20%)">'
+            + '<button id="wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:18px 60px;border-radius:22px;border:none;background:' + (cnt >= minWords ? color : '#cbd5e1') + ';color:white;font-size:28px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:0 6px 20px ' + (cnt >= minWords ? color + '40' : 'transparent') + ';transition:all 0.2s">'
+            + '<i class="fa-solid fa-play mr-2"></i>B\u1EAFt \u0111\u1EA7u (' + cnt + ' t\u1EEB)</button>'
+            + (cnt < minWords ? '<div style="font-size:20px;color:#ef4444;margin-top:10px">C\u1EA7n ch\u1ECDn \u00EDt nh\u1EA5t ' + minWords + ' t\u1EEB</div>' : '')
+            + '</div></div>';
+
+        container.innerHTML = html;
+
+        container.querySelectorAll('.wp-word').forEach(function(el) {
+            el.onclick = function() {
+                var idx = parseInt(el.dataset.idx);
+                selected[idx] = !selected[idx];
+                render();
+            };
+        });
+
+        var toggleAll = document.getElementById('wp-toggle-all');
+        if (toggleAll) toggleAll.onclick = function() {
+            var newVal = !allChecked;
+            for (var k = 0; k < allWords.length; k++) selected[k] = newVal;
+            render();
+        };
+
+        container.querySelectorAll('.wp-toggle-group').forEach(function(btn) {
+            btn.onclick = function() {
+                var gi = parseInt(btn.dataset.gidx);
+                var offset = 0;
+                for (var g = 0; g < gi; g++) offset += groups[g].words.length;
+                var allOn = true;
+                for (var i = 0; i < groups[gi].words.length; i++) {
+                    if (!selected[offset + i]) { allOn = false; break; }
+                }
+                for (var i = 0; i < groups[gi].words.length; i++) selected[offset + i] = !allOn;
+                render();
+            };
+        });
+
+        var startBtn = document.getElementById('wp-start');
+        if (startBtn) startBtn.onclick = function() {
+            if (countSelected() < minWords) return;
+            onStart(getSelected());
+        };
+    }
+
+    render();
 }
 
 // --- Setup ---
@@ -1546,20 +1681,25 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
         container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
-    var w = getWordsForLevel(topic, materialId);
-    if (w.length === 0) {
+    var allWords = getWordsForLevel(topic, materialId);
+    if (allWords.length === 0) {
         container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
-    switch (activityId) {
-        case 'quiz': renderQuiz(w, container); break;
-        case 'matching': renderMatching(w, container); break;
-        case 'anagram': renderAnagram(w, container); break;
-        case 'type-answer': renderTypeAnswer(w, container); break;
-        case 'open-box': renderOpenBox(w, container); break;
-        case 'true-false': renderTrueFalse(w, container); break;
-        case 'flashcard': renderFlashcard(w, container); break;
-        default: container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+
+    function startActivity(w) {
+        switch (activityId) {
+            case 'quiz': renderQuiz(w, container); break;
+            case 'matching': renderMatching(w, container); break;
+            case 'anagram': renderAnagram(w, container); break;
+            case 'type-answer': renderTypeAnswer(w, container); break;
+            case 'open-box': renderOpenBox(w, container); break;
+            case 'true-false': renderTrueFalse(w, container); break;
+            case 'flashcard': renderFlashcard(w, container); break;
+            default: container.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+        }
     }
+
+    renderWordPicker(topic, materialId, activityId, container, startActivity);
 };
 })();
