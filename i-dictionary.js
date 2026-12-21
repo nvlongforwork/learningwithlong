@@ -764,10 +764,11 @@ function renderOpenBox(words, container) {
                         + '<span style="font-size:28px;margin-top:6px">' + (i + 1) + '</span></button>';
                 }
             });
-            container.innerHTML = '<div style="max-width:950px;margin:0 auto">'
-                + '<div style="display:flex;gap:14px;justify-content:center;margin-bottom:20px;flex-wrap:wrap">' + sbHtml + '</div>'
-                + '<div style="text-align:center;margin-bottom:16px"><span style="font-size:26px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
-                + '<div style="display:grid;grid-template-columns:repeat(' + (totalBoxes > 25 ? 7 : totalBoxes > 16 ? 6 : 5) + ',1fr);gap:14px">' + boxHtml + '</div></div>';
+            var cols = totalBoxes > 25 ? 7 : totalBoxes > 16 ? 6 : 5;
+            container.innerHTML = '<div style="width:100%;max-width:calc(100vw - 4cm);margin:0 auto;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center">'
+                + '<div style="display:flex;gap:14px;justify-content:center;margin-bottom:16px;flex-wrap:wrap">' + sbHtml + '</div>'
+                + '<div style="text-align:center;margin-bottom:12px"><span style="font-size:26px;font-weight:700;color:' + teamColors[currentTeam] + '"><i class="fa-solid fa-arrow-right mr-2"></i>L\u01B0\u1EE3t c\u1EE7a ' + teamNamesArr[currentTeam] + '</span></div>'
+                + '<div style="display:grid;grid-template-columns:repeat(' + cols + ',1fr);gap:10px;flex:1;align-content:start">' + boxHtml + '</div></div>';
 
             container.querySelectorAll('.ob-box').forEach(function(btn) {
                 btn.onmouseenter = function() { btn.style.transform = 'scale(1.08)'; };
@@ -795,15 +796,22 @@ function renderOpenBox(words, container) {
             });
 
             Swal.fire({
-                html: '<div style="text-align:center">'
+                html: '<div style="text-align:center;position:relative">'
+                    + '<button id="ob-escape" style="position:absolute;top:-10px;right:-10px;width:44px;height:44px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#94a3b8;display:flex;align-items:center;justify-content:center;z-index:10;transition:all 0.2s" title="B\u1ECF qua"><i class="fa-solid fa-xmark"></i></button>'
                     + '<div style="font-size:26px;color:' + teamColors[currentTeam] + ';font-weight:700;margin-bottom:12px">' + teamNamesArr[currentTeam] + ' \u2014 ' + pt + ' \u0111i\u1EC3m</div>'
                     + '<img src="' + imgUrl(w.img) + '" style="width:280px;height:280px;object-fit:contain;margin:0 auto 20px;display:block;border-radius:26px;border:4px solid #e2e8f0;background:white;padding:14px;box-shadow:0 8px 30px rgba(0,0,0,0.08)">'
-                    + '<div style="font-size:30px;font-weight:700;color:#1e293b;margin-bottom:20px">\u0110\u00E2y l\u00E0 g\u00EC?</div>'
+                    + '<div style="font-size:30px;font-weight:700;color:#1e293b;margin-bottom:20px">What is this?</div>'
                     + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px" id="ob-options">' + optHtml + '</div></div>',
                 showConfirmButton: false, showCloseButton: false, allowOutsideClick: false,
                 width: 580,
                 customClass: { popup: 'rounded-3xl' },
                 didOpen: function() {
+                    document.getElementById('ob-escape').onclick = function() {
+                        boxOpened[idx] = false;
+                        currentTeam = (currentTeam + 1) % teamCount;
+                        Swal.close();
+                        renderBoard();
+                    };
                     document.querySelectorAll('.ob-opt').forEach(function(optBtn) {
                         optBtn.onclick = function() {
                             var isCorrect = optBtn.dataset.word === w.w;
