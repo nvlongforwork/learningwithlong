@@ -1731,6 +1731,7 @@ function enableDictAntiCheat() {
 }
 function disableDictAntiCheat() {
     window.dictExerciseActive = false;
+    window.dictAutoSubmit = null;
     if (dictOverlay) dictOverlay.classList.remove('test-no-select');
 }
 
@@ -2122,6 +2123,7 @@ function renderQuiz(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderQuiz(words, container); }); };
 
     function showQ() {
         var q = questions[current];
@@ -2185,6 +2187,7 @@ function renderMatching(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
+    window.dictAutoSubmit = function() { resultPopup(totalCorrect, totalItems, function() { renderMatching(words, container); }); };
 
     function renderRound() {
         var items = rounds[currentRound];
@@ -2317,6 +2320,7 @@ function renderAnagram(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); };
 
     var answered = false;
     function showQ() {
@@ -2464,6 +2468,7 @@ function renderTypeAnswer(words, container) {
     var answered = false;
     startTimer();
     enableDictAntiCheat();
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); };
 
     function showQ() {
         var q = questions[current];
@@ -2544,6 +2549,7 @@ function renderTrueFalse(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTrueFalse(words, container); }); };
 
     function showQ() {
         var q = questions[current];
