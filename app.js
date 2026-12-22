@@ -106,7 +106,8 @@ const materialsData = [
     { id: 'vocabulary', name: 'Vocabulary', description: 'Từ vựng theo chủ đề cho các cấp độ YLE.', color: '#10b981', folders: [
         { id: 'starters', name: 'Starters' },
         { id: 'movers', name: 'Movers' },
-        { id: 'flyers', name: 'Flyers' }
+        { id: 'flyers', name: 'Flyers' },
+        { id: 'a2-key', name: 'A2 Key' }
     ] }
 ];
 

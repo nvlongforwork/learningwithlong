@@ -1191,6 +1191,87 @@ var TOPICS = {
                 {w:'wood',img:'world-around-us/wood.webp',vi:'rừng/gỗ'}
             ]
         }
+    },
+    'a2key-appliances': {
+        name: 'Appliances', icon: 'fa-plug',
+        levels: {
+            'a2-key': [
+                {w:'camera',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image1.webp',vi:'m\u00E1y \u1EA3nh'},
+                {w:'CD player',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image2.webp',vi:'\u0111\u1EA7u CD'},
+                {w:'clock',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image3.webp',vi:'\u0111\u1ED3ng h\u1ED3'},
+                {w:'computer',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image4.webp',vi:'m\u00E1y t\u00EDnh'},
+                {w:'cooker',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image5.webp',vi:'b\u1EBFp n\u1EA5u'},
+                {w:'digital camera',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image6.webp',vi:'m\u00E1y \u1EA3nh s\u1ED1'},
+                {w:'DVD player',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image7.webp',vi:'\u0111\u1EA7u DVD'},
+                {w:'electric',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image8.webp',vi:'\u0111i\u1EC7n'},
+                {w:'electricity',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image9.webp',vi:'\u0111i\u1EC7n n\u0103ng'},
+                {w:'fridge',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image10.webp',vi:'t\u1EE7 l\u1EA1nh'},
+                {w:'gas',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image11.webp',vi:'gas'},
+                {w:'heating',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image12.webp',vi:'s\u01B0\u1EDFi \u1EA5m'},
+                {w:'lamp',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image13.webp',vi:'\u0111\u00E8n b\u00E0n'},
+                {w:'laptop',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image14.webp',vi:'m\u00E1y t\u00EDnh x\u00E1ch tay'},
+                {w:'lights',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image15.webp',vi:'\u0111\u00E8n'},
+                {w:'mobile',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image16.webp',vi:'\u0111i\u1EC7n tho\u1EA1i di \u0111\u1ED9ng'},
+                {w:'MP3 player',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image17.webp',vi:'m\u00E1y nghe nh\u1EA1c MP3'},
+                {w:'oven',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image18.webp',vi:'l\u00F2 n\u01B0\u1EDBng'},
+                {w:'PC',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image19.webp',vi:'m\u00E1y t\u00EDnh c\u00E1 nh\u00E2n'},
+                {w:'phone',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image20.webp',vi:'\u0111i\u1EC7n tho\u1EA1i'},
+                {w:'radio',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image21.webp',vi:'radio'},
+                {w:'telephone',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image22.webp',vi:'\u0111i\u1EC7n tho\u1EA1i b\u00E0n'},
+                {w:'television',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image23.webp',vi:'ti vi'},
+                {w:'video',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image24.webp',vi:'video'},
+                {w:'washing machine',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/appliances/image25.webp',vi:'m\u00E1y gi\u1EB7t'}
+            ]
+        }
+    },
+    'a2key-communication': {
+        name: 'Communication and Technology', icon: 'fa-comments',
+        levels: {
+            'a2-key': [
+                {w:'address',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image1.webp',vi:'\u0111\u1ECBa ch\u1EC9'},
+                {w:'at',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image2.webp',vi:'@'},
+                {w:'by post',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image3.webp',vi:'qua b\u01B0u \u0111i\u1EC7n'},
+                {w:'call',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image4.webp',vi:'g\u1ECDi \u0111i\u1EC7n'},
+                {w:'camera',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image5.webp',vi:'m\u00E1y \u1EA3nh'},
+                {w:'CD player',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image6.webp',vi:'\u0111\u1EA7u CD'},
+                {w:'chat',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image7.webp',vi:'tr\u00F2 chuy\u1EC7n'},
+                {w:'click',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image8.webp',vi:'nh\u1EA5p chu\u1ED9t'},
+                {w:'computer',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image9.webp',vi:'m\u00E1y t\u00EDnh'},
+                {w:'conversation',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image10.webp',vi:'cu\u1ED9c h\u1ED9i tho\u1EA1i'},
+                {w:'digital',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image11.webp',vi:'k\u1EF9 thu\u1EADt s\u1ED1'},
+                {w:'digital camera',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image12.webp',vi:'m\u00E1y \u1EA3nh s\u1ED1'},
+                {w:'dot',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image13.webp',vi:'d\u1EA5u ch\u1EA5m'},
+                {w:'download',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image14.webp',vi:'t\u1EA3i xu\u1ED1ng'},
+                {w:'DVD player',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image15.webp',vi:'\u0111\u1EA7u DVD'},
+                {w:'email',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image16.webp',vi:'email'},
+                {w:'envelope',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image17.webp',vi:'phong b\u00EC'},
+                {w:'file',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image18.webp',vi:'t\u1EC7p'},
+                {w:'information',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image19.webp',vi:'th\u00F4ng tin'},
+                {w:'internet',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image20.webp',vi:'internet'},
+                {w:'keyboard',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image21.webp',vi:'b\u00E0n ph\u00EDm'},
+                {w:'laptop',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image22.webp',vi:'m\u00E1y t\u00EDnh x\u00E1ch tay'},
+                {w:'mobile',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image23.webp',vi:'\u0111i\u1EC7n tho\u1EA1i di \u0111\u1ED9ng'},
+                {w:'mouse',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image24.webp',vi:'chu\u1ED9t m\u00E1y t\u00EDnh'},
+                {w:'MP3 player',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image25.webp',vi:'m\u00E1y nghe nh\u1EA1c MP3'},
+                {w:'net',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image26.webp',vi:'m\u1EA1ng'},
+                {w:'online',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image27.webp',vi:'tr\u1EF1c tuy\u1EBFn'},
+                {w:'password',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image28.webp',vi:'m\u1EADt kh\u1EA9u'},
+                {w:'PC',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image29.webp',vi:'m\u00E1y t\u00EDnh c\u00E1 nh\u00E2n'},
+                {w:'photograph',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image30.webp',vi:'\u1EA3nh ch\u1EE5p'},
+                {w:'photography',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image31.webp',vi:'nhi\u1EBFp \u1EA3nh'},
+                {w:'phone',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image32.webp',vi:'\u0111i\u1EC7n tho\u1EA1i'},
+                {w:'printer',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image33.webp',vi:'m\u00E1y in'},
+                {w:'screen',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image34.webp',vi:'m\u00E0n h\u00ECnh'},
+                {w:'software',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image35.webp',vi:'ph\u1EA7n m\u1EC1m'},
+                {w:'talk',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image36.webp',vi:'n\u00F3i chuy\u1EC7n'},
+                {w:'telephone',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image37.webp',vi:'\u0111i\u1EC7n tho\u1EA1i b\u00E0n'},
+                {w:'text',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image38.webp',vi:'tin nh\u1EAFn'},
+                {w:'video',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image39.webp',vi:'video'},
+                {w:'web',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image40.webp',vi:'web'},
+                {w:'web page',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image41.webp',vi:'trang web'},
+                {w:'website',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/communication-and-technology/image42.webp',vi:'trang web'}
+            ]
+        }
     }
 
 };
@@ -1205,9 +1286,9 @@ var ACTIVITIES = [
     { id:'flashcard', name:'Flash Card', icon:'fa-clone', description:'L\u1EADt th\u1EBB h\u1ECDc t\u1EEB' }
 ];
 
-var LEVEL_ORDER = ['pre-a1-starters','a1-movers','a2-flyers'];
+var LEVEL_ORDER = ['pre-a1-starters','a1-movers','a2-flyers','a2-key'];
 
-var LEVEL_LABELS = {'pre-a1-starters':'Starters','a1-movers':'Movers','a2-flyers':'Flyers'};
+var LEVEL_LABELS = {'pre-a1-starters':'Starters','a1-movers':'Movers','a2-flyers':'Flyers','a2-key':'A2 Key'};
 
 function getWordsForLevel(topic, matId) {
     if (!topic.levels) return [];
@@ -1402,7 +1483,7 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
 }
 
 // --- Setup ---
-var FOLDER_TO_LEVEL = { 'starters': 'pre-a1-starters', 'movers': 'a1-movers', 'flyers': 'a2-flyers' };
+var FOLDER_TO_LEVEL = { 'starters': 'pre-a1-starters', 'movers': 'a1-movers', 'flyers': 'a2-flyers', 'a2-key': 'a2-key' };
 var vocabMat = materialsData.find(function(m) { return m.id === 'vocabulary'; });
 if (vocabMat && vocabMat.folders) {
     vocabMat.folders.forEach(function(folder) {
@@ -1792,7 +1873,7 @@ function shuffle(arr) {
     }
     return a;
 }
-function imgUrl(path) { return IMG_BASE + path; }
+function imgUrl(path) { return path.indexOf('http') === 0 ? path : IMG_BASE + path; }
 function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 function hintHtml(w, size) {
     if (w.img) return '<img src="' + imgUrl(w.img) + '" style="width:' + size + ';height:' + size + ';object-fit:contain">';
