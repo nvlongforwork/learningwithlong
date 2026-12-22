@@ -2676,6 +2676,7 @@ window.handleDictAssignment = function() {
     if (selectedWords.length === 0) selectedWords = allWords;
 
     dictAskCode(function() {
+        if (typeof enterFullscreen === 'function') enterFullscreen();
         var box = resetDictOverlay();
         switch (p.act) {
             case 'quiz': renderQuiz(selectedWords, box); break;
@@ -2706,6 +2707,7 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
 
     function startActivity(w) {
         dictAskCode(function() {
+            if (typeof enterFullscreen === 'function') enterFullscreen();
             switch (activityId) {
                 case 'quiz': renderQuiz(w, box); break;
                 case 'matching': renderMatching(w, box); break;
