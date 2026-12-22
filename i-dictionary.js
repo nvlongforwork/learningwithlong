@@ -1292,20 +1292,27 @@ var LEVEL_LABELS = {'pre-a1-starters':'Starters','a1-movers':'Movers','a2-flyers
 
 function getWordsForLevel(topic, matId) {
     if (!topic.levels) return [];
+    if (matId === 'a2-key') return topic.levels['a2-key'] || [];
     var idx = LEVEL_ORDER.indexOf(matId);
     var allWords = [];
     for (var i = 0; i <= idx; i++) {
         var lvl = LEVEL_ORDER[i];
+        if (lvl === 'a2-key') continue;
         if (topic.levels[lvl]) allWords = allWords.concat(topic.levels[lvl]);
     }
     return allWords;
 }
 
 function getWordsGrouped(topic, matId) {
+    if (matId === 'a2-key') {
+        var kw = topic.levels['a2-key'];
+        return kw && kw.length > 0 ? [{ level: 'a2-key', label: 'A2 Key', words: kw }] : [];
+    }
     var idx = LEVEL_ORDER.indexOf(matId);
     var groups = [];
     for (var i = 0; i <= idx; i++) {
         var lvl = LEVEL_ORDER[i];
+        if (lvl === 'a2-key') continue;
         if (topic.levels[lvl] && topic.levels[lvl].length > 0) {
             groups.push({ level: lvl, label: LEVEL_LABELS[lvl] || lvl, words: topic.levels[lvl] });
         }
