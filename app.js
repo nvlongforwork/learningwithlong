@@ -539,6 +539,11 @@ function handleRouting() {
         mainNav.classList.remove('hidden');
     }
     else {
+        // Assignment link từ I Dictionary: bypass login
+        if (window.location.search.indexOf('dict=') !== -1) {
+            mainNav.classList.add('hidden');
+            return;
+        }
         // Route mặc định: Màn hình đăng nhập
         if (isLoggedIn) {
             window.location.hash = '#/dashboard';
