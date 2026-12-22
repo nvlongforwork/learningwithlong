@@ -1402,23 +1402,26 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
 }
 
 // --- Setup ---
-LEVEL_ORDER.forEach(function(matId) {
-    var mat = materialsData.find(function(m) { return m.id === matId; });
-    if (!mat) return;
-    var dict = mat.folders.find(function(f) { return f.id === 'i-dictionary'; });
-    if (!dict) return;
-    if (!dict.subfolders) dict.subfolders = [];
-    Object.keys(TOPICS).forEach(function(topicId) {
-        if (dict.subfolders.some(function(sf) { return sf.id === topicId; })) return;
-        var topic = TOPICS[topicId];
-        var words = getWordsForLevel(topic, matId);
-        if (words.length === 0) return;
-        dict.subfolders.push({
-            id: topicId, name: topic.name, vocabTopic: topicId,
-            skills: ACTIVITIES.map(function(a) { return {id:a.id,name:a.name,icon:a.icon,description:a.description}; })
+var FOLDER_TO_LEVEL = { 'starters': 'pre-a1-starters', 'movers': 'a1-movers', 'flyers': 'a2-flyers' };
+var vocabMat = materialsData.find(function(m) { return m.id === 'vocabulary'; });
+if (vocabMat && vocabMat.folders) {
+    vocabMat.folders.forEach(function(folder) {
+        var levelId = FOLDER_TO_LEVEL[folder.id];
+        if (!levelId) return;
+        folder.isVocab = true;
+        if (!folder.subfolders) folder.subfolders = [];
+        Object.keys(TOPICS).forEach(function(topicId) {
+            if (folder.subfolders.some(function(sf) { return sf.id === topicId; })) return;
+            var topic = TOPICS[topicId];
+            var words = getWordsForLevel(topic, levelId);
+            if (words.length === 0) return;
+            folder.subfolders.push({
+                id: topicId, name: topic.name, vocabTopic: topicId,
+                skills: ACTIVITIES.map(function(a) { return {id:a.id,name:a.name,icon:a.icon,description:a.description}; })
+            });
         });
     });
-});
+}
 
 // --- Student & Anti-cheat ---
 var dictStudent = null;
@@ -1683,6 +1686,7 @@ window.addEventListener('hashchange', function() {
 window.renderDictTopics = function(materialId, folderId, folder) {
     var box = resetDictOverlay();
     var color = themeColor();
+    var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
     var subs = folder.subfolders || [];
     var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:36px">'
         + '<div style="display:flex;align-items:center;gap:20px">'
@@ -1694,7 +1698,7 @@ window.renderDictTopics = function(materialId, folderId, folder) {
     subs.forEach(function(sf, si) {
         var topic = TOPICS[sf.vocabTopic];
         var icon = topic ? topic.icon : 'fa-folder';
-        var wordCount = topic ? getWordsForLevel(topic, materialId).length : 0;
+        var wordCount = topic ? getWordsForLevel(topic, levelId).length : 0;
         var tc = topicColors[si % topicColors.length];
         html += '<a href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:32px 20px;border-radius:24px;border:3px solid ' + tc + '30;background:linear-gradient(145deg,white,' + tc + '08);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
             + '<div style="width:72px;height:72px;border-radius:18px;background:' + tc + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + icon + '" style="font-size:36px;color:' + tc + '"></i></div>'
@@ -1708,9 +1712,10 @@ window.renderDictTopics = function(materialId, folderId, folder) {
 window.renderDictActivities = function(materialId, folderId, subfolderId, subfolder) {
     var box = resetDictOverlay();
     var color = themeColor();
+    var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
     var skills = subfolder.skills || [];
     var topic = TOPICS[subfolder.vocabTopic];
-    var wordCount = topic ? getWordsForLevel(topic, materialId).length : 0;
+    var wordCount = topic ? getWordsForLevel(topic, levelId).length : 0;
     var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:36px">'
         + '<div style="display:flex;align-items:center;gap:20px">'
         + '<button onclick="window.location.hash=\'#/material/' + materialId + '/' + folderId + '\'" style="width:66px;height:66px;border-radius:50%;border:4px solid #e2e8f0;background:white;cursor:pointer;font-size:33px;color:#94a3b8;display:flex;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-left"></i></button>'
@@ -2652,7 +2657,8 @@ window.handleDictAssignment = function() {
     if (!p) return;
     var topic = TOPICS[p.topic];
     if (!topic) return;
-    var allWords = getWordsForLevel(topic, p.mat || 'pre-a1-starters');
+    var matLevel = FOLDER_TO_LEVEL[p.mat] || p.mat || 'pre-a1-starters';
+    var allWords = getWordsForLevel(topic, matLevel);
     var selectedWords;
     if (p.idx !== undefined) {
         var indices = decompressIndices(p.idx);
@@ -2686,12 +2692,13 @@ window.handleDictAssignment = function() {
 // ========== MAIN ==========
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
     var box = resetDictOverlay();
+    var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
     var topic = TOPICS[subfolder.vocabTopic];
     if (!topic) {
         box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
-    var allWords = getWordsForLevel(topic, materialId);
+    var allWords = getWordsForLevel(topic, levelId);
     if (allWords.length === 0) {
         box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
@@ -2712,7 +2719,7 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
         });
     }
 
-    renderWordPicker(topic, materialId, activityId, box, startActivity);
+    renderWordPicker(topic, levelId, activityId, box, startActivity);
 };
 
 if (checkAssignmentLink()) {

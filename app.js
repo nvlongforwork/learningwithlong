@@ -1,8 +1,7 @@
 // --- Dữ liệu các cấp độ học (Materials) dựa trên yêu cầu ---
 const materialsData = [
-    { id: 'pre-a1-starters', name: 'Pre-A1 Starters', description: 'Trình độ cơ bản nhất cho trẻ em mới bắt đầu.', color: '#E8A838', folders: [{ id: 'i-dictionary', name: 'I Dictionary' }] },
+    { id: 'pre-a1-starters', name: 'Pre-A1 Starters', description: 'Trình độ cơ bản nhất cho trẻ em mới bắt đầu.', color: '#E8A838' },
     { id: 'a1-movers', name: 'A1 Movers', description: 'Bước thứ hai trong hành trình học tiếng Anh.', color: '#8B5DA0', folders: [
-        { id: 'i-dictionary', name: 'I Dictionary' },
         { id: 'collins-for-movers', name: 'Collins for Movers', subfolders: [
             { id: 'test-1', name: 'Test 1', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
             { id: 'test-2', name: 'Test 2', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
@@ -26,7 +25,6 @@ const materialsData = [
         ]}
     ] },
     { id: 'a2-flyers', name: 'A2 Flyers', description: 'Cấp độ cao nhất trong hệ thống YLE cho trẻ.', color: '#5B9A6F', folders: [
-        { id: 'i-dictionary', name: 'I Dictionary' },
         { id: 'flyers-1', name: 'Flyers 1', subfolders: [
             { id: 'test-1', name: 'Test 1', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
             { id: 'test-2', name: 'Test 2', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
@@ -104,7 +102,12 @@ const materialsData = [
     ] },
     { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C45341' },
     { id: 'b2-first', name: 'B2 First', description: 'Chứng minh đủ khả năng làm việc/học tập (FCE).', color: '#4A7FB5' },
-    { id: 'c1-advanced', name: 'C1 Advanced', description: 'Chứng chỉ trình độ tiếng Anh cao cấp (CAE).', color: '#5B5EA6' }
+    { id: 'c1-advanced', name: 'C1 Advanced', description: 'Chứng chỉ trình độ tiếng Anh cao cấp (CAE).', color: '#5B5EA6' },
+    { id: 'vocabulary', name: 'Vocabulary', description: 'Từ vựng theo chủ đề cho các cấp độ YLE.', color: '#10b981', folders: [
+        { id: 'starters', name: 'Starters' },
+        { id: 'movers', name: 'Movers' },
+        { id: 'flyers', name: 'Flyers' }
+    ] }
 ];
 
 // Mật khẩu giáo viên cố định theo yêu cầu
@@ -163,7 +166,8 @@ function renderDashboard() {
             'a2-key': 'fa-key',
             'b1-preliminary': 'fa-graduation-cap',
             'b2-first': 'fa-award',
-            'c1-advanced': 'fa-crown'
+            'c1-advanced': 'fa-crown',
+            'vocabulary': 'fa-book-open'
         };
         const icon = levelIcons[mat.id] || 'fa-book';
         const cardHtml = `
@@ -336,7 +340,7 @@ function renderDetail(pathString) {
         }
     }
     // Level 2: I Dictionary folder -> fullscreen view
-    else if (folderId && folder && folder.subfolders && folderId === 'i-dictionary' && typeof window.renderDictTopics === 'function') {
+    else if (folderId && folder && folder.subfolders && folder.isVocab && typeof window.renderDictTopics === 'function') {
         titleText = folder.name;
         subtitleText = 'Chọn chủ đề';
         window.renderDictTopics(materialId, folderId, folder);
@@ -2103,9 +2107,9 @@ const numberWords = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eigh
 const digitWords = Object.fromEntries(Object.entries(numberWords).map(([k,v])=>[String(v),k]));
 function wordToDigit(s) { return s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/gi, m => String(numberWords[m.toLowerCase()])); }
 function digitToWord(s) { return s.replace(/\b(\d+)\b/g, m => digitWords[m] || m); }
-const _aM={'pre-a1-starters':'S','a1-movers':'M','a2-flyers':'F','a2-key':'K','b1-preliminary':'B','compact-a2-key':'C','compact-b1-preliminary':'P','moet-6':'V'};
+const _aM={'pre-a1-starters':'S','a1-movers':'M','a2-flyers':'F','a2-key':'K','b1-preliminary':'B','compact-a2-key':'C','compact-b1-preliminary':'P','moet-6':'V','vocabulary':'Y'};
 const _aMR=Object.fromEntries(Object.entries(_aM).map(([k,v])=>[v,k]));
-const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6'};
+const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6','starters':'st','movers':'mv','flyers':'fl'};
 const _aFR=Object.fromEntries(Object.entries(_aF).map(([k,v])=>[v,k]));
 const _aSP=[['reading-part-','r'],['listening-part-','l'],['writing-part-','w'],['speaking-part-','s'],['rw-part-','p'],['test-','t'],['unit-','u'],['de-','d']];
 function _aSC(s){for(const[f,c]of _aSP){if(s.startsWith(f))return c+s.slice(f.length);}return s;}
