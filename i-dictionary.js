@@ -2911,6 +2911,12 @@ window.handleDictAssignment = function() {
     }
     if (selectedWords.length === 0) selectedWords = allWords;
 
+    dictCurrentLevel = LEVEL_LABELS[matLevel] || p.mat || '';
+    dictCurrentTopic = topic.name || p.topic || '';
+    var actObj = null;
+    ACTIVITIES.forEach(function(a) { if (a.id === p.act) actObj = a; });
+    dictCurrentActivity = actObj ? actObj.name : p.act || '';
+
     dictAskCode(function() {
         if (typeof enterFullscreen === 'function') enterFullscreen();
         var box = resetDictOverlay();
