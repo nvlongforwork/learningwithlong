@@ -1680,7 +1680,7 @@ function resetDictOverlay() {
 
 window.addEventListener('hashchange', function() {
     var h = window.location.hash || '';
-    if (h.indexOf('i-dictionary') === -1) closeDictOverlay();
+    if (h.indexOf('i-dictionary') === -1 && h.indexOf('vocabulary') === -1) closeDictOverlay();
 });
 
 window.renderDictTopics = function(materialId, folderId, folder) {
