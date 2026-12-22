@@ -1424,7 +1424,7 @@ if (vocabMat && vocabMat.folders) {
 }
 
 // --- Vocabulary Sheet URL ---
-var VOCAB_SHEET_URL = '';
+var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwjIdQK7gS1JZOP-9vqIFN33zv2ZBDnIfCH_cheiC47zuHVL-XwCN75qNrcrnqVGsUfmA/exec';
 
 function sendVocabResult(correct, total) {
     if (!VOCAB_SHEET_URL || !dictStudent || dictTeacherMode) return;
