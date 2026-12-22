@@ -1601,9 +1601,11 @@ function studentInfoBar() {
 // --- Anti-cheat ---
 function enableDictAntiCheat() {
     if (dictTeacherMode) return;
+    window.dictExerciseActive = true;
     if (dictOverlay) dictOverlay.classList.add('test-no-select');
 }
 function disableDictAntiCheat() {
+    window.dictExerciseActive = false;
     if (dictOverlay) dictOverlay.classList.remove('test-no-select');
 }
 
@@ -1665,6 +1667,7 @@ function openDictOverlay() {
     return dictContent;
 }
 
+window.closeDictOverlay = closeDictOverlay;
 function closeDictOverlay() {
     stopTimer();
     disableDictAntiCheat();

@@ -1977,6 +1977,7 @@ let fullscreenActive = false;
 let violationDialogOpen = false;
 
 function isTestActive() {
+    if (window.dictExerciseActive) return true;
     return [
         ['view-quiz', quizSubmitted],
         ['view-listening', listeningSubmitted],
@@ -2009,6 +2010,7 @@ function handleViolation() {
             else if (document.getElementById('view-listening').classList.contains('active') && !listeningSubmitted) { submitListeningTest(); }
             else if (document.getElementById('view-reading').classList.contains('active') && !readingSubmitted) { doSubmitReading(); }
             else if (document.getElementById('view-quiz').classList.contains('active') && !quizSubmitted) { calculateScore(); }
+            else if (window.dictExerciseActive && typeof window.closeDictOverlay === 'function') { window.closeDictOverlay(); }
             forceAutoSubmit = false;
         });
     } else {
