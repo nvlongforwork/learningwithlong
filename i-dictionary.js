@@ -1326,7 +1326,7 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
             ? '<button id="wp-assign" class="dict-wp-assign" style="padding:16px 40px;border-radius:22px;border:3px solid ' + color + ';background:white;color:' + color + ';font-size:28px;font-weight:800;cursor:pointer;transition:all 0.2s"><i class="fa-solid fa-share-nodes mr-2"></i>Giao b\u00E0i</button>'
             : '';
 
-        html += '<div style="text-align:center;padding:20px 0;position:sticky;bottom:0;background:linear-gradient(transparent,#f1f5f9 30%)">'
+        html += '<div class="dict-wp-btn-bar" style="text-align:center;padding:20px 0;position:sticky;bottom:0;background:linear-gradient(transparent,#f1f5f9 30%)">'
             + '<div style="display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap">'
             + '<button id="wp-start" class="dict-wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:16px 48px;border-radius:22px;border:none;background:' + (cnt >= minWords ? 'linear-gradient(135deg,' + color + ',' + color + 'cc)' : '#cbd5e1') + ';color:white;font-size:28px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:' + (cnt >= minWords ? '0 6px 24px ' + color + '40' : 'none') + ';transition:all 0.2s">'
             + '<i class="fa-solid fa-play mr-2"></i>B\u1EAFt \u0111\u1EA7u (' + cnt + ' t\u1EEB)</button>'
@@ -1902,6 +1902,7 @@ function showEffect(el, isCorrect) {
         + '.dict-wp-group-toggle{font-size:20px!important;padding:6px 12px!important}'
         + '.dict-wp-start{font-size:24px!important;padding:14px 32px!important}'
         + '.dict-wp-assign{font-size:24px!important;padding:14px 32px!important}'
+        + '.dict-wp-btn-bar{position:static!important;background:none!important;padding:16px 0!important}'
         + '}'
         + '@media(max-width:400px){'
         + '.dict-header-title{font-size:24px}'
@@ -1911,6 +1912,9 @@ function showEffect(el, isCorrect) {
         + '.dict-topic-card{padding:16px 10px!important}'
         + '.dict-topic-card .dict-card-name{font-size:20px!important}'
         + '.dict-wp-grid{grid-template-columns:repeat(2,1fr)}'
+        + '.dict-wp-header{font-size:24px!important}'
+        + '.dict-wp-start{font-size:22px!important;padding:12px 24px!important}'
+        + '.dict-wp-assign{font-size:22px!important;padding:12px 24px!important}'
         + '}';
     document.head.appendChild(st);
 })();
