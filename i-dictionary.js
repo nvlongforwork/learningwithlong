@@ -2697,18 +2697,16 @@ window.handleDictAssignment = function() {
     }
     if (selectedWords.length === 0) selectedWords = allWords;
 
-    dictAskCode(function() {
-        var box = resetDictOverlay();
-        switch (p.act) {
-            case 'quiz': renderQuiz(selectedWords, box); break;
-            case 'matching': renderMatching(selectedWords, box); break;
-            case 'anagram': renderAnagram(selectedWords, box); break;
-            case 'type-answer': renderTypeAnswer(selectedWords, box); break;
-            case 'open-box': renderOpenBox(selectedWords, box); break;
-            case 'true-false': renderTrueFalse(selectedWords, box); break;
-            case 'flashcard': renderFlashcard(selectedWords, box); break;
-        }
-    });
+    var box = resetDictOverlay();
+    switch (p.act) {
+        case 'quiz': renderQuiz(selectedWords, box); break;
+        case 'matching': renderMatching(selectedWords, box); break;
+        case 'anagram': renderAnagram(selectedWords, box); break;
+        case 'type-answer': renderTypeAnswer(selectedWords, box); break;
+        case 'open-box': renderOpenBox(selectedWords, box); break;
+        case 'true-false': renderTrueFalse(selectedWords, box); break;
+        case 'flashcard': renderFlashcard(selectedWords, box); break;
+    }
 };
 
 // ========== MAIN ==========
