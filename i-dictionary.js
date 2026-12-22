@@ -1599,36 +1599,9 @@ function studentInfoBar() {
 function enableDictAntiCheat() {
     if (dictTeacherMode) return;
     if (dictOverlay) dictOverlay.classList.add('test-no-select');
-    var wm = document.getElementById('dict-watermark');
-    if (!wm) {
-        wm = document.createElement('div');
-        wm.id = 'dict-watermark';
-        wm.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9998;background-repeat:repeat;opacity:0.07;display:none';
-        document.body.appendChild(wm);
-    }
-    if (dictStudent) {
-        var name = dictStudent.name || '';
-        var code = dictStudent.code || '';
-        var cls = dictStudent['class'] || '';
-        var text = name + ' - ' + cls + ' - ' + code;
-        var canvas = document.createElement('canvas');
-        canvas.width = 400; canvas.height = 200;
-        var ctx = canvas.getContext('2d');
-        ctx.clearRect(0, 0, 400, 200);
-        ctx.font = 'bold 20px Inter, sans-serif';
-        ctx.fillStyle = '#000';
-        ctx.translate(200, 100);
-        ctx.rotate(-25 * Math.PI / 180);
-        ctx.textAlign = 'center';
-        ctx.fillText(text, 0, 0);
-        wm.style.backgroundImage = 'url(' + canvas.toDataURL() + ')';
-        wm.style.display = 'block';
-    }
 }
 function disableDictAntiCheat() {
     if (dictOverlay) dictOverlay.classList.remove('test-no-select');
-    var wm = document.getElementById('dict-watermark');
-    if (wm) { wm.style.display = 'none'; wm.style.backgroundImage = ''; }
 }
 
 // --- Fullscreen overlay ---
