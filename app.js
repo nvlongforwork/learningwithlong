@@ -1997,14 +1997,13 @@ function handleViolation() {
     if (tabSwitchCount >= MAX_TAB_SWITCHES) {
         Swal.fire({
             title: 'Vi phạm quá nhiều lần!',
-            html: `<p style="font-size:20px">Bạn đã vi phạm <b>${tabSwitchCount}/${MAX_TAB_SWITCHES}</b> lần (chuyển tab hoặc thoát toàn màn hình).<br>Bài làm sẽ được tự động nộp.</p>`,
+            html: `<p style="font-size:20px">Bạn đã vi phạm <b>${tabSwitchCount}/${MAX_TAB_SWITCHES}</b> lần.<br>Bài làm sẽ được tự động nộp.</p>`,
             icon: 'error',
             confirmButtonText: 'Đã hiểu',
             confirmButtonColor: '#ef4444',
             allowOutsideClick: false
         }).then(() => {
             violationDialogOpen = false;
-            dismissLockscreen();
             forceAutoSubmit = true;
             if (document.getElementById('view-fulltest').classList.contains('active') && !ftSubmitted) { doSubmitFullTest(); }
             else if (document.getElementById('view-listening').classList.contains('active') && !listeningSubmitted) { submitListeningTest(); }
@@ -2016,44 +2015,29 @@ function handleViolation() {
     } else {
         Swal.fire({
             title: 'Cảnh báo!',
-            html: `<p style="font-size:20px">Không được chuyển tab hoặc thoát toàn màn hình trong khi làm bài!<br>Số lần vi phạm: <b>${tabSwitchCount}/${MAX_TAB_SWITCHES}</b></p>`,
+            html: `<p style="font-size:20px">Không được chuyển tab hoặc thoát ứng dụng trong khi làm bài!<br>Lần vi phạm: <b>${tabSwitchCount}/${MAX_TAB_SWITCHES}</b></p>`,
             icon: 'warning',
             confirmButtonText: 'Quay lại làm bài',
             confirmButtonColor: '#f59e0b',
             allowOutsideClick: false
         }).then(() => {
             violationDialogOpen = false;
-            document.getElementById('lockscreen-overlay').classList.remove('active');
             enterFullscreen();
         });
     }
 }
 
-function dismissLockscreen() {
-    document.getElementById('lockscreen-overlay').classList.remove('active');
-    document.body.style.filter = '';
-}
+function dismissLockscreen() {}
 
 document.addEventListener('visibilitychange', function() {
     if (!isTestActive() || isTeacherMode) return;
-    if (document.hidden) {
-        document.getElementById('lockscreen-overlay').classList.add('active');
-        document.body.style.filter = 'blur(30px)';
-    } else {
-        document.body.style.filter = '';
+    if (!document.hidden) {
         handleViolation();
     }
 });
 
-window.addEventListener('blur', function() {
-    if (!isTestActive() || isTeacherMode) return;
-    document.getElementById('lockscreen-overlay').classList.add('active');
-    document.body.style.filter = 'blur(30px)';
-});
-
 window.addEventListener('focus', function() {
     if (!isTestActive() || isTeacherMode) return;
-    document.body.style.filter = '';
     if (!violationDialogOpen) handleViolation();
 });
 
