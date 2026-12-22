@@ -1673,6 +1673,7 @@ function closeDictOverlay() {
     disableDictAntiCheat();
     if (dictOverlay) { dictOverlay.remove(); dictOverlay = null; dictContent = null; }
     removeZoomControls();
+    if (typeof exitFullscreen === 'function') exitFullscreen();
 }
 function resetDictOverlay() {
     stopTimer();
@@ -1869,6 +1870,7 @@ function showEffect(el, isCorrect) {
 function resultPopup(correct, total, onRetry) {
     stopTimer();
     disableDictAntiCheat();
+    if (typeof exitFullscreen === 'function') exitFullscreen();
     var timeStr = timerStr();
     var pct = Math.round(correct / total * 100);
     var color = themeColor();
