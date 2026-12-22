@@ -1512,7 +1512,7 @@ if (vocabMat && vocabMat.folders) {
 }
 
 // --- Vocabulary Sheet URL ---
-var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwjIdQK7gS1JZOP-9vqIFN33zv2ZBDnIfCH_cheiC47zuHVL-XwCN75qNrcrnqVGsUfmA/exec';
+var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbzdZme8EJ_8oN00OTxcow64eweaMOKznr_Xj1mPaTDgR8H14zWYN8Eoo7ukGkVXIUBsGw/exec';
 
 function sendVocabResult(correct, total) {
     if (!VOCAB_SHEET_URL || !dictStudent) return;
