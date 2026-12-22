@@ -2713,20 +2713,20 @@ window.handleDictAssignment = function() {
 
 // ========== MAIN ==========
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
-    dictAskCode(function() {
-        var box = resetDictOverlay();
-        var topic = TOPICS[subfolder.vocabTopic];
-        if (!topic) {
-            box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
-            return;
-        }
-        var allWords = getWordsForLevel(topic, materialId);
-        if (allWords.length === 0) {
-            box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
-            return;
-        }
+    var box = resetDictOverlay();
+    var topic = TOPICS[subfolder.vocabTopic];
+    if (!topic) {
+        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+        return;
+    }
+    var allWords = getWordsForLevel(topic, materialId);
+    if (allWords.length === 0) {
+        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
+        return;
+    }
 
-        function startActivity(w) {
+    function startActivity(w) {
+        dictAskCode(function() {
             switch (activityId) {
                 case 'quiz': renderQuiz(w, box); break;
                 case 'matching': renderMatching(w, box); break;
@@ -2737,10 +2737,10 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
                 case 'flashcard': renderFlashcard(w, box); break;
                 default: box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
             }
-        }
+        });
+    }
 
-        renderWordPicker(topic, materialId, activityId, box, startActivity);
-    });
+    renderWordPicker(topic, materialId, activityId, box, startActivity);
 };
 
 if (checkAssignmentLink()) {
