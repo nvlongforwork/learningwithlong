@@ -1876,8 +1876,18 @@ function resultPopup(correct, total, onRetry) {
     var barColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
     var stars = pct >= 80 ? '\u2B50\u2B50\u2B50' : pct >= 50 ? '\u2B50\u2B50' : '\u2B50';
     if (pct >= 80) playSfx('correct');
+    var studentHtml = '';
+    if (dictStudent) {
+        var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
+        studentHtml = '<div style="display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:20px;font-size:22px">'
+            + '<i class="fa-solid fa-user" style="color:#64748b"></i>'
+            + '<span style="font-weight:700;color:#1e293b">' + esc(dictStudent.name) + eng + '</span>'
+            + (dictStudent['class'] ? '<span style="color:#94a3b8">|</span><span style="color:#64748b">' + esc(dictStudent['class']) + '</span>' : '')
+            + '</div>';
+    }
     Swal.fire({
         html: '<div style="text-align:center;padding:36px 0">'
+            + studentHtml
             + '<div style="font-size:120px;margin-bottom:12px">' + emoji + '</div>'
             + '<div style="font-size:54px;margin-bottom:18px">' + stars + '</div>'
             + '<div style="font-size:60px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
