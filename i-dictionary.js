@@ -1903,6 +1903,26 @@ function showEffect(el, isCorrect) {
         + '.dict-wp-start{font-size:24px!important;padding:14px 32px!important}'
         + '.dict-wp-assign{font-size:24px!important;padding:14px 32px!important}'
         + '.dict-wp-btn-bar{position:static!important;background:none!important;padding:16px 0!important}'
+        + '.dict-quiz-layout{flex-direction:column!important;gap:20px!important}'
+        + '.dict-quiz-img img{max-width:200px!important;max-height:200px!important}'
+        + '.dict-quiz-q{font-size:28px!important;margin-bottom:16px!important}'
+        + '.dict-quiz-grid{gap:12px!important}'
+        + '.dict-quiz-grid .vocab-opt{font-size:24px!important;padding:16px 12px!important;border-width:3px!important}'
+        + '.match-word{font-size:24px!important;padding:14px 12px!important;min-height:60px!important;border-width:3px!important}'
+        + '.match-img{padding:10px!important;min-height:60px!important;border-width:3px!important}'
+        + '.match-img img{max-width:80px!important;max-height:80px!important}'
+        + '.match-row{gap:10px!important}'
+        + '.match-row .fa-arrows-left-right{font-size:24px!important}'
+        + '#match-submit{font-size:28px!important;padding:16px 40px!important}'
+        + '.anagram-letter{width:52px!important;height:52px!important;font-size:28px!important;border-width:3px!important;border-radius:14px!important}'
+        + '#anagram-answer{min-height:60px!important;padding:12px!important;gap:8px!important}'
+        + '.dict-anagram-input{font-size:28px!important;padding:14px 20px!important;width:100%!important}'
+        + '#anagram-clear,#anagram-submit{font-size:24px!important;padding:14px 32px!important}'
+        + '.dict-type-hint{font-size:28px!important;letter-spacing:6px!important}'
+        + '.dict-type-input{font-size:28px!important;padding:16px 20px!important;width:100%!important}'
+        + '.dict-type-submit{font-size:28px!important;padding:16px 32px!important}'
+        + '.dict-match-title{font-size:24px!important}'
+        + '.dict-match-title span{font-size:20px!important}'
         + '}'
         + '@media(max-width:400px){'
         + '.dict-header-title{font-size:24px}'
@@ -1988,14 +2008,14 @@ function renderQuiz(words, container) {
             + studentInfoBar()
             + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
-            + '<div style="flex-shrink:0;text-align:center">'
+            + '<div class="dict-quiz-layout" style="display:flex;gap:60px;align-items:center;justify-content:center">'
+            + '<div class="dict-quiz-img" style="flex-shrink:0;text-align:center">'
             + hintHtml(q, '480px')
             + '<div style="margin-top:18px">' + speakerBtn(q.w, '60px') + '</div>'
             + '</div>'
-            + '<div style="flex:1;max-width:700px">'
-            + '<div style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:36px;text-align:center">' + (q.hint ? 'Who is this?' : 'What is this?') + '</div>'
-            + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">' + optHtml + '</div>'
+            + '<div class="dict-quiz-opts" style="flex:1;max-width:700px">'
+            + '<div class="dict-quiz-q" style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:36px;text-align:center">' + (q.hint ? 'Who is this?' : 'What is this?') + '</div>'
+            + '<div class="dict-quiz-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:24px">' + optHtml + '</div>'
             + '</div></div></div>';
 
         container.querySelectorAll('.vocab-opt').forEach(function(btn) {
@@ -2050,7 +2070,7 @@ function renderMatching(words, container) {
             + studentInfoBar()
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
             + backBtn()
-            + '<span style="font-size:42px;font-weight:700;color:#1e293b">N\u1ed1i t\u1eeb v\u1edbi h\u00ecnh \u1ea3nh' + roundLabel + '</span>'
+            + '<span class="dict-match-title" style="font-size:42px;font-weight:700;color:#1e293b">N\u1ed1i t\u1eeb v\u1edbi h\u00ecnh \u1ea3nh' + roundLabel + '</span>'
             + timerHtml()
             + '</div>';
 
@@ -2181,16 +2201,16 @@ function renderAnagram(words, container) {
             + studentInfoBar()
             + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
-            + '<div style="flex-shrink:0;text-align:center">'
+            + '<div class="dict-quiz-layout" style="display:flex;gap:60px;align-items:center;justify-content:center">'
+            + '<div class="dict-quiz-img" style="flex-shrink:0;text-align:center">'
             + hintHtml(q, '450px')
             + '<div style="margin-top:18px">' + speakerBtn(q.w, '60px') + '</div>'
             + '</div>'
-            + '<div style="flex:1;max-width:700px;text-align:center">'
-            + '<div style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:30px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
-            + '<div id="anagram-answer" style="min-height:100px;border:4px dashed #cbd5e1;border-radius:24px;padding:20px;margin-bottom:30px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center"></div>'
-            + '<div style="margin-bottom:24px">'
-            + '<input type="text" id="anagram-type-input" autocomplete="off" autocapitalize="none" style="font-size:42px;font-weight:700;padding:20px 30px;border:4px solid ' + color + '60;border-radius:20px;text-align:center;width:480px;outline:none;transition:border-color 0.2s" placeholder="ho\u1EB7c g\u00F5 t\u1EA1i \u0111\u00E2y...">'
+            + '<div class="dict-quiz-opts" style="flex:1;max-width:700px;text-align:center">'
+            + '<div class="dict-quiz-q" style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:30px">S\u1EAFp x\u1EBFp c\u00E1c ch\u1EEF c\u00E1i</div>'
+            + '<div id="anagram-answer" style="min-height:80px;border:4px dashed #cbd5e1;border-radius:24px;padding:16px;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center"></div>'
+            + '<div style="margin-bottom:20px">'
+            + '<input type="text" id="anagram-type-input" class="dict-anagram-input" autocomplete="off" autocapitalize="none" style="font-size:42px;font-weight:700;padding:20px 30px;border:4px solid ' + color + '60;border-radius:20px;text-align:center;width:480px;max-width:100%;outline:none;transition:border-color 0.2s" placeholder="ho\u1EB7c g\u00F5 t\u1EA1i \u0111\u00E2y...">'
             + '</div>'
             + '<div id="anagram-letters" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:36px">' + letHtml + '</div>'
             + '<div style="display:flex;gap:20px;justify-content:center">'
@@ -2317,18 +2337,18 @@ function renderTypeAnswer(words, container) {
             + studentInfoBar()
             + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
-            + '<div style="flex-shrink:0;text-align:center">'
+            + '<div class="dict-quiz-layout" style="display:flex;gap:60px;align-items:center;justify-content:center">'
+            + '<div class="dict-quiz-img" style="flex-shrink:0;text-align:center">'
             + hintHtml(q, '480px')
             + '<div style="margin-top:18px">' + speakerBtn(q.w, '60px') + '</div>'
             + '</div>'
-            + '<div style="flex:1;max-width:700px;text-align:center">'
-            + '<div style="font-size:40px;color:#94a3b8;margin-bottom:28px;letter-spacing:9px;font-weight:700">' + esc(hint) + '</div>'
-            + '<div style="display:flex;gap:24px;justify-content:center;align-items:center">'
-            + '<input type="text" id="type-input" autocomplete="off" autocapitalize="none" style="font-size:45px;font-weight:700;padding:27px 36px;border:4px solid #e2e8f0;border-radius:24px;text-align:center;width:480px;outline:none;transition:border-color 0.2s" placeholder="">'
-            + '<button id="type-check" style="padding:27px 48px;border-radius:24px;border:none;background:' + color + ';color:white;font-size:42px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-paper-plane"></i></button>'
+            + '<div class="dict-quiz-opts" style="flex:1;max-width:700px;text-align:center">'
+            + '<div class="dict-type-hint" style="font-size:40px;color:#94a3b8;margin-bottom:28px;letter-spacing:9px;font-weight:700">' + esc(hint) + '</div>'
+            + '<div style="display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap">'
+            + '<input type="text" id="type-input" class="dict-type-input" autocomplete="off" autocapitalize="none" style="font-size:45px;font-weight:700;padding:27px 36px;border:4px solid #e2e8f0;border-radius:24px;text-align:center;width:480px;max-width:100%;outline:none;transition:border-color 0.2s" placeholder="">'
+            + '<button id="type-check" class="dict-type-submit" style="padding:27px 48px;border-radius:24px;border:none;background:' + color + ';color:white;font-size:42px;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.15)"><i class="fa-solid fa-paper-plane"></i></button>'
             + '</div>'
-            + '<div id="type-feedback" style="margin-top:33px;font-size:42px;font-weight:700;min-height:66px"></div>'
+            + '<div id="type-feedback" style="margin-top:24px;font-size:36px;font-weight:700;min-height:50px"></div>'
             + '</div></div></div>';
 
         var input = document.getElementById('type-input');
