@@ -1515,7 +1515,7 @@ if (vocabMat && vocabMat.folders) {
 var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwjIdQK7gS1JZOP-9vqIFN33zv2ZBDnIfCH_cheiC47zuHVL-XwCN75qNrcrnqVGsUfmA/exec';
 
 function sendVocabResult(correct, total) {
-    if (!VOCAB_SHEET_URL || !dictStudent || dictTeacherMode) return;
+    if (!VOCAB_SHEET_URL || !dictStudent) return;
     if (correct > total) correct = total;
     var actName = dictCurrentActivity || '';
     var levelLabel = dictCurrentLevel || '';
