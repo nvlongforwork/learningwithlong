@@ -1286,22 +1286,22 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
 
         var html = '<div style="width:100%">'
             + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:16px">'
-            + '<div style="font-size:36px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
-            + '<div style="display:flex;align-items:center;gap:16px">'
-            + '<span style="font-size:28px;color:#64748b;font-weight:600">' + cnt + ' / ' + total + ' t\u1EEB</span>'
-            + '<button id="wp-toggle-all" style="padding:12px 24px;border-radius:16px;border:2px solid ' + color + ';background:' + (allChecked ? color : 'white') + ';color:' + (allChecked ? 'white' : color) + ';font-size:24px;font-weight:700;cursor:pointer;transition:all 0.2s">'
+            + '<div class="dict-wp-header" style="font-size:36px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
+            + '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
+            + '<span class="dict-wp-counter" style="font-size:28px;color:#64748b;font-weight:600">' + cnt + ' / ' + total + ' t\u1EEB</span>'
+            + '<button id="wp-toggle-all" class="dict-wp-toggle" style="padding:12px 24px;border-radius:16px;border:2px solid ' + color + ';background:' + (allChecked ? color : 'white') + ';color:' + (allChecked ? 'white' : color) + ';font-size:24px;font-weight:700;cursor:pointer;transition:all 0.2s">'
             + (allChecked ? '<i class="fa-solid fa-square-check mr-1"></i>B\u1ECF ch\u1ECDn t\u1EA5t c\u1EA3' : '<i class="fa-regular fa-square-check mr-1"></i>Ch\u1ECDn t\u1EA5t c\u1EA3') + '</button>'
             + '</div></div>';
 
         groups.forEach(function(g, gIdx) {
             var lc = lvlColors[g.level] || ['#64748b','#f1f5f9','#334155'];
             html += '<div style="margin-bottom:28px">'
-                + '<div style="display:flex;align-items:center;gap:14px;margin-bottom:16px">'
-                + '<span style="padding:8px 20px;border-radius:12px;background:' + lc[1] + ';color:' + lc[2] + ';font-size:26px;font-weight:700;border:2px solid ' + lc[0] + '40">' + esc(g.label) + '</span>'
-                + '<span style="font-size:24px;color:#94a3b8;font-weight:600">' + g.words.length + ' t\u1EEB</span>'
-                + '<button class="wp-toggle-group" data-gidx="' + gIdx + '" style="padding:8px 18px;border-radius:12px;border:2px solid ' + lc[0] + '50;background:' + lc[0] + '10;color:' + lc[0] + ';font-size:24px;font-weight:600;cursor:pointer;transition:all 0.2s">Ch\u1ECDn/B\u1ECF</button>'
+                + '<div class="dict-wp-level-row" style="display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap">'
+                + '<span class="dict-wp-level-label" style="padding:8px 18px;border-radius:12px;background:' + lc[1] + ';color:' + lc[2] + ';font-size:24px;font-weight:700;border:2px solid ' + lc[0] + '40">' + esc(g.label) + '</span>'
+                + '<span class="dict-wp-level-count" style="font-size:22px;color:#94a3b8;font-weight:600">' + g.words.length + ' t\u1EEB</span>'
+                + '<button class="wp-toggle-group dict-wp-group-toggle" data-gidx="' + gIdx + '" style="padding:8px 16px;border-radius:12px;border:2px solid ' + lc[0] + '50;background:' + lc[0] + '10;color:' + lc[0] + ';font-size:22px;font-weight:600;cursor:pointer;transition:all 0.2s">Ch\u1ECDn/B\u1ECF</button>'
                 + '</div>'
-                + '<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:12px">';
+                + '<div class="dict-wp-grid">';
 
             g.words.forEach(function(w, wIdx) {
                 var idx = globalIdx(gIdx, wIdx);
@@ -1311,24 +1311,24 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
                 var imgPart = w.img
                     ? '<img src="' + imgUrl(w.img) + '" style="width:100px;height:100px;object-fit:contain;border-radius:12px">'
                     : (w.hint ? '<div style="width:100px;height:100px;border-radius:14px;background:' + (w.hint==='boy'?'#dbeafe':'#fce7f3') + ';display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (w.hint==='boy'?'fa-person':'fa-person-dress') + '" style="font-size:44px;color:' + (w.hint==='boy'?'#3b82f6':'#ec4899') + '"></i></div>' : '');
-                html += '<div class="wp-word" data-idx="' + idx + '" style="padding:12px;border-radius:16px;border:3px solid ' + cardBorder + ';background:' + cardBg + ';cursor:pointer;text-align:center;transition:all 0.2s;position:relative">'
-                    + '<div style="position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:8px;border:2px solid ' + (isOn ? color : '#cbd5e1') + ';background:' + (isOn ? color : 'white') + ';display:flex;align-items:center;justify-content:center;transition:all 0.2s">'
-                    + (isOn ? '<i class="fa-solid fa-check" style="color:white;font-size:16px"></i>' : '') + '</div>'
-                    + '<div style="display:flex;justify-content:center;margin-bottom:8px">' + imgPart + '</div>'
-                    + '<div style="font-size:24px;font-weight:700;color:#1e293b;line-height:1.2">' + esc(w.w) + '</div>'
-                    + (w.vi ? '<div style="font-size:20px;color:#64748b;margin-top:2px">' + esc(w.vi) + '</div>' : '')
+                html += '<div class="wp-word dict-wp-word" data-idx="' + idx + '" style="padding:10px;border-radius:16px;border:3px solid ' + cardBorder + ';background:' + cardBg + ';cursor:pointer;text-align:center;transition:all 0.2s;position:relative">'
+                    + '<div class="wp-check" style="position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:7px;border:2px solid ' + (isOn ? color : '#cbd5e1') + ';background:' + (isOn ? color : 'white') + ';display:flex;align-items:center;justify-content:center;transition:all 0.2s">'
+                    + (isOn ? '<i class="fa-solid fa-check" style="color:white;font-size:14px"></i>' : '') + '</div>'
+                    + '<div style="display:flex;justify-content:center;margin-bottom:6px">' + imgPart + '</div>'
+                    + '<div class="wp-name" style="font-size:22px;font-weight:700;color:#1e293b;line-height:1.2">' + esc(w.w) + '</div>'
+                    + (w.vi ? '<div class="wp-vi" style="font-size:20px;color:#64748b;margin-top:2px">' + esc(w.vi) + '</div>' : '')
                     + '</div>';
             });
             html += '</div></div>';
         });
 
         var assignBtn = cnt >= minWords
-            ? '<button id="wp-assign" style="padding:18px 48px;border-radius:22px;border:3px solid ' + color + ';background:white;color:' + color + ';font-size:30px;font-weight:800;cursor:pointer;transition:all 0.2s;letter-spacing:0.5px"><i class="fa-solid fa-share-nodes mr-2"></i>Giao b\u00E0i</button>'
+            ? '<button id="wp-assign" class="dict-wp-assign" style="padding:16px 40px;border-radius:22px;border:3px solid ' + color + ';background:white;color:' + color + ';font-size:28px;font-weight:800;cursor:pointer;transition:all 0.2s"><i class="fa-solid fa-share-nodes mr-2"></i>Giao b\u00E0i</button>'
             : '';
 
-        html += '<div style="text-align:center;padding:24px 0;position:sticky;bottom:0;background:linear-gradient(transparent,#f1f5f9 30%)">'
-            + '<div style="display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap">'
-            + '<button id="wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:18px 60px;border-radius:22px;border:none;background:' + (cnt >= minWords ? 'linear-gradient(135deg,' + color + ',' + color + 'cc)' : '#cbd5e1') + ';color:white;font-size:30px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:' + (cnt >= minWords ? '0 6px 24px ' + color + '40' : 'none') + ';transition:all 0.2s;letter-spacing:0.5px">'
+        html += '<div style="text-align:center;padding:20px 0;position:sticky;bottom:0;background:linear-gradient(transparent,#f1f5f9 30%)">'
+            + '<div style="display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap">'
+            + '<button id="wp-start" class="dict-wp-start" ' + (cnt < minWords ? 'disabled' : '') + ' style="padding:16px 48px;border-radius:22px;border:none;background:' + (cnt >= minWords ? 'linear-gradient(135deg,' + color + ',' + color + 'cc)' : '#cbd5e1') + ';color:white;font-size:28px;font-weight:800;cursor:' + (cnt >= minWords ? 'pointer' : 'not-allowed') + ';box-shadow:' + (cnt >= minWords ? '0 6px 24px ' + color + '40' : 'none') + ';transition:all 0.2s">'
             + '<i class="fa-solid fa-play mr-2"></i>B\u1EAFt \u0111\u1EA7u (' + cnt + ' t\u1EEB)</button>'
             + assignBtn
             + '</div>'
@@ -1692,22 +1692,22 @@ window.renderDictTopics = function(materialId, folderId, folder) {
     var color = themeColor();
     var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
     var subs = folder.subfolders || [];
-    var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:36px">'
-        + '<div style="display:flex;align-items:center;gap:20px">'
-        + '<button onclick="window.location.hash=\'#/material/' + materialId + '\'" style="width:66px;height:66px;border-radius:50%;border:4px solid #e2e8f0;background:white;cursor:pointer;font-size:33px;color:#94a3b8;display:flex;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-left"></i></button>'
-        + '<span style="font-size:48px;font-weight:800;color:#1e293b"><i class="fa-solid fa-book-open mr-3" style="color:' + color + '"></i>I Dictionary</span></div>'
-        + '<span style="font-size:33px;color:#94a3b8;font-weight:600">' + subs.length + ' ch\u1EE7 \u0111\u1EC1</span></div>'
-        + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px;flex:1;align-content:start">';
+    var html = '<div class="dict-header">'
+        + '<div class="dict-header-left">'
+        + '<button class="dict-back-btn" onclick="window.location.hash=\'#/material/' + materialId + '\'"><i class="fa-solid fa-arrow-left"></i></button>'
+        + '<span class="dict-header-title"><i class="fa-solid fa-book-open" style="color:' + color + ';margin-right:10px"></i>I Dictionary</span></div>'
+        + '<span class="dict-header-count">' + subs.length + ' ch\u1EE7 \u0111\u1EC1</span></div>'
+        + '<div class="dict-topic-grid">';
     var topicColors = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981','#ef4444','#06b6d4','#f97316','#6366f1','#14b8a6','#e11d48','#84cc16'];
     subs.forEach(function(sf, si) {
         var topic = TOPICS[sf.vocabTopic];
         var icon = topic ? topic.icon : 'fa-folder';
         var wordCount = topic ? getWordsForLevel(topic, levelId).length : 0;
         var tc = topicColors[si % topicColors.length];
-        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:32px 20px;border-radius:24px;border:3px solid ' + tc + '30;background:linear-gradient(145deg,white,' + tc + '08);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
-            + '<div style="width:72px;height:72px;border-radius:18px;background:' + tc + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + icon + '" style="font-size:36px;color:' + tc + '"></i></div>'
-            + '<span style="font-size:28px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
-            + '<span style="font-size:22px;color:#94a3b8;font-weight:500">' + wordCount + ' t\u1EEB</span></a>';
+        html += '<a class="dict-topic-card" href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:28px 16px;border-radius:24px;border:3px solid ' + tc + '30;background:linear-gradient(145deg,white,' + tc + '08);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
+            + '<div class="dict-icon-box" style="width:64px;height:64px;border-radius:16px;background:' + tc + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + icon + '" style="font-size:32px;color:' + tc + '"></i></div>'
+            + '<span class="dict-card-name" style="font-size:26px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
+            + '<span class="dict-card-count" style="font-size:22px;color:#94a3b8;font-weight:500">' + wordCount + ' t\u1EEB</span></a>';
     });
     html += '</div>';
     box.innerHTML = html;
@@ -1720,19 +1720,19 @@ window.renderDictActivities = function(materialId, folderId, subfolderId, subfol
     var skills = subfolder.skills || [];
     var topic = TOPICS[subfolder.vocabTopic];
     var wordCount = topic ? getWordsForLevel(topic, levelId).length : 0;
-    var html = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:36px">'
-        + '<div style="display:flex;align-items:center;gap:20px">'
-        + '<button onclick="window.location.hash=\'#/material/' + materialId + '/' + folderId + '\'" style="width:66px;height:66px;border-radius:50%;border:4px solid #e2e8f0;background:white;cursor:pointer;font-size:33px;color:#94a3b8;display:flex;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-left"></i></button>'
-        + '<span style="font-size:48px;font-weight:800;color:#1e293b"><i class="fa-solid ' + (topic ? topic.icon : 'fa-folder') + ' mr-3" style="color:' + color + '"></i>' + esc(subfolder.name) + '</span></div>'
-        + '<span style="font-size:33px;color:#94a3b8;font-weight:600">' + wordCount + ' t\u1EEB</span></div>'
-        + '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;flex:1;align-content:start">';
+    var html = '<div class="dict-header">'
+        + '<div class="dict-header-left">'
+        + '<button class="dict-back-btn" onclick="window.location.hash=\'#/material/' + materialId + '/' + folderId + '\'"><i class="fa-solid fa-arrow-left"></i></button>'
+        + '<span class="dict-header-title"><i class="fa-solid ' + (topic ? topic.icon : 'fa-folder') + '" style="color:' + color + ';margin-right:10px"></i>' + esc(subfolder.name) + '</span></div>'
+        + '<span class="dict-header-count">' + wordCount + ' t\u1EEB</span></div>'
+        + '<div class="dict-act-grid">';
     var actColors = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981','#ef4444','#06b6d4'];
     skills.forEach(function(s, si) {
         var ac = actColors[si % actColors.length];
-        html += '<a href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:36px 20px;border-radius:24px;border:3px solid ' + ac + '30;background:linear-gradient(145deg,white,' + ac + '06);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:all 0.2s;box-shadow:0 2px 12px ' + ac + '12" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + ac + '25\';this.style.borderColor=\'' + ac + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + ac + '12\';this.style.borderColor=\'' + ac + '30\'">'
-            + '<div style="width:80px;height:80px;border-radius:20px;background:' + ac + '12;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (s.icon || 'fa-gamepad') + '" style="font-size:40px;color:' + ac + '"></i></div>'
-            + '<span style="font-size:30px;font-weight:700;color:#1e293b">' + esc(s.name) + '</span>'
-            + (s.description ? '<span style="font-size:24px;color:#94a3b8">' + esc(s.description) + '</span>' : '')
+        html += '<a class="dict-act-card" href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:28px 16px;border-radius:24px;border:3px solid ' + ac + '30;background:linear-gradient(145deg,white,' + ac + '06);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s;box-shadow:0 2px 12px ' + ac + '12" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + ac + '25\';this.style.borderColor=\'' + ac + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + ac + '12\';this.style.borderColor=\'' + ac + '30\'">'
+            + '<div class="dict-icon-box" style="width:72px;height:72px;border-radius:18px;background:' + ac + '12;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (s.icon || 'fa-gamepad') + '" style="font-size:36px;color:' + ac + '"></i></div>'
+            + '<span class="dict-card-name" style="font-size:28px;font-weight:700;color:#1e293b">' + esc(s.name) + '</span>'
+            + (s.description ? '<span style="font-size:22px;color:#94a3b8">' + esc(s.description) + '</span>' : '')
             + '</a>';
     });
     html += '</div>';
@@ -1863,7 +1863,55 @@ function showEffect(el, isCorrect) {
     st.textContent = '@keyframes vocab-shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}.shake-anim{animation:vocab-shake 0.4s ease}'
         + '@keyframes vocab-bounce{0%{transform:scale(1)}30%{transform:scale(1.15)}60%{transform:scale(0.95)}100%{transform:scale(1)}}.bounce-anim{animation:vocab-bounce 0.5s ease}'
         + '@keyframes vocab-glow{0%{box-shadow:0 0 5px rgba(34,197,94,0.3)}50%{box-shadow:0 0 40px rgba(34,197,94,0.6),0 0 80px rgba(34,197,94,0.3)}100%{box-shadow:0 0 5px rgba(34,197,94,0.3)}}.glow-anim{animation:vocab-glow 0.8s ease}'
-        + '.ob-swal-container{z-index:99999!important}';
+        + '.ob-swal-container{z-index:99999!important}'
+        + '.dict-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px;flex-wrap:wrap;gap:12px}'
+        + '.dict-header-left{display:flex;align-items:center;gap:16px}'
+        + '.dict-header-title{font-size:42px;font-weight:800;color:#1e293b}'
+        + '.dict-header-count{font-size:28px;color:#94a3b8;font-weight:600}'
+        + '.dict-back-btn{width:52px;height:52px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:26px;color:#94a3b8;display:flex;align-items:center;justify-content:center;flex-shrink:0}'
+        + '.dict-topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;flex:1;align-content:start}'
+        + '.dict-act-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;flex:1;align-content:start}'
+        + '.dict-wp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}'
+        + '@media(max-width:768px){'
+        + '.dict-header-title{font-size:28px}'
+        + '.dict-header-count{font-size:22px}'
+        + '.dict-back-btn{width:42px;height:42px;font-size:22px}'
+        + '.dict-topic-grid{grid-template-columns:repeat(2,1fr);gap:12px}'
+        + '.dict-act-grid{grid-template-columns:repeat(2,1fr);gap:12px}'
+        + '.dict-wp-grid{grid-template-columns:repeat(3,1fr);gap:8px}'
+        + '.dict-topic-card{padding:20px 12px!important}'
+        + '.dict-topic-card .dict-icon-box{width:52px!important;height:52px!important;border-radius:14px!important}'
+        + '.dict-topic-card .dict-icon-box i{font-size:26px!important}'
+        + '.dict-topic-card .dict-card-name{font-size:22px!important}'
+        + '.dict-topic-card .dict-card-count{font-size:20px!important}'
+        + '.dict-act-card{padding:24px 12px!important}'
+        + '.dict-act-card .dict-icon-box{width:60px!important;height:60px!important}'
+        + '.dict-act-card .dict-icon-box i{font-size:30px!important}'
+        + '.dict-act-card .dict-card-name{font-size:24px!important}'
+        + '.dict-wp-word{padding:8px!important}'
+        + '.dict-wp-word img{width:70px!important;height:70px!important}'
+        + '.dict-wp-word .wp-name{font-size:20px!important}'
+        + '.dict-wp-word .wp-vi{font-size:20px!important}'
+        + '.dict-wp-word .wp-check{width:24px!important;height:24px!important;top:4px!important;right:4px!important}'
+        + '.dict-wp-header{font-size:28px!important}'
+        + '.dict-wp-counter{font-size:22px!important}'
+        + '.dict-wp-toggle{font-size:20px!important;padding:10px 16px!important}'
+        + '.dict-wp-level-row{flex-wrap:wrap!important}'
+        + '.dict-wp-level-label{font-size:22px!important;padding:6px 14px!important}'
+        + '.dict-wp-level-count{font-size:20px!important}'
+        + '.dict-wp-group-toggle{font-size:20px!important;padding:6px 12px!important}'
+        + '.dict-wp-start{font-size:24px!important;padding:14px 32px!important}'
+        + '.dict-wp-assign{font-size:24px!important;padding:14px 32px!important}'
+        + '}'
+        + '@media(max-width:400px){'
+        + '.dict-header-title{font-size:24px}'
+        + '.dict-header-left{gap:10px}'
+        + '.dict-back-btn{width:36px;height:36px;font-size:20px;border-width:2px}'
+        + '.dict-topic-grid{gap:10px}'
+        + '.dict-topic-card{padding:16px 10px!important}'
+        + '.dict-topic-card .dict-card-name{font-size:20px!important}'
+        + '.dict-wp-grid{grid-template-columns:repeat(2,1fr)}'
+        + '}';
     document.head.appendChild(st);
 })();
 
