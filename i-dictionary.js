@@ -1322,7 +1322,7 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
             html += '</div></div>';
         });
 
-        var assignBtn = dictTeacherMode && cnt >= minWords
+        var assignBtn = cnt >= minWords
             ? '<button id="wp-assign" style="padding:18px 48px;border-radius:22px;border:3px solid ' + color + ';background:white;color:' + color + ';font-size:30px;font-weight:800;cursor:pointer;transition:all 0.2s;letter-spacing:0.5px"><i class="fa-solid fa-share-nodes mr-2"></i>Giao b\u00E0i</button>'
             : '';
 
