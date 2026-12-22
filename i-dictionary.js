@@ -1589,7 +1589,7 @@ function activityHeader(qText, correct, wrong, color) {
 
 // --- Student info bar ---
 function studentInfoBar() {
-    if (!dictStudent || dictTeacherMode) return '';
+    if (!dictStudent) return '';
     var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
     return '<div style="display:flex;align-items:center;gap:12px;padding:10px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:16px;font-size:22px">'
         + '<i class="fa-solid fa-user" style="color:#64748b"></i>'
