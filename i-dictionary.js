@@ -1516,6 +1516,7 @@ var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwjIdQK7gS1JZOP-9
 
 function sendVocabResult(correct, total) {
     if (!VOCAB_SHEET_URL || !dictStudent || dictTeacherMode) return;
+    if (correct > total) correct = total;
     var actName = '';
     ACTIVITIES.forEach(function(a) {
         var hash = window.location.hash || '';
@@ -1524,7 +1525,11 @@ function sendVocabResult(correct, total) {
     var hash = window.location.hash || '';
     var parts = hash.replace('#/', '').split('/');
     var levelLabel = '';
-    if (parts.length >= 2) {
+    if (parts[0] === 'material' && parts[1] === 'vocabulary' && parts[2]) {
+        var fId = parts[2];
+        var lvl = FOLDER_TO_LEVEL[fId] || fId;
+        levelLabel = LEVEL_LABELS[lvl] || lvl;
+    } else if (parts.length >= 2) {
         var fId = parts[1] || '';
         var lvl = FOLDER_TO_LEVEL[fId] || parts[0] || '';
         levelLabel = LEVEL_LABELS[lvl] || lvl;
@@ -1816,7 +1821,9 @@ function resetDictOverlay() {
 
 window.addEventListener('hashchange', function() {
     var h = window.location.hash || '';
-    if (h.indexOf('i-dictionary') === -1 && h.indexOf('vocabulary') === -1) closeDictOverlay();
+    var parts = h.replace('#/', '').split('/');
+    var isVocabOverlay = (parts[0] === 'material' && parts[1] === 'vocabulary' && parts.length >= 3);
+    if (!isVocabOverlay) closeDictOverlay();
 });
 
 window.renderDictTopics = function(materialId, folderId, folder) {
@@ -2077,6 +2084,7 @@ function resultPopup(correct, total, onRetry) {
     if (typeof exitFullscreen === 'function') exitFullscreen();
     sendVocabResult(correct, total);
     var timeStr = timerStr();
+    if (correct > total) correct = total;
     var pct = Math.round(correct / total * 100);
     var color = themeColor();
     var emoji = pct >= 80 ? '\uD83C\uDF89' : pct >= 50 ? '\uD83D\uDC4D' : '\uD83D\uDCAA';
