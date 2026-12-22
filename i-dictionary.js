@@ -1423,6 +1423,50 @@ if (vocabMat && vocabMat.folders) {
     });
 }
 
+// --- Vocabulary Sheet URL ---
+var VOCAB_SHEET_URL = '';
+
+function sendVocabResult(correct, total) {
+    if (!VOCAB_SHEET_URL || !dictStudent || dictTeacherMode) return;
+    var actName = '';
+    ACTIVITIES.forEach(function(a) {
+        var hash = window.location.hash || '';
+        if (hash.indexOf('/' + a.id) !== -1) actName = a.name;
+    });
+    var hash = window.location.hash || '';
+    var parts = hash.replace('#/', '').split('/');
+    var levelLabel = '';
+    if (parts.length >= 2) {
+        var fId = parts[1] || '';
+        var lvl = FOLDER_TO_LEVEL[fId] || parts[0] || '';
+        levelLabel = LEVEL_LABELS[lvl] || lvl;
+    }
+    var now = new Date();
+    var dateStr = (now.getDate() < 10 ? '0' : '') + now.getDate() + '/'
+        + (now.getMonth() + 1 < 10 ? '0' : '') + (now.getMonth() + 1) + '/'
+        + now.getFullYear() + ' '
+        + (now.getHours() < 10 ? '0' : '') + now.getHours() + ':'
+        + (now.getMinutes() < 10 ? '0' : '') + now.getMinutes();
+    try {
+        fetch(VOCAB_SHEET_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+                studentCode: dictStudent.code || '',
+                studentName: dictStudent.name + (dictStudent.englishName ? ' (' + dictStudent.englishName + ')' : ''),
+                level: levelLabel,
+                exerciseType: actName,
+                correct: correct,
+                total: total,
+                duration: timerStr(),
+                date: dateStr
+            })
+        });
+    } catch(e) {}
+}
+
 // --- Student & Anti-cheat ---
 var dictStudent = null;
 var dictTeacherMode = false;
@@ -1943,6 +1987,7 @@ function resultPopup(correct, total, onRetry) {
     stopTimer();
     disableDictAntiCheat();
     if (typeof exitFullscreen === 'function') exitFullscreen();
+    sendVocabResult(correct, total);
     var timeStr = timerStr();
     var pct = Math.round(correct / total * 100);
     var color = themeColor();
