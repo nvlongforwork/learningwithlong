@@ -2669,7 +2669,6 @@ function checkAssignmentLink() {
             params[kv[0]] = decodeURIComponent(kv[1]);
         });
         if (!params.topic || !params.act) return false;
-        if (!params.words && !params.idx && params.idx !== '') return false;
         window._dictAssignment = params;
         return true;
     } catch(e) { return false; }
