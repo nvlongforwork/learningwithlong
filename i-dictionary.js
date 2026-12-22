@@ -1535,6 +1535,7 @@ function sendVocabResult(correct, total) {
                 studentCode: dictStudent.code || '',
                 studentName: dictStudent.name + (dictStudent.englishName ? ' (' + dictStudent.englishName + ')' : ''),
                 level: levelLabel,
+                topic: dictCurrentTopic || '',
                 exerciseType: actName,
                 correct: correct,
                 total: total,
@@ -1546,6 +1547,7 @@ function sendVocabResult(correct, total) {
 }
 
 var dictCurrentLevel = '';
+var dictCurrentTopic = '';
 var dictCurrentActivity = '';
 
 // --- Student & Anti-cheat ---
@@ -2929,6 +2931,7 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
     var box = resetDictOverlay();
     var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
     dictCurrentLevel = LEVEL_LABELS[levelId] || folderId;
+    dictCurrentTopic = subfolder.name || '';
     var actObj = null;
     ACTIVITIES.forEach(function(a) { if (a.id === activityId) actObj = a; });
     dictCurrentActivity = actObj ? actObj.name : activityId;
