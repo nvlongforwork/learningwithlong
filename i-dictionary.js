@@ -1517,23 +1517,8 @@ var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwjIdQK7gS1JZOP-9
 function sendVocabResult(correct, total) {
     if (!VOCAB_SHEET_URL || !dictStudent || dictTeacherMode) return;
     if (correct > total) correct = total;
-    var actName = '';
-    ACTIVITIES.forEach(function(a) {
-        var hash = window.location.hash || '';
-        if (hash.indexOf('/' + a.id) !== -1) actName = a.name;
-    });
-    var hash = window.location.hash || '';
-    var parts = hash.replace('#/', '').split('/');
-    var levelLabel = '';
-    if (parts[0] === 'material' && parts[1] === 'vocabulary' && parts[2]) {
-        var fId = parts[2];
-        var lvl = FOLDER_TO_LEVEL[fId] || fId;
-        levelLabel = LEVEL_LABELS[lvl] || lvl;
-    } else if (parts.length >= 2) {
-        var fId = parts[1] || '';
-        var lvl = FOLDER_TO_LEVEL[fId] || parts[0] || '';
-        levelLabel = LEVEL_LABELS[lvl] || lvl;
-    }
+    var actName = dictCurrentActivity || '';
+    var levelLabel = dictCurrentLevel || '';
     var now = new Date();
     var dateStr = (now.getDate() < 10 ? '0' : '') + now.getDate() + '/'
         + (now.getMonth() + 1 < 10 ? '0' : '') + (now.getMonth() + 1) + '/'
@@ -1559,6 +1544,9 @@ function sendVocabResult(correct, total) {
         });
     } catch(e) {}
 }
+
+var dictCurrentLevel = '';
+var dictCurrentActivity = '';
 
 // --- Student & Anti-cheat ---
 var dictStudent = null;
@@ -2934,6 +2922,10 @@ window.handleDictAssignment = function() {
 window.renderVocabActivity = function(materialId, folderId, subfolderId, activityId, subfolder, container) {
     var box = resetDictOverlay();
     var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
+    dictCurrentLevel = LEVEL_LABELS[levelId] || folderId;
+    var actObj = null;
+    ACTIVITIES.forEach(function(a) { if (a.id === activityId) actObj = a; });
+    dictCurrentActivity = actObj ? actObj.name : activityId;
     var topic = TOPICS[subfolder.vocabTopic];
     if (!topic) {
         box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
