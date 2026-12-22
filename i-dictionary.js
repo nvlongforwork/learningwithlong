@@ -2322,9 +2322,11 @@ function renderAnagram(words, container) {
     startTimer();
     enableDictAntiCheat();
 
+    var answered = false;
     function showQ() {
         var q = questions[current];
         var letters = shuffle(q.w.split(''));
+        answered = false;
 
         var letHtml = '';
         letters.forEach(function(l, i) {
@@ -2405,9 +2407,11 @@ function renderAnagram(words, container) {
         });
 
         function doSubmit() {
+            if (answered) return;
             var typed = typeInput.value.trim().toLowerCase();
             if (typed) {
                 if (typed === q.w.toLowerCase()) {
+                    answered = true;
                     if (!wrongThisQ) correct++;
                     playSfx('correct'); speak(q.w);
                     typeInput.style.borderColor = '#22c55e'; typeInput.style.background = '#dcfce7';
@@ -2427,6 +2431,7 @@ function renderAnagram(words, container) {
             }
             var word = picked.map(function(p) { return p.letter; }).join('');
             if (word.length !== q.w.length) return;
+            answered = true;
             var isCorrect = word.toLowerCase() === q.w.toLowerCase();
             if (isCorrect) {
                 if (!wrongThisQ) correct++;
@@ -2441,6 +2446,7 @@ function renderAnagram(words, container) {
                 answerDiv.style.borderColor = '#ef4444'; answerDiv.style.background = '#fee2e2';
                 feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
                 setTimeout(function() {
+                    answered = false;
                     picked.forEach(function(p) { p.el.classList.remove('used'); p.el.style.opacity = '1'; });
                     picked.length = 0; answerDiv.innerHTML = '';
                     answerDiv.style.borderColor = '#cbd5e1'; answerDiv.style.background = '';
@@ -2459,6 +2465,7 @@ function renderTypeAnswer(words, container) {
     var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
     var mustRetype = false;
+    var answered = false;
     startTimer();
     enableDictAntiCheat();
 
@@ -2466,6 +2473,7 @@ function renderTypeAnswer(words, container) {
         var q = questions[current];
         var hint = q.w[0] + '_'.repeat(q.w.length - 1);
         mustRetype = false;
+        answered = false;
 
         container.innerHTML = '<div style="width:100%">'
             + studentInfoBar()
@@ -2490,10 +2498,12 @@ function renderTypeAnswer(words, container) {
         input.focus();
 
         function checkAnswer() {
+            if (answered) return;
             var ans = input.value.trim().toLowerCase();
             if (!ans) return;
             if (mustRetype) {
                 if (ans === q.w.toLowerCase()) {
+                    answered = true;
                     playSfx('correct'); showConfetti(input);
                     input.style.borderColor = '#22c55e'; input.style.background = '#dcfce7';
                     feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
@@ -2507,6 +2517,7 @@ function renderTypeAnswer(words, container) {
             }
             var isCorrect = ans === q.w.toLowerCase();
             if (isCorrect) {
+                answered = true;
                 correct++; playSfx('correct'); speak(q.w);
                 showEffect(input, true);
                 input.style.borderColor = '#22c55e'; input.style.background = '#dcfce7';
