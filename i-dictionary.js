@@ -2558,7 +2558,8 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
             html += '</div></div>';
         });
 
-        var assignBtn = cnt >= minWords
+        var isTeacher = dictTeacherMode || sessionStorage.getItem('elm_teacher_logged_in') === 'true' || sessionStorage.getItem('elm_teacher_mode') === 'true';
+        var assignBtn = (cnt >= minWords && isTeacher)
             ? '<button id="wp-assign" class="dict-wp-assign" style="padding:16px 40px;border-radius:22px;border:3px solid ' + color + ';background:white;color:' + color + ';font-size:28px;font-weight:800;cursor:pointer;transition:all 0.2s"><i class="fa-solid fa-share-nodes mr-2"></i>Giao b\u00E0i</button>'
             : '';
 
@@ -2705,7 +2706,6 @@ var dictTimerInterval = null;
 var dictTimerSeconds = 0;
 var dictStudentsData = null;
 var DICT_BYPASS_CODE = '968903';
-var DICT_TEACHER_CODE = '123';
 
 function dictLoadStudents(cb) {
     if (dictStudentsData) { cb(dictStudentsData); return; }
@@ -2774,17 +2774,16 @@ function dictAskCode(onSuccess) {
             confirmButtonColor: color,
             inputValidator: function(val) {
                 if (!val) return 'Vui l\u00F2ng nh\u1EADp m\u00E3 h\u1ECDc sinh';
-                if (val === DICT_BYPASS_CODE || val === DICT_TEACHER_CODE) return null;
+                if (val === DICT_BYPASS_CODE) return null;
                 var student = dictFindStudent(data, val.trim());
                 if (!student) return 'M\u00E3 h\u1ECDc sinh kh\u00F4ng t\u1ED3n t\u1EA1i';
             }
         }).then(function(result) {
             if (!result.value) { window.history.back(); return; }
             var code = result.value;
-            if (code === DICT_BYPASS_CODE || code === DICT_TEACHER_CODE) {
+            if (code === DICT_BYPASS_CODE) {
                 dictTeacherMode = true;
-                if (code === DICT_BYPASS_CODE) sessionStorage.setItem('elm_teacher_mode', 'true');
-                if (code === DICT_TEACHER_CODE) sessionStorage.setItem('elm_teacher_logged_in', 'true');
+                sessionStorage.setItem('elm_teacher_mode', 'true');
                 dictStudent = { name: 'Gi\u00E1o vi\u00EAn', englishName: '', 'class': '', code: code };
                 onSuccess();
                 return;

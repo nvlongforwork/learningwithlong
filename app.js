@@ -114,7 +114,7 @@ const materialsData = [
 // Mật khẩu giáo viên cố định theo yêu cầu
 const TEACHER_CODE = '123';
 const TEACHER_BYPASS_CODE = '968903';
-const TEACHER_BYPASS_CODES = ['968903', '123'];
+const TEACHER_BYPASS_CODES = ['968903'];
 function isBypassCode(code) { return TEACHER_BYPASS_CODES.includes(code.trim()); }
 
 function togglePasswordVisibility(inputId, btn) {
@@ -2685,9 +2685,9 @@ function renderFillBlank(part) {
         <div class="bg-white rounded-2xl shadow-sm border p-6 sm:p-8">
             <h3 class="text-2xl font-bold text-slate-800 text-center mb-6 pb-4 border-b">${part.formTitle}</h3>
             <div class="space-y-5">
-                <div class="flex items-center gap-3 bg-green-50 p-4 rounded-xl border border-green-200" style="font-size:20px;">
+                <div class="flex flex-wrap items-center gap-3 bg-green-50 p-4 rounded-xl border border-green-200" style="font-size:20px;">
                     <span class="font-bold text-green-600 w-8 shrink-0">Ex</span>
-                    <span class="text-slate-700 font-medium shrink-0">${part.example.label}</span>
+                    <span class="text-slate-700 font-medium min-w-0">${part.example.label}</span>
                     <span class="text-green-700 shrink-0">${part.example.prefix}</span>
                     <span class="font-bold text-green-700 border-b-2 border-green-400 px-2">${part.example.answer}</span>
                 </div>`;
@@ -2697,19 +2697,19 @@ function renderFillBlank(part) {
         if (listeningCanReview) {
             const allCorrect = [row.answer, ...(row.altAnswers || [])];
             const isCorrect = matchAnswerList(answers[i], allCorrect);
-            inputHtml = `<input type="text" value="${answers[i]}" readonly class="flex-1 px-3 py-2 border-2 rounded-xl font-bold ${isCorrect ? 'border-green-500 bg-green-50 text-green-700' : 'border-red-400 bg-red-50 text-red-700'}" style="font-size:20px;">`;
+            inputHtml = `<input type="text" value="${answers[i]}" readonly class="min-w-0 flex-1 px-3 py-2 border-2 rounded-xl font-bold ${isCorrect ? 'border-green-500 bg-green-50 text-green-700' : 'border-red-400 bg-red-50 text-red-700'}" style="font-size:20px;flex-basis:140px;">`;
             if (!isCorrect && row.answer) {
                 const lfAllAns = allCorrect.flatMap(a => a.split('/')).map(a => a.trim()).filter(Boolean);
                 inputHtml += `<span class="text-green-600 font-bold ml-2 shrink-0" style="font-size:20px;"><i class="fa-solid fa-arrow-right mr-1"></i>${lfAllAns.join(' / ')}</span>`;
             }
         } else {
-            inputHtml = `<input type="text" value="${answers[i]}" ${listeningSubmitted ? 'readonly' : ''} placeholder="..." ${listeningSubmitted ? '' : `oninput="listeningAnswers[${activePart}][${i}]=this.value"`} class="flex-1 px-3 py-2 border-2 border-slate-200 rounded-xl focus:outline-none focus:border-turtle-400 font-medium" style="font-size:20px;">`;
+            inputHtml = `<input type="text" value="${answers[i]}" ${listeningSubmitted ? 'readonly' : ''} placeholder="..." ${listeningSubmitted ? '' : `oninput="listeningAnswers[${activePart}][${i}]=this.value"`} class="min-w-0 flex-1 px-3 py-2 border-2 border-slate-200 rounded-xl focus:outline-none focus:border-turtle-400 font-medium" style="font-size:20px;flex-basis:140px;">`;
         }
 
         formHtml += `
-                <div class="flex items-center gap-3 p-4 rounded-xl border ${listeningSubmitted ? '' : 'hover:bg-slate-50'}" style="font-size:20px;">
+                <div class="flex flex-wrap items-center gap-3 p-4 rounded-xl border ${listeningSubmitted ? '' : 'hover:bg-slate-50'}" style="font-size:20px;">
                     <span class="font-bold text-turtle-600 w-8 shrink-0">${row.num}</span>
-                    <span class="text-slate-700 font-medium shrink-0">${row.label}</span>
+                    <span class="text-slate-700 font-medium min-w-0">${row.label}</span>
                     ${row.prefix ? `<span class="text-slate-500 shrink-0">${row.prefix}</span>` : ''}
                     ${inputHtml}
                 </div>`;
@@ -4806,9 +4806,9 @@ function renderWorkbookFillBlank(part) {
         <div class="bg-white rounded-2xl shadow-sm border p-6 sm:p-8">
             <h3 class="text-2xl font-bold text-slate-800 text-center mb-6 pb-4 border-b">${part.formTitle}</h3>
             <div class="space-y-5">
-                <div class="flex items-center gap-3 bg-green-50 p-4 rounded-xl border border-green-200" style="font-size:20px;">
+                <div class="flex flex-wrap items-center gap-3 bg-green-50 p-4 rounded-xl border border-green-200" style="font-size:20px;">
                     <span class="font-bold text-green-600 w-8 shrink-0">Ex</span>
-                    <span class="text-slate-700 font-medium shrink-0">${part.example.label}</span>
+                    <span class="text-slate-700 font-medium min-w-0">${part.example.label}</span>
                     ${part.example.prefix ? `<span class="text-green-700 shrink-0">${part.example.prefix}</span>` : ''}
                     <span class="font-bold text-green-700 border-b-2 border-green-400 px-2">${part.example.answer}</span>
                 </div>`;
@@ -4818,18 +4818,18 @@ function renderWorkbookFillBlank(part) {
         const allCorrect = [row.answer, ...altAnswers].filter(Boolean);
         if (readingCanReview) {
             const isCorrect = matchAnswerList(answers[i] || '', allCorrect);
-            inputHtml = `<input type="text" value="${answers[i] || ''}" readonly class="min-w-0 flex-1 px-3 py-2 border-2 rounded-xl font-bold ${isCorrect ? 'border-green-500 bg-green-50 text-green-700' : 'border-red-400 bg-red-50 text-red-700'}" style="font-size:20px;">`;
+            inputHtml = `<input type="text" value="${answers[i] || ''}" readonly class="min-w-0 flex-1 px-3 py-2 border-2 rounded-xl font-bold ${isCorrect ? 'border-green-500 bg-green-50 text-green-700' : 'border-red-400 bg-red-50 text-red-700'}" style="font-size:20px;flex-basis:140px;">`;
             if (!isCorrect) {
                 const rfAllAns = allCorrect.flatMap(a => a.split('/')).map(a => a.trim()).filter(Boolean);
                 inputHtml += `<span class="text-green-600 font-bold text-sm ml-2 shrink-0"><i class="fa-solid fa-arrow-right mr-1"></i>${rfAllAns.join(' / ')}</span>`;
             }
         } else {
-            inputHtml = `<input type="text" value="${answers[i] || ''}" ${readingSubmitted ? 'readonly' : ''} placeholder="..." ${readingSubmitted ? '' : `oninput="readingAnswers[${activeReadingPart}][${i}]=this.value"`} class="min-w-0 flex-1 px-3 py-2 border-2 border-slate-200 rounded-xl focus:outline-none focus:border-turtle-400 font-medium" style="font-size:20px;">`;
+            inputHtml = `<input type="text" value="${answers[i] || ''}" ${readingSubmitted ? 'readonly' : ''} placeholder="..." ${readingSubmitted ? '' : `oninput="readingAnswers[${activeReadingPart}][${i}]=this.value"`} class="min-w-0 flex-1 px-3 py-2 border-2 border-slate-200 rounded-xl focus:outline-none focus:border-turtle-400 font-medium" style="font-size:20px;flex-basis:140px;">`;
         }
         formHtml += `
-                <div class="flex items-center gap-3 p-4 rounded-xl border ${readingSubmitted ? '' : 'hover:bg-slate-50'}" style="font-size:20px;">
+                <div class="flex flex-wrap items-center gap-3 p-4 rounded-xl border ${readingSubmitted ? '' : 'hover:bg-slate-50'}" style="font-size:20px;">
                     <span class="font-bold text-turtle-600 w-8 shrink-0">${row.num}</span>
-                    <span class="text-slate-700 font-medium shrink-0">${row.label}</span>
+                    <span class="text-slate-700 font-medium min-w-0">${row.label}</span>
                     ${row.prefix ? `<span class="text-slate-500 shrink-0">${row.prefix}</span>` : ''}
                     ${inputHtml}
                 </div>`;
