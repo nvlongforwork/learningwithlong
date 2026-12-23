@@ -143,7 +143,7 @@
           "text": "'Sally, look!' Peter said. 'I think I can see a lake monster!' Sally jumped up to look, but when she did that, she dropped her shoes in the water!\n\nThen she got angry with Peter because there was no monster. 'Now I haven't got my shoes!' she said. 'It's not funny!'\n\nPeter looked down in the water. He could see Sally's orange shoes at the bottom of the lake.",
           "questions": [
             { "num": 3, "sentence": "Peter said he saw a %%blank%% .", "answer": "lake monster", "altAnswers": ["monster"] },
-            { "num": 4, "sentence": "When she jumped up, Sally %%blank%% in the lake.", "answer": "dropped her shoes", "altAnswers": ["dropped her shoes's shoes"] },
+            { "num": 4, "sentence": "When she jumped up, Sally %%blank%% in the lake.", "answer": "dropped her shoes", "altAnswers": ["dropped her shoe", "dropped the shoes", "dropped her orange shoes"] },
             { "num": 5, "sentence": "Sally was angry because her shoes were at %%blank%% of the lake.", "answer": "the bottom" }
           ]
         },
@@ -172,7 +172,7 @@
         { "num": 1, "type": "complete", "sentence": "The pink %%blank%% is smaller than the white one.", "answer": "shell" },
         { "num": 2, "type": "complete", "sentence": "There are two coconuts in %%blank%% .", "answer": "the tree", "altAnswers": ["the picture"] },
         { "num": 3, "type": "answer", "question": "What is the weather like?", "answer": "sunny", "altAnswers": ["hot", "it is sunny", "it's sunny", "it is hot", "it's hot"] },
-        { "num": 4, "type": "answer", "question": "What is the oldest pirate pointing at?", "answer": "a map", "altAnswers": ["the map"] },
+        { "num": 4, "type": "answer", "question": "What is the oldest pirate pointing at?", "answer": "a map", "altAnswers": ["the map", "map", "at a map", "at the map", "He is pointing at a map.", "He's pointing at a map."] },
         { "num": 5, "type": "free", "instruction": "Now write two sentences about the picture.", "answer": "" },
         { "num": 6, "type": "free", "instruction": "", "answer": "" }
       ]

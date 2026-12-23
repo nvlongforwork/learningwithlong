@@ -138,7 +138,7 @@
             { "sentence": "They took a big %%answer%% with them.", "answer": "picnic" }
           ],
           "questions": [
-            { "num": 1, "sentence": "There was a %%blank%% next to a river in the forest.", "answer": "small pink house" },
+            { "num": 1, "sentence": "There was a %%blank%% next to a river in the forest.", "answer": "small pink house", "altAnswers": ["pink house", "small house"] },
             { "num": 2, "sentence": "They sat under a tree and Mum told Jane %%blank%% .", "answer": "a story" }
           ]
         },
@@ -147,8 +147,8 @@
           "text": "\"Hello, Jane,\" said a nice big brown bear, \"my name is Mr Sam.\"\n\n\"I know,\" answered Jane. \"My mum told me about you.\"\n\n\"Would you like to see my house?\" asked Mr Sam.\n\n\"Yes, please,\" said Jane.\n\nMr Sam showed Jane his small pink house, which was next to a river.\n\n\"What a great house!\" said Jane.\n\nThey went inside and had some cake and milk. Mr Sam gave Jane his old scarf to wear because she was cold. It was purple and white.\n\n\"You can take my old scarf home, Jane,\" said Mr Sam. \"It's a present.\"\n\n\"Thank you,\" said Jane. \"I love it.\"",
           "questions": [
             { "num": 3, "sentence": "Jane had a dream and talked to a bear who was called %%blank%% .", "answer": "Mr Sam" },
-            { "num": 4, "sentence": "Mr Sam took Jane to see %%blank%% , which was next to a river.", "answer": "his house" },
-            { "num": 5, "sentence": "Mr Sam told Jane that she could take %%blank%% home.", "answer": "his old scarf" }
+            { "num": 4, "sentence": "Mr Sam took Jane to see %%blank%% , which was next to a river.", "answer": "his house", "altAnswers": ["his small pink house", "his pink house", "his small house"] },
+            { "num": 5, "sentence": "Mr Sam told Jane that she could take %%blank%% home.", "answer": "his old scarf", "altAnswers": ["his scarf", "the scarf", "the old scarf", "the purple and white scarf", "his purple and white scarf"] }
           ]
         },
         {

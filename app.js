@@ -2130,6 +2130,26 @@ function matchAnswer(userAns, correctAns) {
     if (uNoPunct === cNoPunct) return true;
     if (wordToDigit(u) === wordToDigit(c)) return true;
     if (digitToWord(u) === c || wordToDigit(u) === c) return true;
+    // Leading article: "lake" = "a lake" (only for multi-word answers, so single-word grammar answers stay strict)
+    const stripArt = x => x.replace(/^(a|an|the) /, '');
+    if (/^(a|an|the) \S/.test(cNoPunct) && stripArt(uNoPunct) === stripArt(cNoPunct)) return true;
+    // Numbers, times, prices, dates, phone numbers: compare in a canonical form
+    if (/\d/.test(c) || /\d/.test(wordToDigit(c))) {
+        const ampm = /\b(a\.?m\.?|p\.?m\.?)(?=\s|$)/g;
+        const keepAmPm = ampm.test(c);
+        const canon = x => wordToDigit(x)
+            .replace(/[\u00A3$\u20AC]/g, '')
+            .replace(/\b(pounds?|dollars?|euros?)\b/g, '')
+            .replace(ampm, m => keepAmPm ? m.replace(/\./g, '') : '')
+            .replace(/(\d)\s*:\s*(\d)/g, '$1.$2')
+            .replace(/(\d)(st|nd|rd|th)\b/g, '$1')
+            .replace(/(\d)[\s-]+(?=\d)/g, '$1')
+            .replace(/[.,!?;:]+$/g, '')
+            .replace(/\s+/g, ' ').trim();
+        const cu = canon(u), cc = canon(c);
+        if (cu && cu === cc) return true;
+        if (cu && stripArt(cu) === stripArt(cc)) return true;
+    }
     return false;
 }
 function matchAnswerList(userAns, answerList) {
@@ -2743,9 +2763,11 @@ function renderDragLetters(part) {
         lettersHtml = `<div class="bg-white rounded-2xl shadow-sm border p-4">
             <h4 class="font-bold text-slate-600 mb-3" style="font-size:20px;"><i class="fa-solid fa-briefcase mr-1 text-purple-500"></i> ${part.optionTitle || 'Letters'}</h4>
             <div class="${hasLabels ? 'flex flex-col gap-1' : 'flex flex-wrap gap-2'}">${part.options.map(o => {
-                const isUsed = o === part.example.answer || usedLetters.includes(o);
+                // Lock the example's letter only if no real answer needs it (some tests reuse it)
+                const exLocked = part.example && part.example.answer && !(part.answers || []).some(a => a.answer === part.example.answer);
+                const isExample = exLocked && o === part.example.answer;
+                const isUsed = isExample || usedLetters.includes(o);
                 const isSel = !listeningSubmitted && !listeningCanReview && selectedBank && selectedBank.value === o && selectedBank.type === 'letter';
-                const isExample = o === part.example.answer;
                 if (part.optionLabels) {
                     return `<div class="flex items-center gap-2 py-2 px-3 rounded-xl transition-all ${isExample ? 'opacity-40 cursor-not-allowed bg-gray-50' : isUsed && !isSel ? 'opacity-40 cursor-not-allowed bg-gray-50' : isSel ? 'bg-purple-100 border-2 border-purple-500 cursor-pointer shadow-md' : listeningSubmitted || listeningCanReview ? '' : 'hover:bg-purple-50 cursor-pointer border-2 border-transparent'}" ${!isExample && !listeningSubmitted && !listeningCanReview && !(isUsed && !isSel) ? `onclick="selectChip('${o}','letter',this)"` : ''}><span class="inline-flex items-center justify-center w-8 h-8 ${isSel ? 'bg-purple-600 text-white' : 'bg-purple-100 text-purple-700'} font-bold rounded-lg" style="font-size:20px;">${o}</span><span class="${isSel ? 'text-purple-700 font-semibold' : 'text-slate-700'}" style="font-size:20px;">${part.optionLabels[o]}</span></div>`;
                 } else {

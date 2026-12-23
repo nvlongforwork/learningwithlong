@@ -175,8 +175,8 @@
       "items": [
         { "num": 1, "type": "complete", "sentence": "The smallest boy is holding a %%blank%% .", "answer": "helicopter" },
         { "num": 2, "type": "complete", "sentence": "The woman with long brown hair is giving the baby a bottle of %%blank%% .", "answer": "milk" },
-        { "num": 3, "type": "answer", "question": "How many boys are there behind the woman with the baby?", "answer": "There are three boys.", "points": 2 },
-        { "num": 4, "type": "answer", "question": "What's the tallest boy doing?", "answer": "He's eating a banana.", "points": 2 },
+        { "num": 3, "type": "answer", "question": "How many boys are there behind the woman with the baby?", "answer": "There are three boys.", "altAnswers": ["There are 3 boys.", "three boys", "3 boys", "three", "3", "There are three."], "points": 2 },
+        { "num": 4, "type": "answer", "question": "What's the tallest boy doing?", "answer": "He's eating a banana.", "altAnswers": ["He is eating a banana.", "eating a banana", "He's eating a banana", "He is eating banana.", "eating banana"], "points": 2 },
         { "num": 5, "type": "free", "instruction": "Now write two sentences about the picture.", "answer": "" },
         { "num": 6, "type": "free", "instruction": "", "answer": "" }
       ]
