@@ -14,7 +14,7 @@
 
 ## Student Code Verification
 - ACTIVATED — students must enter code before any test
-- Teacher code: `123`, session storage key: `elm_teacher_logged_in`
+- Teacher code: `3106`, session storage key: `elm_teacher_logged_in`
 - Teacher bypass code: `968903` — sets `isTeacherMode = true`, no restrictions (can always view answers)
 - Student code input: NO placeholder text (empty input field)
 

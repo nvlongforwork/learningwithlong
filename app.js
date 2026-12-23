@@ -112,7 +112,7 @@ const materialsData = [
 ];
 
 // Mật khẩu giáo viên cố định theo yêu cầu
-const TEACHER_CODE = '123';
+const TEACHER_CODE = '3106';
 const TEACHER_BYPASS_CODE = '968903';
 const TEACHER_BYPASS_CODES = ['968903'];
 function isBypassCode(code) { return TEACHER_BYPASS_CODES.includes(code.trim()); }
