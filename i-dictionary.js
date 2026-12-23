@@ -1798,6 +1798,7 @@ var TOPICS = {
                 {w:'tour',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image65.webp'},
                 {w:'tour guide',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image66.webp'},
                 {w:'tourist',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image67.webp'},
+                {w:'tourist information centre',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image68.webp'},
                 {w:'traffic',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image69.webp'},
                 {w:'traffic light',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image70.webp'},
                 {w:'train',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/travel-and-transport/image71.webp'},
@@ -1988,7 +1989,8 @@ var TOPICS = {
                 {w:'restaurant',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/services/image13.webp'},
                 {w:'sports centre',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/services/image14.webp'},
                 {w:'swimming pool',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/services/image15.webp'},
-                {w:'theatre',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/services/image16.webp'}
+                {w:'theatre',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/services/image16.webp'},
+                {w:'tourist information centre',img:'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/images/a2-key/vocabulary/services/image17.webp'}
             ]
         }
     },
