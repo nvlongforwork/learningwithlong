@@ -1,5 +1,6 @@
 body {
     font-family: 'Inter', sans-serif;
+    font-size: 20px; /* app-wide minimum; text without a size class inherits this */
     background: linear-gradient(135deg, #f8fafc 0%, #eef2f7 50%, #f0f4f8 100%);
     min-height: 100vh;
 }
@@ -114,6 +115,7 @@ mark.hl-green { background: #bbf7d0; padding: 0 2px; border-radius: 3px; }
 
 .text-xs, .text-sm, .text-base { font-size: 20px !important; }
 .text-lg { font-size: 20px !important; }
+.swal2-styled, .swal2-input, .swal2-validation-message, .swal2-html-container { font-size: 20px !important; }
 
 @media (max-width: 900px) {
     #result-card .rc-body {
