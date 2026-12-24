@@ -1,0 +1,245 @@
+// =====================================================================
+// LEARNING WITH LONG – KẾT QUẢ BÀI TẬP ONLINE
+//   Sheet 1 (tab thứ nhất): kết quả MOET
+//   Sheet 2 (tab thứ hai) : kết quả KET – Gap Filling
+//
+// Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
+// bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
+// → Phiên bản: "Phiên bản mới" → Triển khai.
+// Làm như vậy thì đường link /exec GIỮ NGUYÊN, không phải sửa app.
+// =====================================================================
+
+// Để trống nếu script được tạo từ chính file Google Sheets (Tiện ích mở rộng → Apps Script).
+// Nếu script là project riêng, dán ID của file Sheets vào đây
+// (đoạn giữa /d/ và /edit trong đường link của Sheets).
+const SPREADSHEET_ID = '';
+
+const TIME_ZONE = 'Asia/Ho_Chi_Minh';
+const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-2026-12-24';
+
+// Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
+// Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
+// nên các dòng cũ không bị lệch.
+const MOET_HEADERS = [
+  'STT', 'TÊN BÀI THI', 'TÊN HỌC SINH', 'LỚP', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
+  'ĐIỂM (THANG 10)', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+];
+const GAP_HEADERS = [
+  'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
+  'TỈ LỆ ĐÚNG', 'ĐIỂM TỪNG CÂU', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+];
+const GAP_SHEET_NAME = 'KET Gap Filling';
+
+// ---------------------------------------------------------------------
+
+function json_(value) {
+  return ContentService.createTextOutput(JSON.stringify(value))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function spreadsheet_() {
+  const ss = SPREADSHEET_ID ? SpreadsheetApp.openById(SPREADSHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) throw new Error('Không mở được file Sheets. Hãy điền SPREADSHEET_ID ở đầu file.');
+  return ss;
+}
+
+// Tab thứ 1 = MOET, tab thứ 2 = Gap Filling (tự tạo nếu chưa có).
+function moetSheet_() {
+  return spreadsheet_().getSheets()[0];
+}
+function gapSheet_() {
+  const ss = spreadsheet_();
+  const sheets = ss.getSheets();
+  if (sheets.length >= 2) return sheets[1];
+  return ss.insertSheet(GAP_SHEET_NAME, 1);
+}
+
+// Mở link /exec trên trình duyệt để kiểm tra (không ghi dữ liệu).
+function doGet() {
+  try {
+    const m = moetSheet_(), g = gapSheet_();
+    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName() });
+  } catch (error) {
+    return json_({ ok: false, version: SCRIPT_VERSION, error: String(error.message || error) });
+  }
+}
+
+function doPost(e) {
+  try {
+    const data = JSON.parse(e.postData.contents);
+    const category = String(data.category || '').trim().toUpperCase();
+    const examName = String(data.examName || '').trim().toUpperCase();
+    let stt;
+    if (category === 'GAP_FILLING') stt = addGapFilling_(data);
+    else if (examName === 'MOET') stt = addMoet_(data);
+    else throw new Error('Không rõ loại bài: ' + (category || examName || '(trống)'));
+    if (stt === null) return json_({ ok: true, ignored: true });
+    return json_({ ok: true, stt: stt });
+  } catch (error) {
+    console.error(error);
+    return json_({ ok: false, error: String(error.message || error) });
+  }
+}
+
+// --------------------------- tiện ích chung ---------------------------
+
+function scoreText_(correct, total) {
+  const c = Number(correct), t = Number(total);
+  if (!Number.isInteger(c) || !Number.isInteger(t) || t <= 0 || c < 0 || c > t) {
+    throw new Error('Điểm số không hợp lệ.');
+  }
+  return c + '/' + t;
+}
+
+function durationText_(seconds) {
+  const s = Number(seconds);
+  if (!Number.isFinite(s) || s < 0) throw new Error('Thời gian làm bài không hợp lệ.');
+  return Math.floor(s / 60) + ' phút ' + String(Math.floor(s % 60)).padStart(2, '0') + ' giây';
+}
+
+function now_() {
+  return Utilities.formatDate(new Date(), TIME_ZONE, 'dd/MM/yyyy HH:mm:ss');
+}
+
+function noteText_(data) {
+  const v = Number(data.violationCount || 0);
+  if (!Number.isInteger(v) || v < 3) return '';
+  return 'VI PHẠM ' + v + '/3' + (data.autoSubmitted ? ' (TỰ NỘP)' : '');
+}
+
+function normHeader_(h) {
+  return String(h || '').toUpperCase().replace(/\s+/g, ' ').trim();
+}
+
+// Ghi tiêu đề mặc định nếu tab trống; trả về danh sách tiêu đề đang dùng.
+function headersOf_(sheet, defaults) {
+  const width = Math.max(sheet.getLastColumn(), 1);
+  let headers = sheet.getRange(1, 1, 1, width).getValues()[0].map(normHeader_);
+  if (headers.every(h => h === '')) {
+    if (sheet.getMaxColumns() < defaults.length) {
+      sheet.insertColumnsAfter(sheet.getMaxColumns(), defaults.length - sheet.getMaxColumns());
+    }
+    sheet.getRange(1, 1, 1, defaults.length).setValues([defaults]).setFontWeight('bold');
+    sheet.setFrozenRows(1);
+    headers = defaults.map(normHeader_);
+  }
+  while (headers.length && headers[headers.length - 1] === '') headers.pop();
+  return headers;
+}
+
+// Chọn giá trị cho một cột dựa vào tên tiêu đề (dùng được cả với tiêu đề cũ của bạn).
+function pick_(header, f) {
+  const h = header;
+  if (h === 'STT' || h === 'SỐ THỨ TỰ') return f.stt;
+  if (h.indexOf('MÃ') === 0) return f.code;
+  if (h.indexOf('TIẾNG ANH') >= 0 || h.indexOf('ENGLISH') >= 0) return f.englishName;
+  if (h.indexOf('HỌC SINH') >= 0 || h.indexOf('HỌ TÊN') >= 0 || h.indexOf('HỌ VÀ TÊN') >= 0 || h === 'TÊN') return f.name;
+  if (h.indexOf('LỚP') >= 0) return f.className;
+  if (h.indexOf('TỪNG') >= 0 || h.indexOf('CHI TIẾT') >= 0) return f.details;
+  if (h.indexOf('TỈ LỆ') >= 0 || h.indexOf('TỶ LỆ') >= 0 || h.indexOf('%') >= 0) return f.percent;
+  if (h.indexOf('LISTENING') >= 0) return f.listening || '';
+  if (h.indexOf('READING') >= 0) return f.reading || '';
+  if (h.indexOf('THANG 10') >= 0) return f.score10 !== undefined ? f.score10 : f.scoreText;
+  if (h.indexOf('ĐÚNG') >= 0 || h.indexOf('SỐ CÂU') >= 0 || h.indexOf('ĐIỂM') >= 0) return f.scoreText;
+  if (h.indexOf('THỜI GIAN') >= 0) return f.duration;
+  if (h.indexOf('NGÀY') >= 0 || h.indexOf('GIỜ') >= 0) return f.submittedAt;
+  if (h.indexOf('KỸ NĂNG') >= 0 || h.indexOf('KĨ NĂNG') >= 0) return f.skill;
+  if (h.indexOf('BÀI') >= 0 || h.indexOf('ĐỀ') >= 0) return f.testTitle;
+  if (h.indexOf('GHI CHÚ') >= 0 || h.indexOf('VI PHẠM') >= 0) return f.note;
+  return '';
+}
+
+function appendRow_(sheet, defaults, fields) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const headers = headersOf_(sheet, defaults);
+    const lastRow = sheet.getLastRow();
+    let nextStt = 1;
+    const sttCol = headers.indexOf('STT');
+    if (sttCol >= 0 && lastRow > 1) {
+      sheet.getRange(2, sttCol + 1, lastRow - 1, 1).getValues().forEach(row => {
+        const n = Number(row[0]);
+        if (Number.isInteger(n) && n >= nextStt) nextStt = n + 1;
+      });
+    }
+    fields.stt = nextStt;
+    const values = headers.map(h => pick_(h, fields));
+    sheet.getRange(lastRow + 1, 1, 1, values.length).setValues([values]);
+    SpreadsheetApp.flush();
+    return nextStt;
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function requireStudent_(data) {
+  const name = String(data.name || '').trim();
+  const className = String(data.className || '').trim();
+  if (!name || !className) throw new Error('Thiếu tên hoặc lớp của học sinh.');
+  return { name: name, className: className };
+}
+
+// ------------------------------- MOET --------------------------------
+// App gửi: name, className, examName 'MOET', skill, score, total,
+//          durationSeconds, testTitle, eventType, violationCount, autoSubmitted
+
+function addMoet_(data) {
+  if ((data.eventType || 'result') !== 'result') return null; // chỉ lưu kết quả cuối
+  const st = requireStudent_(data);
+  const testTitle = String(data.testTitle || '').trim().slice(0, 120);
+  if (!testTitle) throw new Error('Thiếu tên đề MOET.');
+  const scoreText = scoreText_(data.score, data.total);
+  const score10 = Math.round(Number(data.score) / Number(data.total) * 100) / 10;
+  return appendRow_(moetSheet_(), MOET_HEADERS, {
+    testTitle: 'MOET - ' + testTitle,
+    skill: 'KẾT QUẢ CUỐI',
+    name: st.name,
+    className: st.className,
+    scoreText: scoreText,
+    score10: score10,
+    percent: Math.round(Number(data.score) / Number(data.total) * 100) + '%',
+    duration: durationText_(data.durationSeconds),
+    submittedAt: now_(),
+    note: noteText_(data)
+  });
+}
+
+// --------------------------- KET Gap Filling --------------------------
+// App gửi: category 'GAP_FILLING', examName 'KET', name, englishName, className,
+//          studentCode, testTitle, score, total, parts[{title, correct, total}],
+//          durationSeconds, violationCount, autoSubmitted
+
+function addGapFilling_(data) {
+  if ((data.eventType || 'result') !== 'result') return null;
+  const st = requireStudent_(data);
+  const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Gap Filling';
+  const scoreText = scoreText_(data.score, data.total);
+  const parts = Array.isArray(data.parts) ? data.parts : [];
+  const details = parts.map(p => String(p.title || '').slice(0, 20) + ': ' + Number(p.correct) + '/' + Number(p.total)).join(' | ');
+  const englishName = String(data.englishName || '').trim();
+  return appendRow_(gapSheet_(), GAP_HEADERS, {
+    testTitle: 'KET - ' + testTitle,
+    skill: 'GAP FILLING',
+    name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+    englishName: englishName,
+    className: st.className,
+    code: String(data.studentCode || '').trim(),
+    scoreText: scoreText,
+    percent: Math.round(Number(data.score) / Number(data.total) * 100) + '%',
+    details: details,
+    duration: durationText_(data.durationSeconds),
+    submittedAt: now_(),
+    note: noteText_(data)
+  });
+}
+
+// Chạy hàm này một lần trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu vào Sheet 2.
+function testGapFilling() {
+  const r = addGapFilling_({
+    category: 'GAP_FILLING', name: 'Học sinh thử', englishName: 'Test', className: 'Lớp thử', studentCode: '0000',
+    testTitle: 'Gap Filling – Test 1 (Listening)', score: 90, total: 94, durationSeconds: 754,
+    parts: [{ title: 'Q1', correct: 5, total: 5 }, { title: 'Q2', correct: 3, total: 4 }]
+  });
+  Logger.log('Đã ghi dòng STT ' + r);
+}

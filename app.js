@@ -742,6 +742,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
     const examNames = { 'a1-movers': 'MOVERS', 'a2-flyers': 'FLYERS', 'a2-key': 'KET' };
     const examName = examNames[currentMaterialId];
     if (!currentStudent || isTeacherMode || !examName) return;
+    if (isGapFillingTest()) { if (eventType === 'result') sendGapFillingResult({ score, total, durationSeconds, testTitle }); return; }
 
     // text/plain avoids a CORS preflight; Apps Script receives the JSON in e.postData.contents.
     fetch(RESULTS_WEB_APP_URL, {
@@ -767,6 +768,42 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
             autoSubmitted: eventType === 'result' && forceAutoSubmit
         })
     }).catch(error => console.error('Không gửi được kết quả:', error));
+}
+
+// Gap Filling (A2 Key) results go to their own spreadsheet tab (Sheet 2 of the online-exercises file).
+const GAP_FILLING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbx9oSHvtchunwauau0mrL6hA5unHEVh09_-zrnOsDTiZ_vmk5sd3jvy4TRNe2AVBXVBEA/exec';
+function isGapFillingTest() {
+    return currentMaterialId === 'a2-key' && !!readingData && Array.isArray(readingData.parts) && readingData.parts.some(p => p.type === 'listening-gap');
+}
+function sendGapFillingResult({ score, total, durationSeconds, testTitle }) {
+    if (!currentStudent || isTeacherMode || !GAP_FILLING_WEB_APP_URL) return;
+    const parts = readingData.parts.map((part, i) => {
+        const ans = readingAnswers[i] || [];
+        const correct = part.items.filter((it, j) => matchAnswerList(ans[j] || '', [it.answer, ...(it.altAnswers || [])])).length;
+        return { title: part.title.replace(/\u2011/g, '-'), correct, total: part.items.length };
+    });
+    fetch(GAP_FILLING_WEB_APP_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+            examName: 'KET',
+            category: 'GAP_FILLING',
+            name: currentStudent.name,
+            englishName: currentStudent.englishName || '',
+            className: currentStudent.class,
+            studentCode: currentStudent.code || '',
+            testTitle,
+            score,
+            total,
+            parts,
+            durationSeconds,
+            eventType: 'result',
+            violationCount: tabSwitchCount >= MAX_TAB_SWITCHES ? tabSwitchCount : 0,
+            autoSubmitted: !!forceAutoSubmit
+        })
+    }).catch(error => console.error('Không gửi được kết quả Gap Filling:', error));
 }
 
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxUH3zZS1eTTQiMzRYCkNP4hGKv5d-yl_mCzvYJolFe1S_iBTBg0_tWAgfzmGzU1Mh-yQ/exec';
