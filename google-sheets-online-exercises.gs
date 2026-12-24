@@ -15,7 +15,7 @@
 const SPREADSHEET_ID = '';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-2026-12-24';
+const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-cheat-2026-12-24';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -31,6 +31,13 @@ const GAP_HEADERS = [
 // Điểm từng phần: mỗi phần một cột, tên cột = tên phần (vd. "I. Choose the best answer", "Q6-10").
 // Cột của phần nào chưa có sẽ tự được thêm vào cuối bảng. Ô ghi số câu đúng/tổng số câu, vd. 7/10.
 const GAP_SHEET_NAME = 'KET Gap Filling';
+
+// Cột gian lận (thêm vào cả 2 tab; tab cũ chưa có thì tự thêm vào cuối).
+// App đếm cả những thao tác đã bị chặn (copy, dán, chuột phải, chụp màn hình, mở công cụ dev).
+const CHEAT_HEADERS = [
+  'SỐ LẦN CHUYỂN TAB/ THOÁT APP', 'SỐ LẦN COPY', 'SỐ LẦN DÁN', 'SỐ LẦN CHUỘT PHẢI',
+  'SỐ LẦN CHỤP MÀN HÌNH', 'SỐ LẦN MỞ CÔNG CỤ DEV', 'TỰ ĐỘNG NỘP', 'ĐÁNH GIÁ GIAN LẬN'
+];
 
 // ---------------------------------------------------------------------
 
@@ -132,6 +139,15 @@ function headersOf_(sheet, defaults) {
 // Chọn giá trị cho một cột dựa vào tên tiêu đề (dùng được cả với tiêu đề cũ của bạn).
 function pick_(header, f) {
   const h = header;
+  const c = f.cheat;
+  if (h === 'SỐ LẦN CHUYỂN TAB/ THOÁT APP') return c ? c.tabSwitch : '';
+  if (h === 'SỐ LẦN COPY') return c ? c.copy : '';
+  if (h === 'SỐ LẦN DÁN') return c ? c.paste : '';
+  if (h === 'SỐ LẦN CHUỘT PHẢI') return c ? c.rightClick : '';
+  if (h === 'SỐ LẦN CHỤP MÀN HÌNH') return c ? c.screenshot : '';
+  if (h === 'SỐ LẦN MỞ CÔNG CỤ DEV') return c ? c.devtools : '';
+  if (h === 'TỰ ĐỘNG NỘP') return c ? (c.autoSubmitted ? 'CÓ' : 'KHÔNG') : '';
+  if (h === 'ĐÁNH GIÁ GIAN LẬN') return c ? c.verdict : '';
   if (h === 'STT' || h === 'SỐ THỨ TỰ') return f.stt;
   if (h.indexOf('MÃ') === 0) return f.code;
   if (h.indexOf('TIẾNG ANH') >= 0 || h.indexOf('ENGLISH') >= 0) return f.englishName;
@@ -149,6 +165,41 @@ function pick_(header, f) {
   if (h.indexOf('BÀI') >= 0 || h.indexOf('ĐỀ') >= 0) return f.testTitle;
   if (h.indexOf('GHI CHÚ') >= 0 || h.indexOf('VI PHẠM') >= 0) return f.note;
   return '';
+}
+
+// Số liệu gian lận app gửi lên -> các con số + đánh giá.
+//   VI PHẠM  : chuyển tab/thoát app từ 3 lần (bài bị tự nộp) hoặc bị tự nộp
+//   NGHI VẤN : có ít nhất 1 lần chuyển tab, copy, dán, chụp màn hình hoặc mở công cụ dev
+//   KHÔNG    : không ghi nhận gì
+function cheat_(data) {
+  let raw = data.cheat;
+  const n = v => { const x = Number(v); return Number.isInteger(x) && x >= 0 ? x : 0; };
+  if (!raw || typeof raw !== 'object') {
+    // App cũ chỉ gửi violationCount (từ 3 lần trở lên).
+    const v = n(data.violationCount);
+    if (!v && !data.autoSubmitted) return null;
+    raw = { tabSwitch: v, autoSubmitted: !!data.autoSubmitted };
+  }
+  const c = {
+    tabSwitch: n(raw.tabSwitch), copy: n(raw.copy), paste: n(raw.paste), rightClick: n(raw.rightClick),
+    screenshot: n(raw.screenshot), devtools: n(raw.devtools), autoSubmitted: !!raw.autoSubmitted
+  };
+  c.verdict = (c.autoSubmitted || c.tabSwitch >= 3) ? 'VI PHẠM'
+    : (c.tabSwitch + c.copy + c.paste + c.screenshot + c.devtools > 0) ? 'NGHI VẤN' : 'KHÔNG';
+  return c;
+}
+
+// Thêm các cột cố định còn thiếu (vd. cột gian lận) vào cuối hàng tiêu đề.
+function ensureHeaders_(sheet, headers, wanted) {
+  wanted.forEach(name => {
+    const key = normHeader_(name);
+    if (headers.indexOf(key) >= 0) return;
+    const col = headers.length + 1;
+    if (sheet.getMaxColumns() < col) sheet.insertColumnsAfter(sheet.getMaxColumns(), col - sheet.getMaxColumns());
+    sheet.getRange(1, col).setValue(name).setFontWeight('bold');
+    headers.push(key);
+  });
+  return headers;
 }
 
 // Chuẩn hoá danh sách phần app gửi lên: [{title, correct, total}] -> [{header, text}]
@@ -192,7 +243,7 @@ function appendRow_(sheet, defaults, fields, parts) {
   lock.waitLock(30000);
   try {
     const partCols = partColumns_(parts);
-    const headers = ensurePartHeaders_(sheet, headersOf_(sheet, defaults), partCols);
+    const headers = ensurePartHeaders_(sheet, ensureHeaders_(sheet, headersOf_(sheet, defaults), CHEAT_HEADERS), partCols);
     const partByKey = {};
     partCols.forEach(pc => { partByKey[pc.key] = pc.text; });
     const lastRow = sheet.getLastRow();
@@ -249,7 +300,8 @@ function addMoet_(data) {
     percent: Math.round(Number(data.score) / Number(data.total) * 100) + '%',
     duration: durationText_(data.durationSeconds),
     submittedAt: now_(),
-    note: noteText_(data)
+    note: noteText_(data),
+    cheat: cheat_(data)
   }, data.parts);
 }
 
@@ -275,7 +327,8 @@ function addGapFilling_(data) {
     percent: Math.round(Number(data.score) / Number(data.total) * 100) + '%',
     duration: durationText_(data.durationSeconds),
     submittedAt: now_(),
-    note: noteText_(data)
+    note: noteText_(data),
+    cheat: cheat_(data)
   }, data.parts);
 }
 

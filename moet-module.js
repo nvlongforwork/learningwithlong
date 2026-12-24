@@ -62,7 +62,8 @@
                 parts: typeof partScoresForSheet === 'function' ? partScoresForSheet() : [],
                 eventType: 'result',
                 violationCount: tabSwitchCount >= MAX_TAB_SWITCHES ? tabSwitchCount : 0,
-                autoSubmitted: forceAutoSubmit
+                autoSubmitted: forceAutoSubmit,
+                cheat: typeof cheatReport === 'function' ? cheatReport() : null
             })
         }).catch(error => console.error('Không gửi được kết quả MOET:', error));
     };

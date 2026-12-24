@@ -144,6 +144,7 @@ let isTeacherMode = sessionStorage.getItem('elm_teacher_mode') === 'true';
         });
         if (isInTest && !isTeacherMode) {
             e.preventDefault();
+            countCheat(evt === 'paste' ? 'paste' : 'copy');
         }
     });
 });
@@ -805,7 +806,8 @@ function sendGapFillingResult({ score, total, durationSeconds, testTitle }) {
             durationSeconds,
             eventType: 'result',
             violationCount: tabSwitchCount >= MAX_TAB_SWITCHES ? tabSwitchCount : 0,
-            autoSubmitted: !!forceAutoSubmit
+            autoSubmitted: !!forceAutoSubmit,
+            cheat: cheatReport()
         })
     }).catch(error => console.error('Không gửi được kết quả Gap Filling:', error));
 }
@@ -1752,7 +1754,7 @@ function openMultipleChoiceQuiz(data, title) {
     userAnswers = {};
     activeQ = 0;
     quizSubmitted = false;
-    tabSwitchCount = 0;
+    tabSwitchCount = 0; resetCheatCounts();
     forceAutoSubmit = false;
 
     document.getElementById('quiz-title').innerText = title;
@@ -2011,12 +2013,17 @@ function executeCloseQuiz() {
     document.getElementById('view-quiz').classList.remove('active');
     document.getElementById('view-detail').classList.add('active');
     if (isLoggedIn) document.getElementById('main-nav').classList.remove('hidden');
-    tabSwitchCount = 0;
+    tabSwitchCount = 0; resetCheatCounts();
 }
 
 // --- CHỐNG CHUYỂN TAB & FULLSCREEN ---
 let tabSwitchCount = 0;
 const MAX_TAB_SWITCHES = 3;
+// Cheating signals counted during a test (blocked actions are still counted) and sent with the result.
+let cheatCounts = { copy: 0, paste: 0, rightClick: 0, screenshot: 0, devtools: 0 };
+function resetCheatCounts() { cheatCounts = { copy: 0, paste: 0, rightClick: 0, screenshot: 0, devtools: 0 }; }
+function countCheat(kind) { if (isTestActive() && !isTeacherMode && kind in cheatCounts) cheatCounts[kind]++; }
+function cheatReport() { return Object.assign({ tabSwitch: tabSwitchCount, autoSubmitted: !!forceAutoSubmit }, cheatCounts); }
 let forceAutoSubmit = false;
 let fullscreenActive = false;
 let violationDialogOpen = false;
@@ -2101,17 +2108,23 @@ window.addEventListener('beforeunload', function(e) {
 // --- CHỐNG COPY & CHỤP MÀN HÌNH ---
 document.addEventListener('copy', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
 document.addEventListener('cut', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
-document.addEventListener('contextmenu', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
+document.addEventListener('contextmenu', e => { if (isTestActive() && !isTeacherMode) { e.preventDefault(); countCheat('rightClick'); } });
 document.addEventListener('keydown', e => {
     if (!isTestActive() || isTeacherMode) return;
-    if ((e.ctrlKey || e.metaKey) && ['c','x','a','s','p','u'].includes(e.key.toLowerCase())) e.preventDefault();
+    if ((e.ctrlKey || e.metaKey) && ['c','x','a','s','p','u'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+        if (!e.shiftKey && ['c', 'x'].includes(e.key.toLowerCase())) countCheat('copy');
+        if (e.key.toLowerCase() === 'u') countCheat('devtools');
+    }
     if (e.key === 'PrintScreen' || e.key === 'Snapshot') { e.preventDefault(); document.body.style.filter = 'blur(30px)'; setTimeout(() => document.body.style.filter = '', 1500); }
-    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c','s'].includes(e.key.toLowerCase())) e.preventDefault();
-    if (e.key === 'F12') e.preventDefault();
+    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c'].includes(e.key.toLowerCase())) { e.preventDefault(); countCheat('devtools'); }
+    else if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 's') { e.preventDefault(); countCheat('screenshot'); }
+    if (e.key === 'F12') { e.preventDefault(); countCheat('devtools'); }
 });
 document.addEventListener('keyup', e => {
     if (!isTestActive() || isTeacherMode) return;
     if (e.key === 'PrintScreen' || e.key === 'Snapshot') {
+        countCheat('screenshot');
         document.body.style.filter = 'blur(30px)';
         navigator.clipboard.writeText('').catch(() => {});
         setTimeout(() => document.body.style.filter = '', 2000);
@@ -3426,7 +3439,7 @@ function doCloseListening() {
     const btn = document.getElementById('btn-submit-listening');
     btn.innerHTML = '<i class="fa-solid fa-paper-plane mr-2"></i> Nộp bài';
     btn.className = btn.className.replace('bg-slate-600', 'bg-turtle-500').replace('hover:bg-slate-700', 'hover:bg-turtle-600');
-    tabSwitchCount = 0;
+    tabSwitchCount = 0; resetCheatCounts();
 }
 
 // ============================================================
@@ -5426,7 +5439,7 @@ function doCloseReading() {
     const btn = document.getElementById('btn-submit-reading');
     btn.innerHTML = '<i class="fa-solid fa-paper-plane mr-2"></i> Nộp bài';
     btn.className = btn.className.replace('bg-slate-600', 'bg-turtle-500').replace('hover:bg-slate-700', 'hover:bg-turtle-600');
-    tabSwitchCount = 0;
+    tabSwitchCount = 0; resetCheatCounts();
 }
 
 // ============================================================
@@ -6426,7 +6439,7 @@ function doCloseFullTest() {
     btn.innerHTML = '<i class="fa-solid fa-paper-plane mr-2"></i> Nộp bài';
     btn.className = btn.className.replace('bg-slate-600', 'bg-turtle-500').replace('hover:bg-slate-700', 'hover:bg-turtle-600');
     fullTestMode = false;
-    tabSwitchCount = 0;
+    tabSwitchCount = 0; resetCheatCounts();
     hideExamTimer();
     isExamMode = false;
     examAudioPlayed = {};
