@@ -100,7 +100,10 @@ const materialsData = [
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]},
         { id: 'gap-filling', name: 'Gap Filling', subfolders: [
-            { id: 'test-1', name: 'Test 1 – Listening' }
+            { id: 'test-1', name: 'Test 1 – Listening' },
+            { id: 'test-2', name: 'Test 2 – Listening' },
+            { id: 'test-3', name: 'Test 3 – Listening' },
+            { id: 'test-4', name: 'Test 4 – Listening' }
         ]}
     ] },
     { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C45341' },
@@ -4269,12 +4272,6 @@ function renderListeningGap(part) {
         html += `<div class="gap-line flex gap-3"><span class="font-bold shrink-0" style="min-width:90px;color:${color}">${ln.cont ? '' : gapEsc(ln.speaker) + ':'}</span><span class="min-w-0">${body}</span></div>`;
     });
     html += `</div>`;
-    if (part.trapCheck && part.trapCheck.length) {
-        html += `<div class="mt-5 rounded-2xl border-2 border-amber-200 bg-amber-50 p-5" style="font-size:20px">
-            <div class="font-bold text-amber-700 mb-2"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Trap check${review ? '' : ' – nghĩ xem vì sao, đáp án hiện khi xem lại bài'}</div>
-            <ol class="list-decimal pl-6 space-y-2">${part.trapCheck.map(t => `<li><span class="text-slate-800">${gapEsc(t.q)}</span>${review ? `<div class="text-green-700 font-medium mt-1">→ ${gapEsc(t.a)}</div>` : ''}</li>`).join('')}</ol>
-        </div>`;
-    }
     html += `</div>`;
     content.innerHTML = html;
     const a = document.getElementById('gap-audio');
