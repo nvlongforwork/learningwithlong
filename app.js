@@ -100,10 +100,10 @@ const materialsData = [
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]},
         { id: 'gap-filling', name: 'Gap Filling', subfolders: [
-            { id: 'test-1', name: 'Test 1 – Listening' },
-            { id: 'test-2', name: 'Test 2 – Listening' },
-            { id: 'test-3', name: 'Test 3 – Listening' },
-            { id: 'test-4', name: 'Test 4 – Listening' }
+            { id: 'test-1', name: 'KFS - Test 1' },
+            { id: 'test-2', name: 'KFS - Test 2' },
+            { id: 'test-3', name: 'KFS - Test 3' },
+            { id: 'test-4', name: 'KFS - Test 4' }
         ]}
     ] },
     { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C45341' },
