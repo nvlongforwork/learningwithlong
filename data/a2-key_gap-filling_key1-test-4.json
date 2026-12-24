@@ -1,0 +1,985 @@
+{
+  "type": "reading-test",
+  "title": "Key 1 - Test 4",
+  "skillLabel": "Listening",
+  "parts": [
+    {
+      "id": "q1",
+      "title": "Q1",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 1. What was the weather like for the football match?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q1.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "Hi, Harry. How are you? Is it {{1}}?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes. It's a good thing it wasn't like this for the football {{2}}."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Was it {{3}} for the match?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Well, {{4}} it was {{5}}, but at least it wasn't wet."
+        },
+        {
+          "speaker": "Woman",
+          "text": "That's the important thing."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "still raining",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "yesterday",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "sunny",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "actually",
+          "tag": "S"
+        },
+        {
+          "num": 5,
+          "answer": "quite cloudy",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "title": "Q2",
+      "type": "listening-gap",
+      "questions": 4,
+      "heading": "Question 2. What sport is the woman going to start doing soon?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q2.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "Hi, how are you? Are you on your way to {{6}}?"
+        },
+        {
+          "speaker": "Man",
+          "text": "I am. You're still doing lots to keep fit I see."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Yes, but I'm a bit {{7}}. Actually, I'm on my way to {{8}} now, so you'll see me out on that next time."
+        },
+        {
+          "speaker": "Man",
+          "text": "Well, it's always good to try {{9}}!"
+        }
+      ],
+      "items": [
+        {
+          "num": 6,
+          "answer": "play football",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "bored of running",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "buy a bike",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "something new",
+          "tag": "S"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "title": "Q3",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 3. Why was the man late for work?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q3.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "Alex, you're late! Is everything OK?"
+        },
+        {
+          "speaker": "Man",
+          "text": "I got up as soon as I heard {{10}}, and I was at the bus stop {{11}} the bus arrived. But there was {{12}} that it {{13}} than normal to get here. Sorry!"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Well, tomorrow you should {{14}} and get an earlier bus!"
+        },
+        {
+          "speaker": "Man",
+          "text": "You're right."
+        }
+      ],
+      "items": [
+        {
+          "num": 10,
+          "answer": "the alarm clock",
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "five minutes before",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "so much traffic",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "took longer",
+          "tag": "A"
+        },
+        {
+          "num": 14,
+          "answer": "wake up earlier",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "title": "Q4",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 4. Which food is the man eating?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q4.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "Mmm, that looks lovely. Was it easy to make?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, you cook the {{15}} and the meat together in a pan, then put in {{16}}. It's just as easy as {{17}}."
+        },
+        {
+          "speaker": "Woman",
+          "text": "How long do you have to cook {{18}} for?"
+        },
+        {
+          "speaker": "Man",
+          "text": "About ten minutes. It's {{19}} a sandwich, but it doesn't {{20}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 15,
+          "answer": "onions",
+          "tag": "A"
+        },
+        {
+          "num": 16,
+          "answer": "the tomatoes",
+          "tag": "A"
+        },
+        {
+          "num": 17,
+          "answer": "making a pizza",
+          "tag": "T"
+        },
+        {
+          "num": 18,
+          "answer": "the pasta",
+          "tag": "A"
+        },
+        {
+          "num": 19,
+          "answer": "quicker to make",
+          "tag": "T"
+        },
+        {
+          "num": 20,
+          "answer": "taste as good",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "title": "Q5",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 5. What has the man had problems with?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q5.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, I bought some things here last week. The {{21}} kept my hands really warm, but {{22}} to these."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Oh dear!"
+        },
+        {
+          "speaker": "Man",
+          "text": "I only {{23}} in the mountains in them once. I wore a {{24}} of socks with them too."
+        },
+        {
+          "speaker": "Woman",
+          "text": "But these aren't {{25}} for doing that. They're for wearing {{26}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 21,
+          "answer": "gloves",
+          "tag": "T"
+        },
+        {
+          "num": 22,
+          "answer": "look what's happened",
+          "altAnswers": [
+            "look whats happened"
+          ],
+          "tag": "S"
+        },
+        {
+          "num": 23,
+          "answer": "went walking",
+          "tag": "A"
+        },
+        {
+          "num": 24,
+          "answer": "good pair",
+          "tag": "T"
+        },
+        {
+          "num": 25,
+          "answer": "strong enough",
+          "tag": "A"
+        },
+        {
+          "num": 26,
+          "answer": "in town",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q6-10",
+      "title": "Q6‑10",
+      "type": "listening-gap",
+      "questions": 17,
+      "heading": "Questions 6–10. Music classes",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q6-10.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "Hi, this is a message for Kiera. You wanted some information about a music class. The class that you're interested in, the guitar class, is just after the {{1}} that your sister is starting soon."
+        },
+        {
+          "speaker": "Man",
+          "text": "It's at the {{2}} – the local college – and it's every {{3}} evening. It says {{4}} on our website, but this {{5}} – this information is from {{6}} and we haven't changed it yet.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "You'll need to be there at {{7}} and it ends at {{8}}. There's a class for {{9}} in room {{10}}, so don't go in there. The {{11}} class, which is the one you need, is in {{12}}.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "Your classes will be with a very good teacher called Mrs {{13}}, that's spelled {{14}}.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, and as well as doing the classes, our students can also take part in a concert. There's one for classical music in {{15}}, but yours, the {{16}}, will be in {{17}}. Ring me if you need any other information.",
+          "cont": true
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "piano class",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "same place",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "Wednesday",
+          "tag": "A"
+        },
+        {
+          "num": 4,
+          "answer": "Thursday",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "is wrong",
+          "tag": "T"
+        },
+        {
+          "num": 6,
+          "answer": "last year",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "six fifteen",
+          "altAnswers": [
+            "6.15",
+            "6:15",
+            "quarter past six"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "seven o'clock",
+          "altAnswers": [
+            "7 o'clock",
+            "7.00",
+            "7:00"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "advanced students",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "D-thirty-four",
+          "altAnswers": [
+            "D 34",
+            "D thirty four",
+            "D thirty-four",
+            "D-34",
+            "D34",
+            "Dthirtyfour"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "beginners'",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "E-twenty-nine",
+          "altAnswers": [
+            "E 29",
+            "E twenty nine",
+            "E twenty-nine",
+            "E-29",
+            "E29",
+            "Etwentynine"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "Halliday",
+          "tag": "A"
+        },
+        {
+          "num": 14,
+          "answer": "H-A-double L-I-D-A-Y",
+          "altAnswers": [
+            "H A L L I D A Y",
+            "H A double L I D A Y",
+            "H-A-L-L-I-D-A-Y",
+            "H-A-double-L-I-D-A-Y",
+            "HALLIDAY",
+            "HAdouble LIDAY"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 15,
+          "answer": "October",
+          "tag": "T"
+        },
+        {
+          "num": 16,
+          "answer": "rock concert",
+          "tag": "A"
+        },
+        {
+          "num": 17,
+          "answer": "December",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q11-15",
+      "title": "Q11‑15",
+      "type": "listening-gap",
+      "questions": 18,
+      "heading": "Questions 11–15. Emma and Ben talk about Ben's new flat",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q11-15.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "Hi, Ben. You went to live in your new flat {{1}}, didn't you?"
+        },
+        {
+          "speaker": "Man",
+          "text": "{{2}}, I've only been there for {{3}}, and finished painting it {{4}}."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Is it very different from your old place?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Well, it {{5}} and it isn't on the {{6}}, so the views {{7}}. But I love that it only takes {{8}} to walk to work."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Fantastic. And the rooms?"
+        },
+        {
+          "speaker": "Man",
+          "text": "There's a {{9}}. And lots of wardrobes in my bedroom, which I like. But my {{10}} where I read, {{11}} or talk to friends."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Have you got everything you need for your new flat?"
+        },
+        {
+          "speaker": "Man",
+          "text": "I think so!"
+        },
+        {
+          "speaker": "Woman",
+          "text": "It's lucky the people who lived there before left {{12}}. Did you find somewhere to put {{13}} I gave you? They'll look good with {{14}} from your mum!"
+        },
+        {
+          "speaker": "Man",
+          "text": "They will, thanks!"
+        },
+        {
+          "speaker": "Woman",
+          "text": "I know someone who lives in the same building. He {{15}} for newspapers."
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, yes. He lives {{16}}. There's a policeman {{17}}. And I've also met someone from {{18}} who repairs cars."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "two months ago",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "Actually",
+          "tag": "S"
+        },
+        {
+          "num": 3,
+          "answer": "two weeks",
+          "tag": "A"
+        },
+        {
+          "num": 4,
+          "answer": "two days ago",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "isn't bigger",
+          "altAnswers": [
+            "is not bigger"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 6,
+          "answer": "top floor",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "aren't as good",
+          "altAnswers": [
+            "are not as good"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "five minutes",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "great shower",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "favourite room's",
+          "altAnswers": [
+            "favourite rooms"
+          ],
+          "tag": "S"
+        },
+        {
+          "num": 11,
+          "answer": "watch TV",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "their carpets",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "those shelves",
+          "tag": "A"
+        },
+        {
+          "num": 14,
+          "answer": "the curtains",
+          "tag": "T"
+        },
+        {
+          "num": 15,
+          "answer": "writes articles",
+          "tag": "A"
+        },
+        {
+          "num": 16,
+          "answer": "next door",
+          "tag": "A"
+        },
+        {
+          "num": 17,
+          "answer": "above me",
+          "tag": "T"
+        },
+        {
+          "num": 18,
+          "answer": "another building",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "title": "Q16",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 16. What's the problem with it?",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q16.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "Claire, can you look at my PC for me? It seems to be working – I can click on websites and {{1}} and messages, but it's really {{2}} what I've written on the screen. It's {{3}}. I've tried {{4}} and then turning it on again, but the problem's {{5}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "type documents",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "difficult to read",
+          "tag": "A"
+        },
+        {
+          "num": 3,
+          "answer": "too dark",
+          "tag": "A"
+        },
+        {
+          "num": 4,
+          "answer": "turning it off",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "still there",
+          "tag": "S"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "title": "Q17",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 17. Where are they planning to meet the woman's brother?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q17.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "My brother's arriving from California tonight."
+        },
+        {
+          "speaker": "Man",
+          "text": "Great. Are we going to pick him up or will he come to our flat {{6}}?"
+        },
+        {
+          "speaker": "Woman",
+          "text": "He {{7}} and the trains {{8}} in the evenings. So let's {{9}} him."
+        },
+        {
+          "speaker": "Man",
+          "text": "OK. We should leave home as soon as we get back from work. We mustn't be late for {{10}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 6,
+          "answer": "by train",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "lands at ten",
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "aren't very frequent",
+          "altAnswers": [
+            "are not very frequent"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "go and get",
+          "tag": "S"
+        },
+        {
+          "num": 10,
+          "answer": "his flight",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "title": "Q18",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 18. What was the last place that he visited?",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q18.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "I love going to the most extreme places in the world, like the Sahara {{11}}. It's a {{12}} I crossed it on foot – it was harder than climbing {{13}}, which I did {{14}}. But the {{15}} was living in the jungle on an island – that was the {{16}} I made."
+        }
+      ],
+      "items": [
+        {
+          "num": 11,
+          "answer": "Desert",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "long time since",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "Mount Everest",
+          "tag": "A"
+        },
+        {
+          "num": 14,
+          "answer": "not long ago",
+          "tag": "A"
+        },
+        {
+          "num": 15,
+          "answer": "most fun",
+          "tag": "T"
+        },
+        {
+          "num": 16,
+          "answer": "first trip",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "title": "Q19",
+      "type": "listening-gap",
+      "questions": 4,
+      "heading": "Question 19. Why did he choose this phone?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q19.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "Do you like my new phone?"
+        },
+        {
+          "speaker": "Woman",
+          "text": "What's wrong with the one you've already got?"
+        },
+        {
+          "speaker": "Man",
+          "text": "It's really {{17}} pictures. And the ones I do take aren't {{18}}."
+        },
+        {
+          "speaker": "Woman",
+          "text": "But your new phone doesn't {{19}} as your other one. Would you mind giving me your {{20}}? Mine's really heavy!"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, sure!"
+        }
+      ],
+      "items": [
+        {
+          "num": 17,
+          "answer": "slow at taking",
+          "tag": "A"
+        },
+        {
+          "num": 18,
+          "answer": "clear enough",
+          "tag": "A"
+        },
+        {
+          "num": 19,
+          "answer": "look as good",
+          "tag": "T"
+        },
+        {
+          "num": 20,
+          "answer": "old phone",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "title": "Q20",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 20. How do they feel after the meeting?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q20.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "I'm {{21}} we discussed our new work schedule at the meeting."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Me too. I was {{22}} they might offer us {{23}}, so we'd get {{24}}."
+        },
+        {
+          "speaker": "Man",
+          "text": "Yeah, work's always really quiet this time of year. Well, almost always. I mean, our hours are actually {{25}}, so we'll {{26}}."
+        },
+        {
+          "speaker": "Woman",
+          "text": "I can't remember the last time that happened."
+        }
+      ],
+      "items": [
+        {
+          "num": 21,
+          "answer": "glad",
+          "tag": "A"
+        },
+        {
+          "num": 22,
+          "answer": "worried",
+          "tag": "T"
+        },
+        {
+          "num": 23,
+          "answer": "fewer hours",
+          "tag": "T"
+        },
+        {
+          "num": 24,
+          "answer": "less money",
+          "tag": "T"
+        },
+        {
+          "num": 25,
+          "answer": "going up",
+          "tag": "A"
+        },
+        {
+          "num": 26,
+          "answer": "earn more",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q21-25",
+      "title": "Q21‑25",
+      "type": "listening-gap",
+      "questions": 13,
+      "heading": "Questions 21–25. What present will each person give?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/key1-test4/q21-25.mp3",
+      "lines": [
+        {
+          "speaker": "Larry",
+          "text": "It's Sandy's birthday party next week, Cara. Have you got her a present?"
+        },
+        {
+          "speaker": "Cara",
+          "text": "Yes. I've been talking to some of the other people to make sure we don't choose the same thing. I decided to get her {{1}} and brushes."
+        },
+        {
+          "speaker": "Larry",
+          "text": "Great idea. I think Anthea's giving her {{2}}, which she {{3}}."
+        },
+        {
+          "speaker": "Cara",
+          "text": "Lovely – Anthea's very artistic. And what about you, Larry?"
+        },
+        {
+          "speaker": "Larry",
+          "text": "Well, I know Sandy loves {{4}}, so I'm getting her {{5}} of that band she likes: you know the one – Soloko."
+        },
+        {
+          "speaker": "Cara",
+          "text": "She'll love that. Kerry had almost the {{6}} – she's buying {{7}} that the {{8}} wrote about how he became a musician."
+        },
+        {
+          "speaker": "Larry",
+          "text": "How about Tony – what's he getting her?"
+        },
+        {
+          "speaker": "Cara",
+          "text": "He said he wanted to get her {{9}}, but he doesn't have {{10}}, so he decided to get her something {{11}}."
+        },
+        {
+          "speaker": "Larry",
+          "text": "Is Hannah going to the party?"
+        },
+        {
+          "speaker": "Cara",
+          "text": "Of course – she's Sandy's best friend! She's got her a beautiful {{12}} and showed me a {{13}}. It looks really expensive."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "some paints",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "a bracelet",
+          "tag": "A"
+        },
+        {
+          "num": 3,
+          "answer": "made herself",
+          "tag": "A"
+        },
+        {
+          "num": 4,
+          "answer": "going to concerts",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "a photo",
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "same idea",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "the story",
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "lead singer",
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "some perfume",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "much money",
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "sweet to eat",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "leather handbag",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "picture of it",
+          "tag": "T"
+        }
+      ]
+    }
+  ]
+}

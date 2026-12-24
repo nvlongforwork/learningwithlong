@@ -111,7 +111,15 @@ const materialsData = [
             { id: 'kfs3-test-1', name: 'KFS3 - Test 1' },
             { id: 'kfs3-test-2', name: 'KFS3 - Test 2' },
             { id: 'kfs3-test-3', name: 'KFS3 - Test 3' },
-            { id: 'kfs3-test-4', name: 'KFS3 - Test 4' }
+            { id: 'kfs3-test-4', name: 'KFS3 - Test 4' },
+            { id: 'key1-test-1', name: 'Key 1 - Test 1' },
+            { id: 'key1-test-2', name: 'Key 1 - Test 2' },
+            { id: 'key1-test-3', name: 'Key 1 - Test 3' },
+            { id: 'key1-test-4', name: 'Key 1 - Test 4' },
+            { id: 'key2-test-1', name: 'Key 2 - Test 1' },
+            { id: 'key2-test-2', name: 'Key 2 - Test 2' },
+            { id: 'key2-test-3', name: 'Key 2 - Test 3' },
+            { id: 'key2-test-4', name: 'Key 2 - Test 4' }
         ]}
     ] },
     { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C45341' },
