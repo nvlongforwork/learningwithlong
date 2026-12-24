@@ -15,7 +15,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-cheat-2026-12-24';
+const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-cheat-kfs-2026-12-25';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -320,7 +320,7 @@ function addGapFilling_(data) {
   const scoreText = scoreText_(data.score, data.total);
   const englishName = String(data.englishName || '').trim();
   return appendRow_(gapSheet_(), GAP_HEADERS, {
-    testTitle: 'KET - ' + testTitle,
+    testTitle: testTitle,
     skill: 'GAP FILLING',
     name: englishName ? st.name + ' (' + englishName + ')' : st.name,
     englishName: englishName,
@@ -339,7 +339,7 @@ function addGapFilling_(data) {
 function testGapFilling() {
   const r = addGapFilling_({
     category: 'GAP_FILLING', name: 'Học sinh thử', englishName: 'Test', className: 'Lớp thử', studentCode: '0000',
-    testTitle: 'Gap Filling – Test 1 (Listening)', score: 90, total: 94, durationSeconds: 754,
+    testTitle: 'KFS - Test 1', score: 90, total: 94, durationSeconds: 754,
     parts: [{ title: 'Q1', correct: 5, total: 5 }, { title: 'Q2', correct: 3, total: 4 }]
   });
   Logger.log('Đã ghi dòng STT ' + r);
