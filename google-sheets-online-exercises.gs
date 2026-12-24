@@ -1,7 +1,8 @@
 // =====================================================================
 // LEARNING WITH LONG – KẾT QUẢ BÀI TẬP ONLINE
-//   Sheet 1 (tab thứ nhất): kết quả MOET
-//   Sheet 2 (tab thứ hai) : kết quả KET – Gap Filling
+//   Sheet 1 (tab thứ nhất, gid=0): kết quả MOET
+//                                  (+ MOVERS/FLYERS/KET như code cũ, nếu có gửi tới đây)
+//   Sheet 2 (tab thứ hai)          : kết quả KET – Gap Filling
 //
 // Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
 // bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
@@ -9,10 +10,9 @@
 // Làm như vậy thì đường link /exec GIỮ NGUYÊN, không phải sửa app.
 // =====================================================================
 
-// Để trống nếu script được tạo từ chính file Google Sheets (Tiện ích mở rộng → Apps Script).
-// Nếu script là project riêng, dán ID của file Sheets vào đây
-// (đoạn giữa /d/ và /edit trong đường link của Sheets).
-const SPREADSHEET_ID = '';
+// ID file Google Sheets (đoạn giữa /d/ và /edit trong đường link của Sheets).
+// Đây là file mà code cũ đang ghi vào. Để trống '' nếu muốn dùng file chứa script.
+const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
 const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-cheat-2026-12-24';
@@ -52,14 +52,16 @@ function spreadsheet_() {
   return ss;
 }
 
-// Tab thứ 1 = MOET, tab thứ 2 = Gap Filling (tự tạo nếu chưa có).
+// Sheet 1 = tab gid=0 (tab code cũ vẫn ghi), Sheet 2 = tab kế tiếp (tự tạo nếu chưa có).
 function moetSheet_() {
-  return spreadsheet_().getSheets()[0];
+  const ss = spreadsheet_();
+  return ss.getSheetById(0) || ss.getSheets()[0];
 }
 function gapSheet_() {
   const ss = spreadsheet_();
-  const sheets = ss.getSheets();
-  if (sheets.length >= 2) return sheets[1];
+  const first = moetSheet_();
+  const other = ss.getSheets().filter(sh => sh.getSheetId() !== first.getSheetId());
+  if (other.length) return other[0];
   return ss.insertSheet(GAP_SHEET_NAME, 1);
 }
 
@@ -81,6 +83,7 @@ function doPost(e) {
     let stt;
     if (category === 'GAP_FILLING') stt = addGapFilling_(data);
     else if (examName === 'MOET') stt = addMoet_(data);
+    else if (['MOVERS', 'FLYERS', 'KET'].includes(examName)) stt = addLegacyResult_(data);
     else throw new Error('Không rõ loại bài: ' + (category || examName || '(trống)'));
     if (stt === null) return json_({ ok: true, ignored: true });
     return json_({ ok: true, stt: stt });
@@ -340,4 +343,87 @@ function testGapFilling() {
     parts: [{ title: 'Q1', correct: 5, total: 5 }, { title: 'Q2', correct: 3, total: 4 }]
   });
   Logger.log('Đã ghi dòng STT ' + r);
+}
+
+// ---------------- MOVERS / FLYERS / KET (giữ nguyên như code cũ) ----------------
+// Phần này y hệt code cũ (bản results-sheets-moet-final-score-2026-12-11), ghi vào Sheet 1,
+// để các bài thi khác đang gửi tới link này vẫn được lưu như trước.
+
+const LEGACY_HEADERS = [
+  'STT', 'TÊN BÀI THI', 'KỸ NĂNG', 'TÊN HỌC SINH', 'LỚP',
+  'SỐ CÂU ĐÚNG LISTENING/ TỔNG SỐ CÂU', 'SỐ CÂU ĐÚNG READING/ TỔNG SỐ CÂU',
+  'TỔNG ĐIỂM', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+];
+
+function legacyScoreText_(correct, total, required) {
+  if (correct === null || correct === undefined || total === null || total === undefined) {
+    if (required) throw new Error('Thiếu điểm của một kỹ năng.');
+    return '';
+  }
+  return scoreText_(correct, total);
+}
+
+function legacyEnsureHeaders_(sheet) {
+  const missing = LEGACY_HEADERS.length - sheet.getMaxColumns();
+  if (missing > 0) sheet.insertColumnsAfter(sheet.getMaxColumns(), missing);
+  const existing = sheet.getRange(1, 1, 1, LEGACY_HEADERS.length).getValues()[0];
+  const isBlank = existing.every(v => v === '');
+  const isHeader = String(existing[0]).trim().toUpperCase() === 'STT';
+  if (!isBlank && !isHeader) sheet.insertRowBefore(1);
+  if (isBlank) {
+    sheet.getRange(1, 1, 1, LEGACY_HEADERS.length).setValues([LEGACY_HEADERS]).setFontWeight('bold');
+    sheet.setFrozenRows(1);
+  }
+}
+
+function addLegacyResult_(data) {
+  const examName = String(data.examName || '').trim().toUpperCase();
+  const skill = String(data.skill || '').trim().toUpperCase();
+  const studentName = String(data.name || '').trim();
+  const className = String(data.className || '').trim();
+  const seconds = Number(data.durationSeconds);
+  const eventType = data.eventType || 'result';
+  const violationCount = Number(data.violationCount || 0);
+  if (!studentName || !className ||
+      !['LISTENING', 'READING', 'FULL TEST', 'QUIZ'].includes(skill) ||
+      !['result', 'violation'].includes(eventType) ||
+      !Number.isFinite(seconds) || seconds < 0 ||
+      !Number.isInteger(violationCount) || violationCount < 0 ||
+      (eventType === 'violation' && violationCount === 0)) {
+    throw new Error('Thiếu hoặc sai thông tin bài làm.');
+  }
+  if (eventType === 'violation' && violationCount < 3) return null;
+
+  const isViolation = eventType === 'violation';
+  const listening = isViolation ? '' : legacyScoreText_(data.listeningCorrect, data.listeningTotal, skill === 'LISTENING' || skill === 'FULL TEST');
+  const reading = isViolation ? '' : legacyScoreText_(data.readingCorrect, data.readingTotal, skill === 'READING' || skill === 'FULL TEST');
+  const total = !isViolation && (skill === 'FULL TEST' || skill === 'QUIZ') ? scoreText_(data.score, data.total) : '';
+  let skillLabel = skill === 'QUIZ' ? 'TRẮC NGHIỆM' : skill;
+  if (violationCount >= 3) {
+    skillLabel += ' - VI PHẠM ' + violationCount + '/3';
+    if (data.autoSubmitted) skillLabel += ' (TỰ NỘP)';
+  }
+  const text = v => (typeof v === 'string' && /^\d+\/\d+$/.test(v) ? "'" + v : v);
+
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const sheet = moetSheet_();
+    legacyEnsureHeaders_(sheet);
+    const lastRow = sheet.getLastRow();
+    let nextStt = 1;
+    if (lastRow > 1) {
+      sheet.getRange(2, 1, lastRow - 1, 1).getValues().forEach(row => {
+        const n = Number(row[0]);
+        if (Number.isInteger(n) && n >= nextStt) nextStt = n + 1;
+      });
+    }
+    const values = [nextStt, examName, skillLabel, studentName, className,
+      text(listening), text(reading), text(total), durationText_(seconds), now_()];
+    sheet.getRange(lastRow + 1, 1, 1, values.length).setValues([values]);
+    SpreadsheetApp.flush();
+    return nextStt;
+  } finally {
+    lock.releaseLock();
+  }
 }
