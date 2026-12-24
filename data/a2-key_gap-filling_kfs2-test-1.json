@@ -1,0 +1,1033 @@
+{
+  "type": "reading-test",
+  "title": "KFS2 - Test 1",
+  "skillLabel": "Listening",
+  "parts": [
+    {
+      "id": "q1",
+      "title": "Q1",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 1. When is the party?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q1.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "Are you coming to my birthday party?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yeah, when is it?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I wanted to have it this Saturday – {{1}} – but my {{2}} for work. {{3}} next Saturday instead – that's {{4}}. My birthday's actually {{5}} but I don't mind."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Great! Can't wait."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "the 16th",
+          "altAnswers": [
+            "16th",
+            "sixteenth",
+            "the sixteenth"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "dad's away",
+          "altAnswers": [
+            "dads away"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "So I chose",
+          "tag": "S"
+        },
+        {
+          "num": 4,
+          "answer": "the 23rd",
+          "altAnswers": [
+            "23rd",
+            "the twenty-third",
+            "twenty-third"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 5,
+          "answer": "on the 20th",
+          "altAnswers": [
+            "on the twentieth"
+          ],
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "title": "Q2",
+      "type": "listening-gap",
+      "questions": 4,
+      "heading": "Question 2. What time does the football match begin?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q2.mp3",
+      "lines": [
+        {
+          "speaker": "Dad",
+          "text": "Aren't you playing football this afternoon?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yeah, Dad, I'm going to get my things in a minute."
+        },
+        {
+          "speaker": "Dad",
+          "text": "But it's already {{6}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "I know, but we aren't playing till {{7}} today – our teacher can't get there till {{8}}."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Oh, OK. We can leave home {{9}} then."
+        }
+      ],
+      "items": [
+        {
+          "num": 6,
+          "answer": "half past two",
+          "altAnswers": [
+            "2.30",
+            "2:30"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "half past three",
+          "altAnswers": [
+            "3.30",
+            "3:30"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "quarter past",
+          "altAnswers": [
+            "a quarter past"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "a bit later",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "title": "Q3",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 3. Which T-shirt would the boy like?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q3.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "I love the picture on that T-shirt, Mum."
+        },
+        {
+          "speaker": "Mum",
+          "text": "Oh, is that {{10}} on the front?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I mean {{11}}, with the {{12}} on it. It's over there, {{13}} the one with {{14}} on it, look!"
+        },
+        {
+          "speaker": "Mum",
+          "text": "Yeah, I really like that. Shall we get it?"
+        }
+      ],
+      "items": [
+        {
+          "num": 10,
+          "answer": "a lion",
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "the other one",
+          "tag": "S"
+        },
+        {
+          "num": 12,
+          "answer": "skateboard",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "next to",
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "the moon",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "title": "Q4",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 4. How much has the girl paid for each ticket?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q4.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "I've got the tickets for the school concert!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Great – I'll give you the money tomorrow – {{15}}, right?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "That's right. It's good that my dad {{16}} because you have to {{17}} on the day of the concert – they're {{18}} then."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Two pounds {{19}}! That's a lot!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yeah, it is."
+        }
+      ],
+      "items": [
+        {
+          "num": 15,
+          "answer": "six pounds fifty",
+          "altAnswers": [
+            "6 pounds 50",
+            "6.50",
+            "£6,50",
+            "£6.50"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 16,
+          "answer": "booked them online",
+          "tag": "T"
+        },
+        {
+          "num": 17,
+          "answer": "pay more",
+          "tag": "T"
+        },
+        {
+          "num": 18,
+          "answer": "eight seventy-five",
+          "altAnswers": [
+            "8 75",
+            "8.75",
+            "eight seventy five",
+            "eight seventyfive",
+            "£8.75"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 19,
+          "answer": "twenty-five extra",
+          "altAnswers": [
+            "25 extra",
+            "25p extra",
+            "twenty five extra",
+            "twentyfive extra"
+          ],
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "title": "Q5",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 5. Who did they have dinner with yesterday evening?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q5.mp3",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "text": "It was great last night. I love it when {{20}} joins us for dinner."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Yeah – it was nice to spend time with {{21}} Ben!"
+        },
+        {
+          "speaker": "Woman",
+          "text": "By the way, who was that who {{22}} afterwards? Was it {{23}}?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "{{24}}, it was {{25}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 20,
+          "answer": "someone else",
+          "tag": "T"
+        },
+        {
+          "num": 21,
+          "answer": "my classmate",
+          "tag": "A"
+        },
+        {
+          "num": 22,
+          "answer": "picked him up",
+          "tag": "T"
+        },
+        {
+          "num": 23,
+          "answer": "his dad",
+          "tag": "T"
+        },
+        {
+          "num": 24,
+          "answer": "Actually",
+          "tag": "S"
+        },
+        {
+          "num": 25,
+          "answer": "his grandad",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q6-10",
+      "title": "Q6‑10",
+      "type": "listening-gap",
+      "questions": 12,
+      "heading": "Questions 6–10. School nature trip",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q6-10.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "Right, I want to tell you about the school nature trip, which is on the 23rd of March. Now, when we asked you about the trip, a few people wanted to go to {{1}}. But actually, {{2}} was even more popular. And we haven't been before, so {{3}} we're going."
+        },
+        {
+          "speaker": "Man",
+          "text": "Our coach will leave school at {{4}}, so please get here no later than {{5}}. We don't want anyone to be late please.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "Now, you'll need to think about what to wear. You'll need {{6}} to keep warm. If you wear {{7}} or anything like that, I think you'll be {{8}}.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "We'll have a guide. His name's Dan {{9}}, and I'll spell that: {{10}}, because I'd like you to read about him online before we go. He made a great film about {{11}}. You won't see any of those but try to find some of {{12}} which live in the area. Now, any questions?",
+          "cont": true
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "the river",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "the forest",
+          "tag": "A"
+        },
+        {
+          "num": 3,
+          "answer": "that's where",
+          "altAnswers": [
+            "thats where"
+          ],
+          "tag": "S"
+        },
+        {
+          "num": 4,
+          "answer": "8:45",
+          "altAnswers": [
+            "8.45",
+            "eight forty-five",
+            "quarter to nine"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "8:35",
+          "altAnswers": [
+            "8.35",
+            "eight thirty-five"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "a coat",
+          "tag": "A"
+        },
+        {
+          "num": 7,
+          "answer": "shorts",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "too cold",
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "Pilsey",
+          "tag": "A"
+        },
+        {
+          "num": 10,
+          "answer": "P-I-L-S-E-Y",
+          "altAnswers": [
+            "P I L S E Y",
+            "P.I.L.S.E.Y",
+            "PILSEY"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 11,
+          "answer": "monkeys",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "the horses",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q11-15",
+      "title": "Q11‑15",
+      "type": "listening-gap",
+      "questions": 17,
+      "heading": "Questions 11–15. A girl and a boy talk about their chess club",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q11-15.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "I'm glad {{1}} told us about chess club."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I already knew about it. {{2}} saw an ad {{3}} for it and said I should join."
+        },
+        {
+          "speaker": "Girl",
+          "text": "What do you like about the club?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Well, {{4}} is really good."
+        },
+        {
+          "speaker": "Girl",
+          "text": "And {{5}} is fun."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Only if you win, and I never do. Spending time with {{6}} is the {{7}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "True."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Why didn't you come last week?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I went to see grandma {{8}}. She had a {{9}} but she's home now. Tonight she's helping me with my {{10}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Great."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Did you have a good time last week?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I played with Alex. {{11}} but it was a good game. I wanted to take some {{12}}, but unfortunately I left my mobile at home. I {{13}} and walked home."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Oh!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Are you coming next week?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes, and I'm going to {{14}} afterwards. Would you like to come?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I have {{15}} then, but let's have {{16}} at the café in the {{17}} before that."
+        },
+        {
+          "speaker": "Girl",
+          "text": "OK."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "our teacher",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "My dad",
+          "tag": "A"
+        },
+        {
+          "num": 3,
+          "answer": "in a magazine",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "the coach",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "being in competitions",
+          "tag": "T"
+        },
+        {
+          "num": 6,
+          "answer": "the other players",
+          "tag": "A"
+        },
+        {
+          "num": 7,
+          "answer": "best thing",
+          "tag": "S"
+        },
+        {
+          "num": 8,
+          "answer": "in hospital",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "terrible headache",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "history homework",
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "I lost",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "team photos",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "missed the bus",
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "the cinema",
+          "tag": "T"
+        },
+        {
+          "num": 15,
+          "answer": "football",
+          "tag": "T"
+        },
+        {
+          "num": 16,
+          "answer": "a sandwich",
+          "tag": "A"
+        },
+        {
+          "num": 17,
+          "answer": "shopping centre",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "title": "Q16",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 16. What does the girl want the boy to do?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q16.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "I'm hungry. Shall we ask Mum if we can have {{1}}?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "OK, I've just got to {{2}} first."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Do you want help with it? I'm {{3}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Thanks, but it's not hard. Pass me {{4}}. I'll check my spelling, then I'll be ready. I'd love {{5}} if you're {{6}}..."
+        },
+        {
+          "speaker": "Boy",
+          "text": "OK, hold on a moment."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "a pizza",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "finish my homework",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "good at history",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "my phone",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "some juice",
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "not doing anything",
+          "tag": "S"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "title": "Q17",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 17. What should the girl try to do in the future?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q17.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "What do I need to get better at next term, Mr Howard?"
+        },
+        {
+          "speaker": "Man",
+          "text": "You've {{7}} this term, Mary. Your homework's always been {{8}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Man",
+          "text": "And you always say {{9}} when we're discussing things. But... {{10}} it takes you a bit {{11}} to finish an exercise."
+        },
+        {
+          "speaker": "Girl",
+          "text": "OK, I'll try to {{12}} that."
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "answer": "worked very hard",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "done on time",
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "something interesting",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "sometimes",
+          "tag": "S"
+        },
+        {
+          "num": 11,
+          "answer": "too long",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "do something about",
+          "tag": "S"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "title": "Q18",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 18. Why did she choose this bag?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q18.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "Is that a new bag?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes, do you like it? I wasn't sure about getting {{13}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "So, why did you get it?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "It was the {{14}} and the {{15}} was great. {{16}} not too bad, is it? Unfortunately, it's {{17}} for my books. Maybe it'll be OK for my swimming kit though."
+        }
+      ],
+      "items": [
+        {
+          "num": 13,
+          "answer": "a green one",
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "only one left",
+          "tag": "T"
+        },
+        {
+          "num": 15,
+          "answer": "discount",
+          "tag": "A"
+        },
+        {
+          "num": 16,
+          "answer": "The colour's",
+          "altAnswers": [
+            "The colours"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 17,
+          "answer": "slightly too small",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "title": "Q19",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 19. Why does the girl want to give her jacket to her cousin?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q19.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "Can I give my blue jacket to my cousin?"
+        },
+        {
+          "speaker": "Mum",
+          "text": "The one with the {{18}}?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "That's right, {{19}} since I got it. Soon it'll look as if I've borrowed it from my {{20}}!"
+        },
+        {
+          "speaker": "Mum",
+          "text": "Don't you like {{21}}?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I do. But I'd like to get {{22}}, probably the same colour though."
+        }
+      ],
+      "items": [
+        {
+          "num": 18,
+          "answer": "tiny pockets",
+          "tag": "T"
+        },
+        {
+          "num": 19,
+          "answer": "I've grown",
+          "tag": "A"
+        },
+        {
+          "num": 20,
+          "answer": "little sister",
+          "tag": "A"
+        },
+        {
+          "num": 21,
+          "answer": "the colour",
+          "tag": "T"
+        },
+        {
+          "num": 22,
+          "answer": "a new one",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "title": "Q20",
+      "type": "listening-gap",
+      "questions": 7,
+      "heading": "Question 20. What did he enjoy most about the lesson?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q20.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "How was geography today, Nick?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Good. We watched {{23}} about deserts. {{24}}. Then we {{25}} to find out all we could about one particular desert. Ours was the Sahara. I {{26}} and the others {{27}} for information. It was fun and I felt {{28}} because what I did {{29}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 23,
+          "answer": "a video",
+          "tag": "T"
+        },
+        {
+          "num": 24,
+          "answer": "That was OK",
+          "tag": "S"
+        },
+        {
+          "num": 25,
+          "answer": "worked in groups",
+          "tag": "T"
+        },
+        {
+          "num": 26,
+          "answer": "drew a map",
+          "tag": "A"
+        },
+        {
+          "num": 27,
+          "answer": "looked online",
+          "tag": "T"
+        },
+        {
+          "num": 28,
+          "answer": "really proud",
+          "tag": "S"
+        },
+        {
+          "num": 29,
+          "answer": "looked great",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q21-25",
+      "title": "Q21‑25",
+      "type": "listening-gap",
+      "questions": 13,
+      "heading": "Questions 21–25. What activity did each friend do?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs2-test1/q21-25.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "All my friends were really busy this weekend!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "What did Alec do?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "He finished his school {{1}}!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Great!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Angela did something more interesting. She's {{2}}, so she practised all weekend. They use a room above {{3}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Oh yeah, she told me. And what about Marvin – doesn't he usually {{4}} at the weekend?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Yes, {{5}} he went away to stay with {{6}} and grandad, so he couldn't."
+        },
+        {
+          "speaker": "Girl",
+          "text": "What about Diane?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "She had to go and choose {{7}} for her dad's birthday, so she went to a {{8}}. She wanted to get him some {{9}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Nice!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Gavin visited {{10}}. It was built in the 14th century, he said. And they were lucky, because there was a free {{11}} while they were there."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yeah, he told me. What did Lucy do?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Her grandparents were staying at her house. She {{12}} to the swimming pool, but her grandmother wanted to {{13}}. So that's what they did – the whole weekend!"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "history project",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "in a band",
+          "tag": "A"
+        },
+        {
+          "num": 3,
+          "answer": "a shop",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "go swimming",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "but this weekend",
+          "tag": "S"
+        },
+        {
+          "num": 6,
+          "answer": "his granny",
+          "tag": "A"
+        },
+        {
+          "num": 7,
+          "answer": "a present",
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "department store",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "cooking things",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "a castle",
+          "tag": "A"
+        },
+        {
+          "num": 11,
+          "answer": "jazz concert",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "wanted to go",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "play chess",
+          "tag": "A"
+        }
+      ]
+    }
+  ]
+}
