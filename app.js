@@ -4242,7 +4242,8 @@ function renderListeningGap(part) {
     const blankHtml = num => {
         const i = idxByNum[num];
         const it = part.items[i];
-        const label = `<span class="font-bold text-slate-400 mr-1" style="font-size:20px">(${num})</span>`;
+        const label = `<span class="font-bold text-slate-400 mr-1" style="font-size:20px">(${num})</span>`
+            + (it.prefix ? `<span class="font-bold text-slate-700 mr-1" style="font-size:20px">${gapEsc(it.prefix)}</span>` : '');
         if (review) {
             const ok = matchAnswerList(answers[i], [it.answer, ...(it.altAnswers || [])]);
             const t = TAGS[it.tag] || TAGS.A;

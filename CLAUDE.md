@@ -152,3 +152,4 @@
 - Tests: KFS - Test 1-4 (ids test-1..4, audio test{N}/), KFS2 - Test 1-4 (ids kfs2-test-1..4, audio kfs2-test{N}/); title = test name, shown on result card and Sheet
 - Audio path: `{media}/audio/a2-key-gap-filling/<test folder>/q{n}.mp3`
 - Speed buttons 0.75×–1.25× (saved in localStorage `gap_speed`); audio can be replayed
+- Prices: students have no "£" key — put "£" as the item `prefix` (shown before the gap) and store only the amount as the answer, e.g. `{"prefix": "£", "answer": "6.50", "altAnswers": ["six pounds fifty", ...]}`. Same rule for every fill-in exercise: "£" goes in the label/prefix, never in the answer

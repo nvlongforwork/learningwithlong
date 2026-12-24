@@ -404,19 +404,25 @@
         },
         {
           "num": 10,
-          "answer": "three pounds fifty",
+          "prefix": "£",
+          "answer": "3.50",
           "altAnswers": [
-            "3.50",
-            "£3.50"
+            "three pounds fifty",
+            "3 pounds 50",
+            "3,50",
+            "three fifty"
           ],
           "tag": "T"
         },
         {
           "num": 11,
-          "answer": "six pounds thirty",
+          "prefix": "£",
+          "answer": "6.30",
           "altAnswers": [
-            "6.30",
-            "£6.30"
+            "six pounds thirty",
+            "6 pounds 30",
+            "6,30",
+            "six thirty"
           ],
           "tag": "A"
         }

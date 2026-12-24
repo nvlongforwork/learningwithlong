@@ -224,12 +224,13 @@
       "items": [
         {
           "num": 15,
-          "answer": "six pounds fifty",
+          "prefix": "£",
+          "answer": "6.50",
           "altAnswers": [
+            "six pounds fifty",
             "6 pounds 50",
-            "6.50",
-            "£6,50",
-            "£6.50"
+            "6,50",
+            "six fifty"
           ],
           "tag": "A"
         },
@@ -245,13 +246,12 @@
         },
         {
           "num": 18,
-          "answer": "eight seventy-five",
+          "prefix": "£",
+          "answer": "8.75",
           "altAnswers": [
-            "8 75",
-            "8.75",
-            "eight seventy five",
-            "eight seventyfive",
-            "£8.75"
+            "eight seventy-five",
+            "8,75",
+            "eight pounds seventy-five"
           ],
           "tag": "T"
         },
