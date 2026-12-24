@@ -1,0 +1,1165 @@
+{
+  "type": "reading-test",
+  "title": "Gap Filling – Test 1 (Listening)",
+  "skillLabel": "Listening",
+  "parts": [
+    {
+      "id": "q1",
+      "title": "Q1",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 1. How did Stan and his dad get home from the concert?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q1.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "How was the concert, Stan? You look tired!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I am. It was great, but Dad and I got home really late."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Isn't there a {{1}} near the concert hall?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "There is, but there are {{2}} after 10 o'clock. And the taxis were {{3}}, so we {{4}}. It took so long! {{5}} I'll wait for a taxi!"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "train station",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "no trains",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "all busy",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "got a bus",
+          "tag": "A"
+        },
+        {
+          "num": 5,
+          "answer": "Next time",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Which two kinds of transport did they NOT use? Why?",
+          "a": "The train (no trains after 10 o'clock) and a taxi (all busy). “Next time” là dự định cho lần sau, không phải tối hôm đó."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "title": "Q2",
+      "type": "listening-gap",
+      "questions": 4,
+      "heading": "Question 2. What's the girl forgotten?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q2.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "Why are you back home so soon? You should be on your way to the swimming pool!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I know, Dad. But I forgot something."
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, do you need {{6}} for the bus?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Thanks, but I've {{7}}. When I got to the pool, I looked for my {{8}} in my bag, but I {{9}} my towel!"
+        }
+      ],
+      "items": [
+        {
+          "num": 6,
+          "answer": "more money",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "got enough",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "swimming costume",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "only had",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "What does her dad think she needs? Is he right?",
+          "a": "Money for the bus. No, she's got enough."
+        },
+        {
+          "q": "What was in her bag?",
+          "a": "Only her towel. Khăn được nhắc đến nhưng không bị quên."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "title": "Q3",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 3. What will the boy do first after he gets home from school?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q3.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "We're going to stay with my cousins tomorrow."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Are you all ready to go?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Almost. {{10}} has to pick up the train tickets, and {{11}} I get in after lessons I have to help {{12}} for the journey."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Have you packed?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I've {{13}}. I won't need many clothes and I can do it {{14}}."
+        }
+      ],
+      "items": [
+        {
+          "num": 10,
+          "answer": "Dad",
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "as soon as",
+          "tag": "S"
+        },
+        {
+          "num": 12,
+          "answer": "make sandwiches",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "almost finished",
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "later tonight",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Who will get the tickets?",
+          "a": "His dad. Đúng việc nhưng sai người."
+        },
+        {
+          "q": "When will the boy finish packing?",
+          "a": "Later tonight. Đúng người nhưng sai thời điểm."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "title": "Q4",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 4. Where did the girl find her phone?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q4.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "I couldn't find my phone for four days. I looked everywhere. I {{15}} my phone to school, but I even {{16}} my classroom desk!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Bad luck!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "It was {{17}} in the back of my {{18}}. I saw it when he gave me a lift to school this morning."
+        },
+        {
+          "speaker": "Boy",
+          "text": "{{19}} it fell out of your bag!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yeah, maybe."
+        }
+      ],
+      "items": [
+        {
+          "num": 15,
+          "answer": "never take",
+          "tag": "T"
+        },
+        {
+          "num": 16,
+          "answer": "looked in",
+          "tag": "T"
+        },
+        {
+          "num": 17,
+          "answer": "actually",
+          "tag": "S"
+        },
+        {
+          "num": 18,
+          "answer": "dad's car",
+          "altAnswers": [
+            "dads car"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 19,
+          "answer": "Maybe",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Was the phone in her desk?",
+          "a": "No. Bàn học là nơi đã tìm, không phải nơi tìm thấy."
+        },
+        {
+          "q": "Are they sure about the bag?",
+          "a": "No. “Maybe” chỉ là phỏng đoán."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "title": "Q5",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 5. Where are the two friends going to go first today?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q5.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "So, {{20}} going to the museum before it gets too busy?"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Maybe we could go to the {{21}} we go there? It's {{22}} to be inside a museum right now."
+        },
+        {
+          "speaker": "Man",
+          "text": "Alright, but we've got to use our {{23}} by today."
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let's do that {{24}} we finish visiting the museum."
+        },
+        {
+          "speaker": "Man",
+          "text": "Sure."
+        }
+      ],
+      "items": [
+        {
+          "num": 20,
+          "answer": "how about",
+          "tag": "T"
+        },
+        {
+          "num": 21,
+          "answer": "castle before",
+          "tag": "A"
+        },
+        {
+          "num": 22,
+          "answer": "too sunny",
+          "tag": "T"
+        },
+        {
+          "num": 23,
+          "answer": "theatre tickets",
+          "tag": "T"
+        },
+        {
+          "num": 24,
+          "answer": "after",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Write the three places in order: 1st, 2nd, 3rd.",
+          "a": "1 castle, 2 museum, 3 theatre. Museum được nhắc trước nhưng không đi trước."
+        }
+      ]
+    },
+    {
+      "id": "q6-10",
+      "title": "Q6‑10",
+      "type": "listening-gap",
+      "questions": 15,
+      "heading": "Questions 6–10. Radio camp for teenagers",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q6-10.mp3",
+      "lines": [
+        {
+          "speaker": "Man",
+          "text": "This year's Radio Camp is going to be at our radio station on 102 Golden Street."
+        },
+        {
+          "speaker": "Man",
+          "text": "Our popular three-week summer camps are already getting full! We start on {{1}}, but if you {{2}} then, there's another camp starting on {{3}}, and the last one's on {{4}}.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "At camp, we'll teach you how to use radio equipment and to {{5}} for young actors. This summer you {{6}} how to write about the {{7}}.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "You'll meet the {{8}}, Luke Berry, and a very {{9}} who've just finished a world tour! We'll tell you who it is when you join.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "Everyone gets a {{10}} to wear at camp. All you {{11}} are your own {{12}} and some great ideas. And wear comfortable clothes like sneakers and shorts.",
+          "cont": true
+        },
+        {
+          "speaker": "Man",
+          "text": "If you book before midnight, you'll get a discount! ${{13}} is the {{14}}, but now it's half-price – ${{15}}. To get this special offer, visit our website.",
+          "cont": true
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "June 25th",
+          "altAnswers": [
+            "25 June",
+            "25th June",
+            "25th of June",
+            "June 25",
+            "June the 25th"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 2,
+          "answer": "can't come",
+          "altAnswers": [
+            "can not come",
+            "cannot come"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "July 16th",
+          "altAnswers": [
+            "16 July",
+            "16th July",
+            "16th of July",
+            "July 16"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "August 6th",
+          "altAnswers": [
+            "6 August",
+            "6th August",
+            "6th of August",
+            "August 6"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "write a play",
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "won't learn",
+          "altAnswers": [
+            "will not learn"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "news",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "local journalist",
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "well-known band",
+          "altAnswers": [
+            "well known band",
+            "wellknown band"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 10,
+          "answer": "T-shirt",
+          "altAnswers": [
+            "T shirt",
+            "Tshirt"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 11,
+          "answer": "need to bring",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "snacks",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "476",
+          "altAnswers": [
+            "$476",
+            "476 dollars"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "usual price",
+          "tag": "T"
+        },
+        {
+          "num": 15,
+          "answer": "238",
+          "altAnswers": [
+            "$238",
+            "238 dollars"
+          ],
+          "tag": "A"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "When does the first camp start? What are the other two dates?",
+          "a": "June 25th. July 16th và August 6th là các trại sau."
+        },
+        {
+          "q": "What will students NOT learn to write about?",
+          "a": "The news."
+        },
+        {
+          "q": "Why isn't Luke Berry the answer to “Meet world famous …”?",
+          "a": "He's local, not world famous. Ban nhạc vừa đi lưu diễn vòng quanh thế giới."
+        },
+        {
+          "q": "What does the camp give students? What do students bring?",
+          "a": "It gives a T-shirt. Students bring snacks and ideas."
+        },
+        {
+          "q": "How much is it if you book today?",
+          "a": "$238. $476 là giá thường."
+        }
+      ]
+    },
+    {
+      "id": "q11-15",
+      "title": "Q11‑15",
+      "type": "listening-gap",
+      "questions": 19,
+      "heading": "Questions 11–15. Edward and Michaela talk about dance classes",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q11-15.mp3",
+      "lines": [
+        {
+          "speaker": "Michaela",
+          "text": "Hi, Edward, do you go to the dance school for your dance classes?"
+        },
+        {
+          "speaker": "Edward",
+          "text": "Hi, Michaela. They're {{1}} there. My classes were at the sports centre {{2}}, but they {{3}} the {{4}}."
+        },
+        {
+          "speaker": "Michaela",
+          "text": "Oh, OK."
+        },
+        {
+          "speaker": "Edward",
+          "text": "And how often do you have classes?"
+        },
+        {
+          "speaker": "Michaela",
+          "text": "{{5}} a week, and it's an {{6}} course."
+        },
+        {
+          "speaker": "Edward",
+          "text": "You've been to {{7}} classes already, haven't you?"
+        },
+        {
+          "speaker": "Michaela",
+          "text": "That's right. Is your teacher good?"
+        },
+        {
+          "speaker": "Edward",
+          "text": "She quickly shows us what to do {{8}} explaining, which is OK most of the time. She {{9}} when we make mistakes, but in a nice way! And, what's {{10}}, if you do something well, you get a little packet of {{11}}."
+        },
+        {
+          "speaker": "Michaela",
+          "text": "Oh, nice!"
+        },
+        {
+          "speaker": "Edward",
+          "text": "What do you wear for your classes?"
+        },
+        {
+          "speaker": "Michaela",
+          "text": "When I wore shorts and a T-shirt, they {{12}} enough, and trainers and a sweater {{13}} for dancing in, so I just wear comfortable {{14}} and a shirt."
+        },
+        {
+          "speaker": "Edward",
+          "text": "Me too."
+        },
+        {
+          "speaker": "Michaela",
+          "text": "Do you enjoy your classes?"
+        },
+        {
+          "speaker": "Edward",
+          "text": "Yes. Remembering the different dances {{15}}, but I {{16}} have fun with my {{17}}. I {{18}} I could choose the music – it's {{19}}!"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "too expensive",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "last year",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "moved to",
+          "tag": "S"
+        },
+        {
+          "num": 4,
+          "answer": "college",
+          "tag": "A"
+        },
+        {
+          "num": 5,
+          "answer": "Once",
+          "altAnswers": [
+            "one"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "eight-week",
+          "altAnswers": [
+            "8 week",
+            "8-week",
+            "eight week",
+            "eightweek"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "four",
+          "altAnswers": [
+            "4"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "instead of",
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "laughs",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "really nice",
+          "tag": "S"
+        },
+        {
+          "num": 11,
+          "answer": "sweets",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "weren't warm",
+          "altAnswers": [
+            "were not warm"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "aren't good",
+          "altAnswers": [
+            "are not good"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "trousers",
+          "tag": "A"
+        },
+        {
+          "num": 15,
+          "answer": "isn't easy",
+          "altAnswers": [
+            "is not easy"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 16,
+          "answer": "always",
+          "tag": "S"
+        },
+        {
+          "num": 17,
+          "answer": "classmates",
+          "tag": "A"
+        },
+        {
+          "num": 18,
+          "answer": "wish",
+          "tag": "T"
+        },
+        {
+          "num": 19,
+          "answer": "not very good",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "(Q11) Where are Edward's classes now? Which two places are wrong?",
+          "a": "At the college. Dance school quá đắt, sports centre là năm ngoái."
+        },
+        {
+          "q": "(Q12) How many weeks ago did Michaela start? How do you know?",
+          "a": "Four weeks ago. Mỗi tuần 1 buổi, đã học 4 buổi. 8 tuần là độ dài cả khóa."
+        },
+        {
+          "q": "(Q13) Does Edward say the teacher is funny? Why does he like her?",
+          "a": "No, she laughs when students make mistakes. Em thích vì được tặng kẹo. Cô cũng không giải thích nhiều (instead of explaining)."
+        },
+        {
+          "q": "(Q14) Why doesn't Michaela wear shorts?",
+          "a": "They weren't warm enough."
+        },
+        {
+          "q": "(Q15) What does Edward enjoy most? Which two things are not so good?",
+          "a": "Being with his friends. Nhớ điệu nhảy thì khó, nhạc thì không hay."
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "title": "Q16",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 16. Why did the girl choose the bag?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q16.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "Did you manage to get Ben's birthday present?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes, I {{1}} a towel he can use after swimming, but they were all very {{2}}. I {{3}} a football poster, but the ones in the shop were {{4}} and his room's small."
+        },
+        {
+          "speaker": "Boy",
+          "text": "What did you get?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "A bag! He {{5}} anything to put his sports kit in."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Great choice!"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "wanted to get",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "expensive",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "thought about",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "enormous",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "hasn't got",
+          "altAnswers": [
+            "has not got"
+          ],
+          "tag": "A"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Why didn't the girl buy the towel? Why didn't she buy the poster?",
+          "a": "The towels were too expensive. The posters were too big. Giá và kích cỡ nói về hai món này, không nói về cái túi."
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "title": "Q17",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 17. Why doesn't the boy buy the computer game now?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q17.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "How about this computer game? It's £45."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I really {{6}} it at my friend's house. But that's {{7}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "But it's {{8}}! I {{9}} it from my cousin and didn't want to give it back!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I'd love to get it, and then we can play it for as long as we like. But I'll have to {{10}} for it."
+        }
+      ],
+      "items": [
+        {
+          "num": 6,
+          "answer": "loved playing",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "too much",
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "worth it",
+          "tag": "T"
+        },
+        {
+          "num": 9,
+          "answer": "borrowed",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "save up",
+          "tag": "A"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Who got the game from a cousin: the boy or the girl?",
+          "a": "The girl. Đúng việc nhưng sai người."
+        },
+        {
+          "q": "The boy has played the game before. Is that why he doesn't buy it?",
+          "a": "No. Điều này đúng nhưng không phải lý do. Lý do là giá."
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "title": "Q18",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 18. Where are the two friends?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q18.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "What a fantastic view! You can see all the way {{11}} to the lake."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Look at the sheep we {{12}} when we were near the farm! They look like white flowers from {{13}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "You know, I wanted to stop when we {{14}} the wood, but I'm glad we {{15}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "So am I."
+        }
+      ],
+      "items": [
+        {
+          "num": 11,
+          "answer": "down the valley",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "passed",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "up here",
+          "tag": "A"
+        },
+        {
+          "num": 14,
+          "answer": "came out of",
+          "tag": "T"
+        },
+        {
+          "num": 15,
+          "answer": "kept going",
+          "tag": "A"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Are they at the farm now? Are they in the wood now? How do you know?",
+          "a": "No, they passed the farm and came out of the wood (thì quá khứ). Now they are high up, on a mountain."
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "title": "Q19",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 19. What's Kate's father going to do?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q19.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "Have you seen this advert, Dad?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Which advert? … No, I haven't. I {{16}} read magazines."
+        },
+        {
+          "speaker": "Girl",
+          "text": "It says one lucky reader and their family can {{17}} to Canada to see where they film my favourite TV series. You have to be {{18}} to take part."
+        },
+        {
+          "speaker": "Man",
+          "text": "Then I'll {{19}} on the form. I'd {{20}} Canada."
+        }
+      ],
+      "items": [
+        {
+          "num": 16,
+          "answer": "hardly ever",
+          "tag": "T"
+        },
+        {
+          "num": 17,
+          "answer": "win a trip",
+          "tag": "A"
+        },
+        {
+          "num": 18,
+          "answer": "over eighteen",
+          "altAnswers": [
+            "over 18"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 19,
+          "answer": "put my name",
+          "tag": "A"
+        },
+        {
+          "num": 20,
+          "answer": "love to visit",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Why can't Kate do it herself?",
+          "a": "She isn't over eighteen, nên bố điền đơn."
+        },
+        {
+          "q": "Is her father booking a holiday?",
+          "a": "No. Chuyến đi là giải thưởng, bố chưa trúng và không đặt chuyến nào."
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "title": "Q20",
+      "type": "listening-gap",
+      "questions": 4,
+      "heading": "Question 20. What did the boy do last weekend?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q20.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "How was your weekend? Did you buy that book you need for school?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I {{21}}, but Jack {{22}} me on Saturday. He was absent from school last week, so he needed to borrow my notes. It was {{23}} to go out afterwards."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Never mind, I'm passing that shop later, so I {{24}} it for you."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Thanks."
+        }
+      ],
+      "items": [
+        {
+          "num": 21,
+          "answer": "was going to",
+          "tag": "T"
+        },
+        {
+          "num": 22,
+          "answer": "came to see",
+          "tag": "A"
+        },
+        {
+          "num": 23,
+          "answer": "too late",
+          "tag": "A"
+        },
+        {
+          "num": 24,
+          "answer": "can get",
+          "tag": "T"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Did the boy buy the book?",
+          "a": "No. “Was going to” là định làm nhưng không làm."
+        },
+        {
+          "q": "Who visited whom?",
+          "a": "Jack visited the boy. Cậu bé ở nhà, không đến thăm ai."
+        }
+      ]
+    },
+    {
+      "id": "q21-25",
+      "title": "Q21‑25",
+      "type": "listening-gap",
+      "questions": 12,
+      "heading": "Questions 21–25. What will each person bring on the trip?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/test1/q21-25.mp3",
+      "lines": [
+        {
+          "speaker": "Beth",
+          "text": "It's only two days before the class trip, Jack!"
+        },
+        {
+          "speaker": "Jack",
+          "text": "Yes. Everyone's agreed what they're going to bring. I'm bringing my good camera, so we can get some group photos."
+        },
+        {
+          "speaker": "Beth",
+          "text": "Great. And I know Edward's bringing something to {{1}} all the stuff {{2}}, which'll be really helpful."
+        },
+        {
+          "speaker": "Jack",
+          "text": "Good idea. And what about you, Beth?"
+        },
+        {
+          "speaker": "Beth",
+          "text": "Well, I think it'll be nice to have some music. I've {{3}} pack a small {{4}} because my guitar's {{5}}."
+        },
+        {
+          "speaker": "Jack",
+          "text": "Yes, of course. And Dan's {{6}} bring some things for playing games, some {{7}}, I think."
+        },
+        {
+          "speaker": "Beth",
+          "text": "That'll be great, but not everyone wants to do activities that make you tired."
+        },
+        {
+          "speaker": "Jack",
+          "text": "Yolanda's thought of that! She has lots of {{8}}, which we can all share."
+        },
+        {
+          "speaker": "Beth",
+          "text": "Good idea. And I was talking to Gordon about {{9}} bringing a board game. What do you think?"
+        },
+        {
+          "speaker": "Jack",
+          "text": "{{10}}, I discussed that with him and we thought we should have something where everyone takes part, {{11}} in teams. So he's {{12}} and bring that."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "carry",
+          "tag": "A"
+        },
+        {
+          "num": 2,
+          "answer": "to eat",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "decided to",
+          "tag": "S"
+        },
+        {
+          "num": 4,
+          "answer": "drum",
+          "tag": "A"
+        },
+        {
+          "num": 5,
+          "answer": "too heavy",
+          "tag": "T"
+        },
+        {
+          "num": 6,
+          "answer": "offered to",
+          "tag": "S"
+        },
+        {
+          "num": 7,
+          "answer": "bats and balls",
+          "tag": "A"
+        },
+        {
+          "num": 8,
+          "answer": "art equipment",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "maybe",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "Actually",
+          "tag": "S"
+        },
+        {
+          "num": 11,
+          "answer": "answering questions",
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "going to prepare",
+          "tag": "S"
+        }
+      ],
+      "trapCheck": [
+        {
+          "q": "Is Edward bringing food?",
+          "a": "No, he's bringing a bag for the food."
+        },
+        {
+          "q": "Is Beth bringing her guitar? Why / Why not?",
+          "a": "No, it's too heavy. She's bringing a drum."
+        },
+        {
+          "q": "Is “sports equipment” the answer for Yolanda? Why / Why not?",
+          "a": "No, she has art equipment (pencils and paints). Đừng chọn chỉ vì nghe thấy “equipment”. Sports equipment là của Dan."
+        },
+        {
+          "q": "Is Gordon bringing a board game? Which word tells you?",
+          "a": "No, a quiz. “Maybe” là ý tưởng, “Actually” báo đổi ý."
+        }
+      ]
+    }
+  ]
+}

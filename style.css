@@ -202,3 +202,12 @@ mark.hl-green { background: #bbf7d0; padding: 0 2px; border-radius: 3px; }
         display: none !important;
     }
 }
+
+/* Gap Filling: speaker name above the line on phones */
+/* Gap Filling: audio bar stays in view on wide screens only */
+.gap-player { position: sticky; top: 8px; z-index: 10; }
+@media (max-width: 600px) {
+    .gap-player { position: static; }
+    .gap-line { flex-direction: column; gap: 0; }
+    .gap-line > span:first-child:empty { display: none; }
+}

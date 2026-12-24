@@ -98,6 +98,9 @@ const materialsData = [
             { id: 'test-4', name: 'Test 4', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
             { id: 'test-5', name: 'Test 5', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
+        ]},
+        { id: 'gap-filling', name: 'Gap Filling', subfolders: [
+            { id: 'test-1', name: 'Test 1 – Listening' }
         ]}
     ] },
     { id: 'b1-preliminary', name: 'B1 Preliminary', description: 'Nắm vững các kiến thức cơ bản ngôn ngữ (PET).', color: '#C45341' },
@@ -2097,7 +2100,7 @@ function wordToDigit(s) { return s.replace(/\b(zero|one|two|three|four|five|six|
 function digitToWord(s) { return s.replace(/\b(\d+)\b/g, m => digitWords[m] || m); }
 const _aM={'pre-a1-starters':'S','a1-movers':'M','a2-flyers':'F','a2-key':'K','b1-preliminary':'B','compact-a2-key':'C','compact-b1-preliminary':'P','moet-6':'V','vocabulary':'Y'};
 const _aMR=Object.fromEntries(Object.entries(_aM).map(([k,v])=>[v,k]));
-const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6','starters':'st','movers':'mv','flyers':'fl'};
+const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6','gap-filling':'gf','starters':'st','movers':'mv','flyers':'fl'};
 const _aFR=Object.fromEntries(Object.entries(_aF).map(([k,v])=>[v,k]));
 const _aSP=[['reading-part-','r'],['listening-part-','l'],['writing-part-','w'],['speaking-part-','s'],['rw-part-','p'],['test-','t'],['unit-','u'],['de-','d']];
 function _aSC(s){for(const[f,c]of _aSP){if(s.startsWith(f))return c+s.slice(f.length);}return s;}
@@ -2209,7 +2212,7 @@ function findFirstUnansweredReading(data) {
         else if (part.type === 'story-fill') { if (ans.blanks.some(a => !a.trim()) || (part.titleQuestion && ans.title < 0)) return i; }
         else if (part.type === 'story-write' || part.type === 'picture-write') { if (ans.some(a => !a.trim())) return i; }
         else if (part.type === 'fill-blank-reading') { if (ans.some(a => Array.isArray(a) ? a.some(v => !v.trim()) : !a.trim())) return i; }
-        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'word-box-fill' || part.type === 'reading-match-persons' || part.type === 'picture-story-write' || part.type === 'free-writing' || part.type === 'drag-match-letters') { if (ans.some(a => typeof a === 'string' && !a.trim())) return i; }
+        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'word-box-fill' || part.type === 'reading-match-persons' || part.type === 'picture-story-write' || part.type === 'free-writing' || part.type === 'drag-match-letters' || part.type === 'listening-gap') { if (ans.some(a => typeof a === 'string' && !a.trim())) return i; }
         else if (part.type === 'multiple-choice-abc') { if (ans.some(a => a < 0)) return i; }
         else if (part.type === 'fill-blank') { if (ans.some(a => typeof a === 'string' && !a.trim())) return i; }
     }
@@ -3420,7 +3423,7 @@ function openReadingTest(data, title) {
             readingAnswers[i] = Array(total).fill('');
         } else if (part.type === 'picture-write') {
             readingAnswers[i] = part.items.map(() => '');
-        } else if (part.type === 'sentence-transform' || part.type === 'error-correction') {
+        } else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'listening-gap') {
             readingAnswers[i] = part.items.map(() => '');
         } else if (part.type === 'fill-blank-reading') {
             if (part.passage || part.storyParts) {
@@ -3548,6 +3551,7 @@ function renderReadingPart() {
     else if (part.type === 'multiple-choice-abc') renderWorkbookListening(part);
     else if (part.type === 'drag-match-letters') renderWorkbookDragLetters(part);
     else if (part.type === 'fill-blank') renderWorkbookFillBlank(part);
+    else if (part.type === 'listening-gap') renderListeningGap(part);
 }
 
 // --- Part 1: Definition Match ---
@@ -4141,6 +4145,87 @@ function renderSentenceTransform(part) {
     if (hasImage) html += `</div></div>`;
     html += `</div>`;
     content.innerHTML = html;
+}
+
+// --- Gap Filling: listen to a script and fill the gaps (one tab per question) ---
+const GAP_SPEEDS = [0.75, 0.85, 1, 1.1, 1.25];
+function gapEsc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function getGapSpeed() { const v = parseFloat(localStorage.getItem('gap_speed')); return GAP_SPEEDS.includes(v) ? v : 1; }
+function setGapSpeed(v) {
+    try { localStorage.setItem('gap_speed', String(v)); } catch (e) {}
+    const a = document.getElementById('gap-audio');
+    if (a) { a.defaultPlaybackRate = v; a.playbackRate = v; a.preservesPitch = true; a.webkitPreservesPitch = true; }
+    document.querySelectorAll('.gap-speed-btn').forEach(b => {
+        const on = parseFloat(b.dataset.v) === v;
+        b.style.background = on ? 'var(--theme-color, #2B7A8C)' : 'white';
+        b.style.color = on ? 'white' : '#334155';
+        b.style.borderColor = on ? 'var(--theme-color, #2B7A8C)' : '#cbd5e1';
+    });
+}
+function gapReplay(sec) {
+    const a = document.getElementById('gap-audio');
+    if (!a) return;
+    a.currentTime = Math.max(0, a.currentTime - sec);
+    if (a.paused) a.play().catch(() => {});
+}
+function renderListeningGap(part) {
+    const content = document.getElementById('reading-content');
+    const answers = readingAnswers[activeReadingPart];
+    const review = readingCanReview;
+    const idxByNum = {};
+    part.items.forEach((it, i) => { idxByNum[it.num] = i; });
+    const TAGS = { A: ['#16a34a', '#dcfce7', 'Từ dẫn đến đáp án'], T: ['#dc2626', '#fee2e2', 'Bẫy / từ gây nhiễu'], S: ['#2563eb', '#dbeafe', 'Dấu hiệu sắp có đáp án'] };
+    const speakerColors = ['#0f766e', '#9333ea', '#c2410c', '#1d4ed8'];
+    const speakers = [...new Set(part.lines.map(l => l.speaker))];
+
+    const blankHtml = num => {
+        const i = idxByNum[num];
+        const it = part.items[i];
+        const label = `<span class="font-bold text-slate-400 mr-1" style="font-size:20px">(${num})</span>`;
+        if (review) {
+            const ok = matchAnswerList(answers[i], [it.answer, ...(it.altAnswers || [])]);
+            const t = TAGS[it.tag] || TAGS.A;
+            return `<span class="inline-flex flex-wrap items-baseline gap-1 align-baseline">${label}`
+                + `<span class="px-2 rounded-lg font-semibold ${ok ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700 line-through'}" style="font-size:20px">${gapEsc(answers[i]) || '—'}</span>`
+                + (ok ? '' : `<span class="px-2 rounded-lg font-bold text-green-700 bg-green-50" style="font-size:20px">${gapEsc(it.answer)}</span>`)
+                + `<span title="${t[2]}" class="rounded-md font-bold px-1.5" style="font-size:20px;color:${t[0]};background:${t[1]}">${it.tag}</span></span>`;
+        }
+        return `<span class="inline-flex items-baseline align-baseline">${label}<input type="text" class="gap-input" value="${gapEsc(answers[i])}" ${readingSubmitted ? 'readonly' : `oninput="readingAnswers[${activeReadingPart}][${i}]=this.value"`} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Gap ${num}" style="width:170px;max-width:60vw;font-size:20px;padding:2px 10px;border:none;border-bottom:3px solid var(--theme-color, #2B7A8C);background:#f8fafc;border-radius:8px 8px 0 0;outline:none"></span>`;
+    };
+
+    const speed = getGapSpeed();
+    let html = `<div class="w-full max-w-4xl mx-auto">
+        <p class="text-slate-500 italic mb-3" style="font-size:20px"><i class="fa-solid fa-info-circle mr-1"></i> ${gapEsc(part.instructions)}</p>
+        <h3 class="font-bold text-slate-800 mb-4" style="font-size:24px">${gapEsc(part.heading)}</h3>
+        <div class="gap-player bg-white rounded-2xl border shadow-sm p-4 mb-5">
+            <audio id="gap-audio" controls preload="metadata" controlsList="nodownload noplaybackrate" src="${gapEsc(part.audio)}" style="width:100%"></audio>
+            <div class="flex flex-wrap items-center gap-2 mt-3" style="font-size:20px">
+                <span class="font-semibold text-slate-600 mr-1"><i class="fa-solid fa-gauge-high mr-1"></i>Tốc độ:</span>
+                ${GAP_SPEEDS.map(v => `<button type="button" class="gap-speed-btn rounded-xl font-bold border-2 px-3 py-1" data-v="${v}" onclick="setGapSpeed(${v})" style="font-size:20px">${v === 1 ? '1×' : v + '×'}</button>`).join('')}
+                <button type="button" onclick="gapReplay(5)" class="rounded-xl font-bold border-2 border-slate-300 px-3 py-1 ml-auto bg-white text-slate-700" style="font-size:20px" title="Nghe lại 5 giây"><i class="fa-solid fa-rotate-left mr-1"></i>5s</button>
+            </div>
+        </div>`;
+    if (review) {
+        html += `<div class="flex flex-wrap gap-3 mb-4" style="font-size:20px">${Object.entries(TAGS).map(([k, t]) => `<span class="inline-flex items-center gap-2"><span class="rounded-md font-bold px-1.5" style="color:${t[0]};background:${t[1]}">${k}</span>${t[2]}</span>`).join('')}</div>`;
+    }
+    html += `<div class="bg-white rounded-2xl border shadow-sm p-5 space-y-3 text-slate-700" style="font-size:20px;line-height:2.1">`;
+    part.lines.forEach(ln => {
+        const color = speakerColors[speakers.indexOf(ln.speaker) % speakerColors.length];
+        const body = gapEsc(ln.text).replace(/\{\{(\d+)\}\}/g, (m, n) => blankHtml(Number(n)));
+        html += `<div class="gap-line flex gap-3"><span class="font-bold shrink-0" style="min-width:90px;color:${color}">${ln.cont ? '' : gapEsc(ln.speaker) + ':'}</span><span class="min-w-0">${body}</span></div>`;
+    });
+    html += `</div>`;
+    if (part.trapCheck && part.trapCheck.length) {
+        html += `<div class="mt-5 rounded-2xl border-2 border-amber-200 bg-amber-50 p-5" style="font-size:20px">
+            <div class="font-bold text-amber-700 mb-2"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Trap check${review ? '' : ' – nghĩ xem vì sao, đáp án hiện khi xem lại bài'}</div>
+            <ol class="list-decimal pl-6 space-y-2">${part.trapCheck.map(t => `<li><span class="text-slate-800">${gapEsc(t.q)}</span>${review ? `<div class="text-green-700 font-medium mt-1">→ ${gapEsc(t.a)}</div>` : ''}</li>`).join('')}</ol>
+        </div>`;
+    }
+    html += `</div>`;
+    content.innerHTML = html;
+    const a = document.getElementById('gap-audio');
+    if (a) a.addEventListener('loadedmetadata', () => setGapSpeed(getGapSpeed()));
+    setGapSpeed(speed);
 }
 
 function renderErrorCorrection(part) {
@@ -4916,7 +5001,7 @@ function submitReadingTest() {
         else if (part.type === 'fill-blank-reading') {
             ans.forEach(a => { if (Array.isArray(a)) { answeredCount += a.filter(v => v.trim()).length; } else if (a.trim()) answeredCount++; });
         }
-        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'word-box-fill' || part.type === 'reading-match-persons' || part.type === 'picture-story-write' || part.type === 'free-writing' || part.type === 'drag-match-letters') answeredCount += ans.filter(a => typeof a === 'string' && a.trim()).length;
+        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'word-box-fill' || part.type === 'reading-match-persons' || part.type === 'picture-story-write' || part.type === 'free-writing' || part.type === 'drag-match-letters' || part.type === 'listening-gap') answeredCount += ans.filter(a => typeof a === 'string' && a.trim()).length;
         else if (part.type === 'multiple-choice-abc') answeredCount += ans.filter(a => a >= 0).length;
         else if (part.type === 'fill-blank') answeredCount += ans.filter(a => typeof a === 'string' && a.trim()).length;
     });
@@ -5026,7 +5111,7 @@ function doSubmitReading() {
                 const allAns = [item.answer, ...(item.altAnswers || [])].filter(Boolean);
                 if (matchAnswerList(ans[j], allAns)) correct += pts;
             });
-        } else if (part.type === 'sentence-transform' || part.type === 'error-correction') {
+        } else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'listening-gap') {
             part.items.forEach((item, j) => {
                 const allAnswers = [item.answer, ...(item.altAnswers || [])].filter(Boolean);
                 if (matchAnswerList(ans[j], allAnswers)) correct++;
@@ -5188,7 +5273,7 @@ function doSubmitReading() {
     } else {
         const quizOnly = isMultipleChoiceOnlyTest(readingData);
         sendResultToSlides({
-            skill: quizOnly ? 'Quiz' : 'Reading', score: totalCorrect, total: totalQuestions,
+            skill: quizOnly ? 'Quiz' : (readingData.skillLabel || 'Reading'), score: totalCorrect, total: totalQuestions,
             readingCorrect: quizOnly ? null : totalCorrect,
             readingTotal: quizOnly ? null : totalQuestions,
             durationSeconds: elapsed, testTitle: readingData.title
@@ -5198,7 +5283,7 @@ function doSubmitReading() {
         const hasWritingParts = readingData.parts.some(p => p.type === 'picture-story-write' || p.type === 'free-writing');
         const resultHtml = buildResultCard({
             testTitle: readingData.title,
-            skillLabel: 'Reading',
+            skillLabel: readingData.skillLabel || 'Reading',
             partScores,
             totalScore: totalCorrect,
             totalMax: totalQuestions,
@@ -5579,7 +5664,7 @@ function openFullTest(lisData, readData, title) {
             const total = part.storySegments.reduce((s, seg) => s + (seg.questions ? seg.questions.length : 0), 0);
             readingAnswers[i] = Array(total).fill('');
         } else if (part.type === 'picture-write') readingAnswers[i] = part.items.map(() => '');
-        else if (part.type === 'sentence-transform' || part.type === 'error-correction') readingAnswers[i] = part.items.map(() => '');
+        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'listening-gap') readingAnswers[i] = part.items.map(() => '');
         else if (part.type === 'fill-blank-reading') {
             if (part.passage || part.storyParts) readingAnswers[i] = part.items.map(() => '');
             else readingAnswers[i] = part.items.map(item => { if (!item.sentence) return ''; const bc = (item.sentence.replace(/\.{4,}[A-Za-z]+\.{4,}/g, '').match(/\.{4,}/g) || []).length; return bc > 1 ? Array(bc).fill('') : ''; });
@@ -5865,7 +5950,7 @@ function submitFullTest() {
         else if (part.type === 'story-write') totalAnswered += ans.filter(a => a.trim()).length;
         else if (part.type === 'picture-write') totalAnswered += ans.filter(a => a.trim()).length;
         else if (part.type === 'fill-blank-reading') { ans.forEach(a => { if (Array.isArray(a)) totalAnswered += a.filter(v => v.trim()).length; else if (a.trim()) totalAnswered++; }); }
-        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'word-box-fill' || part.type === 'reading-match-persons' || part.type === 'picture-story-write' || part.type === 'free-writing' || part.type === 'drag-match-letters') totalAnswered += ans.filter(a => typeof a === 'string' && a.trim()).length;
+        else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'word-box-fill' || part.type === 'reading-match-persons' || part.type === 'picture-story-write' || part.type === 'free-writing' || part.type === 'drag-match-letters' || part.type === 'listening-gap') totalAnswered += ans.filter(a => typeof a === 'string' && a.trim()).length;
         else if (part.type === 'multiple-choice-abc') totalAnswered += ans.filter(a => a >= 0).length;
         else if (part.type === 'fill-blank') totalAnswered += ans.filter(a => typeof a === 'string' && a.trim()).length;
     });
@@ -6076,7 +6161,7 @@ function doSubmitFullTest() {
             part.storySegments.forEach(seg => { if (seg.questions) seg.questions.forEach(q => { const alts = [q.answer, ...(q.altAnswers || [])].flatMap(a => a.split('/')).map(a => a.trim()).filter(Boolean); if (matchAnswerList(ans[qi], alts)) correct++; qi++; }); });
         } else if (part.type === 'picture-write') {
             part.items.forEach((it, j) => { if (it.type === 'free') return; const pts = it.points || 1; const allAns = [it.answer, ...(it.altAnswers || [])].filter(Boolean); if (matchAnswerList(ans[j], allAns)) correct += pts; });
-        } else if (part.type === 'sentence-transform' || part.type === 'error-correction') {
+        } else if (part.type === 'sentence-transform' || part.type === 'error-correction' || part.type === 'listening-gap') {
             part.items.forEach((it, j) => { const all = [it.answer, ...(it.altAnswers || [])].filter(Boolean); if (matchAnswerList(ans[j], all)) correct++; });
         } else if (part.type === 'fill-blank-reading') {
             part.items.forEach((it, j) => {

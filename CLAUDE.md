@@ -137,3 +137,13 @@
 - After submission: show student's writing, word count check, self-check checklist (band descriptors), sample answer
 - Checklist uses bands 1/3/5 for Content, Organisation, Language
 - Score out of 15 (3 criteria × band 5 max)
+
+## Gap Filling (A2 Key → folder `gap-filling`)
+- Data: `data/a2-key_gap-filling_test-{N}.json`, `"type": "reading-test"`, `"skillLabel": "Listening"`
+- One tab per question; a run of questions (6–10, 11–15, 21–25) is one tab. Tab titles `Q1`, `Q6‑10` (non-breaking hyphen)
+- Part type `listening-gap`: `heading`, `audio`, `lines[{speaker, text with {{n}} gaps, cont?}]`, `items[{num, answer, altAnswers, tag A/T/S}]`, `trapCheck[{q, a}]`
+- Gap numbers follow the teacher's handout (continuous within each Cambridge Part)
+- Audio: Kokoro TTS (sherpa-onnx, kokoro-multi-lang-v1_0), British voices: narrator bf_emma(21), girl bf_isabella(22), woman bf_lily(23), teen girl bf_alice(20), boy bm_fable(25), man bm_george(26)/bm_lewis(27), presenter bm_daniel(24); speed 0.92; narrator reads the question first
+- Words missing from the Kokoro lexicon are skipped silently — always add them to an extra lexicon and verify with Whisper before uploading
+- Audio path: `{media}/audio/a2-key-gap-filling/test{N}/q{n}.mp3`
+- Speed buttons 0.75×–1.25× (saved in localStorage `gap_speed`); audio can be replayed
