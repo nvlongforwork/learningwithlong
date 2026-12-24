@@ -771,17 +771,21 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
 }
 
 // Gap Filling (A2 Key) results go to their own spreadsheet tab (Sheet 2 of the online-exercises file).
+// Per-part scores of the last submitted reading-flow test ({title, correct, total}), sent with the result.
+let lastReadingPartScores = null;
+function partScoresForSheet() {
+    return (lastReadingPartScores || []).filter(p => p.total > 0).map(p => ({
+        title: String(p.title || '').replace(/\u2011/g, '-').replace(/\s*\(Q[^)]*\)\s*$/, '').trim(),
+        correct: p.correct, total: p.total
+    }));
+}
 const GAP_FILLING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbx9oSHvtchunwauau0mrL6hA5unHEVh09_-zrnOsDTiZ_vmk5sd3jvy4TRNe2AVBXVBEA/exec';
 function isGapFillingTest() {
     return currentMaterialId === 'a2-key' && !!readingData && Array.isArray(readingData.parts) && readingData.parts.some(p => p.type === 'listening-gap');
 }
 function sendGapFillingResult({ score, total, durationSeconds, testTitle }) {
     if (!currentStudent || isTeacherMode || !GAP_FILLING_WEB_APP_URL) return;
-    const parts = readingData.parts.map((part, i) => {
-        const ans = readingAnswers[i] || [];
-        const correct = part.items.filter((it, j) => matchAnswerList(ans[j] || '', [it.answer, ...(it.altAnswers || [])])).length;
-        return { title: part.title.replace(/\u2011/g, '-'), correct, total: part.items.length };
-    });
+    const parts = partScoresForSheet();
     fetch(GAP_FILLING_WEB_APP_URL, {
         method: 'POST',
         mode: 'no-cors',
@@ -5309,6 +5313,7 @@ function doSubmitReading() {
         fullTestReadingData = null;
     } else {
         const quizOnly = isMultipleChoiceOnlyTest(readingData);
+        lastReadingPartScores = partScores.map(ps => ({ title: ps.title, correct: ps.correct, total: ps.total }));
         sendResultToSlides({
             skill: quizOnly ? 'Quiz' : (readingData.skillLabel || 'Reading'), score: totalCorrect, total: totalQuestions,
             readingCorrect: quizOnly ? null : totalCorrect,

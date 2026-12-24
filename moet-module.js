@@ -1,6 +1,6 @@
 // MOET is kept separate so future tests can be added without changing the main app.
 (() => {
-    const MOET_RESULTS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwhQRIMO-KlwU4T0URW7GztTFjhluHsKwmPVlHWRTzT25zzGJ5_02EygyrsQpkgFf2cdA/exec';
+    const MOET_RESULTS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbx9oSHvtchunwauau0mrL6hA5unHEVh09_-zrnOsDTiZ_vmk5sd3jvy4TRNe2AVBXVBEA/exec';
     const moet = {
         id: 'moet', name: 'MOET',
         description: 'Đề ôn tập tiếng Anh theo khối lớp 6–9.',
@@ -59,6 +59,7 @@
                 total: result.total,
                 durationSeconds: result.durationSeconds,
                 testTitle,
+                parts: typeof partScoresForSheet === 'function' ? partScoresForSheet() : [],
                 eventType: 'result',
                 violationCount: tabSwitchCount >= MAX_TAB_SWITCHES ? tabSwitchCount : 0,
                 autoSubmitted: forceAutoSubmit

@@ -15,7 +15,7 @@
 const SPREADSHEET_ID = '';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-2026-12-24';
+const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-2026-12-24';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -26,8 +26,10 @@ const MOET_HEADERS = [
 ];
 const GAP_HEADERS = [
   'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
-  'TỈ LỆ ĐÚNG', 'ĐIỂM TỪNG CÂU', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+  'TỈ LỆ ĐÚNG', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
 ];
+// Điểm từng phần: mỗi phần một cột, tên cột = tên phần (vd. "I. Choose the best answer", "Q6-10").
+// Cột của phần nào chưa có sẽ tự được thêm vào cuối bảng. Ô ghi số câu đúng/tổng số câu, vd. 7/10.
 const GAP_SHEET_NAME = 'KET Gap Filling';
 
 // ---------------------------------------------------------------------
@@ -149,11 +151,50 @@ function pick_(header, f) {
   return '';
 }
 
-function appendRow_(sheet, defaults, fields) {
+// Chuẩn hoá danh sách phần app gửi lên: [{title, correct, total}] -> [{header, text}]
+function partColumns_(parts) {
+  if (!Array.isArray(parts)) return [];
+  const out = [];
+  parts.forEach(p => {
+    const title = String(p && p.title || '').replace(/\s*\(Q[^)]*\)\s*$/, '').trim().slice(0, 60);
+    if (!title) return;
+    out.push({ header: title, key: normHeader_(title), text: scoreText_(p.correct, p.total) });
+  });
+  return out;
+}
+
+const PART_NOTE = 'Điểm phần (số câu đúng/tổng số câu)';
+
+// Các cột điểm phần được đánh dấu bằng ghi chú ở ô tiêu đề.
+function headersOfParts_(sheet) {
+  const width = Math.max(sheet.getLastColumn(), 1);
+  const names = sheet.getRange(1, 1, 1, width).getValues()[0];
+  const notes = sheet.getRange(1, 1, 1, width).getNotes()[0];
+  const map = {};
+  names.forEach((n, i) => { if (notes[i] === PART_NOTE) map[normHeader_(n)] = true; });
+  return map;
+}
+
+// Thêm cột cho các phần chưa có tiêu đề (ở cuối hàng tiêu đề).
+function ensurePartHeaders_(sheet, headers, partCols) {
+  partCols.forEach(pc => {
+    if (headers.indexOf(pc.key) >= 0) return;
+    const col = headers.length + 1;
+    if (sheet.getMaxColumns() < col) sheet.insertColumnsAfter(sheet.getMaxColumns(), col - sheet.getMaxColumns());
+    sheet.getRange(1, col).setValue(pc.header).setFontWeight('bold').setNote(PART_NOTE);
+    headers.push(pc.key);
+  });
+  return headers;
+}
+
+function appendRow_(sheet, defaults, fields, parts) {
   const lock = LockService.getScriptLock();
   lock.waitLock(30000);
   try {
-    const headers = headersOf_(sheet, defaults);
+    const partCols = partColumns_(parts);
+    const headers = ensurePartHeaders_(sheet, headersOf_(sheet, defaults), partCols);
+    const partByKey = {};
+    partCols.forEach(pc => { partByKey[pc.key] = pc.text; });
     const lastRow = sheet.getLastRow();
     let nextStt = 1;
     const sttCol = headers.indexOf('STT');
@@ -164,7 +205,14 @@ function appendRow_(sheet, defaults, fields) {
       });
     }
     fields.stt = nextStt;
-    const values = headers.map(h => pick_(h, fields));
+    // Cột của một phần nhận điểm phần đó; bài khác không có phần ấy thì để trống.
+    const partKeys = headersOfParts_(sheet);
+    const values = headers.map(h => {
+      const v = h in partByKey ? partByKey[h] : (partKeys[h] ? '' : pick_(h, fields));
+      if (v === undefined || v === null) return '';
+      // Dấu ' ở đầu giữ "7/10" là chữ; không có nó Sheets đổi "3/5" thành ngày 3 tháng 5.
+      return typeof v === 'string' && /^\d+\/\d+$/.test(v) ? "'" + v : v;
+    });
     sheet.getRange(lastRow + 1, 1, 1, values.length).setValues([values]);
     SpreadsheetApp.flush();
     return nextStt;
@@ -202,7 +250,7 @@ function addMoet_(data) {
     duration: durationText_(data.durationSeconds),
     submittedAt: now_(),
     note: noteText_(data)
-  });
+  }, data.parts);
 }
 
 // --------------------------- KET Gap Filling --------------------------
@@ -215,8 +263,6 @@ function addGapFilling_(data) {
   const st = requireStudent_(data);
   const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Gap Filling';
   const scoreText = scoreText_(data.score, data.total);
-  const parts = Array.isArray(data.parts) ? data.parts : [];
-  const details = parts.map(p => String(p.title || '').slice(0, 20) + ': ' + Number(p.correct) + '/' + Number(p.total)).join(' | ');
   const englishName = String(data.englishName || '').trim();
   return appendRow_(gapSheet_(), GAP_HEADERS, {
     testTitle: 'KET - ' + testTitle,
@@ -227,11 +273,10 @@ function addGapFilling_(data) {
     code: String(data.studentCode || '').trim(),
     scoreText: scoreText,
     percent: Math.round(Number(data.score) / Number(data.total) * 100) + '%',
-    details: details,
     duration: durationText_(data.durationSeconds),
     submittedAt: now_(),
     note: noteText_(data)
-  });
+  }, data.parts);
 }
 
 // Chạy hàm này một lần trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu vào Sheet 2.
