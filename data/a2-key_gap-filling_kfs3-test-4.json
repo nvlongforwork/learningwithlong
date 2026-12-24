@@ -1,0 +1,1012 @@
+{
+  "type": "reading-test",
+  "title": "KFS3 - Test 4",
+  "skillLabel": "Listening",
+  "parts": [
+    {
+      "id": "q1",
+      "title": "Q1",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 1. What did the girl buy today?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q1.mp3",
+      "lines": [
+        {
+          "speaker": "Dad",
+          "text": "{{1}}!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Thanks, Dad. Actually, it's {{2}}. But I went shopping with Mum today, for some clothes."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Did you get anything nice? Didn't you need {{3}}?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I didn't see {{4}}, but I got this {{5}}. I think I'll wear it for Tanya's barbecue party this afternoon."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Yeah. Maybe take a sweater, too – it'll be cold later."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "Nice sweater",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "an old one",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "some shoes",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "any I liked",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "cool dress",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "title": "Q2",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 2. What will the weather be like this afternoon?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q2.mp3",
+      "lines": [
+        {
+          "speaker": "Girl",
+          "text": "I think it's {{6}} – look at the sky, there are lots of {{7}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "It doesn't look good at the moment but it's going to {{8}}."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Great. We can still play football this afternoon."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Well, it's going to be {{9}}, so maybe not. But I'm sure it'll be {{10}} tomorrow."
+        },
+        {
+          "speaker": "Girl",
+          "text": "I hope so."
+        }
+      ],
+      "items": [
+        {
+          "num": 6,
+          "answer": "going to rain",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "dark clouds",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "stay dry",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "really windy",
+          "tag": "A"
+        },
+        {
+          "num": 10,
+          "answer": "sunny again",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "title": "Q3",
+      "type": "listening-gap",
+      "questions": 7,
+      "heading": "Question 3. Where did the girl stay on her holiday?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q3.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "How was your holiday?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Very good. You know Dad {{11}}, but Mum wanted to stay in {{12}} this time. Dad {{13}} about that, so we booked a {{14}} with a nice garden {{15}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "So, was it better {{16}}?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "It was actually. And the place only had {{17}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Well, I love camping."
+        }
+      ],
+      "items": [
+        {
+          "num": 11,
+          "answer": "loves camping",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "a big hotel",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "wasn't very happy",
+          "altAnswers": [
+            "was not very happy"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "guest house",
+          "tag": "A"
+        },
+        {
+          "num": 15,
+          "answer": "instead",
+          "tag": "S"
+        },
+        {
+          "num": 16,
+          "answer": "than a tent",
+          "tag": "T"
+        },
+        {
+          "num": 17,
+          "answer": "two floors",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "title": "Q4",
+      "type": "listening-gap",
+      "questions": 4,
+      "heading": "Question 4. Which homework has the boy finished?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q4.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "Hi, have you finished your homework?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I've done the maths – {{18}}, and I've nearly finished science. What about you?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I {{19}}, but got bored, so did {{20}} exercise and I've {{21}} the maths."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Shall we do our geography together at the library?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "OK, I'll bring my maths book too – we can check our answers."
+        }
+      ],
+      "items": [
+        {
+          "num": 18,
+          "answer": "that was easy",
+          "tag": "T"
+        },
+        {
+          "num": 19,
+          "answer": "started geography",
+          "tag": "T"
+        },
+        {
+          "num": 20,
+          "answer": "all the history",
+          "tag": "A"
+        },
+        {
+          "num": 21,
+          "answer": "almost finished",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "title": "Q5",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 5. What did the girl do at the weekend?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q5.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "Hi, did you have a good weekend?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Great, thanks. I wanted to {{22}}, but there was {{23}} at the pool all weekend so I couldn't go in."
+        },
+        {
+          "speaker": "Boy",
+          "text": "{{24}} you do?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I won a {{25}} that I played with {{26}}! And you {{27}}. I love that."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I'm going again next weekend – why don't you come?"
+        }
+      ],
+      "items": [
+        {
+          "num": 22,
+          "answer": "go swimming",
+          "tag": "T"
+        },
+        {
+          "num": 23,
+          "answer": "a competition",
+          "tag": "T"
+        },
+        {
+          "num": 24,
+          "answer": "So what did",
+          "tag": "S"
+        },
+        {
+          "num": 25,
+          "answer": "game of badminton",
+          "tag": "A"
+        },
+        {
+          "num": 26,
+          "answer": "my sister",
+          "tag": "T"
+        },
+        {
+          "num": 27,
+          "answer": "went sailing",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q6-10",
+      "title": "Q6‑10",
+      "type": "listening-gap",
+      "questions": 13,
+      "heading": "Questions 6–10. Glass factory trip",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q6-10.mp3",
+      "lines": [
+        {
+          "speaker": "Teacher",
+          "text": "Now listen everyone. The glass factory trip's on June the twenty-first. That's the same week as Sports Day, which is on the {{1}}."
+        },
+        {
+          "speaker": "Teacher",
+          "text": "Glass factories often make things like {{2}} but this one is {{3}} for its {{4}}. I've got a lovely one for fruit.",
+          "cont": true
+        },
+        {
+          "speaker": "Teacher",
+          "text": "You've probably seen the drawing which the factory uses for its adverts. It's {{5}}. But actually, I think it looks a bit {{6}}.",
+          "cont": true
+        },
+        {
+          "speaker": "Teacher",
+          "text": "You'll need to be at school by {{7}} as the coach goes at {{8}}. We hope to arrive at the factory around nine forty-five.",
+          "cont": true
+        },
+        {
+          "speaker": "Teacher",
+          "text": "There's no need to {{9}} – we'll have it there in the cafeteria, but please bring {{10}} and remember to leave {{11}} at home for the day. You can't take them into the factory.",
+          "cont": true
+        },
+        {
+          "speaker": "Teacher",
+          "text": "For more information contact the new art teacher, Mr {{12}}, who's planning everything. That's spelled {{13}}, if you want to find him on the school website.",
+          "cont": true
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "twenty-fifth",
+          "altAnswers": [
+            "25th",
+            "the 25th",
+            "the twenty-fifth",
+            "twenty fifth",
+            "twentyfifth"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "glass animals",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "well-known",
+          "altAnswers": [
+            "well known",
+            "wellknown"
+          ],
+          "tag": "S"
+        },
+        {
+          "num": 4,
+          "answer": "bowls",
+          "tag": "A"
+        },
+        {
+          "num": 5,
+          "answer": "a dolphin",
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "like a cloud",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "eight thirty",
+          "altAnswers": [
+            "8.30",
+            "8:30",
+            "half past eight"
+          ],
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "eight forty-five",
+          "altAnswers": [
+            "8.45",
+            "8:45",
+            "eight forty five",
+            "eight fortyfive",
+            "quarter to nine"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "take lunch",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "your notebooks",
+          "tag": "A"
+        },
+        {
+          "num": 11,
+          "answer": "your phones",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "Stapely",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "S-T-A-P-E-L-Y",
+          "altAnswers": [
+            "S T A P E L Y",
+            "S.T.A.P.E.L.Y",
+            "STAPELY"
+          ],
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q11-15",
+      "title": "Q11‑15",
+      "type": "listening-gap",
+      "questions": 17,
+      "heading": "Questions 11–15. Mark and Jessica talk about a music festival",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q11-15.mp3",
+      "lines": [
+        {
+          "speaker": "Jessica",
+          "text": "The music festival was great, wasn't it, Mark?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "It really was, Jessica. I'm glad {{1}} us there."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "Yes, it was a long way from a {{2}} and buses are {{3}}."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Next time let's {{4}} and camp at the festival."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "Really? I liked it at {{5}}."
+        },
+        {
+          "speaker": "Mark",
+          "text": "You're right. It was nice – and better {{6}}."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "Did you enjoy everything at the festival? We were lucky with the weather."
+        },
+        {
+          "speaker": "Mark",
+          "text": "I know. And it was {{7}} festivals. It was just {{8}} for me."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "Oh? I {{9}} lots of people. What did you think of the singer called Amelia?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "She was {{10}} and I loved her songs. And she {{11}} so well."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "Yes, she {{12}} and sang well. I think I {{13}}."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Oh I think that {{14}} we saw was the best."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "Did you buy that book about them at the festival shop?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "No. But I got {{15}} for Mum. And {{16}} for me."
+        },
+        {
+          "speaker": "Jessica",
+          "text": "I got {{17}} too."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "Mum could drive",
+          "tag": "A"
+        },
+        {
+          "num": 2,
+          "answer": "railway station",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "very slow",
+          "tag": "T"
+        },
+        {
+          "num": 4,
+          "answer": "take a tent",
+          "tag": "T"
+        },
+        {
+          "num": 5,
+          "answer": "Uncle Jim's flat",
+          "altAnswers": [
+            "Uncle Jims flat"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "than a hotel",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "cheaper than most",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "too crowded",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "enjoyed being with",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "so pretty",
+          "tag": "A"
+        },
+        {
+          "num": 11,
+          "answer": "played the piano",
+          "tag": "T"
+        },
+        {
+          "num": 12,
+          "answer": "was beautiful",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "liked her best",
+          "tag": "T"
+        },
+        {
+          "num": 14,
+          "answer": "last band",
+          "tag": "T"
+        },
+        {
+          "num": 15,
+          "answer": "chocolates",
+          "tag": "T"
+        },
+        {
+          "num": 16,
+          "answer": "a scarf",
+          "tag": "A"
+        },
+        {
+          "num": 17,
+          "answer": "one of those",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "title": "Q16",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 16. What is the visitor's job?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q16.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "What did you think of today's speaker?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Fascinating. He has so many opportunities {{1}}. I'd love that."
+        },
+        {
+          "speaker": "Boy",
+          "text": "There are lots of jobs where people can travel. {{2}}, for example."
+        },
+        {
+          "speaker": "Girl",
+          "text": "{{3}} so many different people and {{4}} really interesting places."
+        },
+        {
+          "speaker": "Boy",
+          "text": "He had great stories, not like the {{5}}, that guy who played {{6}} – really boring."
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "to travel",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "Photographer",
+          "tag": "T"
+        },
+        {
+          "num": 3,
+          "answer": "But he meets",
+          "tag": "S"
+        },
+        {
+          "num": 4,
+          "answer": "shows them round",
+          "tag": "A"
+        },
+        {
+          "num": 5,
+          "answer": "last speaker",
+          "tag": "T"
+        },
+        {
+          "num": 6,
+          "answer": "the violin",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "title": "Q17",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 17. What is the girl reading about?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q17.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "I love the picture of {{7}} on the cover of your book."
+        },
+        {
+          "speaker": "Girl",
+          "text": "It's great! The story's about a teenage girl who travelled across Africa {{8}}. She saw lots of {{9}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I wouldn't be brave enough to do that."
+        },
+        {
+          "speaker": "Girl",
+          "text": "She says she's written {{10}} about her trip. Perhaps she'll be a {{11}} one day?"
+        }
+      ],
+      "items": [
+        {
+          "num": 7,
+          "answer": "the lion",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "on a motorbike",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "amazing animals",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "several songs",
+          "tag": "T"
+        },
+        {
+          "num": 11,
+          "answer": "well-known singer",
+          "altAnswers": [
+            "well known singer",
+            "wellknown singer"
+          ],
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "title": "Q18",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 18. What does she want them to do?",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q18.mp3",
+      "lines": [
+        {
+          "speaker": "Teacher",
+          "text": "OK everyone, it's time to stop what you're doing. Frank, could you {{12}} and put them on the shelf near the coats. And Milo, those pens should be {{13}}. Everyone else, if you notice any {{14}} on the floor, put them {{15}}. Then sit down and start {{16}}. And no copying!"
+        }
+      ],
+      "items": [
+        {
+          "num": 12,
+          "answer": "collect the books",
+          "tag": "A"
+        },
+        {
+          "num": 13,
+          "answer": "on my desk",
+          "tag": "A"
+        },
+        {
+          "num": 14,
+          "answer": "bits of paper",
+          "tag": "A"
+        },
+        {
+          "num": 15,
+          "answer": "in the bin",
+          "tag": "A"
+        },
+        {
+          "num": 16,
+          "answer": "your essays",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "title": "Q19",
+      "type": "listening-gap",
+      "questions": 5,
+      "heading": "Question 19. How does the girl feel about her homework?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q19.mp3",
+      "lines": [
+        {
+          "speaker": "Boy",
+          "text": "Have you done that geography project that Mrs Williams gave us for homework?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes. I watched {{17}} online and used some of the points they talked about."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Oh, I didn't think of doing that."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yeah, I {{18}} things that I'm {{19}} Mrs Williams will enjoy. I wrote about {{20}}."
+        },
+        {
+          "speaker": "Boy",
+          "text": "That's {{21}} did!"
+        }
+      ],
+      "items": [
+        {
+          "num": 17,
+          "answer": "a video",
+          "tag": "T"
+        },
+        {
+          "num": 18,
+          "answer": "found out some",
+          "tag": "A"
+        },
+        {
+          "num": 19,
+          "answer": "hoping",
+          "tag": "T"
+        },
+        {
+          "num": 20,
+          "answer": "half a page",
+          "tag": "T"
+        },
+        {
+          "num": 21,
+          "answer": "more than I",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "title": "Q20",
+      "type": "listening-gap",
+      "questions": 6,
+      "heading": "Question 20. Why is he talking to his class about the book?",
+      "instructions": "Listen and complete the text. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q20.mp3",
+      "lines": [
+        {
+          "speaker": "Teacher",
+          "text": "Can I have your attention, everyone? Look at this book. No, it doesn't {{22}} of you. See {{23}} the cover? Does it {{24}}? Mrs Lam was {{25}}, remember? Well, now she's {{26}}. Isn't that interesting? If you'd like to read her book, {{27}} if you can get it."
+        }
+      ],
+      "items": [
+        {
+          "num": 22,
+          "answer": "belong to any",
+          "tag": "T"
+        },
+        {
+          "num": 23,
+          "answer": "the name on",
+          "tag": "A"
+        },
+        {
+          "num": 24,
+          "answer": "look familiar",
+          "tag": "A"
+        },
+        {
+          "num": 25,
+          "answer": "a teacher here",
+          "tag": "A"
+        },
+        {
+          "num": 26,
+          "answer": "an author",
+          "tag": "A"
+        },
+        {
+          "num": 27,
+          "answer": "ask your parents",
+          "tag": "T"
+        }
+      ]
+    },
+    {
+      "id": "q21-25",
+      "title": "Q21‑25",
+      "type": "listening-gap",
+      "questions": 14,
+      "heading": "Questions 21–25. What does Anna think of each place in Sophie's house?",
+      "instructions": "Listen and complete the conversation. You can listen again and change the speed.",
+      "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/a2-key-gap-filling/kfs3-test4/q21-25.mp3",
+      "lines": [
+        {
+          "speaker": "Mum",
+          "text": "Hi, Anna. Did you have fun with Sophie? What's her family's new house like? Does it have a big garden?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "The garden's lovely, Mum, but it's {{1}}. It's got lots of pretty flowers."
+        },
+        {
+          "speaker": "Mum",
+          "text": "What did you think of Sophie's bedroom?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "Well, Sophie's different from me – she puts all her books {{2}} and her clothes {{3}}."
+        },
+        {
+          "speaker": "Mum",
+          "text": "{{4}} at all! Did you see her brother Leo's bedroom?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "Yeah. He's got {{5}}, but I didn't think his room was {{6}}."
+        },
+        {
+          "speaker": "Mum",
+          "text": "And what about the kitchen?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "We didn't {{7}} long, because it wasn't {{8}}. Sophie's mum says they're going to change it. She wants a {{9}} kitchen."
+        },
+        {
+          "speaker": "Mum",
+          "text": "What's the living room like?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "I thought the chairs were really nice {{10}}, and the {{11}}. In their old house, the living room {{12}}, but this one isn't."
+        },
+        {
+          "speaker": "Mum",
+          "text": "That's good."
+        },
+        {
+          "speaker": "Anna",
+          "text": "And just before I left, I saw the bathroom. I've {{13}} one like that before. The colours are {{14}}."
+        },
+        {
+          "speaker": "Mum",
+          "text": "It sounds like you saw the whole house!"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "quite small",
+          "tag": "T"
+        },
+        {
+          "num": 2,
+          "answer": "on the shelves",
+          "tag": "A"
+        },
+        {
+          "num": 3,
+          "answer": "in the cupboard",
+          "tag": "A"
+        },
+        {
+          "num": 4,
+          "answer": "Not like you",
+          "tag": "S"
+        },
+        {
+          "num": 5,
+          "answer": "lots of space",
+          "tag": "A"
+        },
+        {
+          "num": 6,
+          "answer": "very comfortable",
+          "tag": "T"
+        },
+        {
+          "num": 7,
+          "answer": "stay in there",
+          "tag": "T"
+        },
+        {
+          "num": 8,
+          "answer": "very warm",
+          "tag": "A"
+        },
+        {
+          "num": 9,
+          "answer": "more modern",
+          "tag": "T"
+        },
+        {
+          "num": 10,
+          "answer": "to sit in",
+          "tag": "A"
+        },
+        {
+          "num": 11,
+          "answer": "carpet's soft",
+          "altAnswers": [
+            "carpets soft"
+          ],
+          "tag": "A"
+        },
+        {
+          "num": 12,
+          "answer": "was dark",
+          "tag": "T"
+        },
+        {
+          "num": 13,
+          "answer": "never seen",
+          "tag": "S"
+        },
+        {
+          "num": 14,
+          "answer": "so strange",
+          "tag": "A"
+        }
+      ]
+    }
+  ]
+}
