@@ -4132,25 +4132,72 @@ function themeColor() {
 }
 
 // --- TTS ---
-function speak(word) {
-    if (typeof speechSynthesis === 'undefined') return;
-    speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(word);
-    u.lang = 'en-GB'; u.rate = 0.9;
-    var voices = speechSynthesis.getVoices();
-    var v = voices.find(function(v) { return v.lang === 'en-GB'; }) || voices.find(function(v) { return v.lang.indexOf('en') === 0; });
-    if (v) u.voice = v;
-    speechSynthesis.speak(u);
+// One shared speech helper. Works around common browser problems:
+// voices that load late, Chrome dropping speak() right after cancel(),
+// Chrome getting stuck "paused", and in-app browsers (Zalo, Facebook)
+// that have no speech at all.
+var ttsVoice = null, ttsWarned = false, ttsUtter = null;
+function ttsPickVoice() {
+    if (typeof speechSynthesis === 'undefined') return null;
+    var voices = speechSynthesis.getVoices() || [];
+    var en = voices.filter(function(v) { return /^en[-_]/i.test(v.lang) || v.lang === 'en'; });
+    ttsVoice = en.find(function(v) { return /en[-_]GB/i.test(v.lang) && v.localService; })
+        || en.find(function(v) { return /en[-_]GB/i.test(v.lang); })
+        || en.find(function(v) { return /en[-_]US/i.test(v.lang); })
+        || en[0] || null;
+    return ttsVoice;
 }
+if (typeof speechSynthesis !== 'undefined') {
+    ttsPickVoice();
+    if ('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged = ttsPickVoice;
+}
+function ttsWarn(msg) {
+    if (ttsWarned) return;
+    ttsWarned = true;
+    var t = document.createElement('div');
+    t.id = 'dict-tts-warning';
+    t.style.cssText = 'position:fixed;left:50%;top:24px;transform:translateX(-50%);z-index:100000;max-width:min(680px,92vw);background:#1e293b;color:white;padding:16px 22px;border-radius:16px;font-size:20px;line-height:1.4;box-shadow:0 10px 30px rgba(0,0,0,.3);display:flex;gap:14px;align-items:flex-start';
+    t.innerHTML = '<i class="fa-solid fa-volume-xmark" style="font-size:24px;margin-top:2px;color:#fbbf24"></i><div style="flex:1">' + msg + '</div>'
+        + '<button style="background:none;border:none;color:#94a3b8;font-size:24px;cursor:pointer;padding:0 4px" aria-label="close">&times;</button>';
+    t.querySelector('button').onclick = function() { t.remove(); };
+    document.body.appendChild(t);
+    setTimeout(function() { if (t.parentNode) t.remove(); }, 12000);
+}
+var TTS_NO_SUPPORT = 'Thi\u1EBFt b\u1ECB/tr\u00ECnh duy\u1EC7t n\u00E0y kh\u00F4ng \u0111\u1ECDc \u0111\u01B0\u1EE3c ti\u1EBFng Anh. N\u1EBFu b\u1EA1n m\u1EDF link trong Zalo/Facebook/Messenger, h\u00E3y b\u1EA5m <b>\u22EE</b> \u2192 <b>M\u1EDF b\u1EB1ng tr\u00ECnh duy\u1EC7t</b> (Chrome ho\u1EB7c Safari).';
+var TTS_FAILED = 'Kh\u00F4ng ph\u00E1t \u0111\u01B0\u1EE3c \u00E2m thanh. H\u00E3y ki\u1EC3m tra \u00E2m l\u01B0\u1EE3ng, t\u1EAFt ch\u1EBF \u0111\u1ED9 im l\u1EB7ng (iPhone: g\u1EA1t c\u00F4ng t\u1EAFc b\u00EAn h\u00F4ng), ho\u1EB7c m\u1EDF b\u1EB1ng Chrome/Safari.';
+function speak(word) {
+    if (!word) return;
+    if (typeof speechSynthesis === 'undefined' || typeof SpeechSynthesisUtterance === 'undefined') { ttsWarn(TTS_NO_SUPPORT); return; }
+    var synth = speechSynthesis;
+    var u = new SpeechSynthesisUtterance(String(word));
+    u.lang = 'en-GB'; u.rate = 0.9;
+    var v = ttsVoice || ttsPickVoice();
+    if (v) { u.voice = v; u.lang = v.lang; }
+    u.onerror = function(e) {
+        var err = e && e.error;
+        if (err && err !== 'interrupted' && err !== 'canceled') ttsWarn(TTS_FAILED);
+    };
+    ttsUtter = u; // keep a reference so the browser does not drop it early
+    var busy = synth.speaking || synth.pending;
+    if (busy) synth.cancel();
+    if (synth.paused) synth.resume();
+    if (busy) setTimeout(function() { synth.speak(u); }, 80);
+    else synth.speak(u);
+}
+window.dictSpeak = speak;
 function speakerBtn(word, size) {
     var sz = size || '42px';
-    return '<button onclick="event.stopPropagation();event.preventDefault();(function(){if(typeof speechSynthesis===\'undefined\')return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(\'' + esc(word.replace(/'/g, "\\'")) + '\');u.lang=\'en-GB\';u.rate=0.9;speechSynthesis.speak(u)})()" style="background:none;border:none;cursor:pointer;padding:9px 15px;font-size:' + sz + ';color:#3b82f6;vertical-align:middle;flex-shrink:0" title="Nghe"><i class="fa-solid fa-volume-high"></i></button>';
+    return '<button type="button" data-w="' + esc(word) + '" onclick="event.stopPropagation();event.preventDefault();dictSpeak(this.getAttribute(\'data-w\'))" style="background:none;border:none;cursor:pointer;padding:9px 15px;font-size:' + sz + ';color:#3b82f6;vertical-align:middle;flex-shrink:0" title="Nghe"><i class="fa-solid fa-volume-high"></i></button>';
 }
 
 // --- Sound Effects ---
+var sfxCtx = null;
 function playSfx(type) {
     try {
-        var ctx = new (window.AudioContext || window.webkitAudioContext)();
+        // Reuse one AudioContext: Safari allows only a few, so creating one per sound goes silent
+        if (!sfxCtx) sfxCtx = new (window.AudioContext || window.webkitAudioContext)();
+        var ctx = sfxCtx;
+        if (ctx.state === 'suspended' && ctx.resume) ctx.resume();
         var osc = ctx.createOscillator();
         var gain = ctx.createGain();
         osc.connect(gain); gain.connect(ctx.destination);
