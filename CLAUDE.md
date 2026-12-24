@@ -146,5 +146,9 @@
 - Gap numbers follow the teacher's handout (continuous within each Cambridge Part)
 - Audio: Kokoro TTS (sherpa-onnx, kokoro-multi-lang-v1_0), British voices: narrator bf_emma(21), girl bf_isabella(22), woman bf_lily(23), teen girl bf_alice(20), boy bm_fable(25), man bm_george(26)/bm_lewis(27), presenter bm_daniel(24); speed 0.92; narrator reads the question first
 - Words missing from the Kokoro lexicon are skipped silently — always add them to an extra lexicon and verify with Whisper before uploading
-- Audio path: `{media}/audio/a2-key-gap-filling/test{N}/q{n}.mp3`
+- Audio is generated one sentence at a time; a breathy tail after the last word (heard as an extra "s": "wall" → "walls", "nine" → "9s") is cut automatically, and the comma right after a number or answer word is dropped in the spoken text when it still causes it
+- Spell names with spaced dashes in the spoken text ("P - I - L - S - E - Y"; letter A as "ay"); write numbers, times, prices and phone numbers as words
+- Check every file with Whisper small.en and listen for each answer before uploading
+- Tests: KFS - Test 1-4 (ids test-1..4, audio test{N}/), KFS2 - Test 1-4 (ids kfs2-test-1..4, audio kfs2-test{N}/); title = test name, shown on result card and Sheet
+- Audio path: `{media}/audio/a2-key-gap-filling/<test folder>/q{n}.mp3`
 - Speed buttons 0.75×–1.25× (saved in localStorage `gap_speed`); audio can be replayed
