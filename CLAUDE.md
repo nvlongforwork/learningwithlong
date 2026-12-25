@@ -160,7 +160,7 @@
 ## Vocabulary for Reading (A2 Key → folder `vocab-reading`)
 - Code: `vocab-reading.js` (own full-screen view, opened after the student code via `askStudentCode(..., 'vocabseq')`)
 - Data: `data/a2-key_vocab-reading_<test>.json`, `"type": "vocab-sequence"`, `passMark` 90, `reviewMark` 80, `exercises[]`
-- Done in order and submitted ONCE: exercises 1-4 have only "Bài tiếp" (allowed after every question of the current exercise is answered; otherwise it jumps to the first blank), the last exercise has "Nộp bài" (jumps to the first blank anywhere)
+- Done in order and submitted ONCE: exercises 1-4 have only "Bài tiếp", grey with "còn N câu" until every question of the exercise is answered (a click on the grey button jumps to the first blank), the last exercise has "Nộp bài" (jumps to the first blank anywhere)
 - Pass = total score >= 90% (You Passed / Try Again); answers + explanations only at >= 80% (or teacher). Best result in localStorage `vs_progress_<studentCode>_<title>`
 - Teacher code: every step chip open, Next works with blanks, can submit with blanks
 - Anti-spam: an answer < 2 s after the previous one is refused and locks answering for 5 s

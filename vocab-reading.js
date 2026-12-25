@@ -213,7 +213,7 @@
             + '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;flex-wrap:wrap">'
             + '<button id="vs-prev" style="' + btnCss('#64748b') + ';visibility:' + (prevOn ? 'visible' : 'hidden') + '"><i class="fa-solid fa-arrow-left"></i> Bài trước</button>';
         if (state.review) html += isLast ? '<button id="vs-home" style="' + btnCss('#475569') + '"><i class="fa-solid fa-house"></i> Về trang đầu</button>' : '<button id="vs-next" style="' + btnCss(color()) + '">Bài tiếp <i class="fa-solid fa-arrow-right"></i></button>';
-        else html += isLast ? '<button id="vs-submit" style="' + btnCss('#16a34a') + '"><i class="fa-solid fa-paper-plane"></i> Nộp bài</button>' : '<button id="vs-next" style="' + btnCss(color()) + '">Bài tiếp <i class="fa-solid fa-arrow-right"></i></button>';
+        else html += isLast ? '<button id="vs-submit"></button>' : '<button id="vs-next"></button>';
         html += '</div></div>';
         root.innerHTML = html;
         root.scrollTop = 0;
@@ -224,10 +224,32 @@
         const sb = document.getElementById('vs-submit'); if (sb) sb.onclick = trySubmit;
         const hm = document.getElementById('vs-home'); if (hm) hm.onclick = renderHome;
         const body = document.getElementById('vs-body');
+        updateNextBtn();
         if (ex.type === 'vs-match') renderMatch(body);
         else if (ex.type === 'vs-samediff') renderSameDiff(body);
         else if (ex.type === 'vs-mc') renderMC(body);
         else if (ex.type === 'vs-fill') renderFill(body);
+    }
+    // Students: Next / Submit stay grey (with the number of blank questions) until this exercise is complete.
+    function updateNextBtn() {
+        if (state.review) return;
+        const isLast = state.cur === lastIdx();
+        const b = document.getElementById(isLast ? 'vs-submit' : 'vs-next');
+        if (!b) return;
+        const left = countMissing(state.cur);
+        const ready = left === 0 || teacher();
+        const c = ready ? (isLast ? '#16a34a' : color()) : '#cbd5e1';
+        b.style.cssText = btnCss(c) + (ready ? '' : ';color:#64748b;box-shadow:none;cursor:not-allowed');
+        b.setAttribute('aria-disabled', ready ? 'false' : 'true');
+        b.innerHTML = ready
+            ? (isLast ? '<i class="fa-solid fa-paper-plane"></i> Nộp bài' : 'Bài tiếp <i class="fa-solid fa-arrow-right"></i>')
+            : '<i class="fa-solid fa-lock"></i> ' + (isLast ? 'Nộp bài' : 'Bài tiếp') + ' · còn ' + left + ' câu';
+    }
+    function stepRefresh() {
+        const wrap = root.querySelector('.vs-step'); if (!wrap) return;
+        const holder = wrap.parentElement; const tmp = document.createElement('div'); tmp.innerHTML = stepChips();
+        holder.replaceWith(tmp.firstChild);
+        root.querySelectorAll('.vs-step').forEach(b => b.onclick = () => { if (!b.disabled) goTo(+b.dataset.k); });
     }
     function renderKeepScroll() { const y = root.scrollTop; renderExercise(); root.scrollTop = y; }
 
@@ -370,7 +392,7 @@
             + ex.paragraphs.map(p => '<p style="margin-bottom:10px">' + esc(p).replace(/\{\{(\d+)\}\}/g, (m, n) => gap(+n)) + '</p>').join('') + '</div>';
         if (state.review) html += '<div style="margin-top:16px;display:grid;gap:8px">' + ex.items.map(it => '<div style="background:white;border-radius:12px;border:2px solid #e2e8f0;padding:10px 14px"><b>(' + it.num + ') ' + esc([it.answer].concat(it.altAnswers || []).join(' / ')) + '</b> – ' + esc(it.explain) + '</div>').join('') + '</div>';
         body.innerHTML = html;
-        body.querySelectorAll('.vs-fill').forEach(inp => inp.oninput = () => { st.answers[inp.dataset.n] = inp.value; });
+        body.querySelectorAll('.vs-fill').forEach(inp => inp.oninput = () => { st.answers[inp.dataset.n] = inp.value; updateNextBtn(); stepRefresh(); });
     }
 
     // ---------- scoring & result ----------
