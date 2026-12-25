@@ -149,7 +149,9 @@
 - Audio is generated one sentence at a time; a breathy tail after the last word (heard as an extra "s": "wall" → "walls", "nine" → "9s") is cut automatically, and the comma right after a number or answer word is dropped in the spoken text when it still causes it
 - Spell names with spaced dashes in the spoken text ("P - I - L - S - E - Y"; letter A as "ay"); write numbers, times, prices and phone numbers as words
 - Check every file with Whisper small.en and listen for each answer before uploading
-- Tests: KFS - Test 1-4 (ids test-1..4, audio test{N}/), KFS2 - Test 1-4 (ids kfs2-test-1..4, audio kfs2-test{N}/); title = test name, shown on result card and Sheet
+- Tests: KFS - Test 1-4 (ids test-1..4, audio test{N}/), KFS2/KFS3 - Test 1-4 (ids kfs2-test-N / kfs3-test-N, audio kfs2-test{N}/ ...), Key 1/Key 2 - Test 1-4 (ids key1-test-N / key2-test-N, audio key1-test{N}/ ...); title = test name, shown on result card and Sheet
+- Very short sentences ("Me too.") are joined to a neighbour before synthesis; quotes are removed from the spoken text (quoted words were skipped)
+- When a word stays unclear after rewording, try another voice for that tab (Fable read "cheese"/"Me too" badly; Lily read "too hot" badly) — check with Whisper
 - Audio path: `{media}/audio/a2-key-gap-filling/<test folder>/q{n}.mp3`
 - Speed buttons 0.75×–1.25× (saved in localStorage `gap_speed`); audio can be replayed
 - Prices: students have no "£" key — put "£" as the item `prefix` (shown before the gap) and store only the amount as the answer, e.g. `{"prefix": "£", "answer": "6.50", "altAnswers": ["six pounds fifty", ...]}`. Same rule for every fill-in exercise: "£" goes in the label/prefix, never in the answer
