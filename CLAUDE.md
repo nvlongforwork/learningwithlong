@@ -167,3 +167,8 @@
 - Anti-spam: an answer < 2 s after the previous one is refused and locks answering for 5 s
 - Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red; every 3 wrong attempts = 1 wrong question), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
 - Tests: KFS - Test 1-4 (ids kfs-test-1..4), KFS2/KFS3 - Test 1-4 (ids kfs2-test-N / kfs3-test-N), Key 1/Key 2 - Test 1-4 (ids key1-test-N / key2-test-N). Source: teacher docx (Step 1 = 3 parts × 10 pairs with Key/Test/Why; Steps 2-5) + student docx for the **bold** key words in Step 1 (rendered bold). "Now write about you" and the 5-minute quiz are left out
+
+## Vocabulary module (I Dictionary, `i-dictionary.js`) — KET look
+- Same chrome as the KET test screens: sticky white top bar `ketBar()` (✕ / ←, "Topic · Activity", student name | class, timer chip, ✓/✗ chip), content in white cards (`.dict-quiz-layout`, `.tf-layout`, `#match-area`), quiz options with A–D letter badges
+- Topic / activity lists: `ketBar` + white `.ket-panel` with title + "Chọn chủ đề / Chọn dạng bài", tiles `.ket-tile` in the material colour
+- Laptop keeps the large projector sizes + zoom control; phones (≤768px) get compact sizes, zoom control hidden

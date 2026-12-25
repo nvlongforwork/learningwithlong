@@ -3602,6 +3602,7 @@ function renderWordPicker(topic, matId, activityId, container, onStart) {
         var lvlColors = {'pre-a1-starters':['#f59e0b','#fef3c7','#92400e'],'a1-movers':['#3b82f6','#dbeafe','#1e40af'],'a2-flyers':['#8b5cf6','#ede9fe','#5b21b6'],'grp-t':['#ef4444','#fee2e2','#991b1b'],'grp-s':['#16a34a','#dcfce7','#166534'],'grp-c':['#3b82f6','#dbeafe','#1e40af']};
 
         var html = '<div style="width:100%">'
+            + ketBar('', { arrow: true, noStudent: true })
             + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:16px">'
             + '<div class="dict-wp-header" style="font-size:36px;font-weight:800;color:#1e293b"><i class="fa-solid fa-list-check mr-2" style="color:' + color + '"></i>Ch\u1ECDn t\u1EEB v\u1EF1ng</div>'
             + '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
@@ -3927,37 +3928,48 @@ function timerStr() {
     return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
 }
 
-// --- Activity header helpers ---
-function backBtn() {
-    return '<button onclick="window.history.back()" style="width:54px;height:54px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:26px;color:#94a3b8;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.2s" title="Tho\u00E1t"><i class="fa-solid fa-arrow-left"></i></button>';
+// --- KET-style top bar (same look as the KET test screens) ---
+function ketStudent() {
+    if (dictStudent) {
+        var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
+        return '<span class="ket-stud"><i class="fa-solid fa-user-check"></i><span class="ket-stud-name">' + esc(dictStudent.name) + eng + '</span>'
+            + (dictStudent['class'] ? '<span class="ket-sep">|</span><span class="ket-stud-class">' + esc(dictStudent['class']) + '</span>' : '') + '</span>';
+    }
+    if (dictTeacherMode) return '<span class="ket-stud"><i class="fa-solid fa-user-check"></i><span class="ket-stud-name">Gi\u00E1o vi\u00EAn</span></span>';
+    return '';
 }
+// icon: 'x' closes the activity (history back); otherwise a hash to go back to
+function ketBar(rightHtml, opts) {
+    opts = opts || {};
+    var title = opts.title != null ? opts.title
+        : (dictCurrentActivity && dictCurrentTopic ? '<span class="ket-t-topic">' + esc(dictCurrentTopic) + ' \u00B7 </span>' + esc(dictCurrentActivity) : esc(dictCurrentTopic || dictCurrentActivity || ''));
+    var btn = opts.arrow
+        ? '<button class="ket-x" onclick="window.history.back()" title="Quay l\u1EA1i"><i class="fa-solid fa-arrow-left"></i></button>'
+        : opts.backHash
+        ? '<button class="ket-x" onclick="window.location.hash=\'' + opts.backHash + '\'" title="Quay l\u1EA1i"><i class="fa-solid fa-arrow-left"></i></button>'
+        : '<button class="ket-x" onclick="window.history.back()" title="Tho\u00E1t"><i class="fa-solid fa-xmark"></i></button>';
+    return '<div class="ket-bar">' + btn
+        + '<div class="ket-titles"><span class="ket-title">' + title + '</span>'
+        + (opts.sub ? '<span class="ket-subtitle">' + opts.sub + '</span>' : '') + '</div>'
+        + '<div class="ket-right">' + (opts.noStudent ? '' : ketStudent()) + (rightHtml || '') + '</div></div>';
+}
+function ketInstr(text) {
+    return '<p class="ket-instr"><i class="fa-solid fa-circle-info"></i> ' + text + '</p>';
+}
+function backBtn() { return ''; }
 function timerHtml() {
-    return '<span id="dict-timer" style="font-size:30px;color:#64748b;font-weight:600;display:flex;align-items:center;gap:6px"><i class="fa-solid fa-clock" style="font-size:24px"></i>00:00</span>';
+    return '<span class="ket-chip ket-timer"><i class="fa-solid fa-clock"></i><span id="dict-timer">' + timerStr() + '</span></span>';
 }
 function counterHtml(correct, wrong) {
-    return '<span style="font-size:30px;font-weight:700;display:flex;align-items:center;gap:16px">'
-        + '<span style="color:#22c55e"><i class="fa-solid fa-check mr-1"></i>' + correct + '</span>'
-        + '<span style="color:#ef4444"><i class="fa-solid fa-xmark mr-1"></i>' + wrong + '</span></span>';
+    return '<span class="ket-chip ket-count"><span style="color:#16a34a"><i class="fa-solid fa-check"></i> ' + correct + '</span>'
+        + '<span style="color:#dc2626"><i class="fa-solid fa-xmark"></i> ' + wrong + '</span></span>';
 }
 function activityHeader(qText, correct, wrong, color) {
-    return '<div class="dict-act-hd" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px">'
-        + backBtn()
-        + '<span class="dict-act-q" style="font-size:30px;color:#64748b;font-weight:600">' + qText + '</span>'
-        + timerHtml()
-        + counterHtml(correct, wrong)
-        + '</div>';
+    return ketBar(timerHtml() + counterHtml(correct, wrong))
+        + '<div class="ket-qrow"><span class="dict-act-q">' + qText + '</span></div>';
 }
-
-// --- Student info bar ---
-function studentInfoBar() {
-    if (!dictStudent) return '';
-    var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
-    return '<div class="dict-stud" style="display:flex;align-items:center;gap:12px;padding:10px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:16px;font-size:22px">'
-        + '<i class="fa-solid fa-user" style="color:#64748b"></i>'
-        + '<span class="dict-stud-name" style="font-weight:700;color:#1e293b">' + esc(dictStudent.name) + eng + '</span>'
-        + (dictStudent['class'] ? '<span style="color:#94a3b8">|</span><span style="color:#64748b">' + esc(dictStudent['class']) + '</span>' : '')
-        + '</div>';
-}
+// Student name/class now lives in the top bar
+function studentInfoBar() { return ''; }
 
 // --- Anti-cheat ---
 function enableDictAntiCheat() {
@@ -4057,11 +4069,10 @@ window.renderDictTopics = function(materialId, folderId, folder) {
     var color = themeColor();
     var levelId = FOLDER_TO_LEVEL[folderId] || materialId;
     var subs = folder.subfolders || [];
-    var html = '<div class="dict-header">'
-        + '<div class="dict-header-left">'
-        + '<button class="dict-back-btn" onclick="window.location.hash=\'#/material/' + materialId + '\'"><i class="fa-solid fa-arrow-left"></i></button>'
-        + '<span class="dict-header-title"><i class="fa-solid fa-book-open" style="color:' + color + ';margin-right:10px"></i>I Dictionary</span></div>'
-        + '<span class="dict-header-count">' + subs.length + ' ch\u1EE7 \u0111\u1EC1</span></div>'
+    var lvl = LEVEL_LABELS[levelId] || folder.name || '';
+    var html = ketBar('<span class="ket-chip">' + subs.length + ' ch\u1EE7 \u0111\u1EC1</span>', { backHash: '#/material/' + materialId, title: 'I Dictionary', sub: esc(lvl), noStudent: true })
+        + '<div class="ket-panel" style="--theme:' + color + '">'
+        + '<div class="ket-panel-hd"><h2>' + esc(lvl || 'I Dictionary') + '</h2><p>Ch\u1ECDn ch\u1EE7 \u0111\u1EC1</p></div>'
         + '<div class="dict-topic-grid">';
     var topicColors = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981','#ef4444','#06b6d4','#f97316','#6366f1','#14b8a6','#e11d48','#84cc16'];
     subs.forEach(function(sf, si) {
@@ -4069,12 +4080,13 @@ window.renderDictTopics = function(materialId, folderId, folder) {
         var icon = topic ? topic.icon : 'fa-folder';
         var wordCount = topic ? getWordsForLevel(topic, levelId).length : 0;
         var tc = topicColors[si % topicColors.length];
-        html += '<a class="dict-topic-card" href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:28px 16px;border-radius:24px;border:3px solid ' + tc + '30;background:linear-gradient(145deg,white,' + tc + '08);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
+        tc = color;
+        html += '<a class="dict-topic-card ket-tile" href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:28px 16px;border-radius:24px;cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
             + '<div class="dict-icon-box" style="width:64px;height:64px;border-radius:16px;background:' + tc + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + icon + '" style="font-size:32px;color:' + tc + '"></i></div>'
             + '<span class="dict-card-name" lang="en" style="font-size:26px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
             + '<span class="dict-card-count" style="font-size:22px;color:#94a3b8;font-weight:500">' + wordCount + ' t\u1EEB</span></a>';
     });
-    html += '</div>';
+    html += '</div></div>';
     box.innerHTML = html;
 };
 
@@ -4085,22 +4097,21 @@ window.renderDictActivities = function(materialId, folderId, subfolderId, subfol
     var skills = subfolder.skills || [];
     var topic = TOPICS[subfolder.vocabTopic];
     var wordCount = topic ? getWordsForLevel(topic, levelId).length : 0;
-    var html = '<div class="dict-header">'
-        + '<div class="dict-header-left">'
-        + '<button class="dict-back-btn" onclick="window.location.hash=\'#/material/' + materialId + '/' + folderId + '\'"><i class="fa-solid fa-arrow-left"></i></button>'
-        + '<span class="dict-header-title"><i class="fa-solid ' + (topic ? topic.icon : 'fa-folder') + '" style="color:' + color + ';margin-right:10px"></i>' + esc(subfolder.name) + '</span></div>'
-        + '<span class="dict-header-count">' + wordCount + ' t\u1EEB</span></div>'
+    var html = ketBar('<span class="ket-chip">' + wordCount + ' t\u1EEB</span>', { backHash: '#/material/' + materialId + '/' + folderId, title: esc(subfolder.name), sub: esc(LEVEL_LABELS[levelId] || ''), noStudent: true })
+        + '<div class="ket-panel" style="--theme:' + color + '">'
+        + '<div class="ket-panel-hd"><h2><i class="fa-solid ' + (topic ? topic.icon : 'fa-folder') + '" style="color:' + color + ';margin-right:12px"></i>' + esc(subfolder.name) + '</h2><p>Ch\u1ECDn d\u1EA1ng b\u00E0i</p></div>'
         + '<div class="dict-act-grid">';
     var actColors = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981','#ef4444','#06b6d4'];
     skills.forEach(function(s, si) {
         var ac = actColors[si % actColors.length];
-        html += '<a class="dict-act-card" href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:28px 16px;border-radius:24px;border:3px solid ' + ac + '30;background:linear-gradient(145deg,white,' + ac + '06);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s;box-shadow:0 2px 12px ' + ac + '12" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + ac + '25\';this.style.borderColor=\'' + ac + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + ac + '12\';this.style.borderColor=\'' + ac + '30\'">'
+        ac = color;
+        html += '<a class="dict-act-card ket-tile" href="#/material/' + materialId + '/' + folderId + '/' + subfolderId + '/' + s.id + '" style="padding:28px 16px;border-radius:24px;cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:all 0.2s;box-shadow:0 2px 12px ' + ac + '12" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + ac + '25\';this.style.borderColor=\'' + ac + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + ac + '12\';this.style.borderColor=\'' + ac + '30\'">'
             + '<div class="dict-icon-box" style="width:72px;height:72px;border-radius:18px;background:' + ac + '12;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + (s.icon || 'fa-gamepad') + '" style="font-size:36px;color:' + ac + '"></i></div>'
             + '<span class="dict-card-name" style="font-size:28px;font-weight:700;color:#1e293b">' + esc(s.name) + '</span>'
             + (s.description ? '<span style="font-size:22px;color:#94a3b8">' + esc(s.description) + '</span>' : '')
             + '</a>';
     });
-    html += '</div>';
+    html += '</div></div>';
     box.innerHTML = html;
 };
 
@@ -4293,7 +4304,65 @@ function showEffect(el, isCorrect) {
         + '.dict-topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;flex:1;align-content:start}'
         + '.dict-act-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;flex:1;align-content:start}'
         + '.dict-wp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}'
+        // ---- KET look: white top bar, white panels/cards on a light page ----
+        + '#dict-fullscreen{--dict-pad:2cm;padding:0 var(--dict-pad) var(--dict-pad)!important;background:#f8fafc!important}'
+        + '.ket-bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:16px;background:#fff;margin:0 calc(-1 * var(--dict-pad)) 24px;padding:12px 24px;border-bottom:1px solid #e2e8f0;box-shadow:0 1px 3px rgba(15,23,42,.06)}'
+        + '.ket-x{width:52px;height:52px;border-radius:50%;border:none;background:transparent;color:#64748b;font-size:28px;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center}'
+        + '.ket-x:hover{background:#f1f5f9;color:#1e293b}'
+        + '.ket-titles{display:flex;flex-direction:column;min-width:0;flex:1 1 auto}'
+        + '.ket-title{font-size:26px;font-weight:700;color:#1e293b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
+        + '.ket-subtitle{font-size:20px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
+        + '.ket-right{margin-left:auto;display:flex;align-items:center;gap:14px;flex-shrink:0}'
+        + '.ket-stud{display:flex;align-items:center;gap:10px;font-size:22px;white-space:nowrap;min-width:0}'
+        + '.ket-stud>i{color:#1d63ab;font-size:22px}'
+        + '.ket-stud-name{font-weight:700;color:#1e293b;overflow:hidden;text-overflow:ellipsis}'
+        + '.ket-sep{color:#cbd5e1}.ket-stud-class{color:#64748b}'
+        + '.ket-chip{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:12px;background:#f1f5f9;font-size:22px;font-weight:700;color:#475569;white-space:nowrap}'
+        + '.ket-chip i{font-size:20px}'
+        + '.ket-count{gap:16px;background:#fff;border:1px solid #e2e8f0}'
+        + '.ket-qrow{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}'
+        + '.ket-qrow .dict-act-q,.ket-qrow .dict-match-title{font-size:26px;font-weight:700;color:#475569}'
+        + '.ket-instr{font-size:22px;color:#64748b;font-style:italic;margin:0 0 14px}.ket-instr i{color:#64748b;font-style:normal}'
+        + '.ket-progress{width:100%;height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin-bottom:24px}'
+        + '.ket-progress>div{height:100%;border-radius:99px;transition:width .4s}'
+        + '.dict-quiz-layout,.tf-layout,#match-area{background:#fff;border:1px solid #e2e8f0;border-radius:24px;box-shadow:0 1px 3px rgba(15,23,42,.06);padding:36px}'
+        + '.ket-letter{width:56px;height:56px;border-radius:50%;background:#dfeeff;color:#1d63ab;font-size:28px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}'
+        + '.ket-panel{background:#fff;border-radius:28px;box-shadow:0 4px 24px rgba(15,23,42,.06);padding:40px;max-width:1400px;width:100%;margin:0 auto;box-sizing:border-box}'
+        + '.ket-panel-hd{padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid #f1f5f9}'
+        + '.ket-panel-hd h2{font-size:36px;font-weight:800;color:#1e293b;margin:0}'
+        + '.ket-panel-hd p{font-size:22px;font-weight:600;color:var(--theme);margin:6px 0 0}'
+        + '.ket-tile{border:2px solid transparent!important;background:color-mix(in srgb,var(--theme) 12%,white)!important;box-shadow:0 1px 2px rgba(15,23,42,.05)}'
+        + '.ket-tile:hover{border-color:var(--theme)!important}'
+        + '.ket-tile .dict-icon-box{background:white!important}'
+        + '.ket-tile .dict-card-name{color:color-mix(in srgb,var(--theme) 75%,#0f172a)!important}'
         + '@media(max-width:768px){'
+        + '#dict-fullscreen{--dict-pad:12px}'
+        + '.ket-bar{flex-wrap:wrap;gap:4px 10px;padding:8px 12px;margin-bottom:14px}'
+        + '.ket-x{width:44px;height:44px;font-size:24px}'
+        + '.ket-titles{flex:1 1 0}'
+        + '.ket-title{font-size:20px}'
+        + '.ket-right{display:contents}'
+        + '.ket-right>.ket-chip{flex-shrink:0}'
+        + '.ket-t-topic{display:none}'
+        + '.dict-quiz-grid{grid-template-columns:1fr!important;gap:10px!important}'
+        + '.dict-quiz-opts{width:100%;max-width:none!important}'
+        + '.dict-quiz-grid .vocab-opt{padding:12px 14px!important;gap:12px!important}'
+        + '#match-area{padding:10px!important;gap:12px!important}'
+        + '.match-row>div:nth-child(2){display:none!important}'
+        + '.match-word,.match-img{min-width:0;flex:1 1 0!important}'
+        + '.ket-stud{order:10;flex:1 0 100%;font-size:20px;padding-left:4px}'
+        + '.ket-stud>i{font-size:20px}'
+        + '.ket-chip{font-size:20px;padding:6px 10px;gap:6px}'
+        + '.ket-count{gap:10px}'
+        + '.ket-qrow .dict-act-q,.ket-qrow .dict-match-title{font-size:22px}'
+        + '.ket-instr{font-size:20px}'
+        + '.ket-progress{height:8px;margin-bottom:14px}'
+        + '.dict-quiz-layout,.tf-layout,#match-area{padding:16px;border-radius:18px}'
+        + '.ket-letter{width:40px;height:40px;font-size:20px}'
+        + '.ket-panel{padding:18px;border-radius:20px}'
+        + '.ket-panel-hd{padding-bottom:12px;margin-bottom:16px}'
+        + '.ket-panel-hd h2{font-size:26px}'
+        + '.ket-panel-hd p{font-size:20px}'
         + '.dict-header-title{font-size:28px}'
         + '.dict-header-count{font-size:22px}'
         + '.dict-back-btn{width:42px;height:42px;font-size:22px}'
@@ -4346,7 +4415,6 @@ function showEffect(el, isCorrect) {
         + '.dict-type-submit{font-size:28px!important;padding:16px 32px!important}'
         + '.dict-match-title{font-size:24px!important}'
         + '.dict-match-title span{font-size:20px!important}'
-        + '#dict-fullscreen{padding:16px!important}'
         + 'div:has(> #fc-card){flex-direction:column!important;gap:20px!important}'
         + '#fc-inner{width:min(560px,calc(100vw - 40px))!important;height:min(560px,calc(100vw - 40px))!important}'
         + '#fc-inner img{max-width:70%!important;height:auto!important}'
@@ -4460,7 +4528,7 @@ function resultPopup(correct, total, onRetry) {
 // progress bar helper
 function progressBar(current, total, color) {
     var pct = Math.round(current / total * 100);
-    return '<div style="width:100%;height:15px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin-bottom:36px"><div style="width:' + pct + '%;height:100%;background:' + color + ';border-radius:99px;transition:width 0.4s"></div></div>';
+    return '<div class="ket-progress"><div style="width:' + pct + '%;background:' + color + '"></div></div>';
 }
 
 // ========== QUIZ ==========
@@ -4479,8 +4547,8 @@ function renderQuiz(words, container) {
         answered = false;
 
         var optHtml = '';
-        options.forEach(function(o) {
-            optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="padding:33px 24px;border-radius:24px;border:4px solid #e2e8f0;background:white;font-size:42px;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:center">' + esc(o.w) + '</button>';
+        options.forEach(function(o, oi) {
+            optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="padding:28px 24px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:42px;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:left;display:flex;align-items:center;gap:18px;color:#1e293b"><span class="ket-letter">' + 'ABCD'.charAt(oi) + '</span><span>' + esc(o.w) + '</span></button>';
         });
 
         container.innerHTML = '<div style="width:100%">'
@@ -4543,16 +4611,12 @@ function renderMatching(words, container) {
         var selectedWord = null, selectedImg = null;
 
         var roundLabel = rounds.length > 1
-            ? ' <span style="font-size:30px;color:#94a3b8;font-weight:600">(Round ' + (currentRound + 1) + '/' + rounds.length + ')</span>'
+            ? ' <span style="color:#94a3b8;font-weight:600">(Round ' + (currentRound + 1) + '/' + rounds.length + ')</span>'
             : '';
 
         var html = '<div style="width:100%">'
-            + studentInfoBar()
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
-            + backBtn()
-            + '<span class="dict-match-title" style="font-size:42px;font-weight:700;color:#1e293b">' + (items.every(function(x) { return !x.img && !x.hint && x.vi; }) ? 'N\u1ed1i t\u1eeb v\u1edbi ngh\u0129a' : 'N\u1ed1i t\u1eeb v\u1edbi h\u00ecnh \u1ea3nh') + roundLabel + '</span>'
-            + timerHtml()
-            + '</div>';
+            + ketBar(timerHtml())
+            + '<div class="ket-qrow"><span class="dict-match-title">' + (items.every(function(x) { return !x.img && !x.hint && x.vi; }) ? 'N\u1ed1i t\u1eeb v\u1edbi ngh\u0129a' : 'N\u1ed1i t\u1eeb v\u1edbi h\u00ecnh \u1ea3nh') + roundLabel + '</span></div>';
 
         if (rounds.length > 1) {
             html += '<div style="display:flex;align-items:center;gap:12px;margin-bottom:18px">';
@@ -4954,9 +5018,7 @@ function renderOpenBox(words, container) {
                 + '<div class="tb-l" style="font-size:39px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
         });
         container.innerHTML = '<div style="width:100%;text-align:center">'
-            + studentInfoBar()
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">'
-            + backBtn() + timerHtml() + '</div>'
+            + ketBar(timerHtml())
             + '<div class="ob-title" style="font-size:60px;font-weight:800;color:#1e293b;margin-bottom:18px"><i class="fa-solid fa-box-open mr-3" style="color:' + color + '"></i>Open the Box</div>'
             + '<div class="ob-sub" style="font-size:39px;color:#64748b;margin-bottom:48px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
             + '<div style="display:flex;gap:27px;justify-content:center;flex-wrap:wrap">' + btns + '</div></div>';
@@ -5132,12 +5194,8 @@ function renderFlashcard(words, container) {
         var c = cards[current];
         flipped = false;
         container.innerHTML = '<div style="width:100%">'
-            + studentInfoBar()
-            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
-            + backBtn()
-            + '<span class="dict-act-q" style="font-size:36px;color:#64748b;font-weight:600">' + (current+1) + ' / ' + cards.length + '</span>'
-            + timerHtml()
-            + '</div>'
+            + ketBar(timerHtml())
+            + '<div class="ket-qrow"><span class="dict-act-q">' + (current+1) + ' / ' + cards.length + '</span></div>'
             + progressBar(current, cards.length, color)
             + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
             + '<div id="fc-card" style="cursor:pointer;perspective:1000px;flex-shrink:0">'
