@@ -4433,6 +4433,13 @@ function showEffect(el, isCorrect) {
         + '.tf-fb{margin-top:16px!important;font-size:26px!important;min-height:40px!important}'
         + '.ob-title{font-size:36px!important}'
         + '.ob-sub{font-size:24px!important;margin-bottom:20px!important}'
+        + '.ob-q-layout{flex-direction:column!important;gap:12px!important}'
+        + '.ob-q-team{font-size:24px!important;padding:0 48px;margin-bottom:8px!important}'
+        + '.ob-q-q{font-size:28px!important;margin-bottom:12px!important}'
+        + '.ob-q-pic img,.ob-q-pic>div{width:min(200px,50vw)!important;height:min(200px,50vw)!important}'
+        + '#ob-options{grid-template-columns:1fr!important;gap:8px!important}'
+        + '.ob-opt{font-size:24px!important;padding:10px 8px!important;border-width:3px!important}'
+        + '.ob-q-pic img,.ob-q-pic>div{width:min(170px,45vw)!important;height:min(170px,45vw)!important}'
         + '.team-btn{width:calc(33% - 10px)!important;padding:16px 4px!important;border-width:4px!important;border-radius:20px!important}'
         + '.team-btn .tb-n{font-size:44px!important}'
         + '.team-btn .tb-l{font-size:20px!important}'
@@ -4546,9 +4553,12 @@ function renderQuiz(words, container) {
         var options = shuffle([q].concat(others));
         answered = false;
 
+        var longest = 0;
+        options.forEach(function(o) { String(o.w).split(/[\s\/]+/).forEach(function(t) { longest = Math.max(longest, t.length); }); });
+        var optFs = longest <= 8 ? 42 : longest <= 10 ? 36 : longest <= 12 ? 32 : 28;
         var optHtml = '';
         options.forEach(function(o, oi) {
-            optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="padding:28px 24px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:42px;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:left;display:flex;align-items:center;gap:18px;color:#1e293b"><span class="ket-letter">' + 'ABCD'.charAt(oi) + '</span><span>' + esc(o.w) + '</span></button>';
+            optHtml += '<button class="vocab-opt" data-word="' + esc(o.w) + '" style="word-break:normal;overflow-wrap:normal;hyphens:none;padding:28px 24px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:' + optFs + 'px;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:left;display:flex;align-items:center;gap:18px;color:#1e293b"><span class="ket-letter">' + 'ABCD'.charAt(oi) + '</span><span>' + esc(o.w).replace(/\//g, '/<wbr>') + '</span></button>';
         });
 
         container.innerHTML = '<div style="width:100%">'
@@ -5105,19 +5115,23 @@ function renderOpenBox(words, container) {
             var options = shuffle([w].concat(others));
             boxOpened[idx] = true;
 
+            // Font size from the longest single word, so words wrap only between words, never inside one
+            var longest = 0;
+            options.forEach(function(o) { String(o.w).split(/[\s\/]+/).forEach(function(t) { longest = Math.max(longest, t.length); }); });
+            var optFs = longest <= 6 ? 42 : longest <= 8 ? 36 : longest <= 10 ? 32 : longest <= 12 ? 28 : 24;
             var optHtml = '';
             options.forEach(function(o) {
-                optHtml += '<button class="ob-opt" data-word="' + esc(o.w) + '" style="padding:30px 24px;border-radius:24px;border:5px solid #e2e8f0;background:white;font-size:42px;font-weight:700;cursor:pointer;transition:all 0.15s">' + esc(o.w) + '</button>';
+                optHtml += '<button class="ob-opt" data-word="' + esc(o.w) + '" style="padding:24px 14px;border-radius:24px;border:5px solid #e2e8f0;background:white;font-size:' + optFs + 'px;font-weight:700;cursor:pointer;transition:all 0.15s;word-break:normal;overflow-wrap:normal;hyphens:none;line-height:1.2;min-width:0">' + esc(o.w).replace(/\//g, '/<wbr>') + '</button>';
             });
 
             Swal.fire({
                 html: '<div style="position:relative">'
                     + '<button id="ob-escape" style="position:absolute;top:-10px;right:-10px;width:54px;height:54px;border-radius:50%;border:3px solid #e2e8f0;background:white;cursor:pointer;font-size:28px;color:#94a3b8;display:flex;align-items:center;justify-content:center;z-index:10;transition:all 0.2s" title="B\u1ECF qua"><i class="fa-solid fa-xmark"></i></button>'
-                    + '<div style="font-size:36px;color:' + teamColors[currentTeam] + ';font-weight:700;margin-bottom:16px;text-align:center">' + teamNamesArr[currentTeam] + ' \u2014 ' + pt + ' \u0111i\u1EC3m</div>'
-                    + '<div style="display:flex;gap:40px;align-items:center">'
-                    + '<div style="flex-shrink:0">' + hintHtml(w, '420px') + '</div>'
-                    + '<div style="flex:1;text-align:center">'
-                    + '<div style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:24px">' + (w.hint ? 'Who is this?' : (!w.img && w.vi ? 'Which phrase is it?' : 'What is this?')) + '</div>'
+                    + '<div class="ob-q-team" style="font-size:36px;color:' + teamColors[currentTeam] + ';font-weight:700;margin-bottom:16px;text-align:center">' + teamNamesArr[currentTeam] + ' \u2014 ' + pt + ' \u0111i\u1EC3m</div>'
+                    + '<div class="ob-q-layout" style="display:flex;gap:32px;align-items:center">'
+                    + '<div class="ob-q-pic" style="flex-shrink:0">' + hintHtml(w, '360px') + '</div>'
+                    + '<div style="flex:1;min-width:0;text-align:center">'
+                    + '<div class="ob-q-q" style="font-size:42px;font-weight:700;color:#1e293b;margin-bottom:24px">' + (w.hint ? 'Who is this?' : (!w.img && w.vi ? 'Which phrase is it?' : 'What is this?')) + '</div>'
                     + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px" id="ob-options">' + optHtml + '</div>'
                     + '</div></div></div>',
                 showConfirmButton: false, showCloseButton: false, allowOutsideClick: false,
