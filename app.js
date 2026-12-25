@@ -990,15 +990,31 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
     const circumference = 2 * Math.PI * 54;
     const offset = circumference - (ringPct / 100) * circumference;
 
-    let partRows = partScores.filter(ps => ps.total > 0).map(ps => {
+    const shownParts = partScores.filter(ps => ps.total > 0);
+    const compactRows = shownParts.length > 6;
+    const splitTable = shownParts.length > 8;
+    let partRows = shownParts.map(ps => {
         const pp = Math.round(((ps.correct ?? ps.score) / ps.total) * 100);
         const c = pp >= 80 ? '#22c55e' : pp >= 50 ? '#f59e0b' : '#ef4444';
         return `<tr style="border-bottom:1px solid #f1f5f9">
-            <td style="padding:14px 20px;font-weight:600;color:#334155;font-size:20px">${ps.title}</td>
-            <td style="padding:14px 20px;text-align:center;font-weight:700;color:#1e293b;font-size:20px">${ps.correct ?? ps.score} / ${ps.total}</td>
-            <td style="padding:14px 20px;text-align:center"><span style="background:${c};color:white;padding:5px 16px;border-radius:20px;font-weight:700;font-size:20px">${pp}%</span></td>
+            <td class="rc-td" style="padding:${compactRows ? '7px 14px' : '14px 20px'};font-weight:600;color:#334155;font-size:20px">${ps.title}</td>
+            <td class="rc-td rc-score" style="padding:${compactRows ? '7px 14px' : '14px 20px'};text-align:center;font-weight:700;color:#1e293b;font-size:20px;white-space:nowrap;--rc-c:${c}">${ps.correct ?? ps.score} / ${ps.total}</td>
+            <td class="rc-td rc-pct" style="padding:${compactRows ? '7px 14px' : '14px 20px'};text-align:center;white-space:nowrap"><span class="rc-badge" style="background:${c};color:white;padding:${compactRows ? '3px 12px' : '5px 16px'};border-radius:20px;font-weight:700;font-size:20px">${pp}%</span></td>
         </tr>`;
-    }).join('');
+    });
+    // Many parts (e.g. 13 dictation tabs): two tables side by side on wide screens
+    const tableHtml = rows => `<table style="width:100%;border-collapse:collapse;border-radius:14px;overflow:hidden;border:1px solid #e2e8f0">
+                    <thead><tr style="background:linear-gradient(135deg,#f8fafc,#f1f5f9)">
+                        <th class="rc-th" style="padding:10px 14px;text-align:left;color:#475569;font-size:20px;text-transform:uppercase;letter-spacing:1px;font-weight:700;white-space:nowrap">Phần</th>
+                        <th class="rc-th" style="padding:10px 14px;text-align:center;color:#475569;font-size:20px;text-transform:uppercase;letter-spacing:1px;font-weight:700;white-space:nowrap">Điểm</th>
+                        <th class="rc-th rc-pct" style="padding:10px 14px;text-align:center;color:#475569;font-size:20px;text-transform:uppercase;letter-spacing:1px;font-weight:700">%</th>
+                    </tr></thead>
+                    <tbody>${rows.join('')}</tbody>
+                </table>`;
+    const half = Math.ceil(partRows.length / 2);
+    const tablesHtml = splitTable
+        ? `<div class="rc-split" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start">${tableHtml(partRows.slice(0, half))}${tableHtml(partRows.slice(half))}</div>`
+        : tableHtml(partRows);
 
     return `
     <div id="result-card" style="font-family:Inter,sans-serif;text-align:left;max-width:1020px;margin:0 auto;display:flex;flex-direction:column;padding:10px">
@@ -1016,7 +1032,7 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
                 <i class="fa-solid fa-clock" style="margin-right:4px"></i>${timeStr}
             </div>
         </div>
-        <div class="rc-body" style="display:flex;gap:24px;align-items:center">
+        <div class="rc-body" style="display:flex;gap:24px;align-items:${splitTable || compactRows ? 'flex-start' : 'center'}">
             <div class="rc-ring-col" style="flex:0 0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 12px">
                 <svg width="160" height="160" viewBox="0 0 130 130" style="display:inline-block">
                     <circle cx="65" cy="65" r="54" fill="none" stroke="#e2e8f0" stroke-width="10"/>
@@ -1031,14 +1047,7 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
                 </div>` : ''}
             </div>
             <div class="rc-table-col" style="flex:1;min-width:0;overflow:auto">
-                <table style="width:100%;border-collapse:collapse;border-radius:14px;overflow:hidden;border:1px solid #e2e8f0">
-                    <thead><tr style="background:linear-gradient(135deg,#f8fafc,#f1f5f9)">
-                        <th style="padding:10px 14px;text-align:left;color:#475569;font-size:20px;text-transform:uppercase;letter-spacing:1px;font-weight:700">Phần</th>
-                        <th style="padding:10px 14px;text-align:center;color:#475569;font-size:20px;text-transform:uppercase;letter-spacing:1px;font-weight:700">Điểm</th>
-                        <th style="padding:10px 14px;text-align:center;color:#475569;font-size:20px;text-transform:uppercase;letter-spacing:1px;font-weight:700">%</th>
-                    </tr></thead>
-                    <tbody>${partRows}</tbody>
-                </table>
+                ${tablesHtml}
             </div>
         </div>
         ${(!isTeacherMode && pct < 80) ? `<div style="text-align:center;margin-top:10px;padding:10px 16px;background:#fef2f2;border:1px solid #fecaca;border-radius:12px;color:#dc2626;font-size:20px;font-weight:600"><i class="fa-solid fa-lock" style="margin-right:6px"></i>Đạt từ 80% trở lên để xem đáp án</div>` : ''}
@@ -2436,7 +2445,7 @@ async function askStudentCode(data, title, testType) {
             const eyeBtn = document.createElement('button');
             eyeBtn.type = 'button';
             eyeBtn.innerHTML = '<i class="fa-solid fa-eye" style="font-size:20px;color:#94a3b8"></i>';
-            eyeBtn.style.cssText = 'position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:4px;z-index:10';
+            eyeBtn.style.cssText = 'position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:10px 12px;z-index:10';
             eyeBtn.addEventListener('click', function() {
                 const inp = popup.querySelector('.swal2-input');
                 const icon = this.querySelector('i');

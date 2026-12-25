@@ -81,7 +81,7 @@
     function studentChip() {
         const s = student();
         const eng = s.englishName ? ' (' + esc(s.englishName) + ')' : '';
-        return '<div style="display:flex;align-items:center;gap:10px;color:#334155;font-size:20px"><i class="fa-solid fa-user-check" style="color:' + color() + '"></i><b>' + esc(s.name) + eng + '</b>'
+        return '<div class="vs-stud" style="display:flex;align-items:center;gap:10px;color:#334155;font-size:20px;min-width:0"><i class="fa-solid fa-user-check" style="color:' + color() + '"></i><b>' + esc(s.name) + eng + '</b>'
             + (s.class ? '<span style="color:#cbd5e1">|</span><span>' + esc(s.class) + '</span>' : '') + '</div>';
     }
     // Step chips 1..5: students can open any exercise they have already reached; teachers any.
@@ -112,11 +112,12 @@
             + '<div>• Làm lần lượt ' + data.exercises.length + ' bài. Làm hết các câu của một bài mới sang được bài tiếp theo.</div>'
             + '<div>• Nộp bài một lần ở Bài ' + data.exercises.length + '. Đạt <b>từ ' + passMark() + '%</b> là <b>Passed</b>; từ ' + reviewMark() + '% được xem đáp án và giải thích.</div>'
             + '<div>• Không chọn đáp án liên tục: chọn quá nhanh sẽ bị khoá 5 giây.</div></div>'
+            + (best != null ? '<div style="text-align:center;margin:0 0 12px;color:#475569">Kết quả cao nhất: <b style="color:' + (best >= passMark() ? '#15803d' : '#c2410c') + '">' + best + '%</b>' + (p.passed ? ' · <b style="color:#15803d">Passed</b>' : '') + ' · ' + (p.attempts || 0) + ' lần làm</div>' : '')
+            + '<div style="text-align:center;margin:0 0 20px"><button id="vs-start" style="' + btnCss(color()) + '"><i class="fa-solid fa-play"></i> ' + (best != null ? 'Làm lại từ đầu' : 'Bắt đầu') + '</button></div>'
             + data.exercises.map((ex, i) => '<div style="display:flex;align-items:center;gap:14px;background:white;border-radius:16px;border:2px solid #e2e8f0;padding:12px 16px;margin-bottom:10px">'
                 + '<div style="width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;color:white;background:' + color() + '">' + (i + 1) + '</div>'
                 + '<div style="font-weight:700;color:#1e293b">' + esc(ex.title) + '</div></div>').join('')
-            + (best != null ? '<div style="text-align:center;margin:16px 0;color:#475569">Kết quả cao nhất: <b style="color:' + (best >= passMark() ? '#15803d' : '#c2410c') + '">' + best + '%</b>' + (p.passed ? ' · <b style="color:#15803d">Passed</b>' : '') + ' · ' + (p.attempts || 0) + ' lần làm</div>' : '')
-            + '<div style="text-align:center;margin-top:20px"><button id="vs-start" style="' + btnCss(color()) + '"><i class="fa-solid fa-play"></i> ' + (best != null ? 'Làm lại từ đầu' : 'Bắt đầu') + '</button></div></div>';
+            + '</div>';
         root.innerHTML = html;
         document.getElementById('vs-back').onclick = closeShell;
         document.getElementById('vs-start').onclick = startAttempt;
@@ -205,11 +206,12 @@
         const ex = cur();
         const isLast = state.cur === lastIdx();
         const prevOn = state.cur > 0;
-        let html = '<div style="position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e2e8f0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
+        let html = '<div class="vs-hd" style="position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e2e8f0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
             + '<button id="vs-back" style="width:48px;height:48px;border-radius:50%;border:2px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#475569" aria-label="Quay lại"><i class="fa-solid fa-arrow-left"></i></button>'
-            + '<div style="flex:1;min-width:200px"><div style="font-weight:800;color:#1e293b;font-size:22px">' + esc(data.title) + '</div><div style="color:#64748b;font-size:20px">' + esc(ex.title) + '</div></div>'
+            + '<div class="vs-hd-title" style="flex:1;min-width:200px"><div style="font-weight:800;color:#1e293b;font-size:22px">' + esc(data.title) + '</div><div class="vs-hd-sub" style="color:#64748b;font-size:20px">' + esc(ex.title) + '</div></div>'
             + stepChips() + studentChip() + '</div>'
             + '<div style="max-width:1000px;margin:0 auto;padding:20px 16px 120px">'
+            + '<h2 class="vs-mtitle" style="display:none;font-size:22px;font-weight:800;color:#1e293b;margin-bottom:10px">' + esc(ex.title) + '</h2>'
             + '<p style="color:#475569;margin-bottom:18px;font-style:italic"><i class="fa-solid fa-circle-info" style="color:' + color() + '"></i> ' + esc(ex.instructions) + '</p>'
             + (state.review ? '<div style="background:#eff6ff;border:2px solid #bfdbfe;color:#1e40af;border-radius:16px;padding:12px 16px;margin-bottom:16px;font-weight:700"><i class="fa-solid fa-eye"></i> Đang xem đáp án và giải thích</div>' : '')
             + '<div id="vs-body"></div>'
@@ -274,11 +276,11 @@
         const byId = {}; allPairs.forEach(p => byId[p.id] = p);
         const remaining = group.filter(p => !st.done[p.id]).length;
         const totalLeft = allPairs.filter(p => !st.done[p.id]).length;
-        let html = '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px">' + ex.groups.map((gr, k) => {
+        let html = '<div class="vs-tabs" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px">' + ex.groups.map((gr, k) => {
             const left = gr.filter(p => !st.done[p.id]).length;
             const on = k === g;
-            return '<button class="vs-tab" data-k="' + k + '" style="border-radius:14px;padding:8px 18px;font-weight:800;font-size:20px;cursor:pointer;border:2px solid ' + (on ? color() : '#cbd5e1') + ';background:' + (on ? color() : 'white') + ';color:' + (on ? 'white' : '#334155') + '">Phần ' + (k + 1) + (left ? ' · còn ' + left : ' ✓') + '</button>';
-        }).join('') + '<div style="margin-left:auto;align-self:center;color:#64748b">Số lần sai: <b id="vs-mist" style="color:#dc2626">' + st.mistakes + '</b> <span style="color:#94a3b8">(3 lần = 1 câu sai)</span></div></div>';
+            return '<button class="vs-tab" data-k="' + k + '" style="border-radius:14px;padding:8px 18px;font-weight:800;font-size:20px;cursor:pointer;border:2px solid ' + (on ? color() : '#cbd5e1') + ';background:' + (on ? color() : 'white') + ';color:' + (on ? 'white' : '#334155') + '">Phần ' + (k + 1) + '<span class="vs-tab-left">' + (left ? '<span class="vs-dot"> · </span>còn ' + left : ' ✓') + '</span></button>';
+        }).join('') + '<div class="vs-mist-wrap" style="margin-left:auto;align-self:center;color:#64748b">Số lần sai: <b id="vs-mist" style="color:#dc2626">' + st.mistakes + '</b> <span style="color:#94a3b8">(3 lần = 1 câu sai)</span></div></div>';
         if (ex.groupTitles && ex.groupTitles[g]) html += '<div style="font-weight:800;color:' + color() + ';font-size:22px;margin-bottom:12px">Part ' + (g + 1) + ' – ' + esc(ex.groupTitles[g]) + '</div>';
         if (!remaining) {
             html += '<div style="background:#dcfce7;border-radius:20px;padding:24px;text-align:center;color:#15803d;font-weight:800;font-size:24px">✓ Xong phần ' + (g + 1) + '!'
@@ -428,20 +430,21 @@
         const barColor = passed ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
         const rows = parts.map(pt => {
             const pp = Math.round(pt.correct / pt.total * 100);
-            return '<tr><td style="text-align:left;padding:6px 10px;border-bottom:1px solid #f1f5f9">' + esc(pt.title) + (pt.mistakes != null ? '<div style="color:#94a3b8">Số lần nối sai: ' + pt.mistakes + '</div>' : '') + '</td>'
+            const short = (pt.title.match(/^Bài \d+/) || [pt.title])[0];
+            return '<tr><td style="text-align:left;padding:6px 10px;border-bottom:1px solid #f1f5f9"><b>' + esc(short) + '</b><span class="vs-rt-long">' + esc(pt.title.slice(short.length)) + '</span>' + (pt.mistakes != null ? '<div style="color:#94a3b8">Số lần nối sai: ' + pt.mistakes + '</div>' : '') + '</td>'
                 + '<td style="padding:6px 10px;border-bottom:1px solid #f1f5f9;font-weight:700;white-space:nowrap">' + pt.correct + ' / ' + pt.total + '</td>'
-                + '<td style="padding:6px 10px;border-bottom:1px solid #f1f5f9;font-weight:700;color:' + (pp >= passMark() ? '#15803d' : pp >= 50 ? '#c2410c' : '#b91c1c') + '">' + pp + '%</td></tr>';
+                + '<td style="padding:6px 10px;border-bottom:1px solid #f1f5f9;font-weight:700;white-space:nowrap;color:' + (pp >= passMark() ? '#15803d' : pp >= 50 ? '#c2410c' : '#b91c1c') + '">' + pp + '%</td></tr>';
         }).join('');
         const html = '<div style="text-align:center;font-size:20px">'
             + '<div style="color:#64748b;margin-bottom:6px">' + esc(data.title) + ' · Vocabulary for Reading</div>'
-            + '<div style="font-size:64px;font-weight:800;color:' + barColor + '">' + pct + '%</div>'
+            + '<div class="vs-rpct" style="font-size:64px;font-weight:800;line-height:1.1;color:' + barColor + '">' + pct + '%</div>'
             + '<div style="color:#475569;margin:4px 0 12px">Đúng <b>' + correct + ' / ' + total + '</b> câu · ' + tStr + '</div>'
             + '<div style="display:inline-flex;align-items:center;gap:10px;padding:10px 28px;border-radius:999px;font-size:30px;font-weight:800;' + (passed ? 'background:#dcfce7;color:#15803d;border:3px solid #86efac' : 'background:#ffedd5;color:#c2410c;border:3px solid #fdba74') + '">'
             + '<i class="fa-solid ' + (passed ? 'fa-circle-check' : 'fa-rotate-right') + '"></i>' + (passed ? 'You Passed' : 'Try Again') + '</div>'
             + '<table style="width:100%;margin-top:18px;border-collapse:collapse;font-size:20px"><thead><tr style="color:#64748b"><th style="text-align:left;padding:6px 10px">Bài</th><th style="padding:6px 10px">Đúng</th><th style="padding:6px 10px">%</th></tr></thead><tbody>' + rows + '</tbody></table>'
             + (passed ? '' : '<div style="margin-top:12px;color:#64748b">Cần đạt từ ' + passMark() + '% để Passed.</div>')
             + (!canReview ? '<div style="margin-top:8px;color:#b91c1c"><i class="fa-solid fa-lock"></i> Đạt từ ' + reviewMark() + '% mới được xem đáp án và giải thích.</div>' : '')
-            + '<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px">'
+            + '<div class="vs-result-btns" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px">'
             + (canReview ? '<button id="vs-r-review" style="' + btnCss('#2563eb') + '"><i class="fa-solid fa-eye"></i> Xem đáp án</button>' : '')
             + '<button id="vs-r-retry" style="' + btnCss(color()) + '"><i class="fa-solid fa-rotate-right"></i> Làm lại</button>'
             + '<button id="vs-r-home" style="' + btnCss('#64748b') + '"><i class="fa-solid fa-house"></i> Trang đầu</button>'
@@ -486,7 +489,22 @@
             const st = document.createElement('style'); st.id = 'vs-style';
             st.textContent = '@keyframes vsShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}'
                 + '#vs-root button:disabled{cursor:default}'
-                + '@media (max-width:600px){#vs-root .vs-m{padding:10px!important}}';
+                + '@media (max-width:600px){#vs-root .vs-m{padding:10px!important}'
+                + '#vs-root .vs-hd{padding:8px 10px!important;gap:8px!important}'
+                + '#vs-root .vs-hd #vs-back{width:44px!important;height:44px!important}'
+                + '#vs-root .vs-hd-title{min-width:0!important;flex:1 1 calc(100% - 60px)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
+                + '#vs-root .vs-hd-sub{display:none}'
+                + '#vs-root .vs-mtitle{display:block!important}'
+                + '#vs-root .vs-step{width:42px!important;height:42px!important;border-radius:12px!important}'
+                + '#vs-root .vs-stud{width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block!important}'
+                + '#vs-root .vs-stud > *{display:inline;margin-right:6px}'
+                + '#vs-root .vs-tabs{display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px!important}'
+                + '#vs-root .vs-tab{padding:6px 4px!important;text-align:center;line-height:1.25}'
+                + '#vs-root .vs-tab-left{display:block}'
+                + '#vs-root .vs-dot{display:none}'
+                + '#vs-root .vs-mist-wrap{grid-column:1/-1;margin-left:0!important}'
+                + '.vs-rt-long{display:none}.vs-rpct{font-size:48px!important}'
+                + '.swal2-popup .vs-result-btns button{flex:1 1 40%;padding:12px 10px!important;font-size:20px!important}}';
             document.head.appendChild(st);
         }
         openShell();
