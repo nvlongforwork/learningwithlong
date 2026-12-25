@@ -26,6 +26,9 @@
     const es = () => state.ex[state.cur];
     const lastIdx = () => data.exercises.length - 1;
     const btnCss = c => 'background:' + c + ';color:white;border:none;border-radius:16px;padding:14px 28px;font-size:22px;font-weight:800;cursor:pointer;box-shadow:0 6px 16px ' + c + '40';
+    // Escape, then turn **word** into bold (used for the key words in exercise 1)
+    const fmt = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b style="color:#0f172a">$1</b>');
+    const plain = t => String(t || '').replace(/\*\*/g, '');
     const isBlank = a => a === undefined || a === null || (typeof a === 'string' && !a.trim());
 
     // ---------- best result (per student and test) ----------
@@ -258,10 +261,11 @@
         const ex = cur(), st = es();
         const allPairs = ex.groups.flat();
         if (state.review) {
-            body.innerHTML = '<div style="display:grid;gap:10px">' + allPairs.map(p =>
+            const titleOf = id => { let k = 0; for (const gr of ex.groups) { if (gr[0].id === id) return ex.groupTitles ? ex.groupTitles[k] : null; k++; } return null; };
+            body.innerHTML = '<div style="display:grid;gap:10px">' + allPairs.map(p => (titleOf(p.id) ? '<div style="font-weight:800;color:' + color() + ';font-size:22px;margin-top:8px">' + esc(titleOf(p.id)) + '</div>' : '') +
                 '<div style="background:white;border-radius:16px;border:2px solid #e2e8f0;padding:14px 16px">'
                 + '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span style="background:#f1f5f9;border-radius:8px;padding:2px 10px;font-weight:700;color:#475569">' + esc(p.qnum) + '</span>'
-                + '<b style="color:#1e293b">' + esc(p.q) + '</b><i class="fa-solid fa-arrow-right-arrow-left" style="color:' + color() + '"></i><b style="color:#0f766e">' + esc(p.t) + '</b></div>'
+                + '<span style="color:#1e293b">' + fmt(p.q) + '</span><i class="fa-solid fa-arrow-right-arrow-left" style="color:' + color() + '"></i><b style="color:#0f766e">' + esc(p.t) + '</b></div>'
                 + '<div style="color:#475569;margin-top:6px">' + esc(p.explain) + '</div></div>').join('') + '</div>';
             return;
         }
@@ -275,6 +279,7 @@
             const on = k === g;
             return '<button class="vs-tab" data-k="' + k + '" style="border-radius:14px;padding:8px 18px;font-weight:800;font-size:20px;cursor:pointer;border:2px solid ' + (on ? color() : '#cbd5e1') + ';background:' + (on ? color() : 'white') + ';color:' + (on ? 'white' : '#334155') + '">Phần ' + (k + 1) + (left ? ' · còn ' + left : ' ✓') + '</button>';
         }).join('') + '<div style="margin-left:auto;align-self:center;color:#64748b">Số lần sai: <b id="vs-mist" style="color:#dc2626">' + st.mistakes + '</b> <span style="color:#94a3b8">(3 lần = 1 câu sai)</span></div></div>';
+        if (ex.groupTitles && ex.groupTitles[g]) html += '<div style="font-weight:800;color:' + color() + ';font-size:22px;margin-bottom:12px">Part ' + (g + 1) + ' – ' + esc(ex.groupTitles[g]) + '</div>';
         if (!remaining) {
             html += '<div style="background:#dcfce7;border-radius:20px;padding:24px;text-align:center;color:#15803d;font-weight:800;font-size:24px">✓ Xong phần ' + (g + 1) + '!'
                 + (totalLeft ? ' Chuyển sang phần còn lại để làm tiếp.' : ' Bấm "Bài tiếp" để sang bài sau.') + '</div>';
@@ -282,7 +287,7 @@
             const col = (ids, side, label) => '<div><div style="font-weight:800;color:#475569;margin-bottom:10px;text-align:center">' + label + '</div><div style="display:grid;gap:10px">'
                 + ids.filter(id => !st.done[id] && group.some(p => p.id === id)).map(id =>
                     '<button class="vs-m" data-side="' + side + '" data-id="' + id + '" style="text-align:left;background:white;border:2px solid #cbd5e1;border-radius:14px;padding:12px 14px;font-size:20px;color:#1e293b;cursor:pointer;min-height:56px;overflow-wrap:anywhere;transition:all .15s">'
-                    + esc(side === 'L' ? byId[id].q : byId[id].t) + '</button>').join('') + '</div></div>';
+                    + (side === 'L' ? fmt(byId[id].q) : esc(byId[id].t)) + '</button>').join('') + '</div></div>';
             html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">' + col(st.order[g].left, 'L', ex.leftLabel) + col(st.order[g].right, 'R', ex.rightLabel) + '</div>';
         }
         html += '<div id="vs-feedback" style="margin-top:16px"></div>';
@@ -305,7 +310,7 @@
                 st.done[leftId] = true;
                 const p = byId[leftId];
                 [leftBtn, rightBtn].forEach(x => { x.style.background = '#dcfce7'; x.style.borderColor = '#22c55e'; x.disabled = true; });
-                const fbHtml = '<div style="background:#f0fdf4;border:2px solid #86efac;border-radius:16px;padding:12px 16px;color:#166534"><b>✓ Đúng!</b> ' + esc(p.q) + ' = <b>' + esc(p.t) + '</b><div style="color:#475569;margin-top:4px">' + esc(p.explain) + '</div></div>';
+                const fbHtml = '<div style="background:#f0fdf4;border:2px solid #86efac;border-radius:16px;padding:12px 16px;color:#166534"><b>✓ Đúng!</b> ' + esc(plain(p.q)) + ' = <b>' + esc(p.t) + '</b><div style="color:#475569;margin-top:4px">' + esc(p.explain) + '</div></div>';
                 document.getElementById('vs-feedback').innerHTML = fbHtml;
                 setTimeout(() => { [leftBtn, rightBtn].forEach(x => { x.style.opacity = '0'; x.style.transform = 'scale(.9)'; }); }, 450);
                 setTimeout(() => { if (!state || state.review || state.cur !== 0) return; renderKeepScroll(); const fb = document.getElementById('vs-feedback'); if (fb) fb.innerHTML = fbHtml; }, 800);
@@ -362,7 +367,7 @@
             let pre = '';
             if (it.text && (it.textId || it.text) !== lastText) {
                 pre = '<div style="background:#fffbeb;border:2px solid #fde68a;border-radius:16px;padding:14px 18px;margin-bottom:12px;white-space:pre-line;color:#1e293b">'
-                    + (it.textType ? '<div style="font-weight:800;color:#b45309;margin-bottom:6px">' + esc(it.textType) + '</div>' : '') + esc(it.text) + '</div>';
+                    + (it.textType ? '<div style="font-weight:800;color:#b45309;margin-bottom:6px">' + esc(it.textType) + '</div>' : '') + esc(it.text).replace(/^([ABC]) ([A-Z][a-z]+)$/gm, '<b style="color:#0f766e">$1 – $2</b>') + '</div>';
             }
             lastText = it.text ? (it.textId || it.text) : lastText;
             const a = st.answers[it.num];

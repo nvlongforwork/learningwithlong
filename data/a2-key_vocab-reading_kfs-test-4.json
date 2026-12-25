@@ -1,0 +1,644 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Do you have **a spare one**?",
+            "t": "Can you lend me something?",
+            "qnum": "1B",
+            "explain": "spare = extra. He wants to borrow it."
+          },
+          {
+            "id": 2,
+            "q": "Can your dad **drive us**?",
+            "t": "We need somebody to give us a lift.",
+            "qnum": "2B",
+            "explain": "give sb a lift = drive sb somewhere."
+          },
+          {
+            "id": 3,
+            "q": "I **didn't copy down** the homework.",
+            "t": "I forgot to make a note of it.",
+            "qnum": "3C",
+            "explain": "copy down = write it, make a note."
+          },
+          {
+            "id": 4,
+            "q": "We **open at 8.00 and close at 5.30**.",
+            "t": "These are the times you can visit.",
+            "qnum": "4C",
+            "explain": "Opening times = when you can visit."
+          },
+          {
+            "id": 5,
+            "q": "It starts **from next week**.",
+            "t": "There will be a change soon.",
+            "qnum": "4C",
+            "explain": "next week = soon."
+          },
+          {
+            "id": 6,
+            "q": "**Parents and friends welcome**.",
+            "t": "You can bring other people with you.",
+            "qnum": "5C",
+            "explain": "welcome = they can come too."
+          },
+          {
+            "id": 7,
+            "q": "**Is it clearer now?**",
+            "t": "Do you understand it better?",
+            "qnum": "6B",
+            "explain": "clear = easy to understand."
+          },
+          {
+            "id": 8,
+            "q": "**I can't find** it anywhere.",
+            "t": "It's lost.",
+            "qnum": "Text",
+            "explain": "can't find = it's lost."
+          },
+          {
+            "id": 9,
+            "q": "We'll be **in the hall** and not outside.",
+            "t": "We aren't going to use the field.",
+            "qnum": "Text",
+            "explain": "In the test, the hall is used if it rains."
+          },
+          {
+            "id": 10,
+            "q": "Did you **discuss that** with your teacher?",
+            "t": "Have you talked to her about it?",
+            "qnum": "Text",
+            "explain": "discuss = talk about."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "The buses are **cheap and fast**.",
+            "t": "It's easy to travel around.",
+            "qnum": "7A",
+            "explain": "Good buses make it easy to travel."
+          },
+          {
+            "id": 12,
+            "q": "I **couldn't wait to go**.",
+            "t": "I felt very excited.",
+            "qnum": "8A",
+            "explain": "couldn't wait = was very excited."
+          },
+          {
+            "id": 13,
+            "q": "It's hard to walk with **all the cars**.",
+            "t": "There's a lot of traffic.",
+            "qnum": "9B",
+            "explain": "traffic = cars and buses on the road."
+          },
+          {
+            "id": 14,
+            "q": "I **found out all I could** about Rome.",
+            "t": "I prepared carefully for my trip.",
+            "qnum": "10A",
+            "explain": "find out = learn about something."
+          },
+          {
+            "id": 15,
+            "q": "That was **the thing I liked most**.",
+            "t": "It was my favourite.",
+            "qnum": "11C",
+            "explain": "the thing I liked most = my favourite."
+          },
+          {
+            "id": 16,
+            "q": "I got things **to take back for my friends**.",
+            "t": "I bought them some gifts.",
+            "qnum": "12B",
+            "explain": "You take gifts back for friends."
+          },
+          {
+            "id": 17,
+            "q": "We went **into the countryside for a day**.",
+            "t": "We had a short trip outside the city.",
+            "qnum": "13C",
+            "explain": "for a day = short; countryside = outside the city."
+          },
+          {
+            "id": 18,
+            "q": "We explored the city **on foot**.",
+            "t": "We walked around.",
+            "qnum": "Text",
+            "explain": "on foot = walking."
+          },
+          {
+            "id": 19,
+            "q": "My first trip **outside my own country**!",
+            "t": "I'd never been abroad before.",
+            "qnum": "Text",
+            "explain": "abroad = in another country."
+          },
+          {
+            "id": 20,
+            "q": "We waited until **the sun went down**.",
+            "t": "We went out in the evening.",
+            "qnum": "Text",
+            "explain": "The sun goes down in the evening."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I tried **things I've never done before**.",
+            "t": "I had some new experiences.",
+            "qnum": "14B",
+            "explain": "never done before = new."
+          },
+          {
+            "id": 22,
+            "q": "I love French and **wanted to study it**.",
+            "t": "I went there to learn the language.",
+            "qnum": "15C",
+            "explain": "it = the French language."
+          },
+          {
+            "id": 23,
+            "q": "I stayed with **my cousins**.",
+            "t": "I lived with people in my family.",
+            "qnum": "16B",
+            "explain": "Cousins are members of your family."
+          },
+          {
+            "id": 24,
+            "q": "I **wasn't actually that good**.",
+            "t": "I needed more practice.",
+            "qnum": "17B",
+            "explain": "not that good = not very good."
+          },
+          {
+            "id": 25,
+            "q": "**I can't say I slept well**.",
+            "t": "It wasn't pleasant at night.",
+            "qnum": "18A",
+            "explain": "A polite way to say “I didn't sleep well”."
+          },
+          {
+            "id": 26,
+            "q": "I wanted to **make new friends**.",
+            "t": "I hoped to meet some nice people.",
+            "qnum": "Text",
+            "explain": "make friends = meet people you like."
+          },
+          {
+            "id": 27,
+            "q": "**To begin with**, we went sailing.",
+            "t": "This was the first thing we did.",
+            "qnum": "Text",
+            "explain": "to begin with = at first."
+          },
+          {
+            "id": 28,
+            "q": "We did activities **on our days off**.",
+            "t": "We weren't working then.",
+            "qnum": "Text",
+            "explain": "a day off = a day with no work."
+          },
+          {
+            "id": 29,
+            "q": "We're all **planning to meet up**.",
+            "t": "We're going to see each other again.",
+            "qnum": "Text",
+            "explain": "meet up = see each other."
+          },
+          {
+            "id": 30,
+            "q": "I **learned to make** lots of dishes.",
+            "t": "Now I can cook well.",
+            "qnum": "Text",
+            "explain": "dish = food you cook."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I've got a spare umbrella.",
+          "b": "I've got an extra umbrella.",
+          "answer": "S",
+          "explain": "spare = extra."
+        },
+        {
+          "num": 2,
+          "a": "I couldn't wait to see my cousins.",
+          "b": "I didn't want to see my cousins.",
+          "answer": "D",
+          "explain": "couldn't wait = was very excited."
+        },
+        {
+          "num": 3,
+          "a": "Can your dad drive us to the station?",
+          "b": "Can your dad give us a lift to the station?",
+          "answer": "S",
+          "explain": "drive sb = give sb a lift."
+        },
+        {
+          "num": 4,
+          "a": "The cake was good, but the best thing I ate was the soup.",
+          "b": "My favourite food was the cake.",
+          "answer": "D",
+          "explain": "The best thing comes after “but”: the soup, not the cake."
+        },
+        {
+          "num": 5,
+          "a": "The show will take place in the hall instead of the garden.",
+          "b": "The show will be in the garden.",
+          "answer": "D",
+          "explain": "instead of = in place of. The show is in the hall."
+        },
+        {
+          "num": 6,
+          "a": "I can't say I enjoyed the film.",
+          "b": "I didn't really like the film.",
+          "answer": "S",
+          "explain": "can't say I enjoyed it = didn't like it."
+        },
+        {
+          "num": 7,
+          "a": "From next week, the museum will open at 9.00.",
+          "b": "The museum's opening time will change soon.",
+          "answer": "S",
+          "explain": "from next week = soon."
+        },
+        {
+          "num": 8,
+          "a": "Oscar isn't that good at tennis.",
+          "b": "Oscar plays tennis very well.",
+          "answer": "D",
+          "explain": "not that good = not very good."
+        },
+        {
+          "num": 9,
+          "a": "We stayed with my aunt and uncle.",
+          "b": "We stayed with members of our family.",
+          "answer": "S",
+          "explain": "An aunt and an uncle are members of the family."
+        },
+        {
+          "num": 10,
+          "a": "I didn't copy down the homework.",
+          "b": "I made a note of the homework.",
+          "answer": "D",
+          "explain": "copy down = make a note of, but the first sentence has “didn't”."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Luke,\n\nI can't find my calculator, and we have a maths test today! Do you have a spare one?\n\nBen",
+          "question": "Ben is asking if Luke",
+          "options": [
+            "knows where his calculator is.",
+            "can lend him something.",
+            "is ready for the test."
+          ],
+          "answer": 1,
+          "explain": "Do you have a spare one? = Can you lend me something? A repeats the idea of “can't find”, and C repeats “test” to trick you."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "SCHOOL CAFÉ\n\nFrom next week, we will open at 7.00 and close at 4.00.\n\nSpeak to staff about birthday cakes.",
+          "question": "",
+          "options": [
+            "The café needs more staff.",
+            "There will be a birthday party at the café next week.",
+            "The café will have new opening times soon."
+          ],
+          "answer": 2,
+          "explain": "open at … and close at … = opening times; from next week = soon."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SCHOOL MUSIC DAY\n\nSaturday 10.00 a.m. – 2.00 p.m.\n\nParents and friends welcome\n\n(In the hall instead of the garden if it rains)",
+          "question": "",
+          "options": [
+            "Students can invite visitors.",
+            "The music day won't happen if it rains.",
+            "Only parents can come to the music day."
+          ],
+          "answer": 0,
+          "explain": "parents and friends welcome = can invite visitors. B: if it rains, it will be in the hall."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Ella,\n\nThere's no bus to the beach on Sunday, and my dad's working. Can your mum drive us?\n\nKatie",
+          "question": "Katie wants Ella to",
+          "options": [
+            "find a bus to the beach.",
+            "ask her mum for a lift.",
+            "go to the beach with her dad."
+          ],
+          "answer": 1,
+          "explain": "drive us = give us a lift."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A school trip",
+          "textId": "g5",
+          "text": "A Harry\nWe went to a castle by the sea. I read two books about it before the trip, so I knew all the stories. The guide was surprised! But my sandwiches were terrible.\n\nB Poppy\nOur trip was to a famous market. It was fun, but there were so many people that we couldn't move! I got three boxes of chocolates to take back for my cousins.\n\nC Finn\nWe stayed on a farm. There was a lot to do, and I helped with the cows. We ate pizza, soup and fresh eggs, but the thing I liked most was the apple cake.",
+          "question": "Who prepared carefully for the trip?",
+          "options": [
+            "Harry",
+            "Poppy",
+            "Finn"
+          ],
+          "answer": 0,
+          "explain": "I read two books about it before the trip = prepared carefully."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A school trip",
+          "textId": "g5",
+          "text": "A Harry\nWe went to a castle by the sea. I read two books about it before the trip, so I knew all the stories. The guide was surprised! But my sandwiches were terrible.\n\nB Poppy\nOur trip was to a famous market. It was fun, but there were so many people that we couldn't move! I got three boxes of chocolates to take back for my cousins.\n\nC Finn\nWe stayed on a farm. There was a lot to do, and I helped with the cows. We ate pizza, soup and fresh eggs, but the thing I liked most was the apple cake.",
+          "question": "Who says what his favourite food was?",
+          "options": [
+            "Harry",
+            "Poppy",
+            "Finn"
+          ],
+          "answer": 2,
+          "explain": "the thing I liked most = my favourite."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A school trip",
+          "textId": "g5",
+          "text": "A Harry\nWe went to a castle by the sea. I read two books about it before the trip, so I knew all the stories. The guide was surprised! But my sandwiches were terrible.\n\nB Poppy\nOur trip was to a famous market. It was fun, but there were so many people that we couldn't move! I got three boxes of chocolates to take back for my cousins.\n\nC Finn\nWe stayed on a farm. There was a lot to do, and I helped with the cows. We ate pizza, soup and fresh eggs, but the thing I liked most was the apple cake.",
+          "question": "Who bought some gifts?",
+          "options": [
+            "Harry",
+            "Poppy",
+            "Finn"
+          ],
+          "answer": 1,
+          "explain": "to take back for my cousins = gifts."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Last summer, Jamie went to Scotland. “It was my first holiday without my parents, and I couldn't wait to go,” he says. “I stayed with my cousins. The strawberries were wonderful, but the thing I liked most was the hot soup at a local market. One night we went camping, but it was so cold that I can't say I slept well!”",
+          "question": "How did Jamie feel before the holiday?",
+          "options": [
+            "bored",
+            "worried",
+            "excited"
+          ],
+          "answer": 2,
+          "explain": "couldn't wait to go = excited."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Last summer, Jamie went to Scotland. “It was my first holiday without my parents, and I couldn't wait to go,” he says. “I stayed with my cousins. The strawberries were wonderful, but the thing I liked most was the hot soup at a local market. One night we went camping, but it was so cold that I can't say I slept well!”",
+          "question": "What was Jamie's favourite food in Scotland?",
+          "options": [
+            "the strawberries",
+            "the soup",
+            "the food his cousins cooked"
+          ],
+          "answer": 1,
+          "explain": "the thing I liked most = favourite. The strawberries were good, but they come before “but”."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Last summer, Jamie went to Scotland. “It was my first holiday without my parents, and I couldn't wait to go,” he says. “I stayed with my cousins. The strawberries were wonderful, but the thing I liked most was the hot soup at a local market. One night we went camping, but it was so cold that I can't say I slept well!”",
+          "question": "What does Jamie say about camping?",
+          "options": [
+            "He couldn't wait to do it again.",
+            "It was better than staying with his cousins.",
+            "It wasn't pleasant at night."
+          ],
+          "answer": 2,
+          "explain": "can't say I slept well = wasn't pleasant at night. A repeats “couldn't wait”, but that was about the trip."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "Her family ______ to Bristol when she was five.",
+          "options": [
+            "changed",
+            "moved",
+            "left"
+          ],
+          "answer": 1,
+          "explain": "moved – move to = go to live in a new place. We don't say “leave to”."
+        },
+        {
+          "num": 2,
+          "question": "He learned to swim at the ______ of six.",
+          "options": [
+            "year",
+            "time",
+            "age"
+          ],
+          "answer": 2,
+          "explain": "age – at the age of = when he was … years old."
+        },
+        {
+          "num": 3,
+          "question": "She ______ the piano for an hour every day to get better.",
+          "options": [
+            "practised",
+            "taught",
+            "followed"
+          ],
+          "answer": 0,
+          "explain": "practised – practise sth = do it again and again to get better."
+        },
+        {
+          "num": 4,
+          "question": "My brother has a summer ______ in a café.",
+          "options": [
+            "career",
+            "job",
+            "work"
+          ],
+          "answer": 1,
+          "explain": "job – a summer job. Work has no “a”."
+        },
+        {
+          "num": 5,
+          "question": "I ______ to join the swimming club.",
+          "options": [
+            "thought",
+            "felt",
+            "decided"
+          ],
+          "answer": 2,
+          "explain": "decided – decide to do sth. You saw this phrase in Test 3 too."
+        },
+        {
+          "num": 6,
+          "question": "Our team has ______ three matches this year.",
+          "options": [
+            "won",
+            "taken",
+            "tried"
+          ],
+          "answer": 0,
+          "explain": "won – win a match / a competition."
+        },
+        {
+          "num": 7,
+          "question": "My cousin was ______ in Canada in 2010.",
+          "options": [
+            "grown",
+            "born",
+            "started"
+          ],
+          "answer": 1,
+          "explain": "born – be born in + a place or a year."
+        },
+        {
+          "num": 8,
+          "question": "She is one of the world's best-______ singers.",
+          "options": [
+            "known",
+            "famous",
+            "heard"
+          ],
+          "answer": 0,
+          "explain": "known – best-known = most famous."
+        },
+        {
+          "num": 9,
+          "question": "My aunt ______ a small company that makes shoes.",
+          "options": [
+            "belongs",
+            "owns",
+            "spends"
+          ],
+          "answer": 1,
+          "explain": "owns – own sth = it is yours."
+        },
+        {
+          "num": 10,
+          "question": "I learned to skate ______ watching other people.",
+          "options": [
+            "by",
+            "for",
+            "to"
+          ],
+          "answer": 0,
+          "explain": "by – by + -ing = how you do something."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi everyone,",
+        "My name is Megan and I'm looking {{1}} a penfriend. I come {{2}} the UK and I live {{3}} a small town near Bath.",
+        "Bath is one of {{4}} most beautiful places in my country. It isn't as big {{5}} London, but tourists come here from {{6}} over the world. The food is great too. {{7}} fact, I eat fish almost every day!",
+        "Do you want {{8}} know more {{9}} my town? {{10}} you do, write to me soon.",
+        "Megan"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "explain": "look for = try to find"
+        },
+        {
+          "num": 2,
+          "answer": "from",
+          "explain": "come from + a place"
+        },
+        {
+          "num": 3,
+          "answer": "in",
+          "explain": "in a town, in a city"
+        },
+        {
+          "num": 4,
+          "answer": "the",
+          "explain": "one of the most …"
+        },
+        {
+          "num": 5,
+          "answer": "as",
+          "explain": "not as … as"
+        },
+        {
+          "num": 6,
+          "answer": "all",
+          "explain": "all over the world = everywhere"
+        },
+        {
+          "num": 7,
+          "answer": "In",
+          "explain": "in fact = really. Capital I: it starts the sentence."
+        },
+        {
+          "num": 8,
+          "answer": "to",
+          "explain": "want to do sth"
+        },
+        {
+          "num": 9,
+          "answer": "about",
+          "explain": "know about sth"
+        },
+        {
+          "num": 10,
+          "answer": "If",
+          "explain": "if you do = if you want to. Capital I: it starts the sentence."
+        }
+      ]
+    }
+  ]
+}

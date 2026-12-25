@@ -1,0 +1,650 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Will I know anyone else** there?",
+            "t": "Are any of my friends going?",
+            "qnum": "1A",
+            "explain": "Ben wants to know who is going."
+          },
+          {
+            "id": 2,
+            "q": "We need people who **play instruments**.",
+            "t": "We're looking for good musicians.",
+            "qnum": "2C",
+            "explain": "play an instrument = be a musician."
+          },
+          {
+            "id": 3,
+            "q": "Are you **an excellent swimmer**?",
+            "t": "Can you swim very well?",
+            "qnum": "3B",
+            "explain": "an excellent swimmer = a person who swims very well."
+          },
+          {
+            "id": 4,
+            "q": "Could you **let me have it back**?",
+            "t": "Please return my book.",
+            "qnum": "4B",
+            "explain": "let me have it back = return it to me."
+          },
+          {
+            "id": 5,
+            "q": "**What about** sunglasses?",
+            "t": "I've got a different idea.",
+            "qnum": "5A",
+            "explain": "What about …? gives a new idea."
+          },
+          {
+            "id": 6,
+            "q": "Ask about **becoming a member**.",
+            "t": "You can join the club.",
+            "qnum": "6C",
+            "explain": "become a member = join."
+          },
+          {
+            "id": 7,
+            "q": "It's **for members only**.",
+            "t": "Other people can't use it.",
+            "qnum": "6C",
+            "explain": "only = and no other people."
+          },
+          {
+            "id": 8,
+            "q": "You must be **over 10 years old**.",
+            "t": "Small children can't come.",
+            "qnum": "Text",
+            "explain": "over 10 = more than 10."
+          },
+          {
+            "id": 9,
+            "q": "**Thanks for inviting me**.",
+            "t": "I'm happy you asked me to your party.",
+            "qnum": "Text",
+            "explain": "invite = ask someone to come."
+          },
+          {
+            "id": 10,
+            "q": "We **always get him socks**!",
+            "t": "Dad has the same present every year.",
+            "qnum": "Text",
+            "explain": "always = every time."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "She **gives advice on** life.",
+            "t": "She tells us how to be better people.",
+            "qnum": "7C",
+            "explain": "advice = ideas that help you."
+          },
+          {
+            "id": 12,
+            "q": "She **loves her subject**.",
+            "t": "She's really interested in science.",
+            "qnum": "8B",
+            "explain": "subject = what she teaches."
+          },
+          {
+            "id": 13,
+            "q": "She says **we can all do it**.",
+            "t": "Every student can be successful.",
+            "qnum": "9A",
+            "explain": "all = every student."
+          },
+          {
+            "id": 14,
+            "q": "She's **the reason** I want to teach.",
+            "t": "I chose this career because of her.",
+            "qnum": "10B",
+            "explain": "be the reason = because of."
+          },
+          {
+            "id": 15,
+            "q": "**My marks went up**.",
+            "t": "I did better in tests.",
+            "qnum": "11C",
+            "explain": "go up = get better, get higher."
+          },
+          {
+            "id": 16,
+            "q": "It happened **almost immediately**.",
+            "t": "It was very quick.",
+            "qnum": "11C",
+            "explain": "immediately = at once."
+          },
+          {
+            "id": 17,
+            "q": "She was my teacher and **she still is**.",
+            "t": "I've never had a different one.",
+            "qnum": "12A",
+            "explain": "still = then and now."
+          },
+          {
+            "id": 18,
+            "q": "She can **draw wonderful pictures**.",
+            "t": "She's very good at art.",
+            "qnum": "13B",
+            "explain": "If you draw well, you are good at drawing."
+          },
+          {
+            "id": 19,
+            "q": "She **never seems to get tired**.",
+            "t": "She always has lots of energy.",
+            "qnum": "Text",
+            "explain": "not tired = full of energy."
+          },
+          {
+            "id": 20,
+            "q": "She **takes time to get to know** us.",
+            "t": "She learns about each student.",
+            "qnum": "Text",
+            "explain": "get to know = learn about."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I entered a competition and **came first**.",
+            "t": "I won.",
+            "qnum": "14A",
+            "explain": "come first = win."
+          },
+          {
+            "id": 22,
+            "q": "**The only trouble is** that they're heavy.",
+            "t": "The clothes have one problem.",
+            "qnum": "15B",
+            "explain": "trouble = problem."
+          },
+          {
+            "id": 23,
+            "q": "I like to sit **quietly by myself**.",
+            "t": "I want to be alone.",
+            "qnum": "16C",
+            "explain": "by myself = alone."
+          },
+          {
+            "id": 24,
+            "q": "I'm scared I **won't remember the words**.",
+            "t": "I worry about forgetting what to say.",
+            "qnum": "17B",
+            "explain": "not remember = forget."
+          },
+          {
+            "id": 25,
+            "q": "I'm **not bothered about falling**.",
+            "t": "Having an accident is not a worry.",
+            "qnum": "17A",
+            "explain": "not bothered = not worried. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 26,
+            "q": "That's when I'm **really happy**.",
+            "t": "It makes me feel pleased.",
+            "qnum": "18C",
+            "explain": "happy = pleased."
+          },
+          {
+            "id": 27,
+            "q": "**That's how my career started**.",
+            "t": "It was my first job.",
+            "qnum": "Text",
+            "explain": "career = your work over many years."
+          },
+          {
+            "id": 28,
+            "q": "It's **amazing how quickly they work**.",
+            "t": "They do it very fast.",
+            "qnum": "Text",
+            "explain": "quickly = fast."
+          },
+          {
+            "id": 29,
+            "q": "We **wish each other good luck**.",
+            "t": "We say “I hope it goes well!”",
+            "qnum": "Text",
+            "explain": "good luck = I hope it goes well."
+          },
+          {
+            "id": 30,
+            "q": "The other skaters **chat together**.",
+            "t": "They talk to their friends.",
+            "qnum": "Text",
+            "explain": "chat = talk."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "The club still needs people who can sing.",
+          "b": "The club is looking for singers.",
+          "answer": "S",
+          "explain": "still need = be looking for."
+        },
+        {
+          "num": 2,
+          "a": "This pool is for members only.",
+          "b": "Anyone can use this pool.",
+          "answer": "D",
+          "explain": "only = members can use it, but other people can't."
+        },
+        {
+          "num": 3,
+          "a": "Grace came first in the race.",
+          "b": "Grace won the race.",
+          "answer": "S",
+          "explain": "come first = win."
+        },
+        {
+          "num": 4,
+          "a": "I'm not bothered about the rain.",
+          "b": "I'm worried about the rain.",
+          "answer": "D",
+          "explain": "not bothered = not worried."
+        },
+        {
+          "num": 5,
+          "a": "My marks went up last term.",
+          "b": "I got better marks last term.",
+          "answer": "S",
+          "explain": "go up = get better."
+        },
+        {
+          "num": 6,
+          "a": "Mr Reed was my teacher last year, and he still is.",
+          "b": "I have a different teacher this year.",
+          "answer": "D",
+          "explain": "still is = he is my teacher now too."
+        },
+        {
+          "num": 7,
+          "a": "Could you let me have my pen back?",
+          "b": "Could you return my pen?",
+          "answer": "S",
+          "explain": "let me have … back = return."
+        },
+        {
+          "num": 8,
+          "a": "I like studying by myself.",
+          "b": "I like studying with my friends.",
+          "answer": "D",
+          "explain": "by myself = alone, without friends."
+        },
+        {
+          "num": 9,
+          "a": "We always buy Dad socks! What about a hat?",
+          "b": "I think we should buy Dad socks again.",
+          "answer": "D",
+          "explain": "What about …? gives a different idea. The speaker doesn't want socks."
+        },
+        {
+          "num": 10,
+          "a": "Mia is the reason I joined the club.",
+          "b": "I joined the club because of Mia.",
+          "answer": "S",
+          "explain": "be the reason = because of."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "SCHOOL BAND\n\nWe have some great singers but still need someone who plays the piano. We practise on Mondays.\n\nMr Stone",
+          "question": "Mr Stone is looking for",
+          "options": [
+            "better singers for the band.",
+            "a student who is good at the piano.",
+            "a different day to practise."
+          ],
+          "answer": 1,
+          "explain": "still need = is looking for. A repeats “singers”, but the band already has great singers."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Zoe,\n\nHave you still got my tennis racket? Could you let me have it back? My cousin needs it tomorrow.\n\nAdam",
+          "question": "What should Zoe do?",
+          "options": [
+            "play tennis with Adam's cousin",
+            "buy a racket for Adam's cousin",
+            "return the racket so that someone else can use it"
+          ],
+          "answer": 2,
+          "explain": "let me have it back = return it; my cousin = someone else."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SCHOOL GYM\n\nThis gym is for club members only. Speak to Ms Reed about becoming a member.",
+          "question": "",
+          "options": [
+            "If you join the club, you can use the gym.",
+            "Only Ms Reed can use the gym.",
+            "Club members need to ask Ms Reed before they use the gym."
+          ],
+          "answer": 0,
+          "explain": "become a member = join. C: only people who are NOT members need to speak to Ms Reed."
+        },
+        {
+          "num": 4,
+          "textType": "Email",
+          "text": "To: Art club members\n\nWe're going to the city museum on Saturday. Mrs Cole can't come, so we still need one more adult to help. Can your mum or dad come?\n\nMr Fox",
+          "question": "Mr Fox is",
+          "options": [
+            "looking for an adult to go on the trip.",
+            "changing the day of the trip.",
+            "asking students to pay for the trip."
+          ],
+          "answer": 0,
+          "explain": "still need = is looking for."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A person who helped me",
+          "textId": "g5",
+          "text": "A Noah\nMy swimming coach is Mr Day. At first I was really slow, but he showed me how to use my arms, and my times got better almost immediately. He's funny too!\n\nB Ivy\nMrs Park was my first piano teacher, and she still is. I've known her for ten years. She never gets angry with me, even when I make lots of mistakes.\n\nC Sam\nMy uncle repairs old bikes. He loves his job and he teaches me a lot. He's the reason I want to be an engineer. He always finds an answer to a problem!",
+          "question": "Who has only ever had one teacher?",
+          "options": [
+            "Noah",
+            "Ivy",
+            "Sam"
+          ],
+          "answer": 1,
+          "explain": "my first piano teacher, and she still is = only one teacher."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A person who helped me",
+          "textId": "g5",
+          "text": "A Noah\nMy swimming coach is Mr Day. At first I was really slow, but he showed me how to use my arms, and my times got better almost immediately. He's funny too!\n\nB Ivy\nMrs Park was my first piano teacher, and she still is. I've known her for ten years. She never gets angry with me, even when I make lots of mistakes.\n\nC Sam\nMy uncle repairs old bikes. He loves his job and he teaches me a lot. He's the reason I want to be an engineer. He always finds an answer to a problem!",
+          "question": "Who knows what job he wants because of someone?",
+          "options": [
+            "Noah",
+            "Ivy",
+            "Sam"
+          ],
+          "answer": 2,
+          "explain": "He's the reason I want to be an engineer = because of him."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A person who helped me",
+          "textId": "g5",
+          "text": "A Noah\nMy swimming coach is Mr Day. At first I was really slow, but he showed me how to use my arms, and my times got better almost immediately. He's funny too!\n\nB Ivy\nMrs Park was my first piano teacher, and she still is. I've known her for ten years. She never gets angry with me, even when I make lots of mistakes.\n\nC Sam\nMy uncle repairs old bikes. He loves his job and he teaches me a lot. He's the reason I want to be an engineer. He always finds an answer to a problem!",
+          "question": "Who improved quickly?",
+          "options": [
+            "Noah",
+            "Ivy",
+            "Sam"
+          ],
+          "answer": 0,
+          "explain": "got better almost immediately = improved quickly."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Amy is 13 and she loves dancing. “Last year I entered a big competition and I came first,” she says. “Before each show, my friends chat together, but I like to sit by myself for a few minutes. I'm not bothered about falling, but I'm always a bit scared that I won't remember my steps.”",
+          "question": "What happened in the competition last year?",
+          "options": [
+            "Amy won.",
+            "Amy fell.",
+            "Amy forgot her steps."
+          ],
+          "answer": 0,
+          "explain": "came first = won."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Amy is 13 and she loves dancing. “Last year I entered a big competition and I came first,” she says. “Before each show, my friends chat together, but I like to sit by myself for a few minutes. I'm not bothered about falling, but I'm always a bit scared that I won't remember my steps.”",
+          "question": "What does Amy do just before a show?",
+          "options": [
+            "She talks to her friends.",
+            "She spends some time alone.",
+            "She practises her steps."
+          ],
+          "answer": 1,
+          "explain": "by myself = alone. A: her friends chat, but Amy doesn't."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Amy is 13 and she loves dancing. “Last year I entered a big competition and I came first,” she says. “Before each show, my friends chat together, but I like to sit by myself for a few minutes. I'm not bothered about falling, but I'm always a bit scared that I won't remember my steps.”",
+          "question": "What does Amy worry about?",
+          "options": [
+            "forgetting what she has to do",
+            "having an accident",
+            "not winning the competition"
+          ],
+          "answer": 0,
+          "explain": "won't remember = forget; a bit scared = worried. “Not bothered about falling” tells us B is wrong."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "My brother ______ a cooking course in June, but he didn't finish it.",
+          "options": [
+            "got",
+            "held",
+            "began"
+          ],
+          "answer": 2,
+          "explain": "began – begin a course = start it. If you hold a course, you are the teacher or the school."
+        },
+        {
+          "num": 2,
+          "question": "I didn't go to the party. ______, I stayed at home and read.",
+          "options": [
+            "Instead",
+            "Really",
+            "Maybe"
+          ],
+          "answer": 0,
+          "explain": "Instead – instead = in place of that."
+        },
+        {
+          "num": 3,
+          "question": "Jess is a big ______ of K-pop.",
+          "options": [
+            "partner",
+            "fan",
+            "member"
+          ],
+          "answer": 1,
+          "explain": "fan – a big fan of sth = a person who loves it."
+        },
+        {
+          "num": 4,
+          "question": "We ______ to go home because it was late.",
+          "options": [
+            "believed",
+            "understood",
+            "decided"
+          ],
+          "answer": 2,
+          "explain": "decided – decide to do sth."
+        },
+        {
+          "num": 5,
+          "question": "It ______ me ten minutes to walk to school.",
+          "options": [
+            "spends",
+            "takes",
+            "delays"
+          ],
+          "answer": 1,
+          "explain": "takes – it takes sb + time + to do sth. Spend needs a person: I spend ten minutes."
+        },
+        {
+          "num": 6,
+          "question": "He often ______ his photos with us online.",
+          "options": [
+            "sends",
+            "shares",
+            "joins"
+          ],
+          "answer": 1,
+          "explain": "shares – share sth with sb. Send goes with to."
+        },
+        {
+          "num": 7,
+          "question": "This dish is made ______ rice and fish.",
+          "options": [
+            "by",
+            "of",
+            "in"
+          ],
+          "answer": 1,
+          "explain": "of – be made of sth."
+        },
+        {
+          "num": 8,
+          "question": "She started the course, but she didn't ______ it.",
+          "options": [
+            "arrive",
+            "win",
+            "complete"
+          ],
+          "answer": 2,
+          "explain": "complete – complete a course = finish it."
+        },
+        {
+          "num": 9,
+          "question": "He ______ to Italy when he was eight.",
+          "options": [
+            "moved",
+            "left",
+            "changed"
+          ],
+          "answer": 0,
+          "explain": "moved – move to = go to live in a new place."
+        },
+        {
+          "num": 10,
+          "question": "I took some ______ of the food with my phone.",
+          "options": [
+            "drawings",
+            "photographs",
+            "paintings"
+          ],
+          "answer": 1,
+          "explain": "photographs – take a photograph."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Mum,",
+        "We're having a great time {{1}} summer camp. Our group has got {{2}} best room, with a great view {{3}} the lake. Yesterday {{4}} rained really hard. My shoes got wet, {{5}} my new coat stayed dry. It's much better {{6}} my old one.",
+        "I share a room {{7}} two other boys. By the way, I forgot {{8}} tell Ms Bell that I'm away {{9}} the moment. Can you let {{10}} know? Thanks!",
+        "Ryan"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "at",
+          "explain": "at a camp, at a party"
+        },
+        {
+          "num": 2,
+          "answer": "the",
+          "explain": "the best"
+        },
+        {
+          "num": 3,
+          "answer": "of",
+          "altAnswers": [
+            "over"
+          ],
+          "explain": "a view of / over sth"
+        },
+        {
+          "num": 4,
+          "answer": "it",
+          "explain": "use it to talk about the weather"
+        },
+        {
+          "num": 5,
+          "answer": "but",
+          "altAnswers": [
+            "though",
+            "although"
+          ],
+          "explain": "two opposite ideas: wet and dry"
+        },
+        {
+          "num": 6,
+          "answer": "than",
+          "explain": "comparative + than: better than"
+        },
+        {
+          "num": 7,
+          "answer": "with",
+          "explain": "share sth with sb"
+        },
+        {
+          "num": 8,
+          "answer": "to",
+          "explain": "forget to do sth"
+        },
+        {
+          "num": 9,
+          "answer": "at",
+          "explain": "at the moment = now"
+        },
+        {
+          "num": 10,
+          "answer": "her",
+          "explain": "let sb know. Ms Bell is a woman."
+        }
+      ]
+    }
+  ]
+}

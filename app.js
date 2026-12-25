@@ -100,7 +100,10 @@ const materialsData = [
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]},
         { id: 'vocab-reading', name: 'Vocabulary for Reading', subfolders: [
-            { id: 'kfs-test-1', name: 'KFS - Test 1' }
+            { id: 'kfs-test-1', name: 'KFS - Test 1' },
+            { id: 'kfs-test-2', name: 'KFS - Test 2' },
+            { id: 'kfs-test-3', name: 'KFS - Test 3' },
+            { id: 'kfs-test-4', name: 'KFS - Test 4' }
         ]},
         { id: 'gap-filling', name: 'Listening Dictation', subfolders: [
             { id: 'test-1', name: 'KFS - Test 1' },

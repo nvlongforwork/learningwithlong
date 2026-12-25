@@ -7,146 +7,230 @@
     {
       "id": "ex1",
       "type": "vs-match",
-      "title": "Bài 1 – Find the words in the text",
-      "instructions": "Đề đã dùng từ khác để nói cùng một ý. Nối cụm trong câu hỏi / đáp án (cột trái) với cụm có nghĩa giống trong bài đọc (cột phải). Nối đúng thì cặp từ biến mất, nối sai sẽ báo đỏ và vẫn tính là 1 lần sai. Cứ 3 lần sai được tính là 1 câu sai.",
-      "leftLabel": "Trong câu hỏi / đáp án",
-      "rightLabel": "Trong bài đọc",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
       "groups": [
         [
           {
             "id": 1,
-            "q": "get it from the school office",
-            "t": "Collect",
+            "q": "**Collect** it from the office.",
+            "t": "Go there and get it.",
             "qnum": "1B",
-            "explain": "“Collect” ở đây là đến lấy, không phải sưu tầm."
+            "explain": "Here, collect = go and get something. It doesn't mean keep stamps or coins."
           },
           {
             "id": 2,
-            "q": "isn't able to use her usual room",
-            "t": "closed for repairs",
+            "q": "This room is **closed for repairs**.",
+            "t": "You can't use it at the moment.",
             "qnum": "2C",
-            "explain": "Phòng đang sửa thì không dùng được."
+            "explain": "People are repairing the room, so nobody can use it now."
           },
           {
             "id": 3,
-            "q": "only a few types of food will be available",
-            "t": "We can still serve sandwiches and salads",
+            "q": "We **still serve** sandwiches and salads.",
+            "t": "There are only a few types of food.",
             "qnum": "3C",
-            "explain": "Bếp chỉ nghỉ nấu món nóng (hot lunches), vẫn còn hai loại đồ ăn."
+            "explain": "No hot meals, but two kinds of food are still available."
           },
           {
             "id": 4,
-            "q": "visit her",
-            "t": "bring it round",
+            "q": "Shall I **bring it round** later?",
+            "t": "Should I visit you today?",
             "qnum": "4A",
-            "explain": "“Bring it round” = mang đến nhà ai, nên phải ghé nhà."
+            "explain": "bring sth round = take something to a person's home."
           },
           {
             "id": 5,
-            "q": "it is still possible for them to come",
-            "t": "some tickets left",
+            "q": "There are **some tickets left**.",
+            "t": "It is still possible to come.",
             "qnum": "5B",
-            "explain": "Còn vé nghĩa là vẫn đi được."
+            "explain": "left = still there. If there are tickets, you can still come."
           },
           {
             "id": 6,
-            "q": "teach club members something new",
-            "t": "learn to use software",
-            "qnum": "6A",
-            "explain": "Học sinh muốn học, nên thầy đề nghị dạy: learn ↔ teach."
+            "q": "Dad will **pick us up**.",
+            "t": "My father can collect us.",
+            "qnum": "5C",
+            "explain": "pick sb up = collect sb. In the test this idea is in a wrong answer."
           },
           {
             "id": 7,
-            "q": "the way the book ends",
-            "t": "the last few pages",
-            "qnum": "7C",
-            "explain": "Kojo thích cả cuốn, trừ (except) mấy trang cuối."
+            "q": "You can **learn to use** software.",
+            "t": "I can teach you something new.",
+            "qnum": "6A",
+            "explain": "learn (the student) and teach (the teacher) go together."
           },
           {
             "id": 8,
-            "q": "enjoyed the pictures",
-            "t": "loved looking at the drawings",
-            "qnum": "8B",
-            "explain": "Jian cũng nhắc “pictures” nhưng không nói thích."
+            "q": "We've **finished** our project.",
+            "t": "The work is complete.",
+            "qnum": "4B",
+            "explain": "finished = complete. In the test this idea is in a wrong answer."
           },
           {
             "id": 9,
-            "q": "how he got the book",
-            "t": "a neighbour gave me",
-            "qnum": "9A",
-            "explain": "Cho biết sách từ đâu mà có: hàng xóm cho."
+            "q": "The trip is **full**.",
+            "t": "There are no more places.",
+            "qnum": "New",
+            "explain": "The opposite of number 5: full = no places left."
           },
           {
             "id": 10,
-            "q": "lives which are different from his own",
-            "t": "a place which I knew nothing about",
-            "qnum": "10C",
-            "explain": "Nơi mình không biết gì thì cuộc sống ở đó khác với mình."
+            "q": "**Don't be late!**",
+            "t": "Please arrive on time.",
+            "qnum": "New",
+            "explain": "not late = on time."
           }
         ],
         [
           {
             "id": 11,
-            "q": "what happens in the story",
-            "t": "about two friends who play a game",
-            "qnum": "11A",
-            "explain": "Kojo cũng viết “What happens” nhưng không kể chuyện gì xảy ra."
+            "q": "I didn't like **the last few pages**.",
+            "t": "The ending wasn't very good.",
+            "qnum": "7C",
+            "explain": "the last pages = the ending = the way the book ends."
           },
           {
             "id": 12,
-            "q": "not very well-known",
-            "t": "not many people have heard of it",
-            "qnum": "12B",
-            "explain": "Tác giả nổi tiếng, nhưng cuốn này thì không."
+            "q": "I loved looking at **the drawings**.",
+            "t": "I enjoyed the pictures.",
+            "qnum": "8B",
+            "explain": "drawings = pictures; loved = enjoyed."
           },
           {
             "id": 13,
-            "q": "felt sad",
-            "t": "quite upset",
-            "qnum": "13A",
-            "explain": "Buồn vì sách đã hết."
+            "q": "**A neighbour gave me** this book.",
+            "t": "I got it from the person next door.",
+            "qnum": "9A",
+            "explain": "neighbour = the person next door. It tells you how the writer got the book."
           },
           {
             "id": 14,
-            "q": "the advice she got",
-            "t": "told me what I was doing wrong",
-            "qnum": "14A",
-            "explain": "Chỉ ra chỗ sai cũng là cho lời khuyên."
+            "q": "It's about a place **I knew nothing about**.",
+            "t": "The lives in it are different from mine.",
+            "qnum": "10C",
+            "explain": "If you know nothing about a place, life there is different from yours."
           },
           {
             "id": 15,
-            "q": "her parents",
-            "t": "Her mother and father",
-            "qnum": "15C",
-            "explain": "Pat chỉ cần hỏi xin (just ask them). Hàng xóm cho bò con, không cho sữa."
+            "q": "**It's about** two friends who play a game.",
+            "t": "This is what happens in the story.",
+            "qnum": "11A",
+            "explain": "It's about … tells you what happens in a story."
           },
           {
             "id": 16,
-            "q": "more people know about",
-            "t": "find out about",
-            "qnum": "16A",
-            "explain": "Nhờ giải thưởng, khách hàng biết đến họ."
+            "q": "**Not many people have heard of** it.",
+            "t": "It isn't very well-known.",
+            "qnum": "12B",
+            "explain": "If few people know something, it isn't well-known."
           },
           {
             "id": 17,
-            "q": "being successful at school",
-            "t": "doing well in my studies",
-            "qnum": "17B",
-            "explain": "do well = làm tốt; studies = việc học."
+            "q": "I was quite **upset**.",
+            "t": "I felt sad.",
+            "qnum": "13A",
+            "explain": "upset = sad."
           },
           {
             "id": 18,
-            "q": "the most important thing",
-            "t": "matters more",
-            "qnum": "17B",
-            "explain": "“Matter” là động từ: quan trọng."
+            "q": "I **got to the last page**.",
+            "t": "I finished the book.",
+            "qnum": "13A",
+            "explain": "the last page = the end, so the book is finished."
           },
           {
             "id": 19,
-            "q": "part of a cheese-making business",
-            "t": "we started selling cheese",
+            "q": "After a few pages, I **couldn't stop**.",
+            "t": "I wanted to read more and more.",
+            "qnum": "Text",
+            "explain": "The book was so good that the reader kept reading."
+          },
+          {
+            "id": 20,
+            "q": "The writer has **become quite famous**.",
+            "t": "Many people know her name now.",
+            "qnum": "Text",
+            "explain": "famous = many people know you. Number 6 is about the book, not the writer."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "They **told me what I was doing wrong**.",
+            "t": "They gave me some advice.",
+            "qnum": "14A",
+            "explain": "If you tell people what is wrong, you give them advice."
+          },
+          {
+            "id": 22,
+            "q": "I just ask **my mother and father** for milk.",
+            "t": "My parents give it to me.",
+            "qnum": "15C",
+            "explain": "mother and father = parents."
+          },
+          {
+            "id": 23,
+            "q": "Customers can **find out about us**.",
+            "t": "More people know our name.",
+            "qnum": "16A",
+            "explain": "find out about = learn about, get to know."
+          },
+          {
+            "id": 24,
+            "q": "I'm **doing well in my studies**.",
+            "t": "I'm successful at school.",
+            "qnum": "17B",
+            "explain": "do well = be successful; studies = school work."
+          },
+          {
+            "id": 25,
+            "q": "This **matters more** than the others.",
+            "t": "This is the most important thing.",
+            "qnum": "17B",
+            "explain": "Here, matter is a verb: be important."
+          },
+          {
+            "id": 26,
+            "q": "**For now**, I'm still at school.",
+            "t": "I'm a student at the moment.",
+            "qnum": "17B",
+            "explain": "for now = right now = at the moment."
+          },
+          {
+            "id": 27,
+            "q": "We **started selling** cheese.",
+            "t": "We began a small business.",
             "qnum": "18C",
-            "explain": "Câu hỏi ý chính: phải đọc cả bài. Bài kể từ lúc Pat làm sữa chua khi còn nhỏ đến lúc cùng gia đình bán phô mai."
+            "explain": "If you start selling things, you start a business."
+          },
+          {
+            "id": 28,
+            "q": "We **won a prize**.",
+            "t": "We came first in a competition.",
+            "qnum": "18B",
+            "explain": "win a prize = come first. In the test, win a competition is in a wrong answer."
+          },
+          {
+            "id": 29,
+            "q": "I slowly **got better**.",
+            "t": "I improved little by little.",
+            "qnum": "Text",
+            "explain": "get better = improve; slowly = little by little."
+          },
+          {
+            "id": 30,
+            "q": "She **looks after** a young cow.",
+            "t": "She takes care of an animal.",
+            "qnum": "Text",
+            "explain": "look after = take care of."
           }
         ]
       ]
@@ -155,7 +239,7 @@
       "id": "ex2",
       "type": "vs-samediff",
       "title": "Bài 2 – Same or different?",
-      "instructions": "Hai câu có cùng nghĩa không? Chọn SAME (giống) hoặc DIFFERENT (khác).",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
       "items": [
         {
           "num": 1,
@@ -169,33 +253,33 @@
           "a": "There are a few seats left on the bus.",
           "b": "The bus is full.",
           "answer": "D",
-          "explain": "“left” = còn lại. Xe vẫn còn chỗ."
+          "explain": "left = still there, so the bus isn't full."
         },
         {
           "num": 3,
           "a": "The gym is closed for repairs today.",
           "b": "You can't use the gym today.",
           "answer": "S",
-          "explain": "closed for repairs = can't use."
+          "explain": "closed for repairs = you can't use it."
         },
         {
           "num": 4,
           "a": "The café can still serve cold food.",
           "b": "The café isn't serving any food.",
           "answer": "D",
-          "explain": "“still serve” = vẫn bán đồ ăn nguội."
+          "explain": "still serve = there is some food."
         },
         {
           "num": 5,
           "a": "Not many people have heard of this singer.",
           "b": "This singer is very famous.",
           "answer": "D",
-          "explain": "Ít người biết là KHÔNG nổi tiếng."
+          "explain": "If few people know a singer, the singer is NOT famous."
         },
         {
           "num": 6,
-          "a": "Linh was upset when her cat ran away.",
-          "b": "Linh felt sad when her cat ran away.",
+          "a": "Lucy was upset when her cat ran away.",
+          "b": "Lucy felt sad when her cat ran away.",
           "answer": "S",
           "explain": "upset = sad."
         },
@@ -204,28 +288,28 @@
           "a": "My neighbour gave me an old bike.",
           "b": "I bought a bike from my neighbour.",
           "answer": "D",
-          "explain": "“gave” = cho, không phải mua."
+          "explain": "gave = it was free. The speaker didn't buy it."
         },
         {
           "num": 8,
           "a": "I loved the book except the last few pages.",
           "b": "I didn't like the way the book ended.",
           "answer": "S",
-          "explain": "except the last few pages = không thích đoạn kết."
+          "explain": "except the last few pages = didn't like the ending."
         },
         {
           "num": 9,
           "a": "Shall I bring your jacket round this evening?",
           "b": "Do you want me to come to your house with your jacket?",
           "answer": "S",
-          "explain": "bring … round = mang đến nhà."
+          "explain": "bring … round = come to your house with it."
         },
         {
           "num": 10,
           "a": "Football is fun, but my studies matter more for now.",
           "b": "Football is the most important thing for me at the moment.",
           "answer": "D",
-          "explain": "Phần sau “but” mới là điều quan trọng: việc học."
+          "explain": "The important idea comes after “but”: school work, not football."
         }
       ]
     },
@@ -233,7 +317,7 @@
       "id": "ex3",
       "type": "vs-mc",
       "title": "Bài 3 – New texts, same skill",
-      "instructions": "Bài đọc mới, nhưng dùng các cụm từ em vừa học. Chọn A, B hoặc C.",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
       "items": [
         {
           "num": 1,
@@ -246,54 +330,123 @@
             "The library is only open on Thursdays."
           ],
           "answer": 0,
-          "explain": "closed for repairs = can't use. B sai vì phòng đang sửa là thư viện. C lấy lại từ “Thursday” để bẫy."
+          "explain": "closed for repairs = can't use. B: the library is being repaired, not the computer room. C repeats “Thursday” to trick you."
         },
         {
           "num": 2,
           "textType": "Message",
-          "text": "Hi Nam,\n\nI've finished our poster! Shall I bring it round after dinner so you can see it?\n\nMai",
-          "question": "Mai …",
+          "text": "Hi Tom,\n\nI've finished our poster! Shall I bring it round after dinner so you can see it?\n\nMia",
+          "question": "Mia …",
           "options": [
-            "wants Nam to help her finish the poster.",
-            "is offering to come to Nam's house.",
-            "is inviting Nam to have dinner with her."
+            "wants Tom to help her finish the poster.",
+            "is offering to come to Tom's house.",
+            "is inviting Tom to have dinner with her."
           ],
           "answer": 1,
-          "explain": "bring it round = come to his house. A sai vì Mai đã làm xong. C lấy lại từ “dinner” để bẫy."
+          "explain": "bring it round = come to his house. A: the poster is already finished. C repeats “dinner” to trick you."
         },
         {
           "num": 3,
           "textType": "Email",
-          "text": "To: All drama club members\n\nThere are still ten tickets left for Friday's show. Please tell your friends!\n\nMs Hoa",
+          "text": "To: All drama club members\n\nThere are still ten tickets left for Friday's show. Please tell your friends!\n\nMs Green",
           "question": "What should the club members do?",
           "options": [
             "buy ten tickets each",
-            "ask Ms Hoa for free tickets",
+            "ask Ms Green for free tickets",
             "let people know that they can still come to the show"
           ],
           "answer": 2,
-          "explain": "tickets left = can still come; tell = let … know."
+          "explain": "tickets left = can still come; tell = let people know."
         },
         {
           "num": 4,
+          "textType": "Message",
+          "text": "Hi Jack,\n\nDad's picking me up after football. There's one place left in the car. Do you want it?\n\nBen",
+          "question": "Ben is",
+          "options": [
+            "asking Jack to drive him home.",
+            "offering Jack a lift home.",
+            "telling Jack that the car is full."
+          ],
+          "answer": 1,
+          "explain": "one place left + Do you want it? = offering a lift. C is the opposite of “left”."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My favourite film",
+          "textId": "g5",
+          "text": "A Emma\nMy aunt gave me this film for my birthday. I wasn't sure about it at first, but I couldn't stop watching. It's about a girl who finds a baby elephant. I cried a lot at the end!\n\nB Leo\nI've seen this film four times. I love looking at the old houses and the beautiful clothes. The actors are great too, but not many people have heard of it.\n\nC Sophie\nWe watched this film at school last week. It's about people in the desert, a place which I knew nothing about. I enjoyed all of it except the last ten minutes. They didn't seem real.",
+          "question": "Who says the film is not very well-known?",
+          "options": [
+            "Emma",
+            "Leo",
+            "Sophie"
+          ],
+          "answer": 1,
+          "explain": "not many people have heard of it = not very well-known."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My favourite film",
+          "textId": "g5",
+          "text": "A Emma\nMy aunt gave me this film for my birthday. I wasn't sure about it at first, but I couldn't stop watching. It's about a girl who finds a baby elephant. I cried a lot at the end!\n\nB Leo\nI've seen this film four times. I love looking at the old houses and the beautiful clothes. The actors are great too, but not many people have heard of it.\n\nC Sophie\nWe watched this film at school last week. It's about people in the desert, a place which I knew nothing about. I enjoyed all of it except the last ten minutes. They didn't seem real.",
+          "question": "Who doesn't like the way the film ends?",
+          "options": [
+            "Emma",
+            "Leo",
+            "Sophie"
+          ],
+          "answer": 2,
+          "explain": "except the last ten minutes = didn't like the ending. Emma cried at the end, but she doesn't say she disliked it."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My favourite film",
+          "textId": "g5",
+          "text": "A Emma\nMy aunt gave me this film for my birthday. I wasn't sure about it at first, but I couldn't stop watching. It's about a girl who finds a baby elephant. I cried a lot at the end!\n\nB Leo\nI've seen this film four times. I love looking at the old houses and the beautiful clothes. The actors are great too, but not many people have heard of it.\n\nC Sophie\nWe watched this film at school last week. It's about people in the desert, a place which I knew nothing about. I enjoyed all of it except the last ten minutes. They didn't seem real.",
+          "question": "Who explains how they got the film?",
+          "options": [
+            "Emma",
+            "Leo",
+            "Sophie"
+          ],
+          "answer": 0,
+          "explain": "My aunt gave me this film = how she got it."
+        },
+        {
+          "num": 8,
           "textType": "Short article",
-          "textId": "minh",
-          "text": "Minh started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. That was great, but doing well in my studies matters more for now.”",
-          "question": "Minh got better at swimming",
+          "textId": "g8",
+          "text": "Daniel started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. A newspaper wrote about it, so lots of people are finding out about our small club. That's great, but doing well in my studies matters more for now.”",
+          "question": "Daniel got better at swimming",
           "options": [
             "by watching other swimmers.",
             "by practising on his own.",
             "by listening to his coach's advice."
           ],
           "answer": 2,
-          "explain": "told me what I was doing wrong = advice."
+          "explain": "told me what I was doing wrong = gave me advice."
         },
         {
-          "num": 5,
+          "num": 9,
           "textType": "Short article",
-          "textId": "minh",
-          "text": "Minh started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. That was great, but doing well in my studies matters more for now.”",
-          "question": "What is the most important thing for Minh at the moment?",
+          "textId": "g8",
+          "text": "Daniel started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. A newspaper wrote about it, so lots of people are finding out about our small club. That's great, but doing well in my studies matters more for now.”",
+          "question": "What happened after Daniel won a prize?",
+          "options": [
+            "More people learned about his club.",
+            "He got a new coach.",
+            "He started writing for a newspaper."
+          ],
+          "answer": 0,
+          "explain": "finding out about our club = learned about his club. C repeats “newspaper” to trick you."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Daniel started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. A newspaper wrote about it, so lots of people are finding out about our small club. That's great, but doing well in my studies matters more for now.”",
+          "question": "What is the most important thing for Daniel at the moment?",
           "options": [
             "winning more prizes",
             "being successful at school",
@@ -308,7 +461,7 @@
       "id": "ex4",
       "type": "vs-mc",
       "title": "Bài 4 – Words that go together",
-      "instructions": "Ba từ có nghĩa gần giống nhau, nhưng chỉ một từ đi được với phần còn lại của câu. Chọn từ đúng.",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
       "items": [
         {
           "num": 1,
@@ -319,7 +472,7 @@
             "understanding"
           ],
           "answer": 0,
-          "explain": "learning. spend time + V-ing. Chỉ “learn” đi với “about”; “study animals” không có “about”."
+          "explain": "learning – spend time + -ing. Only learn goes with about: learn about animals, but study animals."
         },
         {
           "num": 2,
@@ -330,7 +483,7 @@
             "competition"
           ],
           "answer": 2,
-          "explain": "competition. “win a competition for …”. Game và match là trò chơi, trận đấu."
+          "explain": "competition – win a competition for (a group of people). A game or match is one game of a sport."
         },
         {
           "num": 3,
@@ -341,7 +494,7 @@
             "started"
           ],
           "answer": 2,
-          "explain": "started. start a business = mở công ty."
+          "explain": "started – start a business = open your own company."
         },
         {
           "num": 4,
@@ -352,7 +505,7 @@
             "thing"
           ],
           "answer": 1,
-          "explain": "way. a way of + V-ing = một cách làm gì."
+          "explain": "way – a way of + -ing = how you do something."
         },
         {
           "num": 5,
@@ -363,7 +516,7 @@
             "sold"
           ],
           "answer": 0,
-          "explain": "offered. offer sb money for sth = trả giá cho ai."
+          "explain": "offered – offer sb money for sth = say you will pay for it."
         },
         {
           "num": 6,
@@ -374,7 +527,51 @@
             "years"
           ],
           "answer": 1,
-          "explain": "days. these days = ngày nay, cụm cố định."
+          "explain": "days – these days = now. This is a fixed phrase."
+        },
+        {
+          "num": 7,
+          "question": "My brother is very ______ in science.",
+          "options": [
+            "interested",
+            "excited",
+            "pleased"
+          ],
+          "answer": 0,
+          "explain": "interested – be interested in sth = want to know more about it."
+        },
+        {
+          "num": 8,
+          "question": "One good idea can ______ the world.",
+          "options": [
+            "move",
+            "change",
+            "turn"
+          ],
+          "answer": 1,
+          "explain": "change – change the world = make the world different."
+        },
+        {
+          "num": 9,
+          "question": "The singer ______ a lot of success last year.",
+          "options": [
+            "had",
+            "did",
+            "made"
+          ],
+          "answer": 0,
+          "explain": "had – have success = be successful."
+        },
+        {
+          "num": 10,
+          "question": "They are working ______ a new kind of phone.",
+          "options": [
+            "at",
+            "on",
+            "to"
+          ],
+          "answer": 1,
+          "explain": "on – work on sth = spend time making or developing it."
         }
       ]
     },
@@ -382,65 +579,68 @@
       "id": "ex5",
       "type": "vs-fill",
       "title": "Bài 5 – Little words",
-      "instructions": "Điền MỘT từ vào mỗi chỗ trống. Nhìn cả từ đứng trước và đứng sau.",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
       "paragraphs": [
         "Hi Anna,",
-        "We're back {{1}} our trip to Da Nang. It was great! It's {{2}} most beautiful city I've ever been to. We went there {{3}} train, and the journey took us {{4}} long time.",
-        "My parents liked the beach best, {{5}} I didn't agree. I loved the mountains, because it was cooler there {{6}} at the beach. The only problem was that {{7}} rained almost every day.",
-        "Let's meet {{8}} a chat soon. I've got a present for you!",
-        "Vy"
+        "We're back {{1}} our trip to Barcelona. It was great! It's {{2}} most beautiful city I've ever been {{3}}. We went there {{4}} train, and the journey took us {{5}} long time.",
+        "My parents liked the beach best, {{6}} I didn't agree. I loved the mountains, because it was cooler there {{7}} at the beach. The only problem was that {{8}} rained almost every day.",
+        "Let's meet {{9}} a chat soon. {{10}} you free on Sunday?",
+        "Grace"
       ],
       "items": [
         {
           "num": 1,
           "answer": "from",
-          "altAnswers": [],
-          "explain": "be back from + nơi chốn, chuyến đi"
+          "explain": "be back from + a trip"
         },
         {
           "num": 2,
           "answer": "the",
-          "altAnswers": [],
-          "explain": "so sánh nhất: the most … I've ever …"
+          "explain": "the most … I've ever …"
         },
         {
           "num": 3,
-          "answer": "by",
-          "altAnswers": [],
-          "explain": "by + phương tiện, không có a/the"
+          "answer": "to",
+          "explain": "have been to + a place"
         },
         {
           "num": 4,
-          "answer": "a",
-          "altAnswers": [],
-          "explain": "take sb a long time"
+          "answer": "by",
+          "explain": "by + transport (no a / the)"
         },
         {
           "num": 5,
+          "answer": "a",
+          "explain": "take sb a long time"
+        },
+        {
+          "num": 6,
           "answer": "but",
           "altAnswers": [
             "though",
             "although"
           ],
-          "explain": "hai ý trái ngược"
-        },
-        {
-          "num": 6,
-          "answer": "than",
-          "altAnswers": [],
-          "explain": "so sánh hơn: cooler … than"
+          "explain": "two opposite ideas"
         },
         {
           "num": 7,
-          "answer": "it",
-          "altAnswers": [],
-          "explain": "thời tiết luôn cần chủ ngữ “it”"
+          "answer": "than",
+          "explain": "comparative + than: cooler than"
         },
         {
           "num": 8,
+          "answer": "it",
+          "explain": "use it to talk about the weather"
+        },
+        {
+          "num": 9,
           "answer": "for",
-          "altAnswers": [],
           "explain": "meet for a chat / a coffee / lunch"
+        },
+        {
+          "num": 10,
+          "answer": "Are",
+          "explain": "Are you free …? Capital A: it starts the sentence."
         }
       ]
     }

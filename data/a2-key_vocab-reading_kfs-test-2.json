@@ -1,0 +1,647 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "You cannot **return** it.",
+            "t": "You can't take it back to the shop.",
+            "qnum": "1B",
+            "explain": "return = bring back."
+          },
+          {
+            "id": 2,
+            "q": "I've got **too much homework**.",
+            "t": "I'm very busy this evening.",
+            "qnum": "2A",
+            "explain": "A lot of homework means you are busy."
+          },
+          {
+            "id": 3,
+            "q": "Did anyone **pick up** my book?",
+            "t": "Has somebody got my book?",
+            "qnum": "3C",
+            "explain": "pick up = take with your hand. Here, someone took it by mistake."
+          },
+          {
+            "id": 4,
+            "q": "**Are you free** tomorrow?",
+            "t": "Can you meet me then?",
+            "qnum": "4C",
+            "explain": "free = not busy. Here, it doesn't mean “no money”."
+          },
+          {
+            "id": 5,
+            "q": "Let's go on **Thursday instead**.",
+            "t": "I'd like to change the day.",
+            "qnum": "4C",
+            "explain": "instead = in place of the first plan."
+          },
+          {
+            "id": 6,
+            "q": "It's **£1.99 per song**.",
+            "t": "Each one costs less than £2.",
+            "qnum": "5B",
+            "explain": "per song = for each song."
+          },
+          {
+            "id": 7,
+            "q": "It **might be ready** on Friday.",
+            "t": "I can't say exactly when.",
+            "qnum": "6B",
+            "explain": "might = perhaps, not sure."
+          },
+          {
+            "id": 8,
+            "q": "**Thanks for lending me** your bike.",
+            "t": "It was kind of you to let me use it.",
+            "qnum": "Text",
+            "explain": "lend = let someone use your thing."
+          },
+          {
+            "id": 9,
+            "q": "I'll **bring it back** soon.",
+            "t": "You can have it again in a few days.",
+            "qnum": "Text",
+            "explain": "bring back = return."
+          },
+          {
+            "id": 10,
+            "q": "**I can't meet you** this weekend.",
+            "t": "I'm busy on Saturday and Sunday.",
+            "qnum": "Text",
+            "explain": "weekend = Saturday and Sunday."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "He's **going around the world**.",
+            "t": "He visits lots of different countries.",
+            "qnum": "7B",
+            "explain": "around the world = in many countries."
+          },
+          {
+            "id": 12,
+            "q": "**His parents were in a rock band**.",
+            "t": "He comes from a family of musicians.",
+            "qnum": "8A",
+            "explain": "People in a band are musicians."
+          },
+          {
+            "id": 13,
+            "q": "He did it **to make some extra money**.",
+            "t": "He was paid for doing it.",
+            "qnum": "9C",
+            "explain": "make money = be paid."
+          },
+          {
+            "id": 14,
+            "q": "He plays **the piano and the drums**.",
+            "t": "He can use more than one instrument.",
+            "qnum": "10A",
+            "explain": "Piano + drums = two instruments."
+          },
+          {
+            "id": 15,
+            "q": "He has **his own show on national radio**.",
+            "t": "He works for a radio station.",
+            "qnum": "11B",
+            "explain": "Another DJ has songs on the radio, but he doesn't work there."
+          },
+          {
+            "id": 16,
+            "q": "He **writes songs for pop bands**.",
+            "t": "Other musicians use his music.",
+            "qnum": "12A",
+            "explain": "Pop bands are other musicians."
+          },
+          {
+            "id": 17,
+            "q": "**His dream was to** play the guitar.",
+            "t": "He wanted to be in a rock group.",
+            "qnum": "13C",
+            "explain": "dream = something you really want."
+          },
+          {
+            "id": 18,
+            "q": "It happened when he was **a child**.",
+            "t": "He was very young at the time.",
+            "qnum": "13C",
+            "explain": "as a child = when he was younger."
+          },
+          {
+            "id": 19,
+            "q": "The parties got **bigger and bigger**.",
+            "t": "More people came every time.",
+            "qnum": "Text",
+            "explain": "bigger and bigger = more and more people."
+          },
+          {
+            "id": 20,
+            "q": "He **soon had lots of fans**.",
+            "t": "Many people liked him very quickly.",
+            "qnum": "Text",
+            "explain": "soon = quickly; fans = people who like you."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "The project **began in 1992**.",
+            "t": "It started a long time ago.",
+            "qnum": "14B",
+            "explain": "Dates in the past tell us the history of something."
+          },
+          {
+            "id": 22,
+            "q": "Some of it is **part of the highway**.",
+            "t": "In some places, you walk on a road.",
+            "qnum": "15A",
+            "explain": "highway = a big road."
+          },
+          {
+            "id": 23,
+            "q": "It **doesn't sound very safe**.",
+            "t": "I think it may be dangerous.",
+            "qnum": "15A",
+            "explain": "not safe = dangerous."
+          },
+          {
+            "id": 24,
+            "q": "The bear was **quite close to us**.",
+            "t": "It walked near me.",
+            "qnum": "16C",
+            "explain": "close to = near."
+          },
+          {
+            "id": 25,
+            "q": "It brings **tourists from around the world**.",
+            "t": "People from other countries visit it.",
+            "qnum": "17A",
+            "explain": "around the world = from other countries."
+          },
+          {
+            "id": 26,
+            "q": "They should **add some signs**.",
+            "t": "We need them to show the way.",
+            "qnum": "18C",
+            "explain": "add = put more."
+          },
+          {
+            "id": 27,
+            "q": "It took **25 years to complete**.",
+            "t": "It was a very long job.",
+            "qnum": "Text",
+            "explain": "complete = finish."
+          },
+          {
+            "id": 28,
+            "q": "It was **surprisingly busy**.",
+            "t": "Lots of people were there.",
+            "qnum": "Text",
+            "explain": "busy = full of people."
+          },
+          {
+            "id": 29,
+            "q": "I **felt a little afraid**.",
+            "t": "I was a bit scared.",
+            "qnum": "Text",
+            "explain": "afraid = scared; a little = a bit."
+          },
+          {
+            "id": 30,
+            "q": "We love **to be outdoors**.",
+            "t": "We like going into the countryside.",
+            "qnum": "Text",
+            "explain": "outdoors = outside, not in a building."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "You can't return this jacket without the receipt.",
+          "b": "You need the receipt if you want to bring this jacket back.",
+          "answer": "S",
+          "explain": "return = bring back; can't … without = need."
+        },
+        {
+          "num": 2,
+          "a": "The café might open next week.",
+          "b": "The café will definitely open next week.",
+          "answer": "D",
+          "explain": "might = perhaps, not sure."
+        },
+        {
+          "num": 3,
+          "a": "My uncle plays the drums and the piano.",
+          "b": "My uncle can play more than one musical instrument.",
+          "answer": "S",
+          "explain": "The piano and the drums are two instruments."
+        },
+        {
+          "num": 4,
+          "a": "The first two books are £1 each, then it's £3 per book.",
+          "b": "Every book costs £3.",
+          "answer": "D",
+          "explain": "first two … then: the first two books cost only £1 each."
+        },
+        {
+          "num": 5,
+          "a": "Emma was paid to sing at a party.",
+          "b": "Emma paid someone to sing at a party.",
+          "answer": "D",
+          "explain": "was paid = got money. In the second sentence, Emma gives the money."
+        },
+        {
+          "num": 6,
+          "a": "I can't meet you on Saturday. Are you free on Friday instead?",
+          "b": "Can we meet a day earlier than we planned?",
+          "answer": "S",
+          "explain": "instead = in place of the first day. Friday is one day before Saturday."
+        },
+        {
+          "num": 7,
+          "a": "The bus stop is quite close to our school.",
+          "b": "The bus stop is near our school.",
+          "answer": "S",
+          "explain": "close to = near."
+        },
+        {
+          "num": 8,
+          "a": "As a child, Toby dreamed of being a pilot.",
+          "b": "Toby wanted to be a pilot when he was younger.",
+          "answer": "S",
+          "explain": "as a child = when he was younger; dreamed of = wanted."
+        },
+        {
+          "num": 9,
+          "a": "You can cycle on most of the path.",
+          "b": "You can cycle on all of the path.",
+          "answer": "D",
+          "explain": "most of ≠ all of. You can't cycle on some parts."
+        },
+        {
+          "num": 10,
+          "a": "Can I borrow your dictionary?",
+          "b": "Can I lend you my dictionary?",
+          "answer": "D",
+          "explain": "borrow = take for a short time; lend = give for a short time."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "SPORTS SHOP\n\nPlease keep your receipt. You cannot return any shoes without it.",
+          "question": "",
+          "options": [
+            "You must have your receipt if you want to bring shoes back.",
+            "You cannot bring back any shoes that you buy here.",
+            "You must check your receipt before you leave the shop."
+          ],
+          "answer": 0,
+          "explain": "return = bring back; cannot … without = must have. B forgets the words “without it”. C is not in the notice."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Max,\n\nThanks for lending me your tent. My brother is using it now, but I'll bring it back as soon as he gets home. That might be on Sunday.\n\nLucy",
+          "question": "Lucy …",
+          "options": [
+            "wants to borrow Max's tent until Sunday.",
+            "isn't sure when she can return Max's tent.",
+            "is asking Max to come and get his tent."
+          ],
+          "answer": 1,
+          "explain": "might = isn't sure; bring back = return. A: Lucy already has the tent."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SWIMMING POOL\n\nFirst three visits: £2 each\n\nThen £4 per visit",
+          "question": "",
+          "options": [
+            "You can visit the pool only three times.",
+            "Every visit costs the same.",
+            "Each visit costs £4 after the first three."
+          ],
+          "answer": 2,
+          "explain": "£4 per visit = each visit costs £4; then = after the first three."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Amy,\n\nI've got too much homework, so I can't come to the cinema tonight. Are you free on Saturday instead?\n\nZoe",
+          "question": "Zoe wants to",
+          "options": [
+            "meet Amy on a different day.",
+            "help Amy with her homework.",
+            "go to the cinema tonight."
+          ],
+          "answer": 0,
+          "explain": "Saturday instead = on a different day. B repeats “homework” to trick you."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My hobby",
+          "textId": "g5",
+          "text": "A Alex\nMy mum and dad are both dancers, and so is my sister. I started when I was three. I love it, but I only dance at home and at school. I don't want to do it as a job.\n\nB Ruby\nI love taking photos. Last summer I took some at my neighbour's party and she gave me £20! I'd like to see the world one day, but I've never left my country.\n\nC George\nI play chess. I'm in the national team, so I'm always going around the world for competitions. I don't earn any money, but it's great fun and I meet lots of people.",
+          "question": "Who was paid for doing a hobby?",
+          "options": [
+            "Alex",
+            "Ruby",
+            "George"
+          ],
+          "answer": 1,
+          "explain": "she gave me £20 = was paid. George doesn't earn any money."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My hobby",
+          "textId": "g5",
+          "text": "A Alex\nMy mum and dad are both dancers, and so is my sister. I started when I was three. I love it, but I only dance at home and at school. I don't want to do it as a job.\n\nB Ruby\nI love taking photos. Last summer I took some at my neighbour's party and she gave me £20! I'd like to see the world one day, but I've never left my country.\n\nC George\nI play chess. I'm in the national team, so I'm always going around the world for competitions. I don't earn any money, but it's great fun and I meet lots of people.",
+          "question": "Who travels to different countries?",
+          "options": [
+            "Alex",
+            "Ruby",
+            "George"
+          ],
+          "answer": 2,
+          "explain": "going around the world = travels to different countries. Ruby has never left her country."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My hobby",
+          "textId": "g5",
+          "text": "A Alex\nMy mum and dad are both dancers, and so is my sister. I started when I was three. I love it, but I only dance at home and at school. I don't want to do it as a job.\n\nB Ruby\nI love taking photos. Last summer I took some at my neighbour's party and she gave me £20! I'd like to see the world one day, but I've never left my country.\n\nC George\nI play chess. I'm in the national team, so I'm always going around the world for competitions. I don't earn any money, but it's great fun and I meet lots of people.",
+          "question": "Who comes from a family of dancers?",
+          "options": [
+            "Alex",
+            "Ruby",
+            "George"
+          ],
+          "answer": 0,
+          "explain": "My mum, my dad and my sister are dancers."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Ella comes from a family of musicians. “My parents were in a band,” she says. “I started the violin at six and the guitar at ten. At 14, I played at parties to make some extra money. Now I'm 25 and I have my own show on local radio. As a child, my dream was to be a doctor, but I love my job!”",
+          "question": "When she was a teenager, Ella",
+          "options": [
+            "was paid to play music.",
+            "started learning the violin.",
+            "worked for a radio station."
+          ],
+          "answer": 0,
+          "explain": "to make some extra money = was paid. She was 14, so she was a teenager. B: she was six. C: that is her job now."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Ella comes from a family of musicians. “My parents were in a band,” she says. “I started the violin at six and the guitar at ten. At 14, I played at parties to make some extra money. Now I'm 25 and I have my own show on local radio. As a child, my dream was to be a doctor, but I love my job!”",
+          "question": "Ella can play",
+          "options": [
+            "only the violin.",
+            "more than one instrument.",
+            "the drums."
+          ],
+          "answer": 1,
+          "explain": "the violin and the guitar = more than one instrument."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Ella comes from a family of musicians. “My parents were in a band,” she says. “I started the violin at six and the guitar at ten. At 14, I played at parties to make some extra money. Now I'm 25 and I have my own show on local radio. As a child, my dream was to be a doctor, but I love my job!”",
+          "question": "What did Ella want to be when she was younger?",
+          "options": [
+            "a musician",
+            "a radio presenter",
+            "a doctor"
+          ],
+          "answer": 2,
+          "explain": "as a child = when she was younger; her dream was = she wanted."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "Our school is ______ parents to come to the concert.",
+          "options": [
+            "inviting",
+            "showing",
+            "looking"
+          ],
+          "answer": 0,
+          "explain": "inviting – invite sb to do sth = ask sb to come or to do sth."
+        },
+        {
+          "num": 2,
+          "question": "Three students were ______ to sing on TV.",
+          "options": [
+            "thought",
+            "decided",
+            "chosen"
+          ],
+          "answer": 2,
+          "explain": "chosen – be chosen to do sth."
+        },
+        {
+          "num": 3,
+          "question": "After a week in York, we ______ to London.",
+          "options": [
+            "completed",
+            "returned",
+            "arrived"
+          ],
+          "answer": 1,
+          "explain": "returned – return to a place = go back. Arrive goes with in or at."
+        },
+        {
+          "num": 4,
+          "question": "My aunt ______ working in the shop last year.",
+          "options": [
+            "ended",
+            "closed",
+            "stopped"
+          ],
+          "answer": 2,
+          "explain": "stopped – stop + -ing = not do it any more."
+        },
+        {
+          "num": 5,
+          "question": "I love fruit, ______ mangoes.",
+          "options": [
+            "especially",
+            "exactly",
+            "clearly"
+          ],
+          "answer": 0,
+          "explain": "especially – especially = more than the others."
+        },
+        {
+          "num": 6,
+          "question": "We spent the morning ______ the old town.",
+          "options": [
+            "exploring",
+            "going",
+            "travelling"
+          ],
+          "answer": 0,
+          "explain": "exploring – explore + a place, with no preposition."
+        },
+        {
+          "num": 7,
+          "question": "She was the first woman to ______ into space.",
+          "options": [
+            "fly",
+            "drive",
+            "walk"
+          ],
+          "answer": 0,
+          "explain": "fly – fly into space."
+        },
+        {
+          "num": 8,
+          "question": "He always finds ______ to help his friends.",
+          "options": [
+            "time",
+            "hour",
+            "day"
+          ],
+          "answer": 0,
+          "explain": "time – find time to do sth."
+        },
+        {
+          "num": 9,
+          "question": "I saw an ______ for a job in the newspaper.",
+          "options": [
+            "information",
+            "advertisement",
+            "instructions"
+          ],
+          "answer": 1,
+          "explain": "advertisement – an advertisement for a job. We don't say “an information”."
+        },
+        {
+          "num": 10,
+          "question": "Scientists are trying to find a ______ to save water.",
+          "options": [
+            "road",
+            "way",
+            "place"
+          ],
+          "answer": 1,
+          "explain": "way – find a way to do sth."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Jake,",
+        "My mum's got four tickets {{1}} the football match on Saturday. My sister is {{2}} free that day, so we have an extra one. Do you {{3}} to come?",
+        "The match starts {{4}} 3 o'clock. Let me know as soon {{5}} possible!",
+        "My uncle says he can drive us home. That's really kind {{6}} him! The match will finish a bit later {{7}} usual. You don't need {{8}} bring anything, but take {{9}} warm coat. See you {{10}} Saturday!",
+        "Harry"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "tickets for / to a match"
+        },
+        {
+          "num": 2,
+          "answer": "not",
+          "explain": "They have an extra ticket because she is NOT free."
+        },
+        {
+          "num": 3,
+          "answer": "want",
+          "explain": "want to do sth"
+        },
+        {
+          "num": 4,
+          "answer": "at",
+          "explain": "at + a time (around is also possible)"
+        },
+        {
+          "num": 5,
+          "answer": "as",
+          "explain": "as soon as possible"
+        },
+        {
+          "num": 6,
+          "answer": "of",
+          "explain": "be kind of sb"
+        },
+        {
+          "num": 7,
+          "answer": "than",
+          "explain": "comparative + than: later than"
+        },
+        {
+          "num": 8,
+          "answer": "to",
+          "explain": "need to do sth"
+        },
+        {
+          "num": 9,
+          "answer": "a",
+          "explain": "a + one thing: a warm coat"
+        },
+        {
+          "num": 10,
+          "answer": "on",
+          "explain": "on + a day"
+        }
+      ]
+    }
+  ]
+}

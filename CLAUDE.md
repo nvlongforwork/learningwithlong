@@ -165,4 +165,4 @@
 - Teacher code: every step chip open, Next works with blanks, can submit with blanks
 - Anti-spam: an answer < 2 s after the previous one is refused and locks answering for 5 s
 - Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red; every 3 wrong attempts = 1 wrong question), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
-- Tests: KFS - Test 1 (id kfs-test-1)
+- Tests: KFS - Test 1-4 (ids kfs-test-1..4). Source: teacher docx (Step 1 = 3 parts × 10 pairs with Key/Test/Why; Steps 2-5) + student docx for the **bold** key words in Step 1 (rendered bold). "Now write about you" and the 5-minute quiz are left out
