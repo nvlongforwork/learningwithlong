@@ -160,8 +160,9 @@
 ## Vocabulary for Reading (A2 Key → folder `vocab-reading`)
 - Code: `vocab-reading.js` (own full-screen view, opened after the student code via `askStudentCode(..., 'vocabseq')`)
 - Data: `data/a2-key_vocab-reading_<test>.json`, `"type": "vocab-sequence"`, `passMark` 90, `reviewMark` 80, `exercises[]`
-- Exercises are a locked sequence: the next opens only when the previous is passed (>= 90%); progress in localStorage `vs_progress_<studentCode>_<title>`; teacher mode opens everything, and shows Prev/Next buttons (header + bottom) to move between exercises without submitting
+- Done in order and submitted ONCE: exercises 1-4 have only "Bài tiếp" (allowed after every question of the current exercise is answered; otherwise it jumps to the first blank), the last exercise has "Nộp bài" (jumps to the first blank anywhere)
+- Pass = total score >= 90% (You Passed / Try Again); answers + explanations only at >= 80% (or teacher). Best result in localStorage `vs_progress_<studentCode>_<title>`
+- Teacher code: every step chip open, Next works with blanks, can submit with blanks
 - Anti-spam: an answer < 2 s after the previous one is refused and locks answering for 5 s
-- Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red and counts; every 3 wrong attempts = 1 wrong question; score = (pairs − floor(wrong/3)) / pairs), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
-- Exercises 2-5 hide answers; answers + explanations only at >= 80% (or teacher). Result shows You Passed / Try Again
+- Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red; every 3 wrong attempts = 1 wrong question), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
 - Tests: KFS - Test 1 (id kfs-test-1)
