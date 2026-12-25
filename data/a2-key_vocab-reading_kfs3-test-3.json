@@ -1,0 +1,643 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS3 - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**First 8 weeks free**.",
+            "t": "You can try it for two months.",
+            "qnum": "1B",
+            "explain": "8 weeks = two months."
+          },
+          {
+            "id": 2,
+            "q": "**I can't go to** badminton club.",
+            "t": "I won't be able to play tonight.",
+            "qnum": "2C",
+            "explain": "can't go = not able to play."
+          },
+          {
+            "id": 3,
+            "q": "Teachers must **see the receptionist**.",
+            "t": "They need to speak to a member of staff.",
+            "qnum": "3A",
+            "explain": "A receptionist works there, so he or she is staff."
+          },
+          {
+            "id": 4,
+            "q": "**How about** swimming at the lake?",
+            "t": "I'd like to suggest a day out.",
+            "qnum": "4A",
+            "explain": "How about …? = here's an idea."
+          },
+          {
+            "id": 5,
+            "q": "**Do you want me to return it** now?",
+            "t": "Do you need your book back?",
+            "qnum": "5B",
+            "explain": "return = give back."
+          },
+          {
+            "id": 6,
+            "q": "We can **have band practice there**.",
+            "t": "The musicians can use this room.",
+            "qnum": "6C",
+            "explain": "A band is a group of musicians."
+          },
+          {
+            "id": 7,
+            "q": "**Perfect for beginners**.",
+            "t": "It's good for people who are starting.",
+            "qnum": "Text",
+            "explain": "beginner = a person who is just starting."
+          },
+          {
+            "id": 8,
+            "q": "**Ask your mother and ring me**.",
+            "t": "Call me when you've talked to her.",
+            "qnum": "Text",
+            "explain": "ring = call."
+          },
+          {
+            "id": 9,
+            "q": "**I've got to finish** my art project.",
+            "t": "I must do my school work.",
+            "qnum": "Text",
+            "explain": "have got to = must."
+          },
+          {
+            "id": 10,
+            "q": "**Wait here**, please.",
+            "t": "Stay in this place.",
+            "qnum": "Text",
+            "explain": "wait = stay until something happens."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "We went to **an attractive indoor market**.",
+            "t": "It was a nice place to shop.",
+            "qnum": "7B",
+            "explain": "attractive = nice to look at."
+          },
+          {
+            "id": 12,
+            "q": "I need to **work hard on my French**.",
+            "t": "I want to speak it better.",
+            "qnum": "8A",
+            "explain": "work hard on = try to improve."
+          },
+          {
+            "id": 13,
+            "q": "Actually, **this one was interesting**.",
+            "t": "I was surprised that I enjoyed it.",
+            "qnum": "9C",
+            "explain": "actually = here, he didn't think he would like it."
+          },
+          {
+            "id": 14,
+            "q": "The pool was **much nicer** than the beach.",
+            "t": "I preferred swimming there.",
+            "qnum": "10A",
+            "explain": "nicer = I liked it more."
+          },
+          {
+            "id": 15,
+            "q": "I **met some French kids** there.",
+            "t": "I made some new friends.",
+            "qnum": "11A",
+            "explain": "They met and had a great time together."
+          },
+          {
+            "id": 16,
+            "q": "We did **a one-day cooking course**.",
+            "t": "I learned how to do something new.",
+            "qnum": "12B",
+            "explain": "She had never cooked before."
+          },
+          {
+            "id": 17,
+            "q": "I **enjoyed using my French**.",
+            "t": "I liked practising the language.",
+            "qnum": "13C",
+            "explain": "enjoy = like; use = practise."
+          },
+          {
+            "id": 18,
+            "q": "The beach was **very crowded**.",
+            "t": "It was full of people.",
+            "qnum": "Text",
+            "explain": "crowded = with too many people."
+          },
+          {
+            "id": 19,
+            "q": "I'd **always wanted to visit** France.",
+            "t": "I'd dreamed of going to this country.",
+            "qnum": "Text",
+            "explain": "dream of = want something for a long time."
+          },
+          {
+            "id": 20,
+            "q": "My parents **are artists**.",
+            "t": "They paint pictures.",
+            "qnum": "Text",
+            "explain": "An artist paints or draws."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "They made bath-time **feel special**.",
+            "t": "That's why people liked them.",
+            "qnum": "14C",
+            "explain": "People like things that make them feel special."
+          },
+          {
+            "id": 22,
+            "q": "Their first ones **weren't great**.",
+            "t": "They weren't very good at it then.",
+            "qnum": "15B",
+            "explain": "not great = not very good."
+          },
+          {
+            "id": 23,
+            "q": "They sold them **in just a few hours**.",
+            "t": "It happened very quickly.",
+            "qnum": "16A",
+            "explain": "just a few hours = quickly."
+          },
+          {
+            "id": 24,
+            "q": "They **asked for help**.",
+            "t": "They got advice from different people.",
+            "qnum": "17C",
+            "explain": "advice = help from what people tell you."
+          },
+          {
+            "id": 25,
+            "q": "It is now **a big success**.",
+            "t": "The business has done well.",
+            "qnum": "18C",
+            "explain": "a success = it does well."
+          },
+          {
+            "id": 26,
+            "q": "They **practised until** they were perfect.",
+            "t": "They tried again and again.",
+            "qnum": "Text",
+            "explain": "practise = do it many times to get better."
+          },
+          {
+            "id": 27,
+            "q": "They had **a clever idea**.",
+            "t": "They thought of something very good.",
+            "qnum": "Text",
+            "explain": "have an idea = think of something."
+          },
+          {
+            "id": 28,
+            "q": "They **agreed on a price**.",
+            "t": "They decided how much to ask for.",
+            "qnum": "Text",
+            "explain": "price = how much it costs."
+          },
+          {
+            "id": 29,
+            "q": "They **looked online**.",
+            "t": "They used the internet to find out.",
+            "qnum": "Text",
+            "explain": "online = on the internet."
+          },
+          {
+            "id": 30,
+            "q": "The business **continued to grow**.",
+            "t": "It got bigger and bigger.",
+            "qnum": "Text",
+            "explain": "grow = get bigger."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I've finished your book. Do you want me to return it now?",
+          "b": "I still need your book.",
+          "answer": "D",
+          "explain": "finished the book = doesn't need it now."
+        },
+        {
+          "num": 2,
+          "a": "How about going to the beach tomorrow?",
+          "b": "Let's go to the beach tomorrow.",
+          "answer": "S",
+          "explain": "How about …? and Let's … both give an idea."
+        },
+        {
+          "num": 3,
+          "a": "The shop is now a big success.",
+          "b": "The shop is doing well.",
+          "answer": "S",
+          "explain": "a success = it does well."
+        },
+        {
+          "num": 4,
+          "a": "I can't go to the club tonight, but next week will be fine.",
+          "b": "I can't go to the club next week.",
+          "answer": "D",
+          "explain": "next week will be fine = I can go next week."
+        },
+        {
+          "num": 5,
+          "a": "The first eight weeks are free.",
+          "b": "You don't have to pay for two months.",
+          "answer": "S",
+          "explain": "8 weeks = about two months."
+        },
+        {
+          "num": 6,
+          "a": "They sold everything in just a few hours.",
+          "b": "They sold everything quickly.",
+          "answer": "S",
+          "explain": "just a few hours = quickly."
+        },
+        {
+          "num": 7,
+          "a": "Usually I don't like museums, but this one was interesting.",
+          "b": "I didn't enjoy the museum.",
+          "answer": "D",
+          "explain": "The real feeling comes after “but”: it was interesting."
+        },
+        {
+          "num": 8,
+          "a": "The beach was crowded and the pool was much nicer.",
+          "b": "We preferred the pool.",
+          "answer": "S",
+          "explain": "nicer = we liked it more."
+        },
+        {
+          "num": 9,
+          "a": "I really need to work hard on my English.",
+          "b": "My English is perfect.",
+          "answer": "D",
+          "explain": "need to work hard on = it isn't perfect yet."
+        },
+        {
+          "num": 10,
+          "a": "Our first cakes weren't great.",
+          "b": "We were good at making cakes from the beginning.",
+          "answer": "D",
+          "explain": "weren't great = weren't very good."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Advert",
+          "text": "LEARN TO PLAY THE GUITAR WITH OUR APP!\n\nPerfect for beginners – kids or adults\n\nFirst 4 weeks free, then £2 per month",
+          "question": "",
+          "options": [
+            "You can try the app for a month before you pay.",
+            "The app is only for children.",
+            "You must already play the guitar."
+          ],
+          "answer": 0,
+          "explain": "first 4 weeks free = a month before you pay."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Lily,\n\nHow about cycling in the park on Sunday morning? My sister can come with us. Ask your mum and ring me!\n\nHarry",
+          "question": "Why did Harry write this message?",
+          "options": [
+            "to ask about Lily's sister",
+            "to find out the way to the park",
+            "to suggest something to do on Sunday"
+          ],
+          "answer": 2,
+          "explain": "How about …? = suggesting something."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Oscar,\n\nI've finished that book I borrowed from you. Do you want me to return it today, or can I lend it to my cousin?\n\nIvy",
+          "question": "Ivy is",
+          "options": [
+            "asking to borrow another book.",
+            "checking if Oscar needs his book now.",
+            "explaining why she can't return a book."
+          ],
+          "answer": 1,
+          "explain": "Do you want me to return it today? = Do you need it now?"
+        },
+        {
+          "num": 4,
+          "textType": "Notice",
+          "text": "MUSIC ROOM\n\nWorkers will finish painting this room on Thursday.\n\nBand practice can start here again on Friday.",
+          "question": "What does the notice say?",
+          "options": [
+            "The room is closed on Friday.",
+            "The workers will arrive on Thursday.",
+            "The band can use the room from Friday."
+          ],
+          "answer": 2,
+          "explain": "band practice can start here again = the band can use the room."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My summer holiday",
+          "textId": "g5",
+          "text": "A Dominic\nWe stayed at a campsite in Spain. The beach was near, but it was always crowded. The campsite pool was much nicer, so I spent every afternoon there.\n\nB Paige\nMy family went to Italy, and I did a one-day art course. I'd never painted before, and it was really fun! My picture is on our kitchen wall now.\n\nC Fraser\nWe visited my aunt in Germany. I met some German kids in the park, and we had a great time together. We still send each other messages.",
+          "question": "Who made some new friends?",
+          "options": [
+            "Dominic",
+            "Paige",
+            "Fraser"
+          ],
+          "answer": 2,
+          "explain": "met some kids, had a great time together = made friends."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My summer holiday",
+          "textId": "g5",
+          "text": "A Dominic\nWe stayed at a campsite in Spain. The beach was near, but it was always crowded. The campsite pool was much nicer, so I spent every afternoon there.\n\nB Paige\nMy family went to Italy, and I did a one-day art course. I'd never painted before, and it was really fun! My picture is on our kitchen wall now.\n\nC Fraser\nWe visited my aunt in Germany. I met some German kids in the park, and we had a great time together. We still send each other messages.",
+          "question": "Who preferred the pool to the beach?",
+          "options": [
+            "Dominic",
+            "Paige",
+            "Fraser"
+          ],
+          "answer": 0,
+          "explain": "the pool was much nicer = preferred the pool."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My summer holiday",
+          "textId": "g5",
+          "text": "A Dominic\nWe stayed at a campsite in Spain. The beach was near, but it was always crowded. The campsite pool was much nicer, so I spent every afternoon there.\n\nB Paige\nMy family went to Italy, and I did a one-day art course. I'd never painted before, and it was really fun! My picture is on our kitchen wall now.\n\nC Fraser\nWe visited my aunt in Germany. I met some German kids in the park, and we had a great time together. We still send each other messages.",
+          "question": "Who learned how to do something new?",
+          "options": [
+            "Dominic",
+            "Paige",
+            "Fraser"
+          ],
+          "answer": 1,
+          "explain": "I'd never painted before = something new."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My friend and I looked online and found out how to make soap,” says Zoe. “Our first ones weren't great, but we practised until they were perfect. Then we took a big box of them to a local market. We couldn't believe it when we sold them all in just two hours! We asked our teachers and parents for help, and now you can buy our soap in shops all over town.”",
+          "question": "How did Zoe learn to make soap?",
+          "options": [
+            "from her teacher",
+            "from the internet",
+            "from a book"
+          ],
+          "answer": 1,
+          "explain": "looked online = used the internet."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My friend and I looked online and found out how to make soap,” says Zoe. “Our first ones weren't great, but we practised until they were perfect. Then we took a big box of them to a local market. We couldn't believe it when we sold them all in just two hours! We asked our teachers and parents for help, and now you can buy our soap in shops all over town.”",
+          "question": "What surprised Zoe at the market?",
+          "options": [
+            "how quickly they sold the soap",
+            "how many people were there",
+            "how much people paid for the soap"
+          ],
+          "answer": 0,
+          "explain": "in just two hours = quickly."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My friend and I looked online and found out how to make soap,” says Zoe. “Our first ones weren't great, but we practised until they were perfect. Then we took a big box of them to a local market. We couldn't believe it when we sold them all in just two hours! We asked our teachers and parents for help, and now you can buy our soap in shops all over town.”",
+          "question": "What do we learn about Zoe's business?",
+          "options": [
+            "She started it without any help.",
+            "It is doing well.",
+            "She was good at making soap from the beginning."
+          ],
+          "answer": 1,
+          "explain": "in shops all over town = doing well. C is wrong because “our first ones weren't great”."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "They are going to ______ a new library in our town.",
+          "options": [
+            "start",
+            "begin",
+            "open"
+          ],
+          "answer": 2,
+          "explain": "open – open a library, a shop or a school = start it for people to use."
+        },
+        {
+          "num": 2,
+          "question": "You need a ______ machine to make this kind of pasta.",
+          "options": [
+            "special",
+            "correct",
+            "perfect"
+          ],
+          "answer": 0,
+          "explain": "special – a special machine = a machine for one kind of job."
+        },
+        {
+          "num": 3,
+          "question": "Letters are ______ from this box every afternoon.",
+          "options": [
+            "collected",
+            "prepared",
+            "received"
+          ],
+          "answer": 0,
+          "explain": "collected – collect sth from = go and get it."
+        },
+        {
+          "num": 4,
+          "question": "Cycling is a great ______ to see the city.",
+          "options": [
+            "thing",
+            "way",
+            "event"
+          ],
+          "answer": 1,
+          "explain": "way – a great way to do sth."
+        },
+        {
+          "num": 5,
+          "question": "They have ______ a new bridge over the river.",
+          "options": [
+            "included",
+            "put",
+            "built"
+          ],
+          "answer": 2,
+          "explain": "built – build a bridge."
+        },
+        {
+          "num": 6,
+          "question": "Thousands of people ______ to Brighton every summer.",
+          "options": [
+            "follow",
+            "travel",
+            "explore"
+          ],
+          "answer": 1,
+          "explain": "travel – travel to + a place. Explore has no to: explore a city."
+        },
+        {
+          "num": 7,
+          "question": "The village is about 10 km ______ of the city.",
+          "options": [
+            "east",
+            "right",
+            "far"
+          ],
+          "answer": 0,
+          "explain": "east – east, west, north or south of a place."
+        },
+        {
+          "num": 8,
+          "question": "Swim ______ the red boat and then come back.",
+          "options": [
+            "to",
+            "at",
+            "in"
+          ],
+          "answer": 0,
+          "explain": "to – to = in the direction of."
+        },
+        {
+          "num": 9,
+          "question": "We had a lot of ______ at the beach.",
+          "options": [
+            "enjoy",
+            "fun",
+            "happy"
+          ],
+          "answer": 1,
+          "explain": "fun – have fun. Fun is a noun; happy is an adjective."
+        },
+        {
+          "num": 10,
+          "question": "This beach is popular ______ tourists.",
+          "options": [
+            "by",
+            "for",
+            "with"
+          ],
+          "answer": 2,
+          "explain": "with – popular with sb."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi everyone,",
+        "My name's Ruby. I'm 13 and I come {{1}} the UK. I joined this website because I'm looking {{2}} a penfriend.",
+        "Let me tell {{3}} some things about myself. I live in London, which is {{4}} capital city of the UK. My parents {{5}} both doctors. I go {{6}} school {{7}} bus every morning.",
+        "I have lots {{8}} hobbies, but I like drawing best. {{9}} you'd like to make friends {{10}} me, please write back soon."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "from",
+          "explain": "come from a place"
+        },
+        {
+          "num": 2,
+          "answer": "for",
+          "explain": "look for = try to find"
+        },
+        {
+          "num": 3,
+          "answer": "you",
+          "explain": "tell sb sth"
+        },
+        {
+          "num": 4,
+          "answer": "the",
+          "explain": "the capital city: there is only one"
+        },
+        {
+          "num": 5,
+          "answer": "are",
+          "explain": "my parents = they"
+        },
+        {
+          "num": 6,
+          "answer": "to",
+          "explain": "go to school"
+        },
+        {
+          "num": 7,
+          "answer": "by",
+          "explain": "by bus, by car, by train"
+        },
+        {
+          "num": 8,
+          "answer": "of",
+          "explain": "lots of"
+        },
+        {
+          "num": 9,
+          "answer": "If",
+          "explain": "if you'd like to … Capital I: it starts the sentence."
+        },
+        {
+          "num": 10,
+          "answer": "with",
+          "explain": "make friends with sb"
+        }
+      ]
+    }
+  ]
+}

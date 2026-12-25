@@ -1,0 +1,648 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS3 - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Looking for a **different hobby**?",
+            "t": "You may want to try something new.",
+            "qnum": "1B",
+            "explain": "different = new."
+          },
+          {
+            "id": 2,
+            "q": "Have you got one **I can borrow**?",
+            "t": "Could you lend me a T-shirt?",
+            "qnum": "2A",
+            "explain": "borrow and lend go together."
+          },
+          {
+            "id": 3,
+            "q": "It **isn't good for** ducks.",
+            "t": "Be careful what you give the birds.",
+            "qnum": "3C",
+            "explain": "Bread is the wrong kind of food for them."
+          },
+          {
+            "id": 4,
+            "q": "**Let me know** soon.",
+            "t": "You must contact me.",
+            "qnum": "4C",
+            "explain": "let me know = contact me and tell me."
+          },
+          {
+            "id": 5,
+            "q": "If I can't get a lift, **I'll walk home**.",
+            "t": "These are my plans for getting back.",
+            "qnum": "5B",
+            "explain": "He tells his mum how he will get home."
+          },
+          {
+            "id": 6,
+            "q": "**Give me £15** by 3 p.m.",
+            "t": "You need to pay today.",
+            "qnum": "6B",
+            "explain": "give me £15 = pay."
+          },
+          {
+            "id": 7,
+            "q": "The bus is **delayed**.",
+            "t": "It will come later than usual.",
+            "qnum": "Text",
+            "explain": "delayed = late."
+          },
+          {
+            "id": 8,
+            "q": "I've **forgotten mine**.",
+            "t": "I didn't remember to bring it.",
+            "qnum": "Text",
+            "explain": "forget = not remember."
+          },
+          {
+            "id": 9,
+            "q": "**Bored with** computer games?",
+            "t": "Are you tired of playing them?",
+            "qnum": "Text",
+            "explain": "bored with = tired of."
+          },
+          {
+            "id": 10,
+            "q": "Sorry to hear **you're not well**.",
+            "t": "I'm sad that you're ill.",
+            "qnum": "Text",
+            "explain": "not well = ill."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "**After just six months** I could speak it.",
+            "t": "I learned it quickly.",
+            "qnum": "7A",
+            "explain": "just six months = a short time."
+          },
+          {
+            "id": 12,
+            "q": "I've got **a new app with exercises**.",
+            "t": "I study by myself, with no teacher.",
+            "qnum": "8B",
+            "explain": "He uses an app, so he doesn't need a teacher."
+          },
+          {
+            "id": 13,
+            "q": "I'd like to **be a journalist** one day.",
+            "t": "This is the job I want.",
+            "qnum": "9A",
+            "explain": "A journalist writes the news."
+          },
+          {
+            "id": 14,
+            "q": "I **never forget** any of the words.",
+            "t": "I remember them all.",
+            "qnum": "10C",
+            "explain": "never forget = always remember."
+          },
+          {
+            "id": 15,
+            "q": "I want to **chat with my classmates**.",
+            "t": "I like having conversations with friends.",
+            "qnum": "11B",
+            "explain": "chat = have a conversation."
+          },
+          {
+            "id": 16,
+            "q": "My mum's **parents** still live there.",
+            "t": "I'm learning it for family reasons.",
+            "qnum": "12C",
+            "explain": "Parents and grandparents are family."
+          },
+          {
+            "id": 17,
+            "q": "I've **had to learn several languages**.",
+            "t": "I have a lot of experience of this.",
+            "qnum": "13B",
+            "explain": "several = more than two."
+          },
+          {
+            "id": 18,
+            "q": "I was **a complete beginner**.",
+            "t": "I didn't know any words before.",
+            "qnum": "Text",
+            "explain": "beginner = a person who is just starting."
+          },
+          {
+            "id": 19,
+            "q": "She comes **twice a week**.",
+            "t": "I have two lessons every seven days.",
+            "qnum": "Text",
+            "explain": "twice = two times."
+          },
+          {
+            "id": 20,
+            "q": "The teacher **makes us laugh**.",
+            "t": "She's very funny.",
+            "qnum": "Text",
+            "explain": "We laugh when something is funny."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "They **know the city really well**.",
+            "t": "They've been there many times.",
+            "qnum": "14A",
+            "explain": "You know a place well when you go there often."
+          },
+          {
+            "id": 22,
+            "q": "We **walked along it every day**.",
+            "t": "I visited it more than once.",
+            "qnum": "15B",
+            "explain": "every day = more than once."
+          },
+          {
+            "id": 23,
+            "q": "It was **my favourite part**.",
+            "t": "I liked this the most.",
+            "qnum": "16C",
+            "explain": "favourite = the thing you like most."
+          },
+          {
+            "id": 24,
+            "q": "They were **behind trees or gates**.",
+            "t": "It was hard to see the houses.",
+            "qnum": "17C",
+            "explain": "You can't see well through trees and gates."
+          },
+          {
+            "id": 25,
+            "q": "I couldn't believe **17,500 people** came.",
+            "t": "I was surprised by the number of visitors.",
+            "qnum": "18B",
+            "explain": "couldn't believe = was surprised."
+          },
+          {
+            "id": 26,
+            "q": "The guide **was so funny**.",
+            "t": "He made everyone laugh.",
+            "qnum": "Text",
+            "explain": "funny = he makes you laugh."
+          },
+          {
+            "id": 27,
+            "q": "The time **went by very quickly**.",
+            "t": "It felt like a short trip.",
+            "qnum": "Text",
+            "explain": "Time goes quickly when you enjoy something."
+          },
+          {
+            "id": 28,
+            "q": "I **had no idea** it was popular.",
+            "t": "I didn't know people liked it.",
+            "qnum": "Text",
+            "explain": "have no idea = not know."
+          },
+          {
+            "id": 29,
+            "q": "It's **an outdoor theatre**.",
+            "t": "You watch films there under the sky.",
+            "qnum": "Text",
+            "explain": "outdoor = not inside a building."
+          },
+          {
+            "id": 30,
+            "q": "I'll **never forget** it.",
+            "t": "I'll always remember this holiday.",
+            "qnum": "Text",
+            "explain": "never forget = always remember."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "Let me know if you can't come.",
+          "b": "Contact me if you can't come.",
+          "answer": "S",
+          "explain": "let me know = contact me."
+        },
+        {
+          "num": 2,
+          "a": "Most of the houses were behind trees.",
+          "b": "We could see the houses easily.",
+          "answer": "D",
+          "explain": "You can't see a house easily if it's behind trees."
+        },
+        {
+          "num": 3,
+          "a": "Have you got an extra pen I can borrow?",
+          "b": "Can you lend me a pen?",
+          "answer": "S",
+          "explain": "borrow and lend go together: I borrow, you lend."
+        },
+        {
+          "num": 4,
+          "a": "I never forget any of the words.",
+          "b": "I remember all the words.",
+          "answer": "S",
+          "explain": "never forget = remember."
+        },
+        {
+          "num": 5,
+          "a": "Looking for a different hobby? Come to our club!",
+          "b": "The club is for people who want to try something new.",
+          "answer": "S",
+          "explain": "a different hobby = something new."
+        },
+        {
+          "num": 6,
+          "a": "If you're on the list, please pay by 3 p.m. today.",
+          "b": "You can pay next week.",
+          "answer": "D",
+          "explain": "by 3 p.m. today = you must do it today."
+        },
+        {
+          "num": 7,
+          "a": "I had no idea the film was so popular.",
+          "b": "I knew that many people liked the film.",
+          "answer": "D",
+          "explain": "have no idea = not know."
+        },
+        {
+          "num": 8,
+          "a": "The bus is delayed and won't arrive for another hour.",
+          "b": "The bus has just arrived.",
+          "answer": "D",
+          "explain": "delayed = late. The bus isn't here yet."
+        },
+        {
+          "num": 9,
+          "a": "We walked along the beach every day.",
+          "b": "We went to the beach more than once.",
+          "answer": "S",
+          "explain": "every day = more than once."
+        },
+        {
+          "num": 10,
+          "a": "I'm learning Thai with an app.",
+          "b": "I have Thai lessons with a teacher.",
+          "answer": "D",
+          "explain": "with an app = without a teacher."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "BORED WITH TV?\n\nLooking for a different hobby?\n\nJoin us at photo club! Mondays at 4 p.m. in Room 9",
+          "question": "The club wants to find people who",
+          "options": [
+            "watch a lot of TV.",
+            "want to try something new.",
+            "have an expensive camera."
+          ],
+          "answer": 1,
+          "explain": "a different hobby = something new."
+        },
+        {
+          "num": 2,
+          "textType": "Email",
+          "text": "Hi Toby,\n\nSorry to hear you've hurt your arm. If you aren't able to play in the match on Saturday, let me know soon.\n\nMr Cole",
+          "question": "Mr Cole wants Toby to",
+          "options": [
+            "contact him if he can't play.",
+            "come and watch the match.",
+            "play in a different match."
+          ],
+          "answer": 0,
+          "explain": "let me know = contact him."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Dad,\n\nThe 5 p.m. train is delayed and won't arrive for another hour. If I can't get a lift with Sarah, I'll take a taxi.\n\nLucy",
+          "question": "Why did Lucy write this message?",
+          "options": [
+            "to explain why she missed the train",
+            "to ask her dad for a lift",
+            "to tell her dad how she'll get home"
+          ],
+          "answer": 2,
+          "explain": "I'll take a taxi = how she'll get home. The train is late; Lucy didn't miss it."
+        },
+        {
+          "num": 4,
+          "textType": "Sign",
+          "text": "CHIPS AREN'T GOOD FOR MONKEYS!\n\nMonkey food available in the zoo shop\n\n£2 per bag",
+          "question": "What is this sign saying?",
+          "options": [
+            "Monkey food is free at the zoo.",
+            "Visitors must be careful about what they give the monkeys.",
+            "The zoo shop has stopped selling chips."
+          ],
+          "answer": 1,
+          "explain": "aren't good for monkeys = be careful, don't give them chips."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: Learning a language",
+          "textId": "g5",
+          "text": "A Alfie\nI'm learning Chinese because I'd like to work in China as a cook. My neighbour comes to my house twice a week and teaches me. The writing is hard, but I love it.\n\nB Nina\nMy grandparents live in Italy, and I want to talk to them in their language. I go to classes on Saturdays. The teacher is so funny that the time goes by quickly.\n\nC Seth\nI'm learning Spanish with an app on my phone. I was a complete beginner in May, but after just three months I could write emails. I'm so happy about that!",
+          "question": "Who is learning a language for family reasons?",
+          "options": [
+            "Alfie",
+            "Nina",
+            "Seth"
+          ],
+          "answer": 1,
+          "explain": "My grandparents live in Italy = family reasons."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: Learning a language",
+          "textId": "g5",
+          "text": "A Alfie\nI'm learning Chinese because I'd like to work in China as a cook. My neighbour comes to my house twice a week and teaches me. The writing is hard, but I love it.\n\nB Nina\nMy grandparents live in Italy, and I want to talk to them in their language. I go to classes on Saturdays. The teacher is so funny that the time goes by quickly.\n\nC Seth\nI'm learning Spanish with an app on my phone. I was a complete beginner in May, but after just three months I could write emails. I'm so happy about that!",
+          "question": "Who is learning without a teacher?",
+          "options": [
+            "Alfie",
+            "Nina",
+            "Seth"
+          ],
+          "answer": 2,
+          "explain": "with an app = without a teacher."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: Learning a language",
+          "textId": "g5",
+          "text": "A Alfie\nI'm learning Chinese because I'd like to work in China as a cook. My neighbour comes to my house twice a week and teaches me. The writing is hard, but I love it.\n\nB Nina\nMy grandparents live in Italy, and I want to talk to them in their language. I go to classes on Saturdays. The teacher is so funny that the time goes by quickly.\n\nC Seth\nI'm learning Spanish with an app on my phone. I was a complete beginner in May, but after just three months I could write emails. I'm so happy about that!",
+          "question": "Who talks about the job he or she wants?",
+          "options": [
+            "Alfie",
+            "Nina",
+            "Seth"
+          ],
+          "answer": 0,
+          "explain": "I'd like to work in China as a cook = the job he wants."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I've lived in three countries, so I've had to learn several languages,” says Erica. “Now I'm learning Korean with a new app, so I can chat with my old classmates in Seoul. It was difficult at first, but after just six months I was able to write quite well, which I'm really happy about. I do the exercises every day, so I never forget the vocabulary.”",
+          "question": "Why is Erica learning Korean?",
+          "options": [
+            "to get a job",
+            "to talk to her friends",
+            "to speak to her grandparents"
+          ],
+          "answer": 1,
+          "explain": "chat with my old classmates = talk to her friends."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I've lived in three countries, so I've had to learn several languages,” says Erica. “Now I'm learning Korean with a new app, so I can chat with my old classmates in Seoul. It was difficult at first, but after just six months I was able to write quite well, which I'm really happy about. I do the exercises every day, so I never forget the vocabulary.”",
+          "question": "Erica is pleased because",
+          "options": [
+            "she improved quickly.",
+            "she has a good teacher.",
+            "she is going to live in Seoul."
+          ],
+          "answer": 0,
+          "explain": "after just six months = quickly; happy = pleased."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I've lived in three countries, so I've had to learn several languages,” says Erica. “Now I'm learning Korean with a new app, so I can chat with my old classmates in Seoul. It was difficult at first, but after just six months I was able to write quite well, which I'm really happy about. I do the exercises every day, so I never forget the vocabulary.”",
+          "question": "How does Erica remember the new words?",
+          "options": [
+            "by writing stories",
+            "by practising every day",
+            "by chatting with a teacher"
+          ],
+          "answer": 1,
+          "explain": "I do the exercises every day = by practising every day."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "My family ______ to Leeds when I was four.",
+          "options": [
+            "left",
+            "moved",
+            "got"
+          ],
+          "answer": 1,
+          "explain": "moved – move to = go to live in a new place."
+        },
+        {
+          "num": 2,
+          "question": "He ______ most of his free time reading.",
+          "options": [
+            "spent",
+            "took",
+            "used"
+          ],
+          "answer": 0,
+          "explain": "spent – spend time + -ing."
+        },
+        {
+          "num": 3,
+          "question": "Grandma ______ us stories about her life.",
+          "options": [
+            "spoke",
+            "said",
+            "told"
+          ],
+          "answer": 2,
+          "explain": "told – tell sb a story. Speak and say can't go here."
+        },
+        {
+          "num": 4,
+          "question": "She wants to ______ a doctor.",
+          "options": [
+            "become",
+            "start",
+            "begin"
+          ],
+          "answer": 0,
+          "explain": "become – become + a job."
+        },
+        {
+          "num": 5,
+          "question": "He studied ______ for his exam.",
+          "options": [
+            "long",
+            "hard",
+            "right"
+          ],
+          "answer": 1,
+          "explain": "hard – study hard = do a lot of work."
+        },
+        {
+          "num": 6,
+          "question": "This is the writer's most ______ book.",
+          "options": [
+            "excellent",
+            "famous",
+            "known"
+          ],
+          "answer": 1,
+          "explain": "famous – the most famous. We say “best known”, not “most known”."
+        },
+        {
+          "num": 7,
+          "question": "She ______ earning money when she was sixteen.",
+          "options": [
+            "began",
+            "became",
+            "opened"
+          ],
+          "answer": 0,
+          "explain": "began – begin + -ing = start doing sth."
+        },
+        {
+          "num": 8,
+          "question": "At the ______ of four, he could read well.",
+          "options": [
+            "year",
+            "age",
+            "time"
+          ],
+          "answer": 1,
+          "explain": "age – at the age of four = when he was four."
+        },
+        {
+          "num": 9,
+          "question": "He worked on a ship ______ many years.",
+          "options": [
+            "since",
+            "during",
+            "for"
+          ],
+          "answer": 2,
+          "explain": "for – for + how long."
+        },
+        {
+          "num": 10,
+          "question": "Lots ______ her ideas come from her own life.",
+          "options": [
+            "of",
+            "from",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "of – lots of = many."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Welcome to my blog! Each week, I give you my opinion about {{1}} latest app that I've tried. Today's post is {{2}} a great app called WordBox. {{3}} is very easy to use and has lots {{4}} games.",
+        "{{5}} are two reasons {{6}} I like it. First, I can play alone or {{7}} friends. Second, it's free!",
+        "The app has helped me a {{8}}. Two months {{9}}, I wasn't getting good marks in English, but now I am. {{10}} you want to improve too, you should try it."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "the",
+          "explain": "the latest = the newest"
+        },
+        {
+          "num": 2,
+          "answer": "about",
+          "explain": "a post about sth"
+        },
+        {
+          "num": 3,
+          "answer": "It",
+          "altAnswers": [
+            "This"
+          ],
+          "explain": "It = the app. Capital letter: it starts the sentence."
+        },
+        {
+          "num": 4,
+          "answer": "of",
+          "explain": "lots of"
+        },
+        {
+          "num": 5,
+          "answer": "There",
+          "explain": "there are + a plural noun"
+        },
+        {
+          "num": 6,
+          "answer": "why",
+          "explain": "the reason why …"
+        },
+        {
+          "num": 7,
+          "answer": "with",
+          "altAnswers": [
+            "against"
+          ],
+          "explain": "play with friends"
+        },
+        {
+          "num": 8,
+          "answer": "lot",
+          "explain": "help sb a lot"
+        },
+        {
+          "num": 9,
+          "answer": "ago",
+          "explain": "two months ago = two months before now"
+        },
+        {
+          "num": 10,
+          "answer": "If",
+          "explain": "if you want to improve, try it"
+        }
+      ]
+    }
+  ]
+}

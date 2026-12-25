@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 2 - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Help **make our platforms beautiful**!",
+            "t": "Improve the way the station looks.",
+            "qnum": "1A",
+            "explain": "beautiful = it looks better."
+          },
+          {
+            "id": 2,
+            "q": "**Someone is already doing** this one.",
+            "t": "Please choose another subject.",
+            "qnum": "2A",
+            "explain": "The teacher wants a new idea, not a second project on the same thing."
+          },
+          {
+            "id": 3,
+            "q": "I'll meet you **at the gym**, not here.",
+            "t": "I won't see you at the bus stop.",
+            "qnum": "3C",
+            "explain": "There is a new meeting place."
+          },
+          {
+            "id": 4,
+            "q": "**For more information**, contact Ben.",
+            "t": "Talk to him to get further details.",
+            "qnum": "4B",
+            "explain": "further = more; details = information."
+          },
+          {
+            "id": 5,
+            "q": "**When will you arrive**?",
+            "t": "What time can I meet you?",
+            "qnum": "5A",
+            "explain": "when = what time."
+          },
+          {
+            "id": 6,
+            "q": "**We just need a band**.",
+            "t": "There's no music for the party yet.",
+            "qnum": "6B",
+            "explain": "A band plays music."
+          },
+          {
+            "id": 7,
+            "q": "**No experience needed**.",
+            "t": "It's fine if you've never done it.",
+            "qnum": "Text",
+            "explain": "experience = you have done it before."
+          },
+          {
+            "id": 8,
+            "q": "**If you're over 16**, please call.",
+            "t": "Children can't do this.",
+            "qnum": "Text",
+            "explain": "over 16 = 17 and more."
+          },
+          {
+            "id": 9,
+            "q": "**The invitations are ready**.",
+            "t": "We can ask people to come.",
+            "qnum": "Text",
+            "explain": "invitation = a card that asks you to come."
+          },
+          {
+            "id": 10,
+            "q": "**I have to go into town** first.",
+            "t": "I need to do something before that.",
+            "qnum": "Text",
+            "explain": "first = before other things."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "She has **more acting experience than** him.",
+            "t": "One actor is better than the other.",
+            "qnum": "7B",
+            "explain": "more experience = has done it more often."
+          },
+          {
+            "id": 12,
+            "q": "**Not many people went** to see it.",
+            "t": "It wasn't very successful.",
+            "qnum": "8A",
+            "explain": "A successful film has a lot of visitors."
+          },
+          {
+            "id": 13,
+            "q": "The end always **makes me cry**.",
+            "t": "I feel sad when I watch it.",
+            "qnum": "9C",
+            "explain": "cry = be very sad."
+          },
+          {
+            "id": 14,
+            "q": "I saw it **at my friend's house**.",
+            "t": "I remember where I was the first time.",
+            "qnum": "10A",
+            "explain": "This tells you where."
+          },
+          {
+            "id": 15,
+            "q": "**It's about a musician** who leaves home.",
+            "t": "This is what happens in the film.",
+            "qnum": "11B",
+            "explain": "It's about … tells you the story."
+          },
+          {
+            "id": 16,
+            "q": "It **happened in real life**.",
+            "t": "It's a true story.",
+            "qnum": "12B",
+            "explain": "real = true."
+          },
+          {
+            "id": 17,
+            "q": "I watch it **at least once a year**.",
+            "t": "I see it every twelve months.",
+            "qnum": "13C",
+            "explain": "a year = twelve months."
+          },
+          {
+            "id": 18,
+            "q": "It's **a lot more popular now**.",
+            "t": "More people like it than before.",
+            "qnum": "Text",
+            "explain": "popular = many people like it."
+          },
+          {
+            "id": 19,
+            "q": "He **travels around the country**.",
+            "t": "He visits many towns and villages.",
+            "qnum": "Text",
+            "explain": "around the country = to many places in it."
+          },
+          {
+            "id": 20,
+            "q": "It's **the best film ever**.",
+            "t": "I like it more than all the others.",
+            "qnum": "Text",
+            "explain": "the best ever = better than any other film."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "A friend **helped me get a job**.",
+            "t": "I knew someone at the company.",
+            "qnum": "14C",
+            "explain": "The friend worked there."
+          },
+          {
+            "id": 22,
+            "q": "I **make sure I have** the right forms.",
+            "t": "I check my documents.",
+            "qnum": "15B",
+            "explain": "make sure = check; forms = documents."
+          },
+          {
+            "id": 23,
+            "q": "The bus is **full of happy people**.",
+            "t": "They're enjoying their holiday.",
+            "qnum": "16A",
+            "explain": "happy = having a good time."
+          },
+          {
+            "id": 24,
+            "q": "I write about **interesting museums**.",
+            "t": "I give ideas for places to visit.",
+            "qnum": "17B",
+            "explain": "A museum is a place to visit."
+          },
+          {
+            "id": 25,
+            "q": "**Go on a tour** first.",
+            "t": "Take a trip and see if you like it.",
+            "qnum": "18A",
+            "explain": "tour = a trip with a guide."
+          },
+          {
+            "id": 26,
+            "q": "Guides **don't get paid much**.",
+            "t": "They don't earn a lot.",
+            "qnum": "Text",
+            "explain": "get paid = earn money."
+          },
+          {
+            "id": 27,
+            "q": "There's **no boss to help**.",
+            "t": "I have to solve problems myself.",
+            "qnum": "Text",
+            "explain": "boss = the person you work for."
+          },
+          {
+            "id": 28,
+            "q": "The times **change so quickly**.",
+            "t": "They're soon different.",
+            "qnum": "Text",
+            "explain": "change = become different."
+          },
+          {
+            "id": 29,
+            "q": "I was **looking for work**.",
+            "t": "I wanted to find a job.",
+            "qnum": "Text",
+            "explain": "work = a job."
+          },
+          {
+            "id": 30,
+            "q": "We go **every two weeks**.",
+            "t": "It happens about twice a month.",
+            "qnum": "Text",
+            "explain": "A month has four weeks."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "No experience needed for this job.",
+          "b": "You must have done this job before.",
+          "answer": "D",
+          "explain": "no experience needed = you can do it for the first time."
+        },
+        {
+          "num": 2,
+          "a": "For more information, contact Mr Dale.",
+          "b": "You can get further details from Mr Dale.",
+          "answer": "S",
+          "explain": "more information = further details."
+        },
+        {
+          "num": 3,
+          "a": "I watch this film at least once a year.",
+          "b": "I watch this film every month.",
+          "answer": "D",
+          "explain": "once a year = one time in twelve months."
+        },
+        {
+          "num": 4,
+          "a": "Guides don't get paid much.",
+          "b": "Guides earn a lot of money.",
+          "answer": "D",
+          "explain": "not much = only a little."
+        },
+        {
+          "num": 5,
+          "a": "I always make sure I have all the right forms.",
+          "b": "I check that I have the documents I need.",
+          "answer": "S",
+          "explain": "make sure = check; forms = documents."
+        },
+        {
+          "num": 6,
+          "a": "Not many people went to see the film.",
+          "b": "The film was very successful.",
+          "answer": "D",
+          "explain": "Few people went, so it wasn't successful."
+        },
+        {
+          "num": 7,
+          "a": "The end of the book made me cry.",
+          "b": "I felt sad at the end of the book.",
+          "answer": "S",
+          "explain": "cry = be sad."
+        },
+        {
+          "num": 8,
+          "a": "This story happened in real life.",
+          "b": "This is a true story.",
+          "answer": "S",
+          "explain": "real life = true."
+        },
+        {
+          "num": 9,
+          "a": "A friend helped me get a job with her company.",
+          "b": "I got the job because I knew someone there.",
+          "answer": "S",
+          "explain": "The friend is the “someone” at the company."
+        },
+        {
+          "num": 10,
+          "a": "I'll meet you at the gym instead of at the bus stop.",
+          "b": "We're meeting at the bus stop.",
+          "answer": "D",
+          "explain": "instead of = in place of. They're meeting at the gym."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "HELP MAKE OUR SCHOOL GARDEN BEAUTIFUL!\n\nDo you know how to grow flowers? Are you free on Sundays?\n\nSpeak to Mr Price",
+          "question": "Speak to Mr Price if you want to",
+          "options": [
+            "learn how to grow flowers.",
+            "help the garden look better.",
+            "visit some beautiful gardens."
+          ],
+          "answer": 1,
+          "explain": "make beautiful = look better. A: you must know how to grow flowers already."
+        },
+        {
+          "num": 2,
+          "textType": "Email",
+          "text": "Hi Josh,\n\nThanks for your idea for the class talk, but someone is already doing “Football”. What about “Swimming”? There's lots of information online.\n\nMs Hill",
+          "question": "Ms Hill wants Josh to",
+          "options": [
+            "talk about a different subject.",
+            "do his talk with another student.",
+            "look for a football team online."
+          ],
+          "answer": 0,
+          "explain": "someone is already doing … What about …? = a different subject."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Mr Webb,\n\nI want to make sure I'm at home when you bring the new table. When will you arrive?\n\nMs Shaw",
+          "question": "What is Ms Shaw doing?",
+          "options": [
+            "asking Mr Webb for a new table",
+            "telling Mr Webb where she lives",
+            "asking what time Mr Webb will come"
+          ],
+          "answer": 2,
+          "explain": "When will you arrive? = What time will you come?"
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Nick,\n\nThe food for the school party's ready, and so are the invitations. We just need some music. Does your brother still have a band?\n\nLily",
+          "question": "Lily wants Nick to help with",
+          "options": [
+            "the food.",
+            "the music.",
+            "the invitations."
+          ],
+          "answer": 1,
+          "explain": "just need some music / a band = help with the music. The other two things are ready."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My favourite book",
+          "textId": "g5",
+          "text": "A Freya\nI first read this book in my grandma's garden when I was nine. It's about a boy who finds a door to another world. It's a long story, but I read it in two days!\n\nB Jack\nMy book tells the story of a doctor in Africa. It actually happened in real life! The writer is the doctor's son. He found some old letters and wrote a book about them.\n\nC Nathan\nI read this book every summer. The story is simple, but the last page always makes me cry. Not many people bought it when it first came out, but now it's famous.",
+          "question": "Whose favourite book is a true story?",
+          "options": [
+            "Freya",
+            "Jack",
+            "Nathan"
+          ],
+          "answer": 1,
+          "explain": "happened in real life = a true story."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My favourite book",
+          "textId": "g5",
+          "text": "A Freya\nI first read this book in my grandma's garden when I was nine. It's about a boy who finds a door to another world. It's a long story, but I read it in two days!\n\nB Jack\nMy book tells the story of a doctor in Africa. It actually happened in real life! The writer is the doctor's son. He found some old letters and wrote a book about them.\n\nC Nathan\nI read this book every summer. The story is simple, but the last page always makes me cry. Not many people bought it when it first came out, but now it's famous.",
+          "question": "Who feels sad at the end of the book?",
+          "options": [
+            "Freya",
+            "Jack",
+            "Nathan"
+          ],
+          "answer": 2,
+          "explain": "the last page makes me cry = sad at the end."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My favourite book",
+          "textId": "g5",
+          "text": "A Freya\nI first read this book in my grandma's garden when I was nine. It's about a boy who finds a door to another world. It's a long story, but I read it in two days!\n\nB Jack\nMy book tells the story of a doctor in Africa. It actually happened in real life! The writer is the doctor's son. He found some old letters and wrote a book about them.\n\nC Nathan\nI read this book every summer. The story is simple, but the last page always makes me cry. Not many people bought it when it first came out, but now it's famous.",
+          "question": "Who says where they first read the book?",
+          "options": [
+            "Freya",
+            "Jack",
+            "Nathan"
+          ],
+          "answer": 0,
+          "explain": "in my grandma's garden = where."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My favourite film is The Small Boat,” says Olivia. “I first saw it at my cousin's house. It's about a girl who leaves her village and travels across Asia. It actually happened in real life! When it first came out, not many people went to see it, but it's more popular now. I watch it at least once a year, and the end always makes me cry.”",
+          "question": "What does Olivia say about the film?",
+          "options": [
+            "It was successful when it first came out.",
+            "It's a true story.",
+            "She first saw it at the cinema."
+          ],
+          "answer": 1,
+          "explain": "happened in real life = a true story."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My favourite film is The Small Boat,” says Olivia. “I first saw it at my cousin's house. It's about a girl who leaves her village and travels across Asia. It actually happened in real life! When it first came out, not many people went to see it, but it's more popular now. I watch it at least once a year, and the end always makes me cry.”",
+          "question": "How often does Olivia watch the film?",
+          "options": [
+            "every year or more",
+            "every month",
+            "once a week"
+          ],
+          "answer": 0,
+          "explain": "at least once a year = every year or more."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My favourite film is The Small Boat,” says Olivia. “I first saw it at my cousin's house. It's about a girl who leaves her village and travels across Asia. It actually happened in real life! When it first came out, not many people went to see it, but it's more popular now. I watch it at least once a year, and the end always makes me cry.”",
+          "question": "How does Olivia feel at the end of the film?",
+          "options": [
+            "bored",
+            "happy",
+            "sad"
+          ],
+          "answer": 2,
+          "explain": "makes me cry = sad."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "I sent him a message and he answered almost ______.",
+          "options": [
+            "early",
+            "immediately",
+            "exactly"
+          ],
+          "answer": 1,
+          "explain": "immediately – immediately = at once, with no waiting."
+        },
+        {
+          "num": 2,
+          "question": "She phoned me and ______ me she was ill.",
+          "options": [
+            "spoke",
+            "told",
+            "explained"
+          ],
+          "answer": 1,
+          "explain": "told – tell sb sth. Speak and explain need to: explain to me."
+        },
+        {
+          "num": 3,
+          "question": "There are five prizes in ______.",
+          "options": [
+            "part",
+            "variety",
+            "total"
+          ],
+          "answer": 2,
+          "explain": "total – in total = when you count all of them."
+        },
+        {
+          "num": 4,
+          "question": "He ______ a prize for his work last year.",
+          "options": [
+            "received",
+            "turned",
+            "included"
+          ],
+          "answer": 0,
+          "explain": "received – receive a prize = get it."
+        },
+        {
+          "num": 5,
+          "question": "There are many ______ why I love my town.",
+          "options": [
+            "instructions",
+            "reasons",
+            "differences"
+          ],
+          "answer": 1,
+          "explain": "reasons – the reason why … = this is why."
+        },
+        {
+          "num": 6,
+          "question": "The hotel was beautiful. ______, it was very expensive.",
+          "options": [
+            "Instead",
+            "However",
+            "Especially"
+          ],
+          "answer": 1,
+          "explain": "However – However joins two opposite ideas."
+        },
+        {
+          "num": 7,
+          "question": "Only a small ______ of people win this prize.",
+          "options": [
+            "total",
+            "number",
+            "amount"
+          ],
+          "answer": 1,
+          "explain": "number – a small number of + a plural noun."
+        },
+        {
+          "num": 8,
+          "question": "Scientists from ______ the world come here.",
+          "options": [
+            "about",
+            "along",
+            "around"
+          ],
+          "answer": 2,
+          "explain": "around – around the world = in all countries."
+        },
+        {
+          "num": 9,
+          "question": "The prizes are ______ to the winners in December.",
+          "options": [
+            "given",
+            "had",
+            "taken"
+          ],
+          "answer": 0,
+          "explain": "given – be given to sb."
+        },
+        {
+          "num": 10,
+          "question": "Her new film got a lot ______ attention.",
+          "options": [
+            "for",
+            "in",
+            "of"
+          ],
+          "answer": 2,
+          "explain": "of – a lot of."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Nina,",
+        "How {{1}} you? We moved {{2}} a new flat last month. It's a lot bigger {{3}} our old one, and {{4}} is a park near it. I can't wait {{5}} play tennis there!",
+        "It's taken us {{6}} long time to paint the rooms, but they're nearly finished. So {{7}} you like to come and stay with me next weekend? If the weather {{8}} good, we can have {{9}} picnic. I can show {{10}} my new school too.",
+        "Katie"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "are",
+          "explain": "How are you?"
+        },
+        {
+          "num": 2,
+          "answer": "into",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "move into a flat"
+        },
+        {
+          "num": 3,
+          "answer": "than",
+          "explain": "comparative + than: bigger than"
+        },
+        {
+          "num": 4,
+          "answer": "there",
+          "explain": "there is + one thing"
+        },
+        {
+          "num": 5,
+          "answer": "to",
+          "explain": "can't wait to do sth"
+        },
+        {
+          "num": 6,
+          "answer": "a",
+          "explain": "take a long time"
+        },
+        {
+          "num": 7,
+          "answer": "would",
+          "explain": "Would you like to …?"
+        },
+        {
+          "num": 8,
+          "answer": "is",
+          "explain": "the weather is"
+        },
+        {
+          "num": 9,
+          "answer": "a",
+          "explain": "have a picnic"
+        },
+        {
+          "num": 10,
+          "answer": "you",
+          "explain": "show sb sth"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS3 - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Did you say** 5 or 6 o'clock?",
+            "t": "I'm checking the time of our game.",
+            "qnum": "1C",
+            "explain": "She isn't sure about the time."
+          },
+          {
+            "id": 2,
+            "q": "**New in store**!",
+            "t": "These have just arrived in the shop.",
+            "qnum": "2A",
+            "explain": "store = shop; new = just arrived."
+          },
+          {
+            "id": 3,
+            "q": "It shows **the date to finish** homework.",
+            "t": "You'll know when it must be ready.",
+            "qnum": "3B",
+            "explain": "the date to finish = when to complete it."
+          },
+          {
+            "id": 4,
+            "q": "The tour's **not included in the price**.",
+            "t": "You'll have to pay extra.",
+            "qnum": "4B",
+            "explain": "not included = you pay more for it."
+          },
+          {
+            "id": 5,
+            "q": "If you're not here, **you can't play**.",
+            "t": "You must come to practice today.",
+            "qnum": "5B",
+            "explain": "Two ways to say the same rule."
+          },
+          {
+            "id": 6,
+            "q": "**I've already got it**.",
+            "t": "I don't need another one.",
+            "qnum": "6C",
+            "explain": "He has two, so he can give one away."
+          },
+          {
+            "id": 7,
+            "q": "**12 people only**.",
+            "t": "It's a small group.",
+            "qnum": "Text",
+            "explain": "only 12 = not more than 12."
+          },
+          {
+            "id": 8,
+            "q": "There are **no advertisements**.",
+            "t": "This app won't try to sell you things.",
+            "qnum": "Text",
+            "explain": "Advertisements try to sell you things."
+          },
+          {
+            "id": 9,
+            "q": "**Share work** with classmates.",
+            "t": "Let other students see what you've done.",
+            "qnum": "Text",
+            "explain": "share = let other people have or see it."
+          },
+          {
+            "id": 10,
+            "q": "**I haven't used it**.",
+            "t": "Nobody has opened the box.",
+            "qnum": "Text",
+            "explain": "not used = still new."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It's **different from most** museums.",
+            "t": "There aren't many places like it.",
+            "qnum": "7C",
+            "explain": "different from most = not many are the same."
+          },
+          {
+            "id": 12,
+            "q": "I've **decided to go back**.",
+            "t": "I plan to return.",
+            "qnum": "8C",
+            "explain": "go back = return."
+          },
+          {
+            "id": 13,
+            "q": "**We got lost** on our way there.",
+            "t": "The place was hard to find.",
+            "qnum": "9A",
+            "explain": "get lost = not know where you are."
+          },
+          {
+            "id": 14,
+            "q": "I went there **on my own**.",
+            "t": "Nobody was with me.",
+            "qnum": "10B",
+            "explain": "on my own = alone."
+          },
+          {
+            "id": 15,
+            "q": "It showed **journalists and their work**.",
+            "t": "I learned about an interesting career.",
+            "qnum": "11C",
+            "explain": "career = work."
+          },
+          {
+            "id": 16,
+            "q": "I **joined a drawing class**.",
+            "t": "I took part in an activity.",
+            "qnum": "12A",
+            "explain": "join = take part in."
+          },
+          {
+            "id": 17,
+            "q": "It was **the busiest part**.",
+            "t": "More people went there than anywhere else.",
+            "qnum": "13B",
+            "explain": "busy = full of people, so it's popular."
+          },
+          {
+            "id": 18,
+            "q": "I was **amazed at how much** I enjoyed it.",
+            "t": "It was much better than I thought.",
+            "qnum": "Text",
+            "explain": "amazed = very surprised."
+          },
+          {
+            "id": 19,
+            "q": "I **didn't have time to see** everything.",
+            "t": "I missed some of the rooms.",
+            "qnum": "Text",
+            "explain": "miss = not see."
+          },
+          {
+            "id": 20,
+            "q": "I've been **several times already**.",
+            "t": "This wasn't my first visit.",
+            "qnum": "Text",
+            "explain": "several = more than two."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I **couldn't believe it** when I heard.",
+            "t": "I was surprised that they chose me.",
+            "qnum": "14B",
+            "explain": "couldn't believe it = was surprised."
+          },
+          {
+            "id": 22,
+            "q": "He asked me to **keep a blog**.",
+            "t": "I wrote about our days online.",
+            "qnum": "15B",
+            "explain": "keep a blog = write online about what you do."
+          },
+          {
+            "id": 23,
+            "q": "They **told me what I needed to do**.",
+            "t": "They gave me some advice.",
+            "qnum": "16B",
+            "explain": "advice = what you should do."
+          },
+          {
+            "id": 24,
+            "q": "**When I got back**, I gave a talk.",
+            "t": "I did this after we returned.",
+            "qnum": "17A",
+            "explain": "get back = return."
+          },
+          {
+            "id": 25,
+            "q": "**My favourite part** was the questions.",
+            "t": "I liked answering people the most.",
+            "qnum": "18C",
+            "explain": "favourite part = enjoyed most."
+          },
+          {
+            "id": 26,
+            "q": "I **forgot all about it**.",
+            "t": "I didn't think of it again.",
+            "qnum": "Text",
+            "explain": "forget = not think of."
+          },
+          {
+            "id": 27,
+            "q": "He **planned each day carefully**.",
+            "t": "We always knew what to do next.",
+            "qnum": "Text",
+            "explain": "plan = decide what to do before you do it."
+          },
+          {
+            "id": 28,
+            "q": "They **shared my love of space**.",
+            "t": "They liked the same thing as me.",
+            "qnum": "Text",
+            "explain": "share = have the same feeling or interest."
+          },
+          {
+            "id": 29,
+            "q": "It was **hard to remember** everything.",
+            "t": "I couldn't say all the facts.",
+            "qnum": "Text",
+            "explain": "hard = difficult."
+          },
+          {
+            "id": 30,
+            "q": "There was **so much to see and do**.",
+            "t": "We were never bored there.",
+            "qnum": "Text",
+            "explain": "A lot to do = not boring."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "If you're not at practice today, you can't play on Saturday.",
+          "b": "You must come to practice if you want to play.",
+          "answer": "S",
+          "explain": "Two ways to say the same rule."
+        },
+        {
+          "num": 2,
+          "a": "I've already decided to go back.",
+          "b": "I plan to return.",
+          "answer": "S",
+          "explain": "go back = return."
+        },
+        {
+          "num": 3,
+          "a": "I saw most things, so I'm not planning to return.",
+          "b": "I'd like to visit again.",
+          "answer": "D",
+          "explain": "not planning to return = doesn't want to visit again."
+        },
+        {
+          "num": 4,
+          "a": "Grandma gave me this game, but I've already got it.",
+          "b": "I need this game.",
+          "answer": "D",
+          "explain": "I've already got it = I don't need another one."
+        },
+        {
+          "num": 5,
+          "a": "I couldn't believe it when I heard I was in the team.",
+          "b": "I was surprised that I was chosen for the team.",
+          "answer": "S",
+          "explain": "couldn't believe it = was surprised; in the team = chosen."
+        },
+        {
+          "num": 6,
+          "a": "This museum is different from most others.",
+          "b": "There are many museums like this one.",
+          "answer": "D",
+          "explain": "different is the opposite of the same."
+        },
+        {
+          "num": 7,
+          "a": "The tour isn't included in the ticket price.",
+          "b": "You have to pay extra for the tour.",
+          "answer": "S",
+          "explain": "not included = you pay more for it."
+        },
+        {
+          "num": 8,
+          "a": "I visited the museum on my own.",
+          "b": "I visited the museum alone.",
+          "answer": "S",
+          "explain": "on my own = alone."
+        },
+        {
+          "num": 9,
+          "a": "It was the busiest part of the museum.",
+          "b": "Not many people were there.",
+          "answer": "D",
+          "explain": "the busiest = with the most people."
+        },
+        {
+          "num": 10,
+          "a": "We got lost on the way to the museum.",
+          "b": "The museum was easy to find.",
+          "answer": "D",
+          "explain": "get lost = not know where you are, so it's hard to find."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "OLD TOWN MUSEUM\n\nGuided tour 9 a.m. (not included in ticket price)\n\n15 people only",
+          "question": "",
+          "options": [
+            "There is a tour every hour.",
+            "You have to pay extra for the tour.",
+            "The museum is only open in the morning."
+          ],
+          "answer": 1,
+          "explain": "not included in ticket price = pay extra."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Hannah,\n\nI'll see you at the cinema tonight. Did you say you booked the tickets for 7 or 8 o'clock?\n\nAdam",
+          "question": "Adam is",
+          "options": [
+            "checking what time the film is.",
+            "asking Hannah where the cinema is.",
+            "telling Hannah about a change of plan."
+          ],
+          "answer": 0,
+          "explain": "7 or 8 o'clock? = checking the time."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Dan,\n\nMy uncle gave me a board game for my birthday, but I've already got it. Would you like it? I haven't opened it.\n\nRosie",
+          "question": "Why did Rosie write this message?",
+          "options": [
+            "to ask Dan to play a game",
+            "to borrow a game from Dan",
+            "to offer Dan a game she doesn't need"
+          ],
+          "answer": 2,
+          "explain": "already got it = doesn't need it; Would you like it? = offering."
+        },
+        {
+          "num": 4,
+          "textType": "Advert",
+          "text": "HOMEWORK HELPER APP\n\nKeep all your subjects in one place\n\nSee the date to finish each piece of work\n\nNo adverts!",
+          "question": "The app helps students know",
+          "options": [
+            "who can help them.",
+            "when to finish their homework.",
+            "which books to buy."
+          ],
+          "answer": 1,
+          "explain": "the date to finish = when to finish."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A museum I visited",
+          "textId": "g5",
+          "text": "A Marcus\nI went to the Toy Museum on my own last Sunday. I loved the old trains, and I took lots of photos. I saw every room, so I don't think I'll visit it again.\n\nB Tilly\nMy aunt took me to a chocolate museum. The best part was joining a cooking class. We made our own chocolates and ate them all on the bus home!\n\nC Joe\nMy class went to the Space Museum. It's very big, so we didn't have time to see everything. I've already decided to go back with my dad next month.",
+          "question": "Who plans to return to the museum?",
+          "options": [
+            "Marcus",
+            "Tilly",
+            "Joe"
+          ],
+          "answer": 2,
+          "explain": "decided to go back = plans to return."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A museum I visited",
+          "textId": "g5",
+          "text": "A Marcus\nI went to the Toy Museum on my own last Sunday. I loved the old trains, and I took lots of photos. I saw every room, so I don't think I'll visit it again.\n\nB Tilly\nMy aunt took me to a chocolate museum. The best part was joining a cooking class. We made our own chocolates and ate them all on the bus home!\n\nC Joe\nMy class went to the Space Museum. It's very big, so we didn't have time to see everything. I've already decided to go back with my dad next month.",
+          "question": "Who went to the museum alone?",
+          "options": [
+            "Marcus",
+            "Tilly",
+            "Joe"
+          ],
+          "answer": 0,
+          "explain": "on my own = alone."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A museum I visited",
+          "textId": "g5",
+          "text": "A Marcus\nI went to the Toy Museum on my own last Sunday. I loved the old trains, and I took lots of photos. I saw every room, so I don't think I'll visit it again.\n\nB Tilly\nMy aunt took me to a chocolate museum. The best part was joining a cooking class. We made our own chocolates and ate them all on the bus home!\n\nC Joe\nMy class went to the Space Museum. It's very big, so we didn't have time to see everything. I've already decided to go back with my dad next month.",
+          "question": "Who took part in an activity?",
+          "options": [
+            "Marcus",
+            "Tilly",
+            "Joe"
+          ],
+          "answer": 1,
+          "explain": "joining a cooking class = took part in an activity."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My school decided to send four students to a science camp,” says Jade. “Lots of us wanted to go, so I couldn't believe it when I heard I was in the group! My teacher asked me to keep a blog of the trip, and we all took photos. When I got back to school, I gave a talk about it. My favourite part was answering the other students' questions.”",
+          "question": "How did Jade feel when she heard about the group?",
+          "options": [
+            "surprised",
+            "worried",
+            "tired"
+          ],
+          "answer": 0,
+          "explain": "couldn't believe it = surprised."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My school decided to send four students to a science camp,” says Jade. “Lots of us wanted to go, so I couldn't believe it when I heard I was in the group! My teacher asked me to keep a blog of the trip, and we all took photos. When I got back to school, I gave a talk about it. My favourite part was answering the other students' questions.”",
+          "question": "What did Jade do on the trip?",
+          "options": [
+            "made a film",
+            "wrote about it",
+            "planned each day"
+          ],
+          "answer": 1,
+          "explain": "keep a blog = write about it."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My school decided to send four students to a science camp,” says Jade. “Lots of us wanted to go, so I couldn't believe it when I heard I was in the group! My teacher asked me to keep a blog of the trip, and we all took photos. When I got back to school, I gave a talk about it. My favourite part was answering the other students' questions.”",
+          "question": "What did Jade enjoy most about her talk?",
+          "options": [
+            "reading her blog",
+            "showing her photos",
+            "answering questions"
+          ],
+          "answer": 2,
+          "explain": "my favourite part = what she enjoyed most."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "New York is also ______ the Big Apple.",
+          "options": [
+            "described",
+            "called",
+            "known"
+          ],
+          "answer": 1,
+          "explain": "called – be called …. Known and described need as: known as."
+        },
+        {
+          "num": 2,
+          "question": "The mountains are beautiful, but only a few people live in the ______.",
+          "options": [
+            "part",
+            "area",
+            "piece"
+          ],
+          "answer": 1,
+          "explain": "area – in the area = in that part of the country."
+        },
+        {
+          "num": 3,
+          "question": "The school has a ______ number of students.",
+          "options": [
+            "large",
+            "tall",
+            "full"
+          ],
+          "answer": 0,
+          "explain": "large – a large number of = many."
+        },
+        {
+          "num": 4,
+          "question": "They ______ 20 kilometres a day to get to school.",
+          "options": [
+            "travel",
+            "pass",
+            "make"
+          ],
+          "answer": 0,
+          "explain": "travel – travel + how far."
+        },
+        {
+          "num": 5,
+          "question": "The leaves ______ to a red colour in autumn.",
+          "options": [
+            "take",
+            "change",
+            "become"
+          ],
+          "answer": 1,
+          "explain": "change – change to. We don't say “become to”."
+        },
+        {
+          "num": 6,
+          "question": "The hotel was old. ______, the rooms were very clean.",
+          "options": [
+            "Especially",
+            "Instead",
+            "However"
+          ],
+          "answer": 2,
+          "explain": "However – However joins two opposite ideas."
+        },
+        {
+          "num": 7,
+          "question": "Baby wolves are ______ with blue eyes.",
+          "options": [
+            "born",
+            "made",
+            "grown"
+          ],
+          "answer": 0,
+          "explain": "born – be born = come into the world."
+        },
+        {
+          "num": 8,
+          "question": "An adult wolf ______ about 50 kilos.",
+          "options": [
+            "costs",
+            "weighs",
+            "measures"
+          ],
+          "answer": 1,
+          "explain": "weighs – weigh is for kilos; cost is for money."
+        },
+        {
+          "num": 9,
+          "question": "Our puppies are about ten weeks ______.",
+          "options": [
+            "age",
+            "long",
+            "old"
+          ],
+          "answer": 2,
+          "explain": "old – ten weeks old = its age."
+        },
+        {
+          "num": 10,
+          "question": "Wolves travel a long way to ______ food.",
+          "options": [
+            "find",
+            "look",
+            "search"
+          ],
+          "answer": 0,
+          "explain": "find – Look and search need for: look for food."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Sara,",
+        "Thank you {{1}} agreeing to be my penpal. I would {{2}} to have a friend in another country, and writing {{3}} you will be fun.",
+        "I'm 12, and I live in {{4}} flat in Bristol {{5}} my parents and my brother. He is two years older {{6}} me, and we go to {{7}} same school. My hobby is swimming, and in summer I swim as much {{8}} I can.",
+        "{{9}} do you enjoy doing {{10}} your free time? Write back and let me know!",
+        "Emily"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "explain": "thank you for + -ing"
+        },
+        {
+          "num": 2,
+          "answer": "like",
+          "altAnswers": [
+            "love"
+          ],
+          "explain": "would like to do sth"
+        },
+        {
+          "num": 3,
+          "answer": "to",
+          "explain": "write to sb"
+        },
+        {
+          "num": 4,
+          "answer": "a",
+          "explain": "live in a flat"
+        },
+        {
+          "num": 5,
+          "answer": "with",
+          "explain": "live with sb"
+        },
+        {
+          "num": 6,
+          "answer": "than",
+          "explain": "comparative + than: older than"
+        },
+        {
+          "num": 7,
+          "answer": "the",
+          "explain": "the same school"
+        },
+        {
+          "num": 8,
+          "answer": "as",
+          "explain": "as much as I can"
+        },
+        {
+          "num": 9,
+          "answer": "What",
+          "explain": "What do you enjoy doing?"
+        },
+        {
+          "num": 10,
+          "answer": "in",
+          "explain": "in your free time"
+        }
+      ]
+    }
+  ]
+}

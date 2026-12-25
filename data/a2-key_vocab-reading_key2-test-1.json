@@ -1,0 +1,647 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 2 - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I **left it at the reception**.",
+            "t": "That's where you can find it.",
+            "qnum": "1C",
+            "explain": "Here, leave = put it there and go."
+          },
+          {
+            "id": 2,
+            "q": "Please **email the guide**.",
+            "t": "You need to contact her.",
+            "qnum": "2C",
+            "explain": "email = one way to contact a person."
+          },
+          {
+            "id": 3,
+            "q": "There's **a discount before 6 p.m.**",
+            "t": "You'll pay less if you go early.",
+            "qnum": "3A",
+            "explain": "discount = you pay less."
+          },
+          {
+            "id": 4,
+            "q": "I can't get there **till after 7.30**.",
+            "t": "I'm going to be late.",
+            "qnum": "4B",
+            "explain": "till after 7.30 = not before 7.30."
+          },
+          {
+            "id": 5,
+            "q": "Ella **wants to join us**.",
+            "t": "Can I bring an extra person?",
+            "qnum": "5A",
+            "explain": "join us = come with us."
+          },
+          {
+            "id": 6,
+            "q": "You'll need to **make one for another day**.",
+            "t": "You won't see your dentist today.",
+            "qnum": "6B",
+            "explain": "one = an appointment."
+          },
+          {
+            "id": 7,
+            "q": "The 3 p.m. **show's full**.",
+            "t": "There are no seats left.",
+            "qnum": "Text",
+            "explain": "full = no free seats."
+          },
+          {
+            "id": 8,
+            "q": "**I won't see you tomorrow**.",
+            "t": "We can't meet the day after today.",
+            "qnum": "Text",
+            "explain": "tomorrow = the day after today."
+          },
+          {
+            "id": 9,
+            "q": "I'm **nearly finished**.",
+            "t": "I've got only a little more to do.",
+            "qnum": "Text",
+            "explain": "nearly = almost."
+          },
+          {
+            "id": 10,
+            "q": "Please arrive **five minutes before**.",
+            "t": "Don't come at the last moment.",
+            "qnum": "Text",
+            "explain": "five minutes before = a little early."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I **couldn't get online**.",
+            "t": "I needed help with the internet.",
+            "qnum": "7C",
+            "explain": "get online = use the internet."
+          },
+          {
+            "id": 12,
+            "q": "After they left, **I felt terrible**.",
+            "t": "I was sad when my family went home.",
+            "qnum": "8B",
+            "explain": "feel terrible = feel very bad or sad."
+          },
+          {
+            "id": 13,
+            "q": "She **brought sweets from home**.",
+            "t": "She took some food with her.",
+            "qnum": "9A",
+            "explain": "He did the same thing as this girl."
+          },
+          {
+            "id": 14,
+            "q": "I was **away on holiday**.",
+            "t": "I started the course late.",
+            "qnum": "10C",
+            "explain": "He missed the first week."
+          },
+          {
+            "id": 15,
+            "q": "He **is now my best friend**.",
+            "t": "We still see each other a lot.",
+            "qnum": "11C",
+            "explain": "still friends = friends then and now."
+          },
+          {
+            "id": 16,
+            "q": "I can **talk to people more easily**.",
+            "t": "I'm not as quiet as I was.",
+            "qnum": "12B",
+            "explain": "more easily = it isn't so hard now. This person has changed."
+          },
+          {
+            "id": 17,
+            "q": "I joined **an internet group**.",
+            "t": "I met other students before I went.",
+            "qnum": "13A",
+            "explain": "On an internet group you meet people online."
+          },
+          {
+            "id": 18,
+            "q": "**Clubs are a great way** to meet people.",
+            "t": "You should join one.",
+            "qnum": "Text",
+            "explain": "a great way = a good idea."
+          },
+          {
+            "id": 19,
+            "q": "I've made **really good friends**.",
+            "t": "I like these people very much.",
+            "qnum": "Text",
+            "explain": "good friends = people you like a lot."
+          },
+          {
+            "id": 20,
+            "q": "They say I've **grown up**.",
+            "t": "My parents think I'm like an adult now.",
+            "qnum": "12C",
+            "explain": "grow up = become an adult. Zac isn't sure about it. In the test, this idea is in a wrong answer."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "He wants to **give people some danger**.",
+            "t": "He thinks modern life is too safe.",
+            "qnum": "14B",
+            "explain": "danger is the opposite of safe."
+          },
+          {
+            "id": 22,
+            "q": "An article **made him want to try it**.",
+            "t": "He got the idea from a magazine.",
+            "qnum": "15C",
+            "explain": "made him want = gave him the idea."
+          },
+          {
+            "id": 23,
+            "q": "The weather was **so windy**.",
+            "t": "It wasn't a good day for flying.",
+            "qnum": "16B",
+            "explain": "windy = bad weather for balloons."
+          },
+          {
+            "id": 24,
+            "q": "He was **worrying about what to do**.",
+            "t": "He was scared.",
+            "qnum": "17C",
+            "explain": "worry = be scared about what might happen."
+          },
+          {
+            "id": 25,
+            "q": "He's **planning the first race**.",
+            "t": "Nobody has ever done this before.",
+            "qnum": "18A",
+            "explain": "the first = new."
+          },
+          {
+            "id": 26,
+            "q": "It has **lots of empty space**.",
+            "t": "There aren't many buildings there.",
+            "qnum": "Text",
+            "explain": "empty = with nothing in it."
+          },
+          {
+            "id": 27,
+            "q": "He's **not the first person** to do it.",
+            "t": "Another man did it before him.",
+            "qnum": "Text",
+            "explain": "not the first = after another person."
+          },
+          {
+            "id": 28,
+            "q": "It was **a great success**.",
+            "t": "Everything went well.",
+            "qnum": "Text",
+            "explain": "a success = it went well."
+          },
+          {
+            "id": 29,
+            "q": "The **views were amazing**.",
+            "t": "He saw beautiful things from the sky.",
+            "qnum": "Text",
+            "explain": "view = what you can see."
+          },
+          {
+            "id": 30,
+            "q": "They **lost lots of balloons**.",
+            "t": "Many of them flew away.",
+            "qnum": "Text",
+            "explain": "The wind took the balloons."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "The 3 p.m. show is full.",
+          "b": "There are seats for the 3 p.m. show.",
+          "answer": "D",
+          "explain": "full = no seats left."
+        },
+        {
+          "num": 2,
+          "a": "I was away for the first week of the course.",
+          "b": "I was at every lesson in the first week.",
+          "answer": "D",
+          "explain": "be away = not be there."
+        },
+        {
+          "num": 3,
+          "a": "I can't get there till after eight.",
+          "b": "I'll be there before eight.",
+          "answer": "D",
+          "explain": "till after eight = not before eight."
+        },
+        {
+          "num": 4,
+          "a": "It was so windy that we went home.",
+          "b": "We went home because of the weather.",
+          "answer": "S",
+          "explain": "Wind is a kind of weather."
+        },
+        {
+          "num": 5,
+          "a": "I couldn't get online this morning.",
+          "b": "I had a problem with the internet this morning.",
+          "answer": "S",
+          "explain": "get online = use the internet."
+        },
+        {
+          "num": 6,
+          "a": "If you miss your lesson, you need to book another day.",
+          "b": "If you miss your lesson, the teacher will wait for you.",
+          "answer": "D",
+          "explain": "miss = not come in time. You must choose another day."
+        },
+        {
+          "num": 7,
+          "a": "I left your bag at the reception.",
+          "b": "Your bag is at the reception.",
+          "answer": "S",
+          "explain": "leave sth somewhere = put it there and go."
+        },
+        {
+          "num": 8,
+          "a": "Can my sister join us?",
+          "b": "Can my sister come with us?",
+          "answer": "S",
+          "explain": "join us = come with us."
+        },
+        {
+          "num": 9,
+          "a": "My parents say I've changed, but I'm not sure.",
+          "b": "I'm sure that I've changed.",
+          "answer": "D",
+          "explain": "The parents think so, but the speaker isn't sure."
+        },
+        {
+          "num": 10,
+          "a": "There's a discount before six.",
+          "b": "It's cheaper before six.",
+          "answer": "S",
+          "explain": "discount = you pay less."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Harry,\n\nYou left your jacket in my dad's car yesterday. I won't see you today, so I left it with Ms Ford.\n\nDylan",
+          "question": "Dylan is",
+          "options": [
+            "asking Harry where to leave his jacket.",
+            "letting Harry know where his jacket is.",
+            "checking if Harry has lost his jacket."
+          ],
+          "answer": 1,
+          "explain": "I left it with Ms Ford = this is where it is."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "CITY WALKING TOUR\n\nDaily at 9.00 a.m.\n\nPlease email our guide to book a free place",
+          "question": "",
+          "options": [
+            "You need to contact the guide before the tour.",
+            "You need to pay the guide by email.",
+            "You can ask the guide to change the time."
+          ],
+          "answer": 0,
+          "explain": "email = contact. Here, “free” means you don't pay, so B is wrong."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Ellie,\n\nI'm booking the boat tickets. The 2 p.m. trip's full, but there are seats for 4 p.m. and 6 p.m. There's a discount after 5 p.m.\n\nGrace",
+          "question": "Grace is telling Ellie that",
+          "options": [
+            "there are no tickets left for today.",
+            "they can go on the 2 p.m. trip.",
+            "the 6 p.m. trip will cost less."
+          ],
+          "answer": 2,
+          "explain": "a discount after 5 p.m. = the 6 p.m. trip costs less."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Lucas,\n\nI'm booking a table at the pizza restaurant for Saturday. My cousin's staying with us. Is it OK if he joins us?\n\nAva",
+          "question": "Ava is asking if she can",
+          "options": [
+            "bring an extra person.",
+            "change the restaurant.",
+            "stay with her cousin."
+          ],
+          "answer": 0,
+          "explain": "joins us = an extra person."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My first day at a new school",
+          "textId": "g5",
+          "text": "A Ethan\nI was ill for the first week of term. When I got to school, everyone knew each other, and I knew nobody. But the teacher was very kind and showed me everything.\n\nB Maya\nOn my first day I couldn't open my locker. A girl called Ruth showed me what to do, and she's now my best friend! We sit together in every lesson.\n\nC Toby\nI took a football to school because I wanted to meet people. It worked! Five boys asked to play with me. I was very quiet before, but now I talk to everyone.",
+          "question": "Who took something to school to help make friends?",
+          "options": [
+            "Ethan",
+            "Maya",
+            "Toby"
+          ],
+          "answer": 2,
+          "explain": "I took a football … to meet people = to make friends."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My first day at a new school",
+          "textId": "g5",
+          "text": "A Ethan\nI was ill for the first week of term. When I got to school, everyone knew each other, and I knew nobody. But the teacher was very kind and showed me everything.\n\nB Maya\nOn my first day I couldn't open my locker. A girl called Ruth showed me what to do, and she's now my best friend! We sit together in every lesson.\n\nC Toby\nI took a football to school because I wanted to meet people. It worked! Five boys asked to play with me. I was very quiet before, but now I talk to everyone.",
+          "question": "Who started later than the other students?",
+          "options": [
+            "Ethan",
+            "Maya",
+            "Toby"
+          ],
+          "answer": 0,
+          "explain": "ill for the first week = started later."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My first day at a new school",
+          "textId": "g5",
+          "text": "A Ethan\nI was ill for the first week of term. When I got to school, everyone knew each other, and I knew nobody. But the teacher was very kind and showed me everything.\n\nB Maya\nOn my first day I couldn't open my locker. A girl called Ruth showed me what to do, and she's now my best friend! We sit together in every lesson.\n\nC Toby\nI took a football to school because I wanted to meet people. It worked! Five boys asked to play with me. I was very quiet before, but now I talk to everyone.",
+          "question": "Who is still friends with someone from the first day?",
+          "options": [
+            "Ethan",
+            "Maya",
+            "Toby"
+          ],
+          "answer": 1,
+          "explain": "she's now my best friend = still friends."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents drove me to university on my first day, and I felt terrible after they left,” says Daniel. “I sat alone in my room. Then I took some cakes to the student kitchen and offered them to everyone. It was a great way to start a conversation! I was a quiet person before, but now I can talk to people more easily.”",
+          "question": "How did Daniel feel when his parents went home?",
+          "options": [
+            "sad",
+            "angry",
+            "excited"
+          ],
+          "answer": 0,
+          "explain": "felt terrible = felt sad."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents drove me to university on my first day, and I felt terrible after they left,” says Daniel. “I sat alone in my room. Then I took some cakes to the student kitchen and offered them to everyone. It was a great way to start a conversation! I was a quiet person before, but now I can talk to people more easily.”",
+          "question": "Why did Daniel take cakes to the kitchen?",
+          "options": [
+            "He didn't like them.",
+            "He wanted to cook something.",
+            "He wanted to meet people."
+          ],
+          "answer": 2,
+          "explain": "start a conversation = meet people."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents drove me to university on my first day, and I felt terrible after they left,” says Daniel. “I sat alone in my room. Then I took some cakes to the student kitchen and offered them to everyone. It was a great way to start a conversation! I was a quiet person before, but now I can talk to people more easily.”",
+          "question": "How has Daniel changed?",
+          "options": [
+            "He cooks better.",
+            "He isn't so quiet now.",
+            "He phones home every day."
+          ],
+          "answer": 1,
+          "explain": "can talk to people more easily = isn't so quiet."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "In winter the days are ______ and it gets dark at five.",
+          "options": [
+            "early",
+            "short",
+            "quick"
+          ],
+          "answer": 1,
+          "explain": "short – The days are short in winter = there are only a few hours of light."
+        },
+        {
+          "num": 2,
+          "question": "In London, temperatures can go as ______ as 0°C.",
+          "options": [
+            "deep",
+            "small",
+            "low"
+          ],
+          "answer": 2,
+          "explain": "low – low and high for temperatures."
+        },
+        {
+          "num": 3,
+          "question": "We ______ at a small hotel for three nights.",
+          "options": [
+            "stayed",
+            "spent",
+            "came"
+          ],
+          "answer": 0,
+          "explain": "stayed – stay + a place. Spend goes with time: spend three nights."
+        },
+        {
+          "num": 4,
+          "question": "I ______ my umbrella on the bus this morning.",
+          "options": [
+            "went",
+            "waited",
+            "left"
+          ],
+          "answer": 2,
+          "explain": "left – leave sth somewhere = forget to take it."
+        },
+        {
+          "num": 5,
+          "question": "My grandparents ______ vegetables in their garden.",
+          "options": [
+            "make",
+            "put",
+            "grow"
+          ],
+          "answer": 2,
+          "explain": "grow – grow plants."
+        },
+        {
+          "num": 6,
+          "question": "Schools can close, but that only ______ when the weather is very bad.",
+          "options": [
+            "happens",
+            "passes",
+            "arrives"
+          ],
+          "answer": 0,
+          "explain": "happens – happen = be, take place."
+        },
+        {
+          "num": 7,
+          "question": "The car won't ______ because it's too cold.",
+          "options": [
+            "begin",
+            "start",
+            "open"
+          ],
+          "answer": 1,
+          "explain": "start – A car or an engine starts."
+        },
+        {
+          "num": 8,
+          "question": "There are ______ places than this, but nobody lives there.",
+          "options": [
+            "colder",
+            "coldest",
+            "cold"
+          ],
+          "answer": 0,
+          "explain": "colder – comparative + than."
+        },
+        {
+          "num": 9,
+          "question": "Phones don't always ______ in very cold weather.",
+          "options": [
+            "make",
+            "do",
+            "work"
+          ],
+          "answer": 2,
+          "explain": "work – Here, work = do its job well."
+        },
+        {
+          "num": 10,
+          "question": "The village is in a ______ of Russia called Yakutia.",
+          "options": [
+            "piece",
+            "half",
+            "part"
+          ],
+          "answer": 2,
+          "explain": "part – a part of a country."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Tom,",
+        "I'm so glad we're doing our science project together! {{1}} you think the library will have useful books {{2}} animals? {{3}} don't we meet there tomorrow? We've only {{4}} two weeks before we have {{5}} give the project to our teacher. Jess",
+        "Hi Jess,",
+        "{{6}} we work hard, our project will be great! I'm sure we'll find lots {{7}} interesting books. I'm afraid I'm busy tomorrow, {{8}} I'm free {{9}} Friday. Can you meet me {{10}} the library then? Tom"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "Do",
+          "explain": "Do you think …?"
+        },
+        {
+          "num": 2,
+          "answer": "about",
+          "explain": "a book about sth"
+        },
+        {
+          "num": 3,
+          "answer": "Why",
+          "explain": "Why don't we …? = Let's …"
+        },
+        {
+          "num": 4,
+          "answer": "got",
+          "explain": "we've got = we have"
+        },
+        {
+          "num": 5,
+          "answer": "to",
+          "explain": "have to do sth = must"
+        },
+        {
+          "num": 6,
+          "answer": "If",
+          "explain": "if we work hard, it will be great. Capital I: it starts the sentence."
+        },
+        {
+          "num": 7,
+          "answer": "of",
+          "explain": "lots of"
+        },
+        {
+          "num": 8,
+          "answer": "but",
+          "explain": "two opposite ideas: busy and free"
+        },
+        {
+          "num": 9,
+          "answer": "on",
+          "explain": "on + a day"
+        },
+        {
+          "num": 10,
+          "answer": "at",
+          "altAnswers": [
+            "in",
+            "outside"
+          ],
+          "explain": "at the library"
+        }
+      ]
+    }
+  ]
+}

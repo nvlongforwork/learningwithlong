@@ -1,0 +1,648 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 2 - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Let's go **before it's too dark**.",
+            "t": "We need to go early enough.",
+            "qnum": "1C",
+            "explain": "It gets dark in the evening, so they must be early."
+          },
+          {
+            "id": 2,
+            "q": "We'll **put your story on our website**.",
+            "t": "People can read about you online.",
+            "qnum": "2B",
+            "explain": "on a website = online."
+          },
+          {
+            "id": 3,
+            "q": "**Do you need me to get you anything**?",
+            "t": "How can I help you?",
+            "qnum": "3C",
+            "explain": "Here, get = buy or bring."
+          },
+          {
+            "id": 4,
+            "q": "Why don't you **become a member** too?",
+            "t": "Would you like to join our club?",
+            "qnum": "4A",
+            "explain": "become a member = join."
+          },
+          {
+            "id": 5,
+            "q": "**Book soon, almost full**!",
+            "t": "Hurry! There aren't many places.",
+            "qnum": "5A",
+            "explain": "almost full = only a few places left."
+          },
+          {
+            "id": 6,
+            "q": "Shall we **pick you up**?",
+            "t": "We can give you a lift.",
+            "qnum": "6C",
+            "explain": "pick sb up = give sb a lift."
+          },
+          {
+            "id": 7,
+            "q": "It's **£10 to enter**.",
+            "t": "You have to pay to take part.",
+            "qnum": "Text",
+            "explain": "enter a competition = take part in it."
+          },
+          {
+            "id": 8,
+            "q": "**I've checked online**.",
+            "t": "I looked on the internet.",
+            "qnum": "Text",
+            "explain": "online = on the internet."
+          },
+          {
+            "id": 9,
+            "q": "It was **really good fun**.",
+            "t": "I enjoyed it a lot.",
+            "qnum": "Text",
+            "explain": "good fun = you enjoy it."
+          },
+          {
+            "id": 10,
+            "q": "**Sorry to hear** you're not well.",
+            "t": "I hope you feel better soon.",
+            "qnum": "Text",
+            "explain": "We say this to a person with a problem."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "There's **a golf course and a lake**.",
+            "t": "You can do sports outside.",
+            "qnum": "7B",
+            "explain": "Golf and sailing are outdoor sports."
+          },
+          {
+            "id": 12,
+            "q": "It's **a short walk from a beach**.",
+            "t": "The sea is near.",
+            "qnum": "8C",
+            "explain": "a short walk = near."
+          },
+          {
+            "id": 13,
+            "q": "It has **a small supermarket**.",
+            "t": "The campsite has its own shop.",
+            "qnum": "9B",
+            "explain": "The shop is next to the office, not in the village."
+          },
+          {
+            "id": 14,
+            "q": "You can **easily get lost** on the way.",
+            "t": "It's difficult to find.",
+            "qnum": "10B",
+            "explain": "get lost = not know where you are."
+          },
+          {
+            "id": 15,
+            "q": "They're **always smiling and chatting**.",
+            "t": "The staff are very friendly.",
+            "qnum": "11C",
+            "explain": "Friendly people smile and chat."
+          },
+          {
+            "id": 16,
+            "q": "**Families will enjoy it** here.",
+            "t": "It's good for people with children.",
+            "qnum": "12A",
+            "explain": "There's a safe pool and a playground."
+          },
+          {
+            "id": 17,
+            "q": "It plays **loud music until quite late**.",
+            "t": "It's noisy at night.",
+            "qnum": "13C",
+            "explain": "loud = noisy; late = at night."
+          },
+          {
+            "id": 18,
+            "q": "It's **quite near a main road**.",
+            "t": "You can hear the cars from there.",
+            "qnum": "Text",
+            "explain": "A main road has a lot of cars."
+          },
+          {
+            "id": 19,
+            "q": "It's **open from April to October**.",
+            "t": "You can't go there in winter.",
+            "qnum": "Text",
+            "explain": "Winter is from December to February."
+          },
+          {
+            "id": 20,
+            "q": "They **can help you with** any problems.",
+            "t": "Ask the staff if you need something.",
+            "qnum": "Text",
+            "explain": "staff = people who work there."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "**I was using the bus**, and I hated it.",
+            "t": "I wanted a better way to get to work.",
+            "qnum": "14C",
+            "explain": "She didn't like the bus, so she wanted something better."
+          },
+          {
+            "id": 22,
+            "q": "**When I got home**, I bought one.",
+            "t": "It became my hobby after a trip.",
+            "qnum": "15A",
+            "explain": "get home = come back from a trip."
+          },
+          {
+            "id": 23,
+            "q": "I can **forget about everything**.",
+            "t": "I stop thinking about other things.",
+            "qnum": "16C",
+            "explain": "forget about = stop thinking about."
+          },
+          {
+            "id": 24,
+            "q": "I'd like to **go again in summer**.",
+            "t": "I'll visit at a different time of year.",
+            "qnum": "17B",
+            "explain": "She went in winter the first time."
+          },
+          {
+            "id": 25,
+            "q": "I won. I **couldn't believe it**!",
+            "t": "I was surprised by how well I did.",
+            "qnum": "18A",
+            "explain": "couldn't believe it = was surprised."
+          },
+          {
+            "id": 26,
+            "q": "Cars **are expensive**.",
+            "t": "They cost too much.",
+            "qnum": "Text",
+            "explain": "expensive = cost a lot."
+          },
+          {
+            "id": 27,
+            "q": "I was **the first of my friends**.",
+            "t": "No one else had one then.",
+            "qnum": "Text",
+            "explain": "the first = before all the others."
+          },
+          {
+            "id": 28,
+            "q": "I **make sure I know** the way.",
+            "t": "I check where I'm going.",
+            "qnum": "Text",
+            "explain": "make sure = check."
+          },
+          {
+            "id": 29,
+            "q": "I had to **be really careful**.",
+            "t": "It was a bit dangerous.",
+            "qnum": "Text",
+            "explain": "We are careful when something is dangerous."
+          },
+          {
+            "id": 30,
+            "q": "All I **wanted to do was sleep**.",
+            "t": "I was very tired.",
+            "qnum": "18B",
+            "explain": "If you want to sleep, you are tired. In the test, this idea is in a wrong answer."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I came first. I couldn't believe it!",
+          "b": "I was surprised that I won.",
+          "answer": "S",
+          "explain": "couldn't believe it = was surprised."
+        },
+        {
+          "num": 2,
+          "a": "The hotel is a short walk from the beach.",
+          "b": "The hotel is near the beach.",
+          "answer": "S",
+          "explain": "a short walk = near."
+        },
+        {
+          "num": 3,
+          "a": "The staff are good, but they should smile more.",
+          "b": "The staff are always smiling.",
+          "answer": "D",
+          "explain": "should smile more = they don't smile much now."
+        },
+        {
+          "num": 4,
+          "a": "Book soon, the trip is almost full!",
+          "b": "There are lots of places left on the trip.",
+          "answer": "D",
+          "explain": "almost full = only a few places left."
+        },
+        {
+          "num": 5,
+          "a": "When I swim, I can forget about everything.",
+          "b": "Swimming helps me stop thinking about other things.",
+          "answer": "S",
+          "explain": "forget about = stop thinking about."
+        },
+        {
+          "num": 6,
+          "a": "Why don't you become a member too?",
+          "b": "Would you like to join our club?",
+          "answer": "S",
+          "explain": "become a member = join."
+        },
+        {
+          "num": 7,
+          "a": "You can easily get lost on the way to the farm.",
+          "b": "The farm is easy to find.",
+          "answer": "D",
+          "explain": "If you easily get lost, it's hard to find."
+        },
+        {
+          "num": 8,
+          "a": "Shall we pick you up on the way?",
+          "b": "Do you want a lift?",
+          "answer": "S",
+          "explain": "pick sb up = give sb a lift."
+        },
+        {
+          "num": 9,
+          "a": "The shops are in the village. There aren't any here.",
+          "b": "The campsite has its own shop.",
+          "answer": "D",
+          "explain": "there aren't any here = no shop on the campsite."
+        },
+        {
+          "num": 10,
+          "a": "The café plays loud music until late.",
+          "b": "The café is quiet in the evening.",
+          "answer": "D",
+          "explain": "loud is the opposite of quiet."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Emma,\n\nSorry to hear you've hurt your foot. Do you need me to get you anything at the shops? Maybe some food or a magazine?\n\nLucy",
+          "question": "Why did Lucy write this message?",
+          "options": [
+            "to ask how Emma hurt her foot",
+            "to ask Emma to go shopping with her",
+            "to find out how she can help Emma"
+          ],
+          "answer": 2,
+          "explain": "Do you need me to get you anything? = How can I help?"
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "SCHOOL COOKING CLUB\n\nDo you belong to our club? Has cooking changed your life?\n\nTell us and we'll put your story on our website!",
+          "question": "The club wants to",
+          "options": [
+            "share members' stories online.",
+            "find some new members.",
+            "sell food on its website."
+          ],
+          "answer": 0,
+          "explain": "put your story on our website = share it online."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Jake,\n\nThere's a problem with the buses this morning. Dad's driving me to school. Shall we pick you up on the way?\n\nOllie",
+          "question": "Ollie has texted Jake",
+          "options": [
+            "to ask about the buses.",
+            "to offer him a lift.",
+            "to say he'll be late for school."
+          ],
+          "answer": 1,
+          "explain": "pick you up = offer you a lift."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Tara,\n\nSorry to hear you've broken your guitar. I'm not using mine this week. Would you like it until yours is repaired?\n\nOwen",
+          "question": "Owen is",
+          "options": [
+            "offering to lend Tara something.",
+            "asking Tara to return his guitar.",
+            "telling Tara where to repair her guitar."
+          ],
+          "answer": 0,
+          "explain": "Would you like it until …? = offering to lend it."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: Our summer camp",
+          "textId": "g5",
+          "text": "A Zara\nOur camp was next to the sea, so we swam every day. The beds were hard, but the people who worked there were always smiling and chatting with us. I'd love to go back!\n\nB Luke\nThe camp was deep in a forest, and my dad got lost twice on the way there! We climbed trees and made fires. We took all our food, as there was no shop.\n\nC Bella\nOur camp had a swimming pool and a small café. The only problem was the disco next door. It played loud music until midnight, so we didn't get much sleep.",
+          "question": "Whose camp was noisy at night?",
+          "options": [
+            "Zara",
+            "Luke",
+            "Bella"
+          ],
+          "answer": 2,
+          "explain": "loud music until midnight = noisy at night."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: Our summer camp",
+          "textId": "g5",
+          "text": "A Zara\nOur camp was next to the sea, so we swam every day. The beds were hard, but the people who worked there were always smiling and chatting with us. I'd love to go back!\n\nB Luke\nThe camp was deep in a forest, and my dad got lost twice on the way there! We climbed trees and made fires. We took all our food, as there was no shop.\n\nC Bella\nOur camp had a swimming pool and a small café. The only problem was the disco next door. It played loud music until midnight, so we didn't get much sleep.",
+          "question": "Whose camp was difficult to find?",
+          "options": [
+            "Zara",
+            "Luke",
+            "Bella"
+          ],
+          "answer": 1,
+          "explain": "got lost twice = difficult to find."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: Our summer camp",
+          "textId": "g5",
+          "text": "A Zara\nOur camp was next to the sea, so we swam every day. The beds were hard, but the people who worked there were always smiling and chatting with us. I'd love to go back!\n\nB Luke\nThe camp was deep in a forest, and my dad got lost twice on the way there! We climbed trees and made fires. We took all our food, as there was no shop.\n\nC Bella\nOur camp had a swimming pool and a small café. The only problem was the disco next door. It played loud music until midnight, so we didn't get much sleep.",
+          "question": "Whose camp had friendly staff?",
+          "options": [
+            "Zara",
+            "Luke",
+            "Bella"
+          ],
+          "answer": 0,
+          "explain": "always smiling and chatting = friendly."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I started cycling because I hated taking the bus to school,” says Sophie. “Then a friend invited me on a bike trip in the mountains. It was amazing, and when I got home, I bought a mountain bike. When I'm cycling, I can forget about everything. That's what I like best. Last month I entered my first race and I came first. I couldn't believe it!”",
+          "question": "Why did Sophie start cycling?",
+          "options": [
+            "Her friend asked her to.",
+            "She wanted to win a race.",
+            "She wanted a better way to get to school."
+          ],
+          "answer": 2,
+          "explain": "hated taking the bus = wanted a better way."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I started cycling because I hated taking the bus to school,” says Sophie. “Then a friend invited me on a bike trip in the mountains. It was amazing, and when I got home, I bought a mountain bike. When I'm cycling, I can forget about everything. That's what I like best. Last month I entered my first race and I came first. I couldn't believe it!”",
+          "question": "What's Sophie's favourite thing about cycling?",
+          "options": [
+            "She can spend time with friends.",
+            "She can stop thinking about other things.",
+            "She can get to school quickly."
+          ],
+          "answer": 1,
+          "explain": "forget about everything = stop thinking about other things; what I like best = favourite."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I started cycling because I hated taking the bus to school,” says Sophie. “Then a friend invited me on a bike trip in the mountains. It was amazing, and when I got home, I bought a mountain bike. When I'm cycling, I can forget about everything. That's what I like best. Last month I entered my first race and I came first. I couldn't believe it!”",
+          "question": "How did Sophie feel when she won the race?",
+          "options": [
+            "surprised",
+            "tired",
+            "worried"
+          ],
+          "answer": 0,
+          "explain": "couldn't believe it = surprised."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "He was ______ in music from an early age.",
+          "options": [
+            "interested",
+            "pleased",
+            "special"
+          ],
+          "answer": 0,
+          "explain": "interested – be interested in sth."
+        },
+        {
+          "num": 2,
+          "question": "I've got a friend ______ is also called Jack.",
+          "options": [
+            "which",
+            "where",
+            "who"
+          ],
+          "answer": 2,
+          "explain": "who – who for people; which for things; where for places."
+        },
+        {
+          "num": 3,
+          "question": "The teacher ______ that the test was next week.",
+          "options": [
+            "told",
+            "explained",
+            "talked"
+          ],
+          "answer": 1,
+          "explain": "explained – explain that …. Tell needs a person: told us that."
+        },
+        {
+          "num": 4,
+          "question": "I got the ______ for this story from a film.",
+          "options": [
+            "idea",
+            "experience",
+            "reason"
+          ],
+          "answer": 0,
+          "explain": "idea – get the idea for sth."
+        },
+        {
+          "num": 5,
+          "question": "She often changes the ______ she looks.",
+          "options": [
+            "thing",
+            "way",
+            "type"
+          ],
+          "answer": 1,
+          "explain": "way – the way she looks = her clothes, hair and so on."
+        },
+        {
+          "num": 6,
+          "question": "The new book is ______ in all bookshops now.",
+          "options": [
+            "able",
+            "possible",
+            "available"
+          ],
+          "answer": 2,
+          "explain": "available – available = you can buy it."
+        },
+        {
+          "num": 7,
+          "question": "He began ______ in bands when he was still at school.",
+          "options": [
+            "doing",
+            "making",
+            "playing"
+          ],
+          "answer": 2,
+          "explain": "playing – play in a band."
+        },
+        {
+          "num": 8,
+          "question": "She ______ her name when she became famous.",
+          "options": [
+            "changed",
+            "turned",
+            "moved"
+          ],
+          "answer": 0,
+          "explain": "changed – change your name = take a new name."
+        },
+        {
+          "num": 9,
+          "question": "The song was his first big ______.",
+          "options": [
+            "win",
+            "hit",
+            "kick"
+          ],
+          "answer": 1,
+          "explain": "hit – a hit = a very popular song."
+        },
+        {
+          "num": 10,
+          "question": "He was born ______ 8th January.",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": 2,
+          "explain": "on – on + a date."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Isabel,",
+        "I'm really pleased you're coming {{1}} stay at my house next week. We haven't seen each other for such {{2}} long time!",
+        "{{3}} are lots of things to do {{4}} my town. We can visit the old market and the museum. And how {{5}} going shopping? The shops here are cheaper {{6}} the ones in the city.",
+        "I'll meet you {{7}} the station. {{8}} time does your train arrive? Please let {{9}} know. See you {{10}} Monday!",
+        "Nicole"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "to",
+          "explain": "come to stay = come and live here for a short time"
+        },
+        {
+          "num": 2,
+          "answer": "a",
+          "explain": "such a long time"
+        },
+        {
+          "num": 3,
+          "answer": "There",
+          "explain": "there are + a plural noun. Capital T: it starts the sentence."
+        },
+        {
+          "num": 4,
+          "answer": "in",
+          "altAnswers": [
+            "near",
+            "around"
+          ],
+          "explain": "in my town"
+        },
+        {
+          "num": 5,
+          "answer": "about",
+          "explain": "How about + -ing = here's an idea"
+        },
+        {
+          "num": 6,
+          "answer": "than",
+          "explain": "comparative + than: cheaper than"
+        },
+        {
+          "num": 7,
+          "answer": "at",
+          "explain": "at the station"
+        },
+        {
+          "num": 8,
+          "answer": "What",
+          "explain": "What time …?"
+        },
+        {
+          "num": 9,
+          "answer": "me",
+          "explain": "let me know = tell me"
+        },
+        {
+          "num": 10,
+          "answer": "on",
+          "explain": "on + a day"
+        }
+      ]
+    }
+  ]
+}

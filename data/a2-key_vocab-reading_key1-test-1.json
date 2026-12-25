@@ -1,0 +1,642 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 1 - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Take your stuff out of** the room.",
+            "t": "Please tidy it up.",
+            "qnum": "1C",
+            "explain": "If you take your things out, the room is tidy."
+          },
+          {
+            "id": 2,
+            "q": "Please **wash up and put things away**.",
+            "t": "Help to keep the kitchen clean.",
+            "qnum": "2A",
+            "explain": "wash up = clean the plates."
+          },
+          {
+            "id": 3,
+            "q": "Can you **get me from the station**?",
+            "t": "Could you give me a lift?",
+            "qnum": "3C",
+            "explain": "Here, get = go there and bring me home."
+          },
+          {
+            "id": 4,
+            "q": "**Collect your books** from Reception.",
+            "t": "They're available for students there.",
+            "qnum": "4B",
+            "explain": "If you can collect them, they are available."
+          },
+          {
+            "id": 5,
+            "q": "The flat has **just been painted**.",
+            "t": "It's ready to move into.",
+            "qnum": "5B",
+            "explain": "The painting is finished. A: a newly painted flat isn't always in a new building."
+          },
+          {
+            "id": 6,
+            "q": "**Bring that book** I lent you.",
+            "t": "Please return something to me.",
+            "qnum": "6B",
+            "explain": "bring … I lent you = return."
+          },
+          {
+            "id": 7,
+            "q": "Cleaners are here **every Friday**.",
+            "t": "They come once a week.",
+            "qnum": "Text",
+            "explain": "every Friday = once a week."
+          },
+          {
+            "id": 8,
+            "q": "**Text me back now**!",
+            "t": "I need an answer quickly.",
+            "qnum": "Text",
+            "explain": "text back = answer a message."
+          },
+          {
+            "id": 9,
+            "q": "It has **one double bedroom**.",
+            "t": "Two people can sleep there.",
+            "qnum": "5C",
+            "explain": "double = for two people. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 10,
+            "q": "I **want to read it again**.",
+            "t": "It's a very good book.",
+            "qnum": "Text",
+            "explain": "You read a book again because you like it."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It has **a pool with a roof**.",
+            "t": "You can swim indoors.",
+            "qnum": "7B",
+            "explain": "With a roof, the pool is indoors."
+          },
+          {
+            "id": 12,
+            "q": "You can **learn to windsurf and sail**.",
+            "t": "There are water sports classes.",
+            "qnum": "8A",
+            "explain": "Windsurfing and sailing are water sports."
+          },
+          {
+            "id": 13,
+            "q": "You wake up and **see the mountains**.",
+            "t": "The views are great.",
+            "qnum": "9C",
+            "explain": "view = what you can see."
+          },
+          {
+            "id": 14,
+            "q": "It has **its own small supermarket**.",
+            "t": "You can buy food without leaving.",
+            "qnum": "10A",
+            "explain": "The other two shops are in the next village."
+          },
+          {
+            "id": 15,
+            "q": "You can **dance under the stars**.",
+            "t": "There are activities in the evening.",
+            "qnum": "11B",
+            "explain": "You see stars in the evening or at night."
+          },
+          {
+            "id": 16,
+            "q": "You **won't be too near your neighbours**.",
+            "t": "There's lots of space for your tent.",
+            "qnum": "12A",
+            "explain": "not near other people = lots of space."
+          },
+          {
+            "id": 17,
+            "q": "**They'll lend you** a bike.",
+            "t": "You can borrow one.",
+            "qnum": "13B",
+            "explain": "lend and borrow go together."
+          },
+          {
+            "id": 18,
+            "q": "There's **lots to do**.",
+            "t": "You won't get bored.",
+            "qnum": "Text",
+            "explain": "lots to do = many activities."
+          },
+          {
+            "id": 19,
+            "q": "The sea is **safe for swimming**.",
+            "t": "Families with children will like it.",
+            "qnum": "Text",
+            "explain": "safe = not dangerous."
+          },
+          {
+            "id": 20,
+            "q": "It has **long opening hours**.",
+            "t": "It's open from early until late.",
+            "qnum": "Text",
+            "explain": "opening hours = when a shop is open."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "My uncle said **I could use his**.",
+            "t": "I borrowed an instrument.",
+            "qnum": "14B",
+            "explain": "use his = borrow it from him."
+          },
+          {
+            "id": 22,
+            "q": "He **started putting rock** into his music.",
+            "t": "He changed the way he played.",
+            "qnum": "15C",
+            "explain": "He played a new kind of music."
+          },
+          {
+            "id": 23,
+            "q": "We **didn't want to stop being friends**.",
+            "t": "We wanted to stay close.",
+            "qnum": "16C",
+            "explain": "not stop being friends = stay friends."
+          },
+          {
+            "id": 24,
+            "q": "Our music was **selling well**.",
+            "t": "We became successful.",
+            "qnum": "16C",
+            "explain": "sell well = many people buy it."
+          },
+          {
+            "id": 25,
+            "q": "It's **the best thing in the world**.",
+            "t": "I love what I do.",
+            "qnum": "17B",
+            "explain": "the best thing = I love it."
+          },
+          {
+            "id": 26,
+            "q": "Someone **looked after** these old things.",
+            "t": "A person kept them safe for years.",
+            "qnum": "18A",
+            "explain": "look after = keep safe."
+          },
+          {
+            "id": 27,
+            "q": "The lessons were **really hard at first**.",
+            "t": "They weren't easy in the beginning.",
+            "qnum": "Text",
+            "explain": "at first = in the beginning."
+          },
+          {
+            "id": 28,
+            "q": "**Some girls put up their hands**.",
+            "t": "They wanted to learn too.",
+            "qnum": "Text",
+            "explain": "We put up our hands to say “Me, please!”"
+          },
+          {
+            "id": 29,
+            "q": "It's **an unusual career**.",
+            "t": "Not many people have this job.",
+            "qnum": "17C",
+            "explain": "unusual = not common. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 30,
+            "q": "We **thought about music in the same way**.",
+            "t": "We all agreed.",
+            "qnum": "Text",
+            "explain": "think in the same way = agree."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "Their songs are selling well.",
+          "b": "A lot of people are buying their songs.",
+          "answer": "S",
+          "explain": "sell well = many people buy it."
+        },
+        {
+          "num": 2,
+          "a": "The campsite has no shop, but there's one in the next village.",
+          "b": "You can buy food at the campsite.",
+          "answer": "D",
+          "explain": "in the next village = not at the campsite."
+        },
+        {
+          "num": 3,
+          "a": "The flat has just been painted and you can move in now.",
+          "b": "The flat isn't ready to live in.",
+          "answer": "D",
+          "explain": "can move in now = it is ready."
+        },
+        {
+          "num": 4,
+          "a": "You have to bring your own bike.",
+          "b": "You can borrow a bike here.",
+          "answer": "D",
+          "explain": "your own = the one you have. They have no bikes for you."
+        },
+        {
+          "num": 5,
+          "a": "Can you get me from the station?",
+          "b": "Can you give me a lift from the station?",
+          "answer": "S",
+          "explain": "get sb = go and bring sb = give sb a lift."
+        },
+        {
+          "num": 6,
+          "a": "I didn't have a guitar, but my aunt said I could use hers.",
+          "b": "I learned to play on a guitar that I borrowed.",
+          "answer": "S",
+          "explain": "use hers = borrow it from her."
+        },
+        {
+          "num": 7,
+          "a": "Please wash up and put things away.",
+          "b": "You can leave your dirty plates here.",
+          "answer": "D",
+          "explain": "wash up = clean your plates."
+        },
+        {
+          "num": 8,
+          "a": "The lessons were really hard at first.",
+          "b": "The lessons were easy at the beginning.",
+          "answer": "D",
+          "explain": "at first = at the beginning, but hard is the opposite of easy."
+        },
+        {
+          "num": 9,
+          "a": "We don't want to stop being friends.",
+          "b": "We want to stay friends.",
+          "answer": "S",
+          "explain": "not stop being = stay."
+        },
+        {
+          "num": 10,
+          "a": "Please bring back the pen I lent you.",
+          "b": "Please return my pen.",
+          "answer": "S",
+          "explain": "bring back = return."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Lucy,\n\nDon't forget to bring that jacket I lent you to school tomorrow. I want to wear it on Saturday.\n\nElla",
+          "question": "Why did Ella write to Lucy?",
+          "options": [
+            "to offer to lend her a jacket",
+            "to ask her to return a jacket",
+            "to tell her about a new jacket"
+          ],
+          "answer": 1,
+          "explain": "bring … I lent you = return. A repeats “lent” to trick you."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "STUDENT KITCHEN\n\nThis kitchen is for all students. Please wash up and put your things away after cooking.",
+          "question": "",
+          "options": [
+            "Students must help to keep the kitchen tidy.",
+            "Someone will wash the plates for students.",
+            "Students can't cook in this kitchen."
+          ],
+          "answer": 0,
+          "explain": "wash up and put things away = keep it tidy."
+        },
+        {
+          "num": 3,
+          "textType": "Advert",
+          "text": "ROOM TO RENT\n\nOne bedroom, near the university\n\nJust been painted, with a new shower",
+          "question": "",
+          "options": [
+            "The room is too small for a student.",
+            "The room is in a new building.",
+            "The room is ready to move into."
+          ],
+          "answer": 2,
+          "explain": "just been painted, with a new shower = ready to move into. The shower is new, but the building isn't."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Dad,\n\nMy train gets in at 9 p.m. and there won't be any buses. Can you get me from the station?\n\nAmy",
+          "question": "Amy is",
+          "options": [
+            "asking her dad for a lift.",
+            "saying that she missed her train.",
+            "telling her dad to take a bus."
+          ],
+          "answer": 0,
+          "explain": "get me from the station = give me a lift."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My favourite holiday place",
+          "textId": "g5",
+          "text": "A Leah\nWe go to a small hotel in the mountains. When I open my window, I can see snow and forests. There isn't a shop, so we bring our own food. It's quiet, and everyone goes to bed early.\n\nB Owen\nOur campsite is near a lake. There's a lot to do, and you don't need your own boat because they'll lend you one. The shop is in the next village, but we like walking there.\n\nC Tara\nWe stay in a big holiday park by the sea. It has its own shop, and there's music and dancing after dinner. The only problem is that the tents are very near each other!",
+          "question": "Who can borrow something?",
+          "options": [
+            "Leah",
+            "Owen",
+            "Tara"
+          ],
+          "answer": 1,
+          "explain": "they'll lend you one = you can borrow one."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My favourite holiday place",
+          "textId": "g5",
+          "text": "A Leah\nWe go to a small hotel in the mountains. When I open my window, I can see snow and forests. There isn't a shop, so we bring our own food. It's quiet, and everyone goes to bed early.\n\nB Owen\nOur campsite is near a lake. There's a lot to do, and you don't need your own boat because they'll lend you one. The shop is in the next village, but we like walking there.\n\nC Tara\nWe stay in a big holiday park by the sea. It has its own shop, and there's music and dancing after dinner. The only problem is that the tents are very near each other!",
+          "question": "Who talks about evening activities?",
+          "options": [
+            "Leah",
+            "Owen",
+            "Tara"
+          ],
+          "answer": 2,
+          "explain": "music and dancing after dinner = evening activities."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My favourite holiday place",
+          "textId": "g5",
+          "text": "A Leah\nWe go to a small hotel in the mountains. When I open my window, I can see snow and forests. There isn't a shop, so we bring our own food. It's quiet, and everyone goes to bed early.\n\nB Owen\nOur campsite is near a lake. There's a lot to do, and you don't need your own boat because they'll lend you one. The shop is in the next village, but we like walking there.\n\nC Tara\nWe stay in a big holiday park by the sea. It has its own shop, and there's music and dancing after dinner. The only problem is that the tents are very near each other!",
+          "question": "Who enjoys a great view?",
+          "options": [
+            "Leah",
+            "Owen",
+            "Tara"
+          ],
+          "answer": 0,
+          "explain": "I can see snow and forests = a great view."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Jack plays the guitar in a band called Red Moon. “I started playing when I was nine,” he says. “I didn't have a guitar, but my cousin said I could use hers. The lessons were hard at first, but I loved them. Now our songs are selling well, but we don't want to stop being friends.”",
+          "question": "When he started learning, Jack",
+          "options": [
+            "had his own guitar.",
+            "found the lessons easy.",
+            "played an instrument that he borrowed."
+          ],
+          "answer": 2,
+          "explain": "could use hers = borrowed. B: the lessons were “hard at first”."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Jack plays the guitar in a band called Red Moon. “I started playing when I was nine,” he says. “I didn't have a guitar, but my cousin said I could use hers. The lessons were hard at first, but I loved them. Now our songs are selling well, but we don't want to stop being friends.”",
+          "question": "What do we learn about Red Moon?",
+          "options": [
+            "They don't give concerts now.",
+            "Their music is successful.",
+            "Their songs are hard to play."
+          ],
+          "answer": 1,
+          "explain": "selling well = successful."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Jack plays the guitar in a band called Red Moon. “I started playing when I was nine,” he says. “I didn't have a guitar, but my cousin said I could use hers. The lessons were hard at first, but I loved them. Now our songs are selling well, but we don't want to stop being friends.”",
+          "question": "What does Jack say about the band?",
+          "options": [
+            "They want to stay friends.",
+            "They don't sell many songs.",
+            "They play different kinds of music."
+          ],
+          "answer": 0,
+          "explain": "don't want to stop being friends = want to stay friends."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "She ______ to run in the school race.",
+          "options": [
+            "thought",
+            "said",
+            "decided"
+          ],
+          "answer": 2,
+          "explain": "decided – decide to do sth = choose to do it."
+        },
+        {
+          "num": 2,
+          "question": "When I was four, we lived in York. At that ______, I didn't speak English.",
+          "options": [
+            "year",
+            "day",
+            "time"
+          ],
+          "answer": 2,
+          "explain": "time – at that time = then."
+        },
+        {
+          "num": 3,
+          "question": "There were large ______ of people at the concert.",
+          "options": [
+            "members",
+            "crowds",
+            "visitors"
+          ],
+          "answer": 1,
+          "explain": "crowds – large crowds of people = many people together."
+        },
+        {
+          "num": 4,
+          "question": "My sister had the ______ of making a video.",
+          "options": [
+            "idea",
+            "answer",
+            "fact"
+          ],
+          "answer": 0,
+          "explain": "idea – have the idea of + -ing."
+        },
+        {
+          "num": 5,
+          "question": "More than 200 students ______ part in the race.",
+          "options": [
+            "stayed",
+            "took",
+            "made"
+          ],
+          "answer": 1,
+          "explain": "took – take part in sth = do it with other people."
+        },
+        {
+          "num": 6,
+          "question": "The match was ______ on TV last night.",
+          "options": [
+            "shown",
+            "made",
+            "held"
+          ],
+          "answer": 0,
+          "explain": "shown – be shown on TV = you can watch it on TV."
+        },
+        {
+          "num": 7,
+          "question": "The city is ______ for its old buildings.",
+          "options": [
+            "popular",
+            "famous",
+            "special"
+          ],
+          "answer": 1,
+          "explain": "famous – famous for sth; popular with sb."
+        },
+        {
+          "num": 8,
+          "question": "This beach is very popular ______ tourists.",
+          "options": [
+            "for",
+            "with",
+            "to"
+          ],
+          "answer": 1,
+          "explain": "with – popular with sb."
+        },
+        {
+          "num": 9,
+          "question": "Runners come from all ______ the world.",
+          "options": [
+            "on",
+            "in",
+            "over"
+          ],
+          "answer": 2,
+          "explain": "over – all over the world = everywhere."
+        },
+        {
+          "num": 10,
+          "question": "My new school is very different ______ my old one.",
+          "options": [
+            "from",
+            "of",
+            "with"
+          ],
+          "answer": 0,
+          "explain": "from – different from sth."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Welcome to my blog! My name is Holly and I'm 22. I was born in York, but I grew {{1}} in Leeds. {{2}} the moment, I am working in London {{3}} {{4}} teacher.",
+        "I live near my school, so {{5}} only takes me five minutes to get there. In the holidays I like travelling. {{6}} example, last summer I went to {{7}} USA with my sister.",
+        "I meet a lot {{8}} interesting people in my job. I'd love to hear {{9}} you too! Leave me a message {{10}} you want to ask me a question."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "up",
+          "explain": "grow up = become an adult"
+        },
+        {
+          "num": 2,
+          "answer": "At",
+          "explain": "at the moment = now. Capital A: it starts the sentence."
+        },
+        {
+          "num": 3,
+          "answer": "as",
+          "explain": "work as + a job"
+        },
+        {
+          "num": 4,
+          "answer": "a",
+          "explain": "a + one job: a teacher"
+        },
+        {
+          "num": 5,
+          "answer": "it",
+          "explain": "it takes me … to do sth"
+        },
+        {
+          "num": 6,
+          "answer": "For",
+          "explain": "for example. Capital F: it starts the sentence."
+        },
+        {
+          "num": 7,
+          "answer": "the",
+          "explain": "the USA, the UK"
+        },
+        {
+          "num": 8,
+          "answer": "of",
+          "explain": "a lot of"
+        },
+        {
+          "num": 9,
+          "answer": "from",
+          "explain": "hear from sb = get a message"
+        },
+        {
+          "num": 10,
+          "answer": "if",
+          "explain": "if you want to = only when you want to"
+        }
+      ]
+    }
+  ]
+}

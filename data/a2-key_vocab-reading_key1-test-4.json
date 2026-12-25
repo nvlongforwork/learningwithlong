@@ -1,0 +1,643 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 1 - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I can **get there for 4.30**.",
+            "t": "I won't be on time.",
+            "qnum": "1B",
+            "explain": "Practice is at 4 o'clock."
+          },
+          {
+            "id": 2,
+            "q": "I took your bike because **I was late**.",
+            "t": "This explains why I did it.",
+            "qnum": "2C",
+            "explain": "because tells us why."
+          },
+          {
+            "id": 3,
+            "q": "These tables are **for customers only**.",
+            "t": "Buy something here if you want to sit.",
+            "qnum": "3B",
+            "explain": "customer = a person who buys something."
+          },
+          {
+            "id": 4,
+            "q": "Speak to them **before Friday**.",
+            "t": "Decide by the end of the week.",
+            "qnum": "4B",
+            "explain": "before Friday = by Thursday."
+          },
+          {
+            "id": 5,
+            "q": "It's **for people with tickets**.",
+            "t": "If you don't have one, you can't get in.",
+            "qnum": "5A",
+            "explain": "People with no ticket must use another way in."
+          },
+          {
+            "id": 6,
+            "q": "**I have to work late**, so I can't come.",
+            "t": "There's a change of plan.",
+            "qnum": "6C",
+            "explain": "She can't come to dinner, but she can go to the film."
+          },
+          {
+            "id": 7,
+            "q": "**I'm at the dentist's**.",
+            "t": "Someone is looking at my teeth.",
+            "qnum": "Text",
+            "explain": "dentist = a doctor for your teeth."
+          },
+          {
+            "id": 8,
+            "q": "The clubs are **free** this term.",
+            "t": "Students don't have to pay.",
+            "qnum": "Text",
+            "explain": "Here, free = no money."
+          },
+          {
+            "id": 9,
+            "q": "**I hope that's OK**.",
+            "t": "Please don't be angry.",
+            "qnum": "Text",
+            "explain": "We say this when we have done something."
+          },
+          {
+            "id": 10,
+            "q": "Tickets are **available online**.",
+            "t": "You can buy them on the website.",
+            "qnum": "Text",
+            "explain": "online = on the internet."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I spend three hours **dancing every day**.",
+            "t": "I practise seven days a week.",
+            "qnum": "7B",
+            "explain": "every day = seven days a week."
+          },
+          {
+            "id": 12,
+            "q": "I think of what **might go wrong**.",
+            "t": "I feel scared before the show.",
+            "qnum": "8C",
+            "explain": "go wrong = something bad happens."
+          },
+          {
+            "id": 13,
+            "q": "I'm **hoping to start** jazz.",
+            "t": "I'd like to try a different dance.",
+            "qnum": "9A",
+            "explain": "hope to do = would like to do."
+          },
+          {
+            "id": 14,
+            "q": "I **miss my friends** a lot.",
+            "t": "I'm sad that I can't see them.",
+            "qnum": "10C",
+            "explain": "miss = feel sad without them."
+          },
+          {
+            "id": 15,
+            "q": "I'll do it **as long as I can**.",
+            "t": "I don't plan to change my job.",
+            "qnum": "11A",
+            "explain": "as long as I can = for many years."
+          },
+          {
+            "id": 16,
+            "q": "**People everywhere know her**.",
+            "t": "She's famous.",
+            "qnum": "12B",
+            "explain": "famous = many people know you."
+          },
+          {
+            "id": 17,
+            "q": "I'm **the youngest member**.",
+            "t": "Everyone else is older.",
+            "qnum": "13C",
+            "explain": "If you are the youngest, the others are older."
+          },
+          {
+            "id": 18,
+            "q": "We **go on international tours**.",
+            "t": "We work in many countries.",
+            "qnum": "Text",
+            "explain": "international = in different countries."
+          },
+          {
+            "id": 19,
+            "q": "She's **my biggest fan**.",
+            "t": "She always comes to watch me.",
+            "qnum": "Text",
+            "explain": "fan = a person who loves what you do."
+          },
+          {
+            "id": 20,
+            "q": "I **can't always go out**.",
+            "t": "Some weekends I have to stay at home.",
+            "qnum": "Text",
+            "explain": "not always = only sometimes."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "Films **made me want to travel**.",
+            "t": "I became interested in the world.",
+            "qnum": "14B",
+            "explain": "want to travel = want to see the world."
+          },
+          {
+            "id": 22,
+            "q": "The trip **didn't go well**.",
+            "t": "It wasn't a great success.",
+            "qnum": "15C",
+            "explain": "go well = be a success."
+          },
+          {
+            "id": 23,
+            "q": "**None of the travel magazines** paid me.",
+            "t": "I couldn't sell my articles.",
+            "qnum": "16C",
+            "explain": "none = not one."
+          },
+          {
+            "id": 24,
+            "q": "I may do **a few hours a week teaching**.",
+            "t": "I might need some extra work.",
+            "qnum": "17A",
+            "explain": "He won't stop writing, but he may teach too."
+          },
+          {
+            "id": 25,
+            "q": "I **get letters from** readers.",
+            "t": "I enjoy hearing from my fans.",
+            "qnum": "18A",
+            "explain": "get letters from = hear from."
+          },
+          {
+            "id": 26,
+            "q": "We **never travelled as a family**.",
+            "t": "I didn't go on trips with my parents.",
+            "qnum": "14A",
+            "explain": "as a family = all together. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 27,
+            "q": "I went to Europe **alone**.",
+            "t": "Nobody came with me.",
+            "qnum": "Text",
+            "explain": "alone = with no other people."
+          },
+          {
+            "id": 28,
+            "q": "It's **hard to earn enough money**.",
+            "t": "This job doesn't pay much.",
+            "qnum": "Text",
+            "explain": "earn = get money for your work."
+          },
+          {
+            "id": 29,
+            "q": "**I'll never stop writing**.",
+            "t": "I want to do this all my life.",
+            "qnum": "Text",
+            "explain": "never stop = always do it."
+          },
+          {
+            "id": 30,
+            "q": "It **took two or three years**.",
+            "t": "It didn't happen quickly.",
+            "qnum": "Text",
+            "explain": "Two or three years is a long time."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "People everywhere know his name.",
+          "b": "He is famous.",
+          "answer": "S",
+          "explain": "Everybody knows him = he is famous."
+        },
+        {
+          "num": 2,
+          "a": "I won't be there at five, but I can get there for 5.15.",
+          "b": "I'm not coming.",
+          "answer": "D",
+          "explain": "I can get there for 5.15 = I'm coming, but 15 minutes late."
+        },
+        {
+          "num": 3,
+          "a": "I get lots of letters from people who read my books.",
+          "b": "I often hear from my readers.",
+          "answer": "S",
+          "explain": "get letters from = hear from."
+        },
+        {
+          "num": 4,
+          "a": "I want to do this job as long as I can.",
+          "b": "I don't want to change my job.",
+          "answer": "S",
+          "explain": "as long as I can = for many years."
+        },
+        {
+          "num": 5,
+          "a": "She practises most days.",
+          "b": "She practises seven days a week.",
+          "answer": "D",
+          "explain": "most days = almost every day, but not all."
+        },
+        {
+          "num": 6,
+          "a": "I don't usually feel nervous before an exam.",
+          "b": "I'm always scared before an exam.",
+          "answer": "D",
+          "explain": "don't usually is the opposite of always."
+        },
+        {
+          "num": 7,
+          "a": "I'm the youngest in my class.",
+          "b": "All my classmates are older than me.",
+          "answer": "S",
+          "explain": "If I'm the youngest, the others are older."
+        },
+        {
+          "num": 8,
+          "a": "These seats are for customers only.",
+          "b": "Anyone can sit here.",
+          "answer": "D",
+          "explain": "only = customers can sit here, but other people can't."
+        },
+        {
+          "num": 9,
+          "a": "Please book before Friday.",
+          "b": "You can book on Saturday.",
+          "answer": "D",
+          "explain": "Saturday is after Friday, so it's too late."
+        },
+        {
+          "num": 10,
+          "a": "The trip didn't go well.",
+          "b": "The trip wasn't a great success.",
+          "answer": "S",
+          "explain": "not go well = not be a success."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Dear Ms Grant,\n\nI'm at the doctor's, so I won't be in class at 2 o'clock. I can get there for 2.30.\n\nHarvey",
+          "question": "Harvey …",
+          "options": [
+            "can't come to class today.",
+            "wants to change the time of the class.",
+            "won't be on time for class."
+          ],
+          "answer": 2,
+          "explain": "get there for 2.30 = he'll be late, but he's coming."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "BEACH CAFÉ\n\nThese tables are for café customers only\n\nPicnic tables next to the car park",
+          "question": "",
+          "options": [
+            "You can eat your own food at these tables.",
+            "You can sit here if you buy food from the café.",
+            "You can have a picnic at these tables."
+          ],
+          "answer": 1,
+          "explain": "customers only = people who buy food here. People with their own food can use the tables next to the car park."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Zoe,\n\nI have to look after my brother, so I can't meet you at 5 for dinner. But I can still be at the concert at 7.30.\n\nRuth",
+          "question": "Why did Ruth write this message?",
+          "options": [
+            "to tell Zoe about a change of plan",
+            "to invite Zoe to a concert",
+            "to say she can't go to the concert"
+          ],
+          "answer": 0,
+          "explain": "can't meet … but I can still = a change of plan."
+        },
+        {
+          "num": 4,
+          "textType": "Notice",
+          "text": "SCHOOL CLUBS\n\nWant to join a free club this term?\n\nChoose one online or speak to Mrs Lane before Thursday.",
+          "question": "Students need to",
+          "options": [
+            "pay Mrs Lane on Thursday.",
+            "choose a club by the end of Wednesday.",
+            "join more than one club."
+          ],
+          "answer": 1,
+          "explain": "before Thursday = by the end of Wednesday. A: the clubs are free."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: What I do in my free time",
+          "textId": "g5",
+          "text": "A Nina\nI play the guitar in a band with my cousins. I'm the youngest member, so I carry the bags! We practise on Saturdays. We had our first concert last week.\n\nB Carl\nI write stories. None of the magazines want them yet, but I love writing and I want to do it as long as I can. I write two or three times a week, after my homework.\n\nC Rose\nI'm a swimmer, and I train every day before school. I feel fine at home, but before a competition I always think about what might go wrong. My mum tells me to relax.",
+          "question": "Who does an activity seven days a week?",
+          "options": [
+            "Nina",
+            "Carl",
+            "Rose"
+          ],
+          "answer": 2,
+          "explain": "every day = seven days a week."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: What I do in my free time",
+          "textId": "g5",
+          "text": "A Nina\nI play the guitar in a band with my cousins. I'm the youngest member, so I carry the bags! We practise on Saturdays. We had our first concert last week.\n\nB Carl\nI write stories. None of the magazines want them yet, but I love writing and I want to do it as long as I can. I write two or three times a week, after my homework.\n\nC Rose\nI'm a swimmer, and I train every day before school. I feel fine at home, but before a competition I always think about what might go wrong. My mum tells me to relax.",
+          "question": "Who has no plans to stop doing an activity?",
+          "options": [
+            "Nina",
+            "Carl",
+            "Rose"
+          ],
+          "answer": 1,
+          "explain": "as long as I can = no plans to stop."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: What I do in my free time",
+          "textId": "g5",
+          "text": "A Nina\nI play the guitar in a band with my cousins. I'm the youngest member, so I carry the bags! We practise on Saturdays. We had our first concert last week.\n\nB Carl\nI write stories. None of the magazines want them yet, but I love writing and I want to do it as long as I can. I write two or three times a week, after my homework.\n\nC Rose\nI'm a swimmer, and I train every day before school. I feel fine at home, but before a competition I always think about what might go wrong. My mum tells me to relax.",
+          "question": "Who does an activity with people who are all older?",
+          "options": [
+            "Nina",
+            "Carl",
+            "Rose"
+          ],
+          "answer": 0,
+          "explain": "the youngest member = the others are older."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Liam is 19 and he dances in a hip-hop group. “I'm the youngest member,” he says. “I practise for two hours every day. I miss my friends, but we text each other. Before a show, I think of everything that might go wrong! One day, I may have to do a few hours of teaching to pay the bills, but I want to dance as long as I can.”",
+          "question": "How does Liam feel before a show?",
+          "options": [
+            "happy",
+            "bored",
+            "scared"
+          ],
+          "answer": 2,
+          "explain": "might go wrong = scared."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Liam is 19 and he dances in a hip-hop group. “I'm the youngest member,” he says. “I practise for two hours every day. I miss my friends, but we text each other. Before a show, I think of everything that might go wrong! One day, I may have to do a few hours of teaching to pay the bills, but I want to dance as long as I can.”",
+          "question": "What does Liam say about his friends?",
+          "options": [
+            "He sees them every day.",
+            "He's sad because he can't see them.",
+            "They come to all his shows."
+          ],
+          "answer": 1,
+          "explain": "miss my friends = sad because he can't see them."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Liam is 19 and he dances in a hip-hop group. “I'm the youngest member,” he says. “I practise for two hours every day. I miss my friends, but we text each other. Before a show, I think of everything that might go wrong! One day, I may have to do a few hours of teaching to pay the bills, but I want to dance as long as I can.”",
+          "question": "What do we learn about Liam?",
+          "options": [
+            "The other people in his group are older than him.",
+            "He practises only at weekends.",
+            "He plans to stop dancing soon."
+          ],
+          "answer": 0,
+          "explain": "the youngest member = the others are older. “As long as I can” tells us C is wrong."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "It's ______ to see the sea from our hotel.",
+          "options": [
+            "able",
+            "possible",
+            "available"
+          ],
+          "answer": 1,
+          "explain": "possible – it's possible to do sth. Able needs a person: we are able to."
+        },
+        {
+          "num": 2,
+          "question": "My uncle is the ______ of a hotel. Twenty people work for him.",
+          "options": [
+            "manager",
+            "colleague",
+            "customer"
+          ],
+          "answer": 0,
+          "explain": "manager – manager = the person who runs a hotel or a shop."
+        },
+        {
+          "num": 3,
+          "question": "I've always ______ my own room.",
+          "options": [
+            "hoped",
+            "wanted",
+            "decided"
+          ],
+          "answer": 1,
+          "explain": "wanted – want + noun. Hope needs for or to."
+        },
+        {
+          "num": 4,
+          "question": "You can ______ the colour of your new bike.",
+          "options": [
+            "think",
+            "find",
+            "choose"
+          ],
+          "answer": 2,
+          "explain": "choose – choose sth = take the one you want."
+        },
+        {
+          "num": 5,
+          "question": "He got a job ______ the shelves with books.",
+          "options": [
+            "putting",
+            "adding",
+            "filling"
+          ],
+          "answer": 2,
+          "explain": "filling – fill sth with sth. Put needs on: put books on the shelves."
+        },
+        {
+          "num": 6,
+          "question": "We got bikes so we could ______ the island.",
+          "options": [
+            "look",
+            "ride",
+            "explore"
+          ],
+          "answer": 2,
+          "explain": "explore – explore + a place. Look needs around."
+        },
+        {
+          "num": 7,
+          "question": "My parents ______ a small flat for our holiday.",
+          "options": [
+            "lent",
+            "spent",
+            "rented"
+          ],
+          "answer": 2,
+          "explain": "rented – rent = pay to use a place for some time."
+        },
+        {
+          "num": 8,
+          "question": "This town is very popular ______ young people.",
+          "options": [
+            "with",
+            "for",
+            "of"
+          ],
+          "answer": 0,
+          "explain": "with – popular with sb."
+        },
+        {
+          "num": 9,
+          "question": "Sorry, the hotel is fully ______ until June.",
+          "options": [
+            "paid",
+            "booked",
+            "taken"
+          ],
+          "answer": 1,
+          "explain": "booked – fully booked = no rooms are left."
+        },
+        {
+          "num": 10,
+          "question": "I've got a few jobs to ______ at home today.",
+          "options": [
+            "make",
+            "have",
+            "do"
+          ],
+          "answer": 2,
+          "explain": "do – do a job."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Kelly,",
+        "I'm in Cornwall staying {{1}} my cousin, and we're having {{2}} great holiday. Her house is near the sea, so we {{3}} swimming every morning. There {{4}} lots of other things {{5}} do as well.",
+        "How are you? {{6}} you been on holiday yet? I'll be back home {{7}} Sunday. {{8}} you want to go {{9}} the cinema next week? Please {{10}} me know.",
+        "Tess"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "with",
+          "explain": "stay with sb = live in their home for a short time"
+        },
+        {
+          "num": 2,
+          "answer": "a",
+          "explain": "have a great holiday"
+        },
+        {
+          "num": 3,
+          "answer": "go",
+          "explain": "go swimming. Every morning = present simple."
+        },
+        {
+          "num": 4,
+          "answer": "are",
+          "explain": "there are + a plural noun"
+        },
+        {
+          "num": 5,
+          "answer": "to",
+          "explain": "things to do"
+        },
+        {
+          "num": 6,
+          "answer": "Have",
+          "explain": "Have you been …? It goes with yet."
+        },
+        {
+          "num": 7,
+          "answer": "on",
+          "explain": "on + a day"
+        },
+        {
+          "num": 8,
+          "answer": "Do",
+          "explain": "Do you want to …?"
+        },
+        {
+          "num": 9,
+          "answer": "to",
+          "explain": "go to the cinema"
+        },
+        {
+          "num": 10,
+          "answer": "let",
+          "explain": "let me know = tell me"
+        }
+      ]
+    }
+  ]
+}

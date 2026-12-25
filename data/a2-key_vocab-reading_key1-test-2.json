@@ -1,0 +1,657 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 1 - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Start without me**!",
+            "t": "Don't wait for me.",
+            "qnum": "1C",
+            "explain": "She will come, but she will be late."
+          },
+          {
+            "id": 2,
+            "q": "There's a **student discount**.",
+            "t": "It's cheaper for people at college.",
+            "qnum": "2B",
+            "explain": "discount = you pay less."
+          },
+          {
+            "id": 3,
+            "q": "Can **anyone lend me one**?",
+            "t": "I'm looking for a laptop to use.",
+            "qnum": "3A",
+            "explain": "lend me = I can use it for a short time."
+          },
+          {
+            "id": 4,
+            "q": "It's **£10 each when you buy two**.",
+            "t": "You save money if you get more.",
+            "qnum": "4B",
+            "explain": "The usual price is £25."
+          },
+          {
+            "id": 5,
+            "q": "**Hurry up**!",
+            "t": "We'll miss the start of the film.",
+            "qnum": "5A",
+            "explain": "hurry up = be quick."
+          },
+          {
+            "id": 6,
+            "q": "I can **get tickets for both of us**.",
+            "t": "I'll buy yours too.",
+            "qnum": "6A",
+            "explain": "both of us = you and me."
+          },
+          {
+            "id": 7,
+            "q": "I'll **arrive around 10.20**.",
+            "t": "I'll be there before half past ten.",
+            "qnum": "Text",
+            "explain": "around = about."
+          },
+          {
+            "id": 8,
+            "q": "The café is **open daily**.",
+            "t": "You can go there every day.",
+            "qnum": "Text",
+            "explain": "daily = every day."
+          },
+          {
+            "id": 9,
+            "q": "Mine's **at the repair shop**.",
+            "t": "It isn't working.",
+            "qnum": "Text",
+            "explain": "We repair things that are broken."
+          },
+          {
+            "id": 10,
+            "q": "**You can pay me tomorrow**.",
+            "t": "I don't need the money today.",
+            "qnum": "Text",
+            "explain": "tomorrow, not today."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "**My favourite thing** was the pool.",
+            "t": "I liked it more than tennis.",
+            "qnum": "7B",
+            "explain": "favourite = the thing you like most."
+          },
+          {
+            "id": 12,
+            "q": "I **broke my foot**.",
+            "t": "I had an accident.",
+            "qnum": "8C",
+            "explain": "break your foot = have an accident."
+          },
+          {
+            "id": 13,
+            "q": "It was **hard to be without my family**.",
+            "t": "I missed people at home.",
+            "qnum": "9A",
+            "explain": "hard to be without sb = miss sb."
+          },
+          {
+            "id": 14,
+            "q": "I went back **to do a coaching course**.",
+            "t": "I learned to train players.",
+            "qnum": "10C",
+            "explain": "coach = a person who trains players."
+          },
+          {
+            "id": 15,
+            "q": "He was always **going to other countries**.",
+            "t": "He travelled a lot.",
+            "qnum": "11B",
+            "explain": "In the text: “from one country to another”."
+          },
+          {
+            "id": 16,
+            "q": "**My dad came with me**.",
+            "t": "I moved with someone in my family.",
+            "qnum": "12C",
+            "explain": "Another person moved to Spain too, but alone."
+          },
+          {
+            "id": 17,
+            "q": "I teach children **just starting the game**.",
+            "t": "They've never played before.",
+            "qnum": "13A",
+            "explain": "just starting = haven't played before."
+          },
+          {
+            "id": 18,
+            "q": "I **wasn't earning enough money**.",
+            "t": "My job didn't pay well.",
+            "qnum": "Text",
+            "explain": "earn = get money for your work."
+          },
+          {
+            "id": 19,
+            "q": "**My tennis improved a lot**.",
+            "t": "I became a better player.",
+            "qnum": "Text",
+            "explain": "improve = get better."
+          },
+          {
+            "id": 20,
+            "q": "I **went home for a year**.",
+            "t": "I spent twelve months in my own country.",
+            "qnum": "Text",
+            "explain": "a year = twelve months."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "They were **having a great time**.",
+            "t": "It looked fun.",
+            "qnum": "14A",
+            "explain": "have a great time = enjoy it."
+          },
+          {
+            "id": 22,
+            "q": "He shows it to us **lots of times**.",
+            "t": "He repeats things.",
+            "qnum": "15C",
+            "explain": "lots of times = again and again."
+          },
+          {
+            "id": 23,
+            "q": "I've **made some of my best friends** here.",
+            "t": "I've become close to some people.",
+            "qnum": "16A",
+            "explain": "close = good friends."
+          },
+          {
+            "id": 24,
+            "q": "I **couldn't wait to** dance.",
+            "t": "I was excited.",
+            "qnum": "17C",
+            "explain": "couldn't wait = was very excited."
+          },
+          {
+            "id": 25,
+            "q": "There's **nothing scary about** new things.",
+            "t": "Don't be afraid to try.",
+            "qnum": "18B",
+            "explain": "scary = it makes you afraid."
+          },
+          {
+            "id": 26,
+            "q": "It **didn't cost much**.",
+            "t": "It was quite cheap.",
+            "qnum": "Text",
+            "explain": "not much = only a little money. It wasn't free!"
+          },
+          {
+            "id": 27,
+            "q": "We didn't win, but **it didn't matter**.",
+            "t": "We weren't upset about it.",
+            "qnum": "Text",
+            "explain": "it didn't matter = it wasn't important."
+          },
+          {
+            "id": 28,
+            "q": "I **was really worried** at first.",
+            "t": "I thought it would be too difficult.",
+            "qnum": "Text",
+            "explain": "She was worried about nineteen dances."
+          },
+          {
+            "id": 29,
+            "q": "We all **study different subjects**.",
+            "t": "We aren't in the same class.",
+            "qnum": "Text",
+            "explain": "different = not the same."
+          },
+          {
+            "id": 30,
+            "q": "He **makes sure we're all good at it**.",
+            "t": "He checks that everyone can do it.",
+            "qnum": "Text",
+            "explain": "make sure = check."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "T-shirts are £10 each when you buy two.",
+          "b": "One T-shirt costs £10.",
+          "answer": "D",
+          "explain": "when you buy two = you must buy two of them."
+        },
+        {
+          "num": 2,
+          "a": "I teach children who are just starting English.",
+          "b": "My students have studied English for many years.",
+          "answer": "D",
+          "explain": "just starting = this is new for them."
+        },
+        {
+          "num": 3,
+          "a": "I couldn't wait to start the course.",
+          "b": "I was excited about starting the course.",
+          "answer": "S",
+          "explain": "couldn't wait = was very excited."
+        },
+        {
+          "num": 4,
+          "a": "We didn't win, but it didn't matter.",
+          "b": "We were upset because we didn't win.",
+          "answer": "D",
+          "explain": "it didn't matter = it wasn't important."
+        },
+        {
+          "num": 5,
+          "a": "It didn't cost much to join the club.",
+          "b": "It was free to join the club.",
+          "answer": "D",
+          "explain": "not much = only a little, but you still pay."
+        },
+        {
+          "num": 6,
+          "a": "I've made some of my best friends at this club.",
+          "b": "I've become close to some people at this club.",
+          "answer": "S",
+          "explain": "best friends = people you are close to."
+        },
+        {
+          "num": 7,
+          "a": "I'm busy on Monday, but I'm free the other days.",
+          "b": "I'm free every day.",
+          "answer": "D",
+          "explain": "On Monday, the speaker is busy."
+        },
+        {
+          "num": 8,
+          "a": "It was hard to be without my family.",
+          "b": "I missed my family.",
+          "answer": "S",
+          "explain": "miss sb = feel sad because you are not with them."
+        },
+        {
+          "num": 9,
+          "a": "Our teacher shows us new words lots of times.",
+          "b": "Our teacher repeats new words.",
+          "answer": "S",
+          "explain": "lots of times = again and again = repeat."
+        },
+        {
+          "num": 10,
+          "a": "We'll start the film without you.",
+          "b": "We won't wait for you.",
+          "answer": "S",
+          "explain": "start without sb = not wait for sb."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Luke,\n\nI'm going to be late for football this afternoon. I'll probably arrive around 4.15. Start without me!\n\nAdam",
+          "question": "Adam is telling Luke",
+          "options": [
+            "that he can't come to football today.",
+            "not to wait for him.",
+            "to start football at 4.15."
+          ],
+          "answer": 1,
+          "explain": "start without me = don't wait. 4.15 is when Adam will arrive."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "BOOKSHOP – THIS WEEK ONLY!\n\nNotebooks £2 each when you buy three\n\nUsual price £3",
+          "question": "",
+          "options": [
+            "Notebooks will be £2 each after this week.",
+            "You can buy only three notebooks.",
+            "You can save money if you buy three notebooks."
+          ],
+          "answer": 2,
+          "explain": "£2, not £3 = you save money."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Zoe,\n\nThere are still tickets available for the show on Sunday. I can get tickets for both of us, and you can pay me on Monday.\n\nHolly",
+          "question": "Why did Holly write this message?",
+          "options": [
+            "to offer to buy a ticket for Zoe",
+            "to ask Zoe for money today",
+            "to ask Zoe when the show is"
+          ],
+          "answer": 0,
+          "explain": "I can get tickets for both of us = I'm offering to buy yours. Zoe can pay on Monday, not today."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Max,\n\nMy printer's broken! Could I use yours tonight? If not, do you know anyone who can lend me one?\n\nErin",
+          "question": "Erin wants to",
+          "options": [
+            "repair Max's printer.",
+            "find a printer to use.",
+            "buy a new printer."
+          ],
+          "answer": 1,
+          "explain": "use yours / lend me one = find a printer to use. A repeats the idea of “broken” to trick you."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My sport",
+          "textId": "g5",
+          "text": "A Jade\nI started skiing this winter. My teacher is great because he shows us everything again and again until we can do it. I'm not very good yet, but I love it!\n\nB Kyle\nI play football for my city, so I travel a lot. It's fun, but it's hard to be without my parents and my dog every weekend. I call them every night.\n\nC Amber\nI was a runner, but last year I broke my leg. I couldn't run for six months, so I helped our coach with the younger children. It was great fun.",
+          "question": "Who misses people at home?",
+          "options": [
+            "Jade",
+            "Kyle",
+            "Amber"
+          ],
+          "answer": 1,
+          "explain": "hard to be without my parents = misses them."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My sport",
+          "textId": "g5",
+          "text": "A Jade\nI started skiing this winter. My teacher is great because he shows us everything again and again until we can do it. I'm not very good yet, but I love it!\n\nB Kyle\nI play football for my city, so I travel a lot. It's fun, but it's hard to be without my parents and my dog every weekend. I call them every night.\n\nC Amber\nI was a runner, but last year I broke my leg. I couldn't run for six months, so I helped our coach with the younger children. It was great fun.",
+          "question": "Who had an accident?",
+          "options": [
+            "Jade",
+            "Kyle",
+            "Amber"
+          ],
+          "answer": 2,
+          "explain": "I broke my leg = had an accident."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My sport",
+          "textId": "g5",
+          "text": "A Jade\nI started skiing this winter. My teacher is great because he shows us everything again and again until we can do it. I'm not very good yet, but I love it!\n\nB Kyle\nI play football for my city, so I travel a lot. It's fun, but it's hard to be without my parents and my dog every weekend. I call them every night.\n\nC Amber\nI was a runner, but last year I broke my leg. I couldn't run for six months, so I helped our coach with the younger children. It was great fun.",
+          "question": "Whose teacher repeats things?",
+          "options": [
+            "Jade",
+            "Kyle",
+            "Amber"
+          ],
+          "answer": 0,
+          "explain": "shows us everything again and again = repeats."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Kate is a dance teacher. “When I was 15, I went to live in Manchester so I could go to a dance school there. It was hard to be without my family. Then I broke my leg and I had to stop dancing for a year, so I did a teaching course. Now I teach children who are just starting to dance. It's great fun!”",
+          "question": "At dance school, Kate",
+          "options": [
+            "lived with her parents.",
+            "missed her family.",
+            "taught other students."
+          ],
+          "answer": 1,
+          "explain": "hard to be without my family = missed them."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Kate is a dance teacher. “When I was 15, I went to live in Manchester so I could go to a dance school there. It was hard to be without my family. Then I broke my leg and I had to stop dancing for a year, so I did a teaching course. Now I teach children who are just starting to dance. It's great fun!”",
+          "question": "Why did Kate do a teaching course?",
+          "options": [
+            "Her family asked her to.",
+            "She didn't like dancing.",
+            "She had an accident."
+          ],
+          "answer": 2,
+          "explain": "broke my leg = had an accident. After that she couldn't dance."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Kate is a dance teacher. “When I was 15, I went to live in Manchester so I could go to a dance school there. It was hard to be without my family. Then I broke my leg and I had to stop dancing for a year, so I did a teaching course. Now I teach children who are just starting to dance. It's great fun!”",
+          "question": "Who does Kate teach?",
+          "options": [
+            "students who haven't danced before",
+            "the best young dancers",
+            "children with a broken leg"
+          ],
+          "answer": 0,
+          "explain": "just starting = haven't danced before. C repeats the idea of “broke my leg” to trick you."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "As a child, I ______ my holidays with my grandparents.",
+          "options": [
+            "travelled",
+            "went",
+            "spent"
+          ],
+          "answer": 2,
+          "explain": "spent – spend your holidays + a place. Go needs on: go on holiday."
+        },
+        {
+          "num": 2,
+          "question": "He ______ to learn the piano at the age of six.",
+          "options": [
+            "became",
+            "began",
+            "turned"
+          ],
+          "answer": 1,
+          "explain": "began – begin to do sth."
+        },
+        {
+          "num": 3,
+          "question": "She was one of the ______ people to arrive.",
+          "options": [
+            "early",
+            "first",
+            "soon"
+          ],
+          "answer": 1,
+          "explain": "first – one of the first people to do sth."
+        },
+        {
+          "num": 4,
+          "question": "Our team was very ______ at swimming last year.",
+          "options": [
+            "successful",
+            "interested",
+            "popular"
+          ],
+          "answer": 0,
+          "explain": "successful – successful at sth; interested in sth; popular with sb."
+        },
+        {
+          "num": 5,
+          "question": "She decided to ______ her career at 35.",
+          "options": [
+            "shut",
+            "close",
+            "end"
+          ],
+          "answer": 2,
+          "explain": "end – end your career = stop doing that work."
+        },
+        {
+          "num": 6,
+          "question": "He wrote a book about his ______ in the mountains.",
+          "options": [
+            "experiences",
+            "occupations",
+            "subjects"
+          ],
+          "answer": 0,
+          "explain": "experiences – experiences = things that happened to you."
+        },
+        {
+          "num": 7,
+          "question": "She ______ to work until she was 70.",
+          "options": [
+            "passed",
+            "stayed",
+            "continued"
+          ],
+          "answer": 2,
+          "explain": "continued – continue to do sth = not stop."
+        },
+        {
+          "num": 8,
+          "question": "Everest is the ______ mountain in the world.",
+          "options": [
+            "highest",
+            "longest",
+            "widest"
+          ],
+          "answer": 0,
+          "explain": "highest – high for mountains; long for rivers and roads."
+        },
+        {
+          "num": 9,
+          "question": "At the ______ of 18, he left home.",
+          "options": [
+            "year",
+            "age",
+            "time"
+          ],
+          "answer": 1,
+          "explain": "age – at the age of 18 = when he was 18."
+        },
+        {
+          "num": 10,
+          "question": "My aunt has written ______ books about cooking.",
+          "options": [
+            "several",
+            "much",
+            "lot"
+          ],
+          "answer": 0,
+          "explain": "several – several + a plural noun = some, more than two."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Lily,",
+        "Are you busy {{1}} the moment? {{2}} you remember our chat about going {{3}} the cinema? Well, the new cartoon {{4}} showing at Star Cinema next week. Shall {{5}} go and see it together?",
+        "{{6}} would you like to go? I'm busy {{7}} Monday, {{8}} I'm free the other days. I can buy {{9}} tickets online, so they won't be {{10}} expensive.",
+        "Erin"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "at",
+          "explain": "at the moment = now"
+        },
+        {
+          "num": 2,
+          "answer": "Do",
+          "altAnswers": [
+            "Can"
+          ],
+          "explain": "a question with “remember”"
+        },
+        {
+          "num": 3,
+          "answer": "to",
+          "explain": "go to the cinema"
+        },
+        {
+          "num": 4,
+          "answer": "is",
+          "explain": "the cartoon is showing"
+        },
+        {
+          "num": 5,
+          "answer": "we",
+          "explain": "Shall we …? = Let's …"
+        },
+        {
+          "num": 6,
+          "answer": "When",
+          "explain": "The next sentence is about days, so ask “when”."
+        },
+        {
+          "num": 7,
+          "answer": "on",
+          "explain": "on + a day"
+        },
+        {
+          "num": 8,
+          "answer": "but",
+          "altAnswers": [
+            "though",
+            "although"
+          ],
+          "explain": "two opposite ideas: busy and free"
+        },
+        {
+          "num": 9,
+          "answer": "the",
+          "altAnswers": [
+            "our"
+          ],
+          "explain": "the tickets for this film"
+        },
+        {
+          "num": 10,
+          "answer": "too",
+          "altAnswers": [
+            "very",
+            "so"
+          ],
+          "explain": "too expensive = it costs more than you want to pay"
+        }
+      ]
+    }
+  ]
+}

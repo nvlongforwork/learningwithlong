@@ -1,0 +1,653 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 1 - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "It's **for lessons only**.",
+            "t": "You can't swim without a teacher.",
+            "qnum": "1A",
+            "explain": "only = and nothing else."
+          },
+          {
+            "id": 2,
+            "q": "It's in the library **instead of the hall**.",
+            "t": "We're meeting in a different place.",
+            "qnum": "2B",
+            "explain": "The day is the same, but the place is different."
+          },
+          {
+            "id": 3,
+            "q": "I'll **find out why it's not working**.",
+            "t": "I can check your laptop.",
+            "qnum": "3C",
+            "explain": "find out = look and learn why."
+          },
+          {
+            "id": 4,
+            "q": "**I can't meet you at the café**.",
+            "t": "We need to change our plan.",
+            "qnum": "4A",
+            "explain": "He will still go to the cinema."
+          },
+          {
+            "id": 5,
+            "q": "They're **only available from** the office.",
+            "t": "You can't buy them on the bus.",
+            "qnum": "5A",
+            "explain": "only = not from any other place."
+          },
+          {
+            "id": 6,
+            "q": "Use **the one in the shopping centre**.",
+            "t": "Go to a different car park.",
+            "qnum": "6C",
+            "explain": "the one = the car park."
+          },
+          {
+            "id": 7,
+            "q": "Trips run **twice daily**.",
+            "t": "There are two every day.",
+            "qnum": "Text",
+            "explain": "twice = two times; daily = every day."
+          },
+          {
+            "id": 8,
+            "q": "It's **closed for building work**.",
+            "t": "The builders are busy there now.",
+            "qnum": "Text",
+            "explain": "People can't use it because of the work."
+          },
+          {
+            "id": 9,
+            "q": "I have to **work until 6.00**.",
+            "t": "I'll be in the office this afternoon.",
+            "qnum": "Text",
+            "explain": "until 6.00 = not later than six."
+          },
+          {
+            "id": 10,
+            "q": "See you **just before the film**.",
+            "t": "Let's meet a few minutes early.",
+            "qnum": "Text",
+            "explain": "just before = a short time before."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "**All three of my children** play too.",
+            "t": "My whole family does it.",
+            "qnum": "7B",
+            "explain": "Children are part of the family."
+          },
+          {
+            "id": 12,
+            "q": "She said **I should try a class**.",
+            "t": "She gave me good advice.",
+            "qnum": "8C",
+            "explain": "should = it's a good idea."
+          },
+          {
+            "id": 13,
+            "q": "I was **having a hard time** at work.",
+            "t": "I felt unhappy in my job.",
+            "qnum": "9B",
+            "explain": "a hard time = a difficult time."
+          },
+          {
+            "id": 14,
+            "q": "I've loved photos **since I was a child**.",
+            "t": "I've had this hobby for a long time.",
+            "qnum": "10A",
+            "explain": "since I was a child = for many years."
+          },
+          {
+            "id": 15,
+            "q": "We **go to restaurants together**.",
+            "t": "I've made some new friends.",
+            "qnum": "11C",
+            "explain": "She does things with people from her class."
+          },
+          {
+            "id": 16,
+            "q": "I **was afraid** I wasn't good enough.",
+            "t": "I felt worried.",
+            "qnum": "12A",
+            "explain": "afraid = worried."
+          },
+          {
+            "id": 17,
+            "q": "I learned **when I was still at school**.",
+            "t": "I had lessons as a child.",
+            "qnum": "13B",
+            "explain": "at school = a child."
+          },
+          {
+            "id": 18,
+            "q": "I loved it **from the very first lesson**.",
+            "t": "I enjoyed it immediately.",
+            "qnum": "Text",
+            "explain": "from the first = immediately."
+          },
+          {
+            "id": 19,
+            "q": "I **don't have much time** for hobbies.",
+            "t": "I'm usually very busy.",
+            "qnum": "Text",
+            "explain": "not much time = busy."
+          },
+          {
+            "id": 20,
+            "q": "He bought me a violin **as a present**.",
+            "t": "It was a gift.",
+            "qnum": "Text",
+            "explain": "present = gift."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "There's **always something happening**.",
+            "t": "It's never quiet here.",
+            "qnum": "14A",
+            "explain": "always something happening = always busy."
+          },
+          {
+            "id": 22,
+            "q": "The lessons have **helped me in my career**.",
+            "t": "I'm glad I did them.",
+            "qnum": "15C",
+            "explain": "If something helps you, you are glad you did it."
+          },
+          {
+            "id": 23,
+            "q": "We **prefer to walk**.",
+            "t": "We like going on foot more.",
+            "qnum": "16B",
+            "explain": "walk = go on foot."
+          },
+          {
+            "id": 24,
+            "q": "**I'll never forget it**.",
+            "t": "It was a special experience.",
+            "qnum": "17A",
+            "explain": "We don't forget special things."
+          },
+          {
+            "id": 25,
+            "q": "I **can't wait to explore** new cities.",
+            "t": "I'm excited about seeing new places.",
+            "qnum": "18B",
+            "explain": "can't wait = be excited."
+          },
+          {
+            "id": 26,
+            "q": "I've **lived here all my life**.",
+            "t": "This has always been my home.",
+            "qnum": "Text",
+            "explain": "all my life = since I was born."
+          },
+          {
+            "id": 27,
+            "q": "There's **so much traffic**.",
+            "t": "There are too many cars.",
+            "qnum": "Text",
+            "explain": "traffic = cars and buses on the road."
+          },
+          {
+            "id": 28,
+            "q": "We've **sold lots of tickets**.",
+            "t": "Many people will come to see us.",
+            "qnum": "Text",
+            "explain": "One ticket = one person."
+          },
+          {
+            "id": 29,
+            "q": "I'll be **away from my family**.",
+            "t": "I won't see my parents for months.",
+            "qnum": "Text",
+            "explain": "away from = not with."
+          },
+          {
+            "id": 30,
+            "q": "I **was afraid of the teacher**.",
+            "t": "She was a bit scary.",
+            "qnum": "Text",
+            "explain": "If you are afraid of someone, they are scary."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I've loved drawing since I was a child.",
+          "b": "I have loved drawing for a long time.",
+          "answer": "S",
+          "explain": "since I was a child = for many years."
+        },
+        {
+          "num": 2,
+          "a": "The shopping centre car park is free.",
+          "b": "You must pay to park at the shopping centre.",
+          "answer": "D",
+          "explain": "Here, free = you don't pay."
+        },
+        {
+          "num": 3,
+          "a": "Oliver can't meet us at the café, but he'll see us at the cinema.",
+          "b": "Oliver isn't coming to the cinema.",
+          "answer": "D",
+          "explain": "Oliver can't go to the café, but he is going to the cinema."
+        },
+        {
+          "num": 4,
+          "a": "The pool is open for lessons only.",
+          "b": "Everyone can use the pool today.",
+          "answer": "D",
+          "explain": "only = people with lessons can swim, but other people can't."
+        },
+        {
+          "num": 5,
+          "a": "Tickets are only available from the office.",
+          "b": "You can't buy tickets on the bus.",
+          "answer": "S",
+          "explain": "only from the office = not from any other place."
+        },
+        {
+          "num": 6,
+          "a": "Ryan is having a hard time at school.",
+          "b": "Ryan is enjoying school.",
+          "answer": "D",
+          "explain": "a hard time = a difficult time."
+        },
+        {
+          "num": 7,
+          "a": "You can take a bus, but we prefer to walk.",
+          "b": "We like going on foot more.",
+          "answer": "S",
+          "explain": "walk = go on foot."
+        },
+        {
+          "num": 8,
+          "a": "We're meeting in the hall instead of the library.",
+          "b": "We're meeting in a different place.",
+          "answer": "S",
+          "explain": "instead of = in place of."
+        },
+        {
+          "num": 9,
+          "a": "I didn't play the violin for long.",
+          "b": "I played the violin for many years.",
+          "answer": "D",
+          "explain": "not for long = for a short time."
+        },
+        {
+          "num": 10,
+          "a": "I'll never forget that trip.",
+          "b": "That trip was special for me.",
+          "answer": "S",
+          "explain": "never forget = it was special."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "TENNIS CLUB\n\nWe're meeting in Room 5 this Friday instead of the hall, as there's a concert happening there.",
+          "question": "The tennis club is",
+          "options": [
+            "on a different day this week.",
+            "in a different room this week.",
+            "going to a concert this week."
+          ],
+          "answer": 1,
+          "explain": "instead of the hall = in a different room."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Ryan,\n\nI have to help my mum until 5.30, so I can't meet you at the park. See you at the pool instead.\n\nAlex",
+          "question": "Alex …",
+          "options": [
+            "wants to go to the pool another day.",
+            "will be at the park at 5.30.",
+            "needs to change their plan."
+          ],
+          "answer": 2,
+          "explain": "can't meet … instead = change the plan."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "BOAT TRIPS\n\nTwice daily: 10.00 a.m. and 3.00 p.m.\n\nTickets only available online",
+          "question": "",
+          "options": [
+            "You can't buy a ticket on the boat.",
+            "Each trip takes two hours.",
+            "There is only one trip each day."
+          ],
+          "answer": 0,
+          "explain": "only available online = you can't buy it on the boat. “Twice” means two times, not two hours."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Gran,\n\nDon't throw your phone away! Leave it on the table and I'll see if I can find out why it's not working.\n\nJosh",
+          "question": "Josh is offering to",
+          "options": [
+            "buy a new phone for his gran.",
+            "check his gran's phone.",
+            "phone his gran later."
+          ],
+          "answer": 1,
+          "explain": "find out why it's not working = check it."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A class in my free time",
+          "textId": "g5",
+          "text": "A Chloe\nI've loved drawing since I was four, so last month I joined an art class. The teacher is nice, but the lessons are very long. I don't know the other students yet.\n\nB Dylan\nMy best friend said I should try karate, and he was right! I go twice a week with my dad and my two brothers. We practise together at home too.\n\nC Faith\nI started a drama class last year. It was hard at first, because I forgot my words. After each class, we all go to a café together. I've never laughed so much!",
+          "question": "Who has made some new friends?",
+          "options": [
+            "Chloe",
+            "Dylan",
+            "Faith"
+          ],
+          "answer": 2,
+          "explain": "we all go to a café together = made friends. Chloe doesn't know the other students yet."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A class in my free time",
+          "textId": "g5",
+          "text": "A Chloe\nI've loved drawing since I was four, so last month I joined an art class. The teacher is nice, but the lessons are very long. I don't know the other students yet.\n\nB Dylan\nMy best friend said I should try karate, and he was right! I go twice a week with my dad and my two brothers. We practise together at home too.\n\nC Faith\nI started a drama class last year. It was hard at first, because I forgot my words. After each class, we all go to a café together. I've never laughed so much!",
+          "question": "Who has liked something for a long time?",
+          "options": [
+            "Chloe",
+            "Dylan",
+            "Faith"
+          ],
+          "answer": 0,
+          "explain": "since I was four = for a long time."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A class in my free time",
+          "textId": "g5",
+          "text": "A Chloe\nI've loved drawing since I was four, so last month I joined an art class. The teacher is nice, but the lessons are very long. I don't know the other students yet.\n\nB Dylan\nMy best friend said I should try karate, and he was right! I go twice a week with my dad and my two brothers. We practise together at home too.\n\nC Faith\nI started a drama class last year. It was hard at first, because I forgot my words. After each class, we all go to a café together. I've never laughed so much!",
+          "question": "Who does an activity with people in his family?",
+          "options": [
+            "Chloe",
+            "Dylan",
+            "Faith"
+          ],
+          "answer": 1,
+          "explain": "my dad and my two brothers = people in his family."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I work in a bank, and I've loved singing since I was a child, but I never had lessons,” says Anna. “Last year I was having a hard time in my job, and a friend said I should try a singing class. At first, I was afraid I might not be good enough, but the teacher was very kind. In June, our class sang in a big concert. I'll never forget it!”",
+          "question": "Why did Anna start singing lessons?",
+          "options": [
+            "A friend gave her some advice.",
+            "She wanted to be a singer.",
+            "Her children had lessons too."
+          ],
+          "answer": 0,
+          "explain": "said I should = gave advice."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I work in a bank, and I've loved singing since I was a child, but I never had lessons,” says Anna. “Last year I was having a hard time in my job, and a friend said I should try a singing class. At first, I was afraid I might not be good enough, but the teacher was very kind. In June, our class sang in a big concert. I'll never forget it!”",
+          "question": "How did Anna feel before her first class?",
+          "options": [
+            "bored",
+            "angry",
+            "worried"
+          ],
+          "answer": 2,
+          "explain": "afraid = worried."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I work in a bank, and I've loved singing since I was a child, but I never had lessons,” says Anna. “Last year I was having a hard time in my job, and a friend said I should try a singing class. At first, I was afraid I might not be good enough, but the teacher was very kind. In June, our class sang in a big concert. I'll never forget it!”",
+          "question": "What does Anna say about the concert?",
+          "options": [
+            "She was too afraid to sing.",
+            "It was a special experience.",
+            "Her friend sang with her."
+          ],
+          "answer": 1,
+          "explain": "never forget it = a special experience."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "The rain isn't a ______ for us. We can play inside.",
+          "options": [
+            "trouble",
+            "mistake",
+            "problem"
+          ],
+          "answer": 2,
+          "explain": "problem – a problem. Trouble has no “a”."
+        },
+        {
+          "num": 2,
+          "question": "This app ______ my homework much easier.",
+          "options": [
+            "gets",
+            "has",
+            "makes"
+          ],
+          "answer": 2,
+          "explain": "makes – make sth + adjective: make it easier."
+        },
+        {
+          "num": 3,
+          "question": "We walked a very long ______ this morning.",
+          "options": [
+            "way",
+            "path",
+            "road"
+          ],
+          "answer": 0,
+          "explain": "way – a long way = far."
+        },
+        {
+          "num": 4,
+          "question": "New York is sometimes ______ the “Big Apple”.",
+          "options": [
+            "described",
+            "said",
+            "called"
+          ],
+          "answer": 2,
+          "explain": "called – be called = have this name."
+        },
+        {
+          "num": 5,
+          "question": "It often rains in some ______ of the country.",
+          "options": [
+            "parts",
+            "examples",
+            "things"
+          ],
+          "answer": 0,
+          "explain": "parts – some parts of a country = some places in it."
+        },
+        {
+          "num": 6,
+          "question": "Bikes are often ______ in small streets.",
+          "options": [
+            "put",
+            "used",
+            "done"
+          ],
+          "answer": 1,
+          "explain": "used – be used = people use them."
+        },
+        {
+          "num": 7,
+          "question": "Strong ______ can be dangerous at sea.",
+          "options": [
+            "suns",
+            "winds",
+            "colds"
+          ],
+          "answer": 1,
+          "explain": "winds – strong winds."
+        },
+        {
+          "num": 8,
+          "question": "Camels work ______ they are about 30.",
+          "options": [
+            "since",
+            "for",
+            "until"
+          ],
+          "answer": 2,
+          "explain": "until – until = up to this time."
+        },
+        {
+          "num": 9,
+          "question": "A lorry is a type of ______.",
+          "options": [
+            "transport",
+            "travel",
+            "journey"
+          ],
+          "answer": 0,
+          "explain": "transport – transport = cars, buses, trains and so on."
+        },
+        {
+          "num": 10,
+          "question": "It rained, and ______ of this we stayed at home.",
+          "options": [
+            "because",
+            "so",
+            "but"
+          ],
+          "answer": 0,
+          "explain": "because – because of + noun or this."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Lewis,",
+        "It's my sister's birthday {{1}} week, and I don't know {{2}} to buy her. Have you got {{3}} ideas? She's the same age {{4}} you, and she likes reading. Isla",
+        "Hi Isla,",
+        "Why {{5}} get her a book? I've just read a great story. It was written {{6}} a teacher from Wales. I loved {{7}}, and I think {{8}} sister would like it too. You can buy it {{9}} the bookshop near {{10}} station. Lewis"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "next",
+          "altAnswers": [
+            "this"
+          ],
+          "explain": "next week, this week"
+        },
+        {
+          "num": 2,
+          "answer": "what",
+          "explain": "know what to buy"
+        },
+        {
+          "num": 3,
+          "answer": "any",
+          "altAnswers": [
+            "some"
+          ],
+          "explain": "Have you got any ideas?"
+        },
+        {
+          "num": 4,
+          "answer": "as",
+          "explain": "the same age as"
+        },
+        {
+          "num": 5,
+          "answer": "not",
+          "explain": "Why not + verb = here's a good idea"
+        },
+        {
+          "num": 6,
+          "answer": "by",
+          "explain": "written by + the writer"
+        },
+        {
+          "num": 7,
+          "answer": "it",
+          "explain": "it = the story"
+        },
+        {
+          "num": 8,
+          "answer": "your",
+          "explain": "Isla's sister"
+        },
+        {
+          "num": 9,
+          "answer": "in",
+          "altAnswers": [
+            "at",
+            "from"
+          ],
+          "explain": "in a shop"
+        },
+        {
+          "num": 10,
+          "answer": "the",
+          "explain": "the station: there is only one"
+        }
+      ]
+    }
+  ]
+}

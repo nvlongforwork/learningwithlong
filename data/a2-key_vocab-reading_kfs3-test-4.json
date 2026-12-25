@@ -1,0 +1,654 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS3 - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "They look **exactly like yours**.",
+            "t": "Maybe you've got mine.",
+            "qnum": "1A",
+            "explain": "The two pairs look the same, so she may have his."
+          },
+          {
+            "id": 2,
+            "q": "They're on the same day. **What a shame**!",
+            "t": "I'm sorry, but I'll have to miss one.",
+            "qnum": "2C",
+            "explain": "What a shame! = I'm sorry about that."
+          },
+          {
+            "id": 3,
+            "q": "**Winners decided on** April 25th.",
+            "t": "This is a competition.",
+            "qnum": "3C",
+            "explain": "A competition has winners."
+          },
+          {
+            "id": 4,
+            "q": "**Come back later** to borrow books.",
+            "t": "You can't take any out at the moment.",
+            "qnum": "4B",
+            "explain": "borrow = take out; later = not now."
+          },
+          {
+            "id": 5,
+            "q": "**Wait for me** outside the library.",
+            "t": "This is where I'll meet you.",
+            "qnum": "5A",
+            "explain": "outside the library = the place."
+          },
+          {
+            "id": 6,
+            "q": "Visit again this week and **enter free**.",
+            "t": "You won't have to pay a second time.",
+            "qnum": "6B",
+            "explain": "again = a second time; free = you don't pay."
+          },
+          {
+            "id": 7,
+            "q": "**Mine are missing**.",
+            "t": "I can't find my trainers.",
+            "qnum": "Text",
+            "explain": "missing = you can't find it."
+          },
+          {
+            "id": 8,
+            "q": "**Leave them on the desk**.",
+            "t": "Put the things you're returning here.",
+            "qnum": "Text",
+            "explain": "leave sth somewhere = put it there and go."
+          },
+          {
+            "id": 9,
+            "q": "**Upload your photos** by March 17th.",
+            "t": "Put your pictures on the website.",
+            "qnum": "Text",
+            "explain": "upload = put online."
+          },
+          {
+            "id": 10,
+            "q": "It was **very useful**.",
+            "t": "It helped me a lot.",
+            "qnum": "Text",
+            "explain": "useful = it helps you."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I **ran away** when the cows came near.",
+            "t": "I was frightened of the animals.",
+            "qnum": "7B",
+            "explain": "run away = leave fast because you are afraid."
+          },
+          {
+            "id": 12,
+            "q": "You can **see countryside for miles**.",
+            "t": "There are beautiful views.",
+            "qnum": "8A",
+            "explain": "view = what you can see."
+          },
+          {
+            "id": 13,
+            "q": "Most of the jobs are **quite boring**.",
+            "t": "The work isn't very exciting.",
+            "qnum": "9B",
+            "explain": "boring is the opposite of exciting."
+          },
+          {
+            "id": 14,
+            "q": "It's great to **get them working again**.",
+            "t": "I enjoy repairing machines.",
+            "qnum": "10C",
+            "explain": "get sth working again = repair."
+          },
+          {
+            "id": 15,
+            "q": "Farmers **never get time off**.",
+            "t": "It's hard for them to go on holiday.",
+            "qnum": "11A",
+            "explain": "time off = days when you don't work."
+          },
+          {
+            "id": 16,
+            "q": "They **do too much**, really.",
+            "t": "My parents don't rest enough.",
+            "qnum": "12C",
+            "explain": "too much work = not enough rest."
+          },
+          {
+            "id": 17,
+            "q": "I love **being up before the sun**.",
+            "t": "I'm happy to get out of bed very early.",
+            "qnum": "13B",
+            "explain": "before the sun = very early in the morning."
+          },
+          {
+            "id": 18,
+            "q": "The farm **will be mine** one day.",
+            "t": "My parents are going to give it to me.",
+            "qnum": "Text",
+            "explain": "mine = it belongs to me."
+          },
+          {
+            "id": 19,
+            "q": "It **seems silly now**.",
+            "t": "I don't feel the same way any more.",
+            "qnum": "Text",
+            "explain": "silly = not clever. She isn't afraid now."
+          },
+          {
+            "id": 20,
+            "q": "I want to **continue living** here.",
+            "t": "I don't want to move to a city.",
+            "qnum": "Text",
+            "explain": "continue = not stop."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "It happens **in many countries**.",
+            "t": "Other places have the same problem.",
+            "qnum": "14B",
+            "explain": "many countries = lots of other places."
+          },
+          {
+            "id": 22,
+            "q": "**Their teacher told them** about it.",
+            "t": "They heard about this at school.",
+            "qnum": "15C",
+            "explain": "A teacher works at a school."
+          },
+          {
+            "id": 23,
+            "q": "**If they can do that**, we can too.",
+            "t": "It's possible to do the same here.",
+            "qnum": "16B",
+            "explain": "This is how the girls got the idea for their group."
+          },
+          {
+            "id": 24,
+            "q": "**Journalists wrote** about the group.",
+            "t": "It was in the news.",
+            "qnum": "17B",
+            "explain": "Journalists write news stories."
+          },
+          {
+            "id": 25,
+            "q": "They share **everything they've learnt**.",
+            "t": "They teach others what to do.",
+            "qnum": "18A",
+            "explain": "share what you've learnt = teach."
+          },
+          {
+            "id": 26,
+            "q": "Plastic bags **aren't allowed**.",
+            "t": "You can't use them here.",
+            "qnum": "Text",
+            "explain": "not allowed = you can't do it."
+          },
+          {
+            "id": 27,
+            "q": "They **agreed** it was a good idea.",
+            "t": "Both sisters thought the same.",
+            "qnum": "Text",
+            "explain": "agree = think the same."
+          },
+          {
+            "id": 28,
+            "q": "It **began as a small group**.",
+            "t": "There weren't many people at first.",
+            "qnum": "Text",
+            "explain": "began = at first."
+          },
+          {
+            "id": 29,
+            "q": "They **loved going to** the beach.",
+            "t": "It was one of their favourite places.",
+            "qnum": "Text",
+            "explain": "favourite = you like it very much."
+          },
+          {
+            "id": 30,
+            "q": "They tried to **clean up the beach**.",
+            "t": "They picked up the rubbish.",
+            "qnum": "Text",
+            "explain": "clean up = take away dirty things."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "My parents never get time off.",
+          "b": "It's difficult for my parents to go on holiday.",
+          "answer": "S",
+          "explain": "time off = days when you don't work."
+        },
+        {
+          "num": 2,
+          "a": "When I was little, I always ran away from the cows.",
+          "b": "When I was little, I loved the cows.",
+          "answer": "D",
+          "explain": "run away = leave fast because you are afraid."
+        },
+        {
+          "num": 3,
+          "a": "The party is on the same day as the concert. What a shame!",
+          "b": "I can go to both the party and the concert.",
+          "answer": "D",
+          "explain": "What a shame! = I'm sorry I can't do both."
+        },
+        {
+          "num": 4,
+          "a": "It's a great feeling to get the machines working again.",
+          "b": "I enjoy repairing the machines.",
+          "answer": "S",
+          "explain": "get sth working again = repair."
+        },
+        {
+          "num": 5,
+          "a": "I'm up before the sun every day.",
+          "b": "I get up very early every day.",
+          "answer": "S",
+          "explain": "before the sun = very early."
+        },
+        {
+          "num": 6,
+          "a": "Plastic bags aren't allowed here anymore.",
+          "b": "You can use plastic bags here.",
+          "answer": "D",
+          "explain": "not allowed = you can't do it."
+        },
+        {
+          "num": 7,
+          "a": "Visit again in the next seven days and enter free!",
+          "b": "You must pay again if you come back tomorrow.",
+          "answer": "D",
+          "explain": "enter free = you don't pay again."
+        },
+        {
+          "num": 8,
+          "a": "My shoes look exactly like yours.",
+          "b": "Our shoes look the same.",
+          "answer": "S",
+          "explain": "exactly like = the same."
+        },
+        {
+          "num": 9,
+          "a": "On a farm, you're never bored.",
+          "b": "Life on a farm isn't very exciting.",
+          "answer": "D",
+          "explain": "never bored = it's always interesting."
+        },
+        {
+          "num": 10,
+          "a": "To borrow books, come back later.",
+          "b": "You can't take out books at the moment.",
+          "answer": "S",
+          "explain": "come back later = not now."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Website",
+          "text": "SCHOOL PHOTO PAGE\n\nUpload your best photo by 10th May\n\nWinners decided on 1st June – free to enter",
+          "question": "This message gives information about",
+          "options": [
+            "a competition.",
+            "a photography lesson.",
+            "an exhibition."
+          ],
+          "answer": 0,
+          "explain": "Winners and enter tell you it's a competition."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "CITY ZOO\n\nTickets £10\n\nVisit again in the next 5 days and enter free!",
+          "question": "",
+          "options": [
+            "The zoo is free for everyone this week.",
+            "If you come back soon, you won't pay a second time.",
+            "Tickets are cheaper for groups of five."
+          ],
+          "answer": 1,
+          "explain": "visit again and enter free = not pay a second time."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Ella,\n\nI've got your blue umbrella. Wait for me outside the music room at 4 o'clock and I'll give it back. Thanks!\n\nGrace",
+          "question": "Grace is letting Ella know",
+          "options": [
+            "when the music lesson starts.",
+            "that she needs an umbrella.",
+            "where to meet her."
+          ],
+          "answer": 2,
+          "explain": "outside the music room = where to meet."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Josh,\n\nThe school concert is on the same day as my cousin's wedding! I've spoken to Mum, but there's nothing we can do. What a shame!\n\nNina",
+          "question": "How does Nina feel?",
+          "options": [
+            "sorry that she can't go to the concert",
+            "worried about singing in the concert",
+            "angry with her cousin"
+          ],
+          "answer": 0,
+          "explain": "What a shame! = I'm sorry about that."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: How I help my family",
+          "textId": "g5",
+          "text": "A Reuben\nMy uncle's car is very old and it often breaks. I love helping him, and it's a great feeling when we get it working again. We always listen to music too.\n\nB Skye\nI take our dog out at 5.30 every morning. I love being up before the sun, because the streets are so quiet then. After that, I have a big breakfast!\n\nC Miles\nMy mum's a nurse, and she never gets time off at weekends. So I cook dinner on Saturdays. At first it was quite boring, but now I really enjoy it.",
+          "question": "Who gets up early in the morning?",
+          "options": [
+            "Reuben",
+            "Skye",
+            "Miles"
+          ],
+          "answer": 1,
+          "explain": "up before the sun = early in the morning."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: How I help my family",
+          "textId": "g5",
+          "text": "A Reuben\nMy uncle's car is very old and it often breaks. I love helping him, and it's a great feeling when we get it working again. We always listen to music too.\n\nB Skye\nI take our dog out at 5.30 every morning. I love being up before the sun, because the streets are so quiet then. After that, I have a big breakfast!\n\nC Miles\nMy mum's a nurse, and she never gets time off at weekends. So I cook dinner on Saturdays. At first it was quite boring, but now I really enjoy it.",
+          "question": "Who has a parent who works at weekends?",
+          "options": [
+            "Reuben",
+            "Skye",
+            "Miles"
+          ],
+          "answer": 2,
+          "explain": "never gets time off at weekends = works at weekends."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: How I help my family",
+          "textId": "g5",
+          "text": "A Reuben\nMy uncle's car is very old and it often breaks. I love helping him, and it's a great feeling when we get it working again. We always listen to music too.\n\nB Skye\nI take our dog out at 5.30 every morning. I love being up before the sun, because the streets are so quiet then. After that, I have a big breakfast!\n\nC Miles\nMy mum's a nurse, and she never gets time off at weekends. So I cook dinner on Saturdays. At first it was quite boring, but now I really enjoy it.",
+          "question": "Who likes repairing something?",
+          "options": [
+            "Reuben",
+            "Skye",
+            "Miles"
+          ],
+          "answer": 0,
+          "explain": "get it working again = repair it."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I love living on our farm,” says Finn. “From my bedroom window, you can see green hills for miles. I'm up before the sun every day to feed the ducks. When I was little, I always ran away when the cows came near me, but now I like them! My parents never get time off because the animals need them. They do too much, so I try to help when I can.”",
+          "question": "What does Finn do early every morning?",
+          "options": [
+            "rides his bike",
+            "gives food to some birds",
+            "walks in the hills"
+          ],
+          "answer": 1,
+          "explain": "up before the sun = early; feed the ducks = give food to some birds."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I love living on our farm,” says Finn. “From my bedroom window, you can see green hills for miles. I'm up before the sun every day to feed the ducks. When I was little, I always ran away when the cows came near me, but now I like them! My parents never get time off because the animals need them. They do too much, so I try to help when I can.”",
+          "question": "What does Finn say about cows?",
+          "options": [
+            "He's still afraid of them.",
+            "He thinks they're boring.",
+            "He was frightened of them in the past."
+          ],
+          "answer": 2,
+          "explain": "ran away when I was little = frightened in the past. Now he likes them."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I love living on our farm,” says Finn. “From my bedroom window, you can see green hills for miles. I'm up before the sun every day to feed the ducks. When I was little, I always ran away when the cows came near me, but now I like them! My parents never get time off because the animals need them. They do too much, so I try to help when I can.”",
+          "question": "What does Finn say about his parents?",
+          "options": [
+            "They work too hard.",
+            "They often go on holiday.",
+            "They want to sell the farm."
+          ],
+          "answer": 0,
+          "explain": "do too much = work too hard. They never get time off, so B is wrong."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "It may be the best beach ______ in the world.",
+          "options": [
+            "everywhere",
+            "somewhere",
+            "anywhere"
+          ],
+          "answer": 2,
+          "explain": "anywhere – the best … anywhere = there isn't a better one in any place."
+        },
+        {
+          "num": 2,
+          "question": "The road is very dangerous. For this ______, we don't cycle there.",
+          "options": [
+            "fact",
+            "reason",
+            "answer"
+          ],
+          "answer": 1,
+          "explain": "reason – for this reason = that's why."
+        },
+        {
+          "num": 3,
+          "question": "You aren't ______ to swim in this lake.",
+          "options": [
+            "allowed",
+            "liked",
+            "agreed"
+          ],
+          "answer": 0,
+          "explain": "allowed – be allowed to do sth = you can do it."
+        },
+        {
+          "num": 4,
+          "question": "If you ______ to come, please call me.",
+          "options": [
+            "think",
+            "suppose",
+            "decide"
+          ],
+          "answer": 2,
+          "explain": "decide – decide to do sth."
+        },
+        {
+          "num": 5,
+          "question": "The walk will ______ you two hours.",
+          "options": [
+            "spend",
+            "take",
+            "need"
+          ],
+          "answer": 1,
+          "explain": "take – take sb + time. A person spends time, but a walk takes time."
+        },
+        {
+          "num": 6,
+          "question": "It's ______ to see the sea from this hill.",
+          "options": [
+            "able",
+            "available",
+            "possible"
+          ],
+          "answer": 2,
+          "explain": "possible – it's possible to do sth = you can do it."
+        },
+        {
+          "num": 7,
+          "question": "Be careful! The lake is 80 metres ______.",
+          "options": [
+            "tall",
+            "deep",
+            "high"
+          ],
+          "answer": 1,
+          "explain": "deep – deep = a long way from the top to the bottom of the water."
+        },
+        {
+          "num": 8,
+          "question": "You can see all the ______ to the bottom.",
+          "options": [
+            "way",
+            "road",
+            "street"
+          ],
+          "answer": 0,
+          "explain": "way – all the way to = from here to the end."
+        },
+        {
+          "num": 9,
+          "question": "There are no roads ______ the lake, so we walked.",
+          "options": [
+            "at",
+            "on",
+            "to"
+          ],
+          "answer": 2,
+          "explain": "to – a road to a place."
+        },
+        {
+          "num": 10,
+          "question": "My name was ______ to me by my grandmother.",
+          "options": [
+            "put",
+            "given",
+            "done"
+          ],
+          "answer": 1,
+          "explain": "given – give sb a name."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Lucas,",
+        "{{1}} you free any day next week? I haven't finished my art project, so my dad has offered to take me {{2}} the new museum. Do you want {{3}} come? I'm free on Tuesday {{4}} Friday. {{5}} about you? Owen",
+        "Hi Owen,",
+        "That's {{6}} great idea! I'd love to come {{7}} you and your dad. I'm free {{8}} Friday. {{9}} you give me your dad's phone number? My mum wants to talk to him {{10}} the plans. Lucas"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "Are",
+          "explain": "Are you free?"
+        },
+        {
+          "num": 2,
+          "answer": "to",
+          "explain": "take sb to a place"
+        },
+        {
+          "num": 3,
+          "answer": "to",
+          "explain": "want to do sth"
+        },
+        {
+          "num": 4,
+          "answer": "and",
+          "altAnswers": [
+            "or"
+          ],
+          "explain": "Tuesday and Friday = the two days"
+        },
+        {
+          "num": 5,
+          "answer": "What",
+          "altAnswers": [
+            "How"
+          ],
+          "explain": "What about you?"
+        },
+        {
+          "num": 6,
+          "answer": "a",
+          "explain": "a great idea"
+        },
+        {
+          "num": 7,
+          "answer": "with",
+          "explain": "come with sb"
+        },
+        {
+          "num": 8,
+          "answer": "on",
+          "explain": "on + a day"
+        },
+        {
+          "num": 9,
+          "answer": "Can",
+          "altAnswers": [
+            "Will",
+            "Could",
+            "Would"
+          ],
+          "explain": "asking sb to do sth"
+        },
+        {
+          "num": 10,
+          "answer": "about",
+          "explain": "talk to sb about sth"
+        }
+      ]
+    }
+  ]
+}

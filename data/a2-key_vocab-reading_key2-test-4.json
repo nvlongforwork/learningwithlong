@@ -1,0 +1,649 @@
+{
+  "type": "vocab-sequence",
+  "title": "Key 2 - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Can you **stop somewhere** on your way?",
+            "t": "Please buy something for me.",
+            "qnum": "1C",
+            "explain": "She needs milk, so he must stop at a shop."
+          },
+          {
+            "id": 2,
+            "q": "Let's meet **a bit earlier**.",
+            "t": "I want to change the time.",
+            "qnum": "2A",
+            "explain": "The place is the same (usual meeting place)."
+          },
+          {
+            "id": 3,
+            "q": "It's free, but **guests** pay £5.",
+            "t": "Some people must pay.",
+            "qnum": "3C",
+            "explain": "Students don't pay, but guests do."
+          },
+          {
+            "id": 4,
+            "q": "You can **pay a bit for petrol**.",
+            "t": "Let's share the cost of driving.",
+            "qnum": "4A",
+            "explain": "petrol = what a car needs to go."
+          },
+          {
+            "id": 5,
+            "q": "**Be careful of ice** on the platforms.",
+            "t": "You might fall.",
+            "qnum": "5B",
+            "explain": "It's easy to fall on ice."
+          },
+          {
+            "id": 6,
+            "q": "**Any ideas for** Frank's present?",
+            "t": "Can you give me some advice?",
+            "qnum": "6B",
+            "explain": "Any ideas? = Please help me think."
+          },
+          {
+            "id": 7,
+            "q": "**We're out of milk**.",
+            "t": "There isn't any in the kitchen.",
+            "qnum": "Text",
+            "explain": "be out of sth = have no more of it."
+          },
+          {
+            "id": 8,
+            "q": "**Trains are working as usual**.",
+            "t": "They aren't late today.",
+            "qnum": "5A",
+            "explain": "as usual = in the normal way. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 9,
+            "q": "**Food included**.",
+            "t": "You don't need to buy lunch.",
+            "qnum": "Text",
+            "explain": "included = it is in the price."
+          },
+          {
+            "id": 10,
+            "q": "**Parking's free**.",
+            "t": "You can leave your car for no money.",
+            "qnum": "Text",
+            "explain": "Here, free = you don't pay."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "Schools **should offer music lessons**.",
+            "t": "There isn't enough music in schools.",
+            "qnum": "7C",
+            "explain": "should offer more = there aren't enough now."
+          },
+          {
+            "id": 12,
+            "q": "**The only music there** was jazz.",
+            "t": "We never listened to other kinds.",
+            "qnum": "8B",
+            "explain": "only = and nothing else."
+          },
+          {
+            "id": 13,
+            "q": "I **discuss things** on the internet.",
+            "t": "I share ideas with people online.",
+            "qnum": "9C",
+            "explain": "discuss = talk about, share ideas."
+          },
+          {
+            "id": 14,
+            "q": "It's **important for everyone to go**.",
+            "t": "People should see a concert.",
+            "qnum": "10A",
+            "explain": "important = they should do it."
+          },
+          {
+            "id": 15,
+            "q": "My mother **bought me a guitar**.",
+            "t": "I was given one.",
+            "qnum": "11B",
+            "explain": "bought me = gave me."
+          },
+          {
+            "id": 16,
+            "q": "I'm **taking classes there**.",
+            "t": "I'm studying at university.",
+            "qnum": "12C",
+            "explain": "take classes = study."
+          },
+          {
+            "id": 17,
+            "q": "My parents **couldn't believe it**.",
+            "t": "They were surprised.",
+            "qnum": "13B",
+            "explain": "couldn't believe it = were surprised."
+          },
+          {
+            "id": 18,
+            "q": "I've **finished university**.",
+            "t": "I'm not a student now.",
+            "qnum": "Text",
+            "explain": "finish = come to the end of it."
+          },
+          {
+            "id": 19,
+            "q": "I'm **still learning new things**.",
+            "t": "I don't know everything yet.",
+            "qnum": "Text",
+            "explain": "still = now, as before."
+          },
+          {
+            "id": 20,
+            "q": "I was **lucky to be able to** have lessons.",
+            "t": "Not every child can do this.",
+            "qnum": "Text",
+            "explain": "lucky = something good happened to you."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "He loved **learning about the past**.",
+            "t": "He was interested in history.",
+            "qnum": "14A",
+            "explain": "the past = history."
+          },
+          {
+            "id": 22,
+            "q": "It **makes a loud noise** near metal.",
+            "t": "This is how the machine works.",
+            "qnum": "15B",
+            "explain": "The text explains the equipment."
+          },
+          {
+            "id": 23,
+            "q": "I felt **they might be really old**.",
+            "t": "I thought they looked interesting.",
+            "qnum": "16A",
+            "explain": "Old things can be interesting."
+          },
+          {
+            "id": 24,
+            "q": "They **used the pieces as money**.",
+            "t": "People bought things with them.",
+            "qnum": "17C",
+            "explain": "We use money to buy and sell."
+          },
+          {
+            "id": 25,
+            "q": "Now **other people can see them** too.",
+            "t": "I'm happy to share them.",
+            "qnum": "18B",
+            "explain": "share = let other people have or see it."
+          },
+          {
+            "id": 26,
+            "q": "We found **200 more pieces that day**.",
+            "t": "It didn't take long to find a lot.",
+            "qnum": "16B",
+            "explain": "that day = in one day. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 27,
+            "q": "We were **a bit bored**.",
+            "t": "Nothing interesting was happening.",
+            "qnum": "Text",
+            "explain": "bored = not interested."
+          },
+          {
+            "id": 28,
+            "q": "He **didn't find much** at first.",
+            "t": "He got only a few things.",
+            "qnum": "Text",
+            "explain": "not much = only a little."
+          },
+          {
+            "id": 29,
+            "q": "They're **almost two thousand years old**.",
+            "t": "They were made very long ago.",
+            "qnum": "Text",
+            "explain": "almost = nearly."
+          },
+          {
+            "id": 30,
+            "q": "It was **really exciting to see** them.",
+            "t": "I loved looking at them.",
+            "qnum": "Text",
+            "explain": "exciting = it makes you feel happy and interested."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "The picnic is free for students. Guests pay £5.",
+          "b": "Everyone must pay for the picnic.",
+          "answer": "D",
+          "explain": "Students don't have to pay."
+        },
+        {
+          "num": 2,
+          "a": "He has always loved learning about the past.",
+          "b": "He is interested in history.",
+          "answer": "S",
+          "explain": "the past = history."
+        },
+        {
+          "num": 3,
+          "a": "Emily has finished university.",
+          "b": "Emily is studying at university now.",
+          "answer": "D",
+          "explain": "has finished = she isn't a student now."
+        },
+        {
+          "num": 4,
+          "a": "We're out of bread.",
+          "b": "We don't have any bread.",
+          "answer": "S",
+          "explain": "be out of sth = have no more of it."
+        },
+        {
+          "num": 5,
+          "a": "My parents couldn't believe it when I won.",
+          "b": "My parents were surprised when I won.",
+          "answer": "S",
+          "explain": "couldn't believe it = were surprised."
+        },
+        {
+          "num": 6,
+          "a": "If you pay a bit for petrol, I'll take you to work.",
+          "b": "I want you to share the cost of driving.",
+          "answer": "S",
+          "explain": "pay a bit = share the cost."
+        },
+        {
+          "num": 7,
+          "a": "The trains are working as usual.",
+          "b": "The trains have stopped today.",
+          "answer": "D",
+          "explain": "as usual = in the normal way."
+        },
+        {
+          "num": 8,
+          "a": "Any ideas for Mum's present?",
+          "b": "Can you give me some advice about Mum's present?",
+          "answer": "S",
+          "explain": "Any ideas? = Please give me some advice."
+        },
+        {
+          "num": 9,
+          "a": "The only music in our house was jazz.",
+          "b": "We often listened to pop music at home.",
+          "answer": "D",
+          "explain": "only = and no other kind of music."
+        },
+        {
+          "num": 10,
+          "a": "Let's meet at our usual place, but a bit earlier.",
+          "b": "Let's meet at a different place.",
+          "answer": "D",
+          "explain": "usual place = the same place as always."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Leo,\n\nWe're out of eggs, and I need some to make a cake tonight. Can you stop somewhere on your way home?\n\nMum",
+          "question": "Leo's mum",
+          "options": [
+            "is asking Leo to buy something.",
+            "wants Leo to make a cake.",
+            "is telling Leo not to be late."
+          ],
+          "answer": 0,
+          "explain": "out of eggs, stop somewhere = buy something."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "SCHOOL SUMMER PARTY\n\nSaturday 3 p.m., school garden (hall if raining)\n\nStudents free, guests £3",
+          "question": "",
+          "options": [
+            "Everyone must pay to go to the party.",
+            "The party won't happen if it rains.",
+            "Some people have to pay to go to the party."
+          ],
+          "answer": 2,
+          "explain": "guests £3 = some people pay. B: if it rains, the party is in the hall."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Ruby,\n\nAny ideas for Grandma's birthday present? I can get something at the market on my way to her house on Sunday.\n\nAlice",
+          "question": "Alice is",
+          "options": [
+            "inviting Ruby to a party.",
+            "asking Ruby for some advice.",
+            "asking Ruby to buy a present."
+          ],
+          "answer": 1,
+          "explain": "Any ideas …? = asking for advice. Alice will buy the present herself."
+        },
+        {
+          "num": 4,
+          "textType": "Notice",
+          "text": "LAKE PARK\n\nBe careful! Ice on all paths today\n\nCafé and boat house open as usual",
+          "question": "What is the problem today?",
+          "options": [
+            "People might fall.",
+            "The café is closed.",
+            "There are no boats."
+          ],
+          "answer": 0,
+          "explain": "ice on all paths = people might fall. Open as usual = the café and the boats are OK."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: Music and me",
+          "textId": "g5",
+          "text": "A Harvey\nMy dad bought me a piano for my tenth birthday, and I started lessons the next day. I'm not very good yet, but I'm getting better. I practise after dinner.\n\nB Molly\nI sing in the school choir. Last month I came first in a singing competition! My mum and dad couldn't believe it, because I never sing at home.\n\nC Theo\nI write my own songs, and I love using the internet to talk about them with other musicians. Some of them live in Canada and Japan. I learned the guitar online too.",
+          "question": "Who shares ideas about music with people online?",
+          "options": [
+            "Harvey",
+            "Molly",
+            "Theo"
+          ],
+          "answer": 2,
+          "explain": "using the internet to talk about them = shares ideas online."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: Music and me",
+          "textId": "g5",
+          "text": "A Harvey\nMy dad bought me a piano for my tenth birthday, and I started lessons the next day. I'm not very good yet, but I'm getting better. I practise after dinner.\n\nB Molly\nI sing in the school choir. Last month I came first in a singing competition! My mum and dad couldn't believe it, because I never sing at home.\n\nC Theo\nI write my own songs, and I love using the internet to talk about them with other musicians. Some of them live in Canada and Japan. I learned the guitar online too.",
+          "question": "Whose parents were surprised?",
+          "options": [
+            "Harvey",
+            "Molly",
+            "Theo"
+          ],
+          "answer": 1,
+          "explain": "couldn't believe it = were surprised."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: Music and me",
+          "textId": "g5",
+          "text": "A Harvey\nMy dad bought me a piano for my tenth birthday, and I started lessons the next day. I'm not very good yet, but I'm getting better. I practise after dinner.\n\nB Molly\nI sing in the school choir. Last month I came first in a singing competition! My mum and dad couldn't believe it, because I never sing at home.\n\nC Theo\nI write my own songs, and I love using the internet to talk about them with other musicians. Some of them live in Canada and Japan. I learned the guitar online too.",
+          "question": "Who was given an instrument?",
+          "options": [
+            "Harvey",
+            "Molly",
+            "Theo"
+          ],
+          "answer": 0,
+          "explain": "My dad bought me a piano = was given one."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“When I was a child, the only music in our house was pop music on the radio,” says Nathan. “Then, when I was ten, I heard a piano concert on a school trip. I loved it, and my grandfather bought me a piano and paid for lessons. My parents couldn't believe it when I came first in a competition! In my opinion, more schools should offer music lessons.”",
+          "question": "Nathan started learning the piano",
+          "options": [
+            "before he went to school.",
+            "after he won a competition.",
+            "after he was given one."
+          ],
+          "answer": 2,
+          "explain": "my grandfather bought me a piano = he was given one."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“When I was a child, the only music in our house was pop music on the radio,” says Nathan. “Then, when I was ten, I heard a piano concert on a school trip. I loved it, and my grandfather bought me a piano and paid for lessons. My parents couldn't believe it when I came first in a competition! In my opinion, more schools should offer music lessons.”",
+          "question": "How did Nathan's parents feel when he won?",
+          "options": [
+            "angry",
+            "surprised",
+            "bored"
+          ],
+          "answer": 1,
+          "explain": "couldn't believe it = surprised."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“When I was a child, the only music in our house was pop music on the radio,” says Nathan. “Then, when I was ten, I heard a piano concert on a school trip. I loved it, and my grandfather bought me a piano and paid for lessons. My parents couldn't believe it when I came first in a competition! In my opinion, more schools should offer music lessons.”",
+          "question": "What does Nathan think?",
+          "options": [
+            "Schools should teach more music.",
+            "Pop music is better than piano music.",
+            "Children shouldn't listen to the radio."
+          ],
+          "answer": 0,
+          "explain": "more schools should offer music lessons = teach more music."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "My mum ______ me how to cook.",
+          "options": [
+            "learned",
+            "studied",
+            "taught"
+          ],
+          "answer": 2,
+          "explain": "taught – teach sb (how) to do sth. The student learns or studies."
+        },
+        {
+          "num": 2,
+          "question": "My grandfather loves ______ stories.",
+          "options": [
+            "telling",
+            "saying",
+            "talking"
+          ],
+          "answer": 0,
+          "explain": "telling – tell stories."
+        },
+        {
+          "num": 3,
+          "question": "Music is an important ______ of my life.",
+          "options": [
+            "thing",
+            "piece",
+            "part"
+          ],
+          "answer": 2,
+          "explain": "part – an important part of sth."
+        },
+        {
+          "num": 4,
+          "question": "After ______ her homework, she went out to play.",
+          "options": [
+            "closing",
+            "finishing",
+            "returning"
+          ],
+          "answer": 1,
+          "explain": "finishing – after + -ing."
+        },
+        {
+          "num": 5,
+          "question": "I enjoy most sports, ______ volleyball.",
+          "options": [
+            "usually",
+            "really",
+            "especially"
+          ],
+          "answer": 2,
+          "explain": "especially – especially = more than the others."
+        },
+        {
+          "num": 6,
+          "question": "She has ______ many international prizes.",
+          "options": [
+            "won",
+            "made",
+            "taken"
+          ],
+          "answer": 0,
+          "explain": "won – win a prize."
+        },
+        {
+          "num": 7,
+          "question": "When she was ______ up, her parents told her stories.",
+          "options": [
+            "coming",
+            "growing",
+            "moving"
+          ],
+          "answer": 1,
+          "explain": "growing – grow up = become an adult."
+        },
+        {
+          "num": 8,
+          "question": "He went to university to ______ English.",
+          "options": [
+            "study",
+            "know",
+            "spend"
+          ],
+          "answer": 0,
+          "explain": "study – study a subject."
+        },
+        {
+          "num": 9,
+          "question": "It's a well-______ film all over the world.",
+          "options": [
+            "seen",
+            "liked",
+            "known"
+          ],
+          "answer": 2,
+          "explain": "known – well-known = famous."
+        },
+        {
+          "num": 10,
+          "question": "I spend a lot of my free ______ reading.",
+          "options": [
+            "day",
+            "time",
+            "hour"
+          ],
+          "answer": 1,
+          "explain": "time – free time = when you don't work or study."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Matt,",
+        "I'm trying {{1}} start a football team at school. Are you interested {{2}} joining it? Football is {{3}} excellent way to get exercise, and it can also be a {{4}} of fun.",
+        "Mr Hunt says he will be {{5}} coach, but only {{6}} we can get enough players. We'll probably practise once or twice {{7}} week. {{8}} you know any other students we can ask? Let {{9}} know as soon {{10}} possible!",
+        "Kyle"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "to",
+          "explain": "try to do sth"
+        },
+        {
+          "num": 2,
+          "answer": "in",
+          "explain": "interested in + -ing"
+        },
+        {
+          "num": 3,
+          "answer": "an",
+          "explain": "an + a, e, i, o, u: an excellent way"
+        },
+        {
+          "num": 4,
+          "answer": "lot",
+          "altAnswers": [
+            "load"
+          ],
+          "explain": "a lot of fun"
+        },
+        {
+          "num": 5,
+          "answer": "our",
+          "explain": "the coach of our team"
+        },
+        {
+          "num": 6,
+          "answer": "if",
+          "altAnswers": [
+            "when"
+          ],
+          "explain": "only if = not in any other case"
+        },
+        {
+          "num": 7,
+          "answer": "a",
+          "explain": "twice a week"
+        },
+        {
+          "num": 8,
+          "answer": "Do",
+          "explain": "Do you know …?"
+        },
+        {
+          "num": 9,
+          "answer": "me",
+          "explain": "let me know = tell me"
+        },
+        {
+          "num": 10,
+          "answer": "as",
+          "explain": "as soon as possible"
+        }
+      ]
+    }
+  ]
+}
