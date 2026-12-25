@@ -4383,13 +4383,33 @@ function resultPopup(correct, total, onRetry) {
             + (dictStudent['class'] ? '<span style="color:#94a3b8">|</span><span style="color:#64748b">' + esc(dictStudent['class']) + '</span>' : '')
             + '</div>';
     }
+    // Level, topic and exercise type of this attempt
+    var infoRows = [
+        ['fa-layer-group', 'C\u1EA5p \u0111\u1ED9', dictCurrentLevel],
+        ['fa-tag', 'Topic', dictCurrentTopic],
+        ['fa-puzzle-piece', 'D\u1EA1ng b\u00E0i', dictCurrentActivity]
+    ].filter(function(r) { return r[2]; });
+    var infoHtml = infoRows.length ? '<div class="dict-result-info" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:20px">'
+        + infoRows.map(function(r) {
+            return '<div style="display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:12px;background:' + color + '14;border:2px solid ' + color + '40;font-size:20px">'
+                + '<i class="fa-solid ' + r[0] + '" style="color:' + color + '"></i>'
+                + '<span style="color:#64748b">' + r[1] + ':</span>'
+                + '<span style="font-weight:700;color:#1e293b">' + esc(r[2]) + '</span></div>';
+        }).join('') + '</div>' : '';
+    // Pass mark 90%
+    var passed = pct >= 90;
+    var passHtml = '<div class="dict-result-verdict" style="display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding:12px 32px;border-radius:999px;font-size:36px;font-weight:800;'
+        + (passed ? 'background:#dcfce7;color:#15803d;border:3px solid #86efac' : 'background:#ffedd5;color:#c2410c;border:3px solid #fdba74') + '">'
+        + '<i class="fa-solid ' + (passed ? 'fa-circle-check' : 'fa-rotate-right') + '"></i>' + (passed ? 'You Passed' : 'Try Again') + '</div>';
     Swal.fire({
         html: '<div style="text-align:center;padding:36px 0">'
             + studentHtml
+            + infoHtml
             + '<div style="font-size:120px;margin-bottom:12px">' + emoji + '</div>'
             + '<div style="font-size:54px;margin-bottom:18px">' + stars + '</div>'
             + '<div style="font-size:60px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
             + '<div style="font-size:52px;font-weight:800;color:' + barColor + ';margin-top:12px">' + pct + '%</div>'
+            + passHtml
             + '<div style="font-size:28px;color:#94a3b8;margin-top:4px">\u0110\u00FAng ' + correct + ' / Sai ' + (total - correct) + '</div>'
             + '<div style="font-size:30px;color:#94a3b8;margin-top:8px"><i class="fa-solid fa-clock mr-2"></i>' + timeStr + '</div>'
             + '<div style="width:100%;height:24px;background:#e2e8f0;border-radius:99px;margin-top:30px;overflow:hidden">'
