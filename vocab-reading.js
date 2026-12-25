@@ -180,7 +180,7 @@
             const left = gr.filter(p => !state.done[p.id]).length;
             const on = k === g;
             return '<button class="vs-tab" data-k="' + k + '" style="border-radius:14px;padding:8px 18px;font-weight:800;font-size:20px;cursor:pointer;border:2px solid ' + (on ? color() : '#cbd5e1') + ';background:' + (on ? color() : 'white') + ';color:' + (on ? 'white' : '#334155') + '">Phần ' + (k + 1) + (left ? ' · còn ' + left : ' ✓') + '</button>';
-        }).join('') + '<div style="margin-left:auto;align-self:center;color:#64748b">Số lần sai: <b id="vs-mist" style="color:#dc2626">' + state.mistakes + '</b></div></div>';
+        }).join('') + '<div style="margin-left:auto;align-self:center;color:#64748b">Số lần sai: <b id="vs-mist" style="color:#dc2626">' + state.mistakes + '</b> <span style="color:#94a3b8">(3 lần = 1 câu sai)</span></div></div>';
         if (!remaining) {
             html += '<div style="background:#dcfce7;border-radius:20px;padding:24px;text-align:center;color:#15803d;font-weight:800;font-size:24px">✓ Xong phần ' + (g + 1) + '!'
                 + (totalLeft ? ' Chuyển sang phần còn lại để làm tiếp.' : '') + '</div>';
@@ -222,7 +222,7 @@
                 state.mistakes++;
                 document.getElementById('vs-mist').textContent = state.mistakes;
                 [leftBtn, rightBtn].forEach(x => { x.style.background = '#fee2e2'; x.style.borderColor = '#ef4444'; x.style.animation = 'vsShake .4s'; });
-                document.getElementById('vs-feedback').innerHTML = '<div style="background:#fef2f2;border:2px solid #fca5a5;border-radius:16px;padding:12px 16px;color:#b91c1c;font-weight:700">✗ Chưa đúng – hai cụm này không cùng nghĩa. Lần sai này vẫn được tính.</div>';
+                document.getElementById('vs-feedback').innerHTML = '<div style="background:#fef2f2;border:2px solid #fca5a5;border-radius:16px;padding:12px 16px;color:#b91c1c;font-weight:700">✗ Chưa đúng – hai cụm này không cùng nghĩa. Lần sai này vẫn được tính (3 lần sai = 1 câu sai).</div>';
                 setTimeout(() => { [leftBtn, rightBtn].forEach(x => { x.style.background = 'white'; x.style.borderColor = '#cbd5e1'; x.style.animation = ''; }); }, 900);
             }
         });
@@ -311,8 +311,10 @@
     function score() {
         const ex = state.ex;
         if (ex.type === 'vs-match') {
+            // Every 3 wrong attempts count as 1 wrong question
             const total = ex.groups.flat().length;
-            return { correct: total, total, mistakes: state.mistakes, pct: Math.round(total / (total + state.mistakes) * 100) };
+            const wrongQ = Math.min(total, Math.floor(state.mistakes / 3));
+            return { correct: total - wrongQ, total, mistakes: state.mistakes, wrongQ, pct: Math.round((total - wrongQ) / total * 100) };
         }
         let correct = 0, total = ex.items.length;
         ex.items.forEach(it => {
@@ -335,7 +337,7 @@
         const tStr = Math.floor(secs / 60) + ' phút ' + String(secs % 60).padStart(2, '0') + ' giây';
         const barColor = passed ? '#22c55e' : sc.pct >= 50 ? '#f59e0b' : '#ef4444';
         const detail = state.ex.type === 'vs-match'
-            ? 'Nối đúng ' + sc.total + ' cặp · Số lần sai: <b>' + sc.mistakes + '</b>'
+            ? 'Đúng <b>' + sc.correct + ' / ' + sc.total + '</b> câu · Số lần nối sai: <b>' + sc.mistakes + '</b> (3 lần sai = 1 câu sai)'
             : 'Đúng <b>' + sc.correct + ' / ' + sc.total + '</b> câu';
         const html = '<div style="text-align:center;font-size:20px">'
             + '<div style="color:#64748b;margin-bottom:6px">' + esc(state.ex.title) + '</div>'

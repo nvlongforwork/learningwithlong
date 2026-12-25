@@ -162,6 +162,6 @@
 - Data: `data/a2-key_vocab-reading_<test>.json`, `"type": "vocab-sequence"`, `passMark` 90, `reviewMark` 80, `exercises[]`
 - Exercises are a locked sequence: the next opens only when the previous is passed (>= 90%); progress in localStorage `vs_progress_<studentCode>_<title>`; teacher mode opens everything
 - Anti-spam: an answer < 2 s after the previous one is refused and locks answering for 5 s
-- Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red and counts; score = pairs / (pairs + wrong attempts)), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
+- Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red and counts; every 3 wrong attempts = 1 wrong question; score = (pairs − floor(wrong/3)) / pairs), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
 - Exercises 2-5 hide answers; answers + explanations only at >= 80% (or teacher). Result shows You Passed / Try Again
 - Tests: KFS - Test 1 (id kfs-test-1)
