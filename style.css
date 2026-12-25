@@ -254,3 +254,43 @@ mark.hl-green { background: #bbf7d0; padding: 0 2px; border-radius: 3px; }
     .gap-line { flex-direction: column; gap: 0; }
     .gap-line > span:first-child:empty { display: none; }
 }
+
+/* ---------- Listing pages: phones ---------- */
+#back-btn { min-height: 44px; padding: 6px 4px; }
+#main-nav span, #logout-btn { white-space: nowrap; }
+@media (max-width: 639px) {
+    #main-nav { padding-left: 16px; padding-right: 16px; }
+    #logout-btn { padding-left: 10px; padding-right: 10px; }
+    /* Home: compact horizontal level cards instead of tall squares */
+    .material-card { aspect-ratio: auto !important; padding: 18px 18px 22px !important; }
+    .material-card > .relative.z-10 { display: grid !important; grid-template-columns: 56px 1fr; column-gap: 16px; text-align: left; justify-items: start; align-items: center; }
+    .material-card .card-icon { grid-row: 1 / span 2; margin: 0 !important; }
+    .material-card .card-title { margin-bottom: 2px !important; }
+    #view-dashboard > .mb-10 { margin-bottom: 20px; }
+    #materials-grid { gap: 14px; }
+}
+
+/* Grammar cloze options: tighter cells so 4 options fit */
+.gc-opts td, .gc-opts th { padding: 10px 8px !important; }
+/* Story-fill word box on phones: 2 columns, picture above the word */
+@media (max-width: 768px) {
+    .sf-bank { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    .sf-bank > div { flex-direction: column; gap: 4px; text-align: center; padding: 8px !important; }
+    .sf-bank img { width: 100% !important; height: 90px !important; }
+    .gc-opts td, .gc-opts th { padding: 10px 6px !important; }
+}
+
+/* Result card on phones: ring, emoji and shields side by side to save height */
+@media (max-width: 500px) {
+    #result-card .rc-ring-col { flex-direction: row !important; flex-wrap: wrap; gap: 4px 12px; padding: 0 !important; }
+    #result-card .rc-ring { width: 120px; height: 120px; }
+    #result-card .rc-emoji { margin-top: 0 !important; }
+    #result-card .rc-shield { margin-top: 0 !important; padding: 6px 10px !important; }
+}
+@media (min-width: 501px) { .swal-result-popup .swal2-title { font-size: 28px !important; } }
+/* Full Test skill tabs on phones: one line each */
+@media (max-width: 500px) {
+    #fulltest-skill-tabs { gap: 8px !important; }
+    #fulltest-skill-tabs button { flex: 1 1 0; justify-content: center; white-space: nowrap; padding: 8px 10px !important; }
+    #fulltest-skill-tabs .ft-rw-long { display: none; }
+}

@@ -3840,7 +3840,7 @@ function dictAskCode(onSuccess) {
                 var eyeBtn = document.createElement('button');
                 eyeBtn.type = 'button';
                 eyeBtn.innerHTML = '<i class="fa-solid fa-eye" style="font-size:20px;color:#94a3b8"></i>';
-                eyeBtn.style.cssText = 'position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:4px;z-index:10';
+                eyeBtn.style.cssText = 'position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:10px 12px;z-index:10';
                 eyeBtn.onclick = function() {
                     var icon = eyeBtn.querySelector('i');
                     if (inp.type === 'password') { inp.type = 'text'; icon.className = 'fa-solid fa-eye-slash'; }
@@ -3848,6 +3848,12 @@ function dictAskCode(onSuccess) {
                     icon.style.fontSize = '20px'; icon.style.color = '#94a3b8';
                 };
                 wrap.appendChild(eyeBtn);
+                var placeEye = function() {
+                    var wr = wrap.getBoundingClientRect(), ir = inp.getBoundingClientRect();
+                    eyeBtn.style.right = Math.max(0, wr.right - ir.right + 2) + 'px';
+                    eyeBtn.style.top = (ir.top - wr.top + ir.height / 2) + 'px';
+                };
+                placeEye(); setTimeout(placeEye, 350);
             },
             showCancelButton: true,
             cancelButtonText: 'Hu\u1EF7',
@@ -3934,9 +3940,9 @@ function counterHtml(correct, wrong) {
         + '<span style="color:#ef4444"><i class="fa-solid fa-xmark mr-1"></i>' + wrong + '</span></span>';
 }
 function activityHeader(qText, correct, wrong, color) {
-    return '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px">'
+    return '<div class="dict-act-hd" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px">'
         + backBtn()
-        + '<span style="font-size:30px;color:#64748b;font-weight:600">' + qText + '</span>'
+        + '<span class="dict-act-q" style="font-size:30px;color:#64748b;font-weight:600">' + qText + '</span>'
         + timerHtml()
         + counterHtml(correct, wrong)
         + '</div>';
@@ -3946,9 +3952,9 @@ function activityHeader(qText, correct, wrong, color) {
 function studentInfoBar() {
     if (!dictStudent) return '';
     var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
-    return '<div style="display:flex;align-items:center;gap:12px;padding:10px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:16px;font-size:22px">'
+    return '<div class="dict-stud" style="display:flex;align-items:center;gap:12px;padding:10px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:16px;font-size:22px">'
         + '<i class="fa-solid fa-user" style="color:#64748b"></i>'
-        + '<span style="font-weight:700;color:#1e293b">' + esc(dictStudent.name) + eng + '</span>'
+        + '<span class="dict-stud-name" style="font-weight:700;color:#1e293b">' + esc(dictStudent.name) + eng + '</span>'
         + (dictStudent['class'] ? '<span style="color:#94a3b8">|</span><span style="color:#64748b">' + esc(dictStudent['class']) + '</span>' : '')
         + '</div>';
 }
@@ -3968,7 +3974,8 @@ function disableDictAntiCheat() {
 // --- Fullscreen overlay ---
 var dictOverlay = null;
 var dictContent = null;
-var dictZoom = parseFloat(localStorage.getItem('dict_zoom') || '1');
+// Phones: no zoom (the control is hidden there; pinch-zoom works instead)
+var dictZoom = (window.matchMedia && matchMedia('(max-width: 768px)').matches) ? 1 : parseFloat(localStorage.getItem('dict_zoom') || '1');
 
 function buildZoomControls() {
     var bar = document.createElement('div');
@@ -4064,7 +4071,7 @@ window.renderDictTopics = function(materialId, folderId, folder) {
         var tc = topicColors[si % topicColors.length];
         html += '<a class="dict-topic-card" href="#/material/' + materialId + '/' + folderId + '/' + sf.id + '" style="padding:28px 16px;border-radius:24px;border:3px solid ' + tc + '30;background:linear-gradient(145deg,white,' + tc + '08);cursor:pointer;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:all 0.2s;box-shadow:0 2px 12px ' + tc + '15" onmouseenter="this.style.transform=\'scale(1.04)\';this.style.boxShadow=\'0 8px 30px ' + tc + '30\';this.style.borderColor=\'' + tc + '60\'" onmouseleave="this.style.transform=\'\';this.style.boxShadow=\'0 2px 12px ' + tc + '15\';this.style.borderColor=\'' + tc + '30\'">'
             + '<div class="dict-icon-box" style="width:64px;height:64px;border-radius:16px;background:' + tc + '15;display:flex;align-items:center;justify-content:center"><i class="fa-solid ' + icon + '" style="font-size:32px;color:' + tc + '"></i></div>'
-            + '<span class="dict-card-name" style="font-size:26px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
+            + '<span class="dict-card-name" lang="en" style="font-size:26px;font-weight:700;color:#1e293b">' + esc(sf.name) + '</span>'
             + '<span class="dict-card-count" style="font-size:22px;color:#94a3b8;font-weight:500">' + wordCount + ' t\u1EEB</span></a>';
     });
     html += '</div>';
@@ -4290,7 +4297,9 @@ function showEffect(el, isCorrect) {
         + '.dict-header-title{font-size:28px}'
         + '.dict-header-count{font-size:22px}'
         + '.dict-back-btn{width:42px;height:42px;font-size:22px}'
-        + '.dict-topic-grid{grid-template-columns:repeat(2,1fr);gap:12px}'
+        + '.dict-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}'
+        + '.dict-act-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}'
+        + '.dict-topic-card .dict-card-name{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}'
         + '.dict-act-grid{grid-template-columns:repeat(2,1fr);gap:12px}'
         + '.dict-wp-grid{grid-template-columns:repeat(3,1fr);gap:8px}'
         + '.dict-topic-card{padding:20px 12px!important}'
@@ -4341,6 +4350,30 @@ function showEffect(el, isCorrect) {
         + 'div:has(> #fc-card){flex-direction:column!important;gap:20px!important}'
         + '#fc-inner{width:min(560px,calc(100vw - 40px))!important;height:min(560px,calc(100vw - 40px))!important}'
         + '#fc-inner img{max-width:70%!important;height:auto!important}'
+        + '#dict-zoom-bar{display:none!important}'
+        + 'div:has(> .team-btn){gap:10px!important}'
+        + '.dict-stud{padding:8px 12px!important;font-size:20px!important;gap:8px!important;white-space:nowrap;margin-bottom:10px!important}'
+        + '.dict-stud-name{overflow:hidden;text-overflow:ellipsis;min-width:0}'
+        + '.dict-act-hd{flex-wrap:wrap;gap:8px!important}'
+        + '.dict-act-q{font-size:24px!important;white-space:nowrap}'
+        + '.tf-layout{flex-direction:column!important;gap:16px!important}'
+        + '.tf-pic img,.tf-pic>div{width:min(240px,60vw)!important;height:min(240px,60vw)!important}'
+        + '.tf-side{width:100%;flex:none!important}'
+        + '.tf-word{font-size:40px!important;margin-bottom:16px!important}'
+        + '.tf-btns{gap:12px!important}'
+        + '.tf-btn{padding:16px 8px!important;font-size:28px!important;border-width:4px!important;border-radius:20px!important}'
+        + '.tf-fb{margin-top:16px!important;font-size:26px!important;min-height:40px!important}'
+        + '.ob-title{font-size:36px!important}'
+        + '.ob-sub{font-size:24px!important;margin-bottom:20px!important}'
+        + '.team-btn{width:calc(33% - 10px)!important;padding:16px 4px!important;border-width:4px!important;border-radius:20px!important}'
+        + '.team-btn .tb-n{font-size:44px!important}'
+        + '.team-btn .tb-l{font-size:20px!important}'
+        + '.fc-hint{font-size:24px!important;margin-top:12px!important}'
+        + '.fc-word{font-size:44px!important}'
+        + '.fc-vi{font-size:28px!important;margin-bottom:12px!important}'
+        + '#fc-flip{font-size:28px!important;padding:16px 24px!important}'
+        + '#fc-prev,#fc-next{font-size:24px!important;padding:14px!important;border-width:3px!important}'
+        + 'div:has(> #fc-flip){gap:12px!important;width:100%;max-width:none!important}'
         + '.dict-vi-card{width:100%!important;max-width:340px!important;height:auto!important;min-height:180px!important;aspect-ratio:auto!important;margin:0 auto}'
         + '.dict-vi-card .dict-vi-text{font-size:32px!important}'
         + '.match-img .dict-vi-card{min-width:84px!important;max-width:none!important;min-height:56px!important;padding:6px!important;border-width:2px!important;border-radius:14px!important}'
@@ -4871,17 +4904,17 @@ function renderTrueFalse(words, container) {
             + studentInfoBar()
             + activityHeader('C\u00E2u ' + (current+1) + ' / ' + questions.length, correct, wrong, color)
             + progressBar(current, questions.length, color)
-            + '<div style="display:flex;gap:60px;align-items:center;justify-content:center">'
-            + '<div style="flex-shrink:0;text-align:center">'
+            + '<div class="tf-layout" style="display:flex;gap:60px;align-items:center;justify-content:center">'
+            + '<div class="tf-pic" style="flex-shrink:0;text-align:center">'
             + hintHtml(q, '480px')
             + '</div>'
-            + '<div style="flex:1;max-width:700px;text-align:center">'
-            + '<div style="font-size:60px;font-weight:800;color:#1e293b;margin-bottom:48px">' + esc(q.shownWord) + speakerBtn(q.shownWord, '48px') + '</div>'
-            + '<div style="display:flex;gap:30px;justify-content:center">'
+            + '<div class="tf-side" style="flex:1;max-width:700px;text-align:center">'
+            + '<div class="tf-word" style="font-size:60px;font-weight:800;color:#1e293b;margin-bottom:48px">' + esc(q.shownWord) + speakerBtn(q.shownWord, '48px') + '</div>'
+            + '<div class="tf-btns" style="display:flex;gap:30px;justify-content:center">'
             + '<button class="tf-btn" data-answer="true" style="flex:1;max-width:390px;padding:36px;border-radius:28px;border:5px solid #22c55e;background:#f0fdf4;font-size:48px;font-weight:800;cursor:pointer;color:#16a34a;transition:all 0.2s"><i class="fa-solid fa-check mr-2"></i>TRUE</button>'
             + '<button class="tf-btn" data-answer="false" style="flex:1;max-width:390px;padding:36px;border-radius:28px;border:5px solid #ef4444;background:#fef2f2;font-size:48px;font-weight:800;cursor:pointer;color:#dc2626;transition:all 0.2s"><i class="fa-solid fa-xmark mr-2"></i>FALSE</button>'
             + '</div>'
-            + '<div id="tf-feedback" style="margin-top:40px;font-size:42px;font-weight:700;min-height:66px"></div>'
+            + '<div id="tf-feedback" class="tf-fb" style="margin-top:40px;font-size:42px;font-weight:700;min-height:66px"></div>'
             + '</div></div></div>';
 
         var done = false;
@@ -4917,15 +4950,15 @@ function renderOpenBox(words, container) {
         var btns = '';
         [2,3,4].forEach(function(n) {
             btns += '<button class="team-btn" data-teams="' + n + '" style="width:240px;padding:42px;border-radius:32px;border:5px solid ' + color + ';background:white;cursor:pointer;transition:all 0.2s">'
-                + '<div style="font-size:72px;font-weight:800;color:' + color + '">' + n + '</div>'
-                + '<div style="font-size:39px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
+                + '<div class="tb-n" style="font-size:72px;font-weight:800;color:' + color + '">' + n + '</div>'
+                + '<div class="tb-l" style="font-size:39px;color:#64748b;font-weight:600">' + n + ' \u0111\u1ED9i</div></button>';
         });
         container.innerHTML = '<div style="width:100%;text-align:center">'
             + studentInfoBar()
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">'
             + backBtn() + timerHtml() + '</div>'
-            + '<div style="font-size:60px;font-weight:800;color:#1e293b;margin-bottom:18px"><i class="fa-solid fa-box-open mr-3" style="color:' + color + '"></i>Open the Box</div>'
-            + '<div style="font-size:39px;color:#64748b;margin-bottom:48px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
+            + '<div class="ob-title" style="font-size:60px;font-weight:800;color:#1e293b;margin-bottom:18px"><i class="fa-solid fa-box-open mr-3" style="color:' + color + '"></i>Open the Box</div>'
+            + '<div class="ob-sub" style="font-size:39px;color:#64748b;margin-bottom:48px">Ch\u1ECDn s\u1ED1 \u0111\u1ED9i ch\u01A1i</div>'
             + '<div style="display:flex;gap:27px;justify-content:center;flex-wrap:wrap">' + btns + '</div></div>';
         container.querySelectorAll('.team-btn').forEach(function(btn) {
             btn.onmouseenter = function() { btn.style.background = color + '15'; btn.style.transform = 'scale(1.05)'; };
@@ -5102,7 +5135,7 @@ function renderFlashcard(words, container) {
             + studentInfoBar()
             + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">'
             + backBtn()
-            + '<span style="font-size:36px;color:#64748b;font-weight:600">' + (current+1) + ' / ' + cards.length + '</span>'
+            + '<span class="dict-act-q" style="font-size:36px;color:#64748b;font-weight:600">' + (current+1) + ' / ' + cards.length + '</span>'
             + timerHtml()
             + '</div>'
             + progressBar(current, cards.length, color)
@@ -5111,11 +5144,11 @@ function renderFlashcard(words, container) {
             + '<div id="fc-inner" style="position:relative;width:560px;height:560px;transition:transform 0.6s;transform-style:preserve-3d">'
             + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:32px;border:5px solid #e2e8f0;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px;box-shadow:0 12px 40px rgba(0,0,0,0.08)">'
             + hintHtml(c, '400px')
-            + '<div style="font-size:36px;color:#94a3b8;font-weight:600;margin-top:24px"><i class="fa-solid fa-hand-pointer mr-2"></i>Nh\u1EA5n \u0111\u1EC3 l\u1EADt th\u1EBB</div>'
+            + '<div class="fc-hint" style="font-size:36px;color:#94a3b8;font-weight:600;margin-top:24px"><i class="fa-solid fa-hand-pointer mr-2"></i>Nh\u1EA5n \u0111\u1EC3 l\u1EADt th\u1EBB</div>'
             + '</div>'
             + '<div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:32px;border:5px solid ' + color + ';background:linear-gradient(135deg,' + color + '10,' + color + '25);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px;transform:rotateY(180deg)">'
-            + '<div style="font-size:72px;font-weight:800;color:#1e293b;margin-bottom:12px">' + esc(c.w) + '</div>'
-            + '<div style="font-size:48px;color:#64748b;font-weight:600;margin-bottom:24px">' + esc(c.vi || '') + '</div>'
+            + '<div class="fc-word" style="font-size:72px;font-weight:800;color:#1e293b;margin-bottom:12px">' + esc(c.w) + '</div>'
+            + '<div class="fc-vi" style="font-size:48px;color:#64748b;font-weight:600;margin-bottom:24px">' + esc(c.vi || '') + '</div>'
             + '<div id="fc-speaker" style="font-size:60px;margin-bottom:18px">' + speakerBtn(c.w, '66px') + '</div>'
             + (c.img || c.hint ? '<div style="opacity:0.7">' + hintHtml(c, '180px') + '</div>' : '')
             + '</div></div></div>'

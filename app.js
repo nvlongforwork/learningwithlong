@@ -991,7 +991,7 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
     const offset = circumference - (ringPct / 100) * circumference;
 
     const shownParts = partScores.filter(ps => ps.total > 0);
-    const compactRows = shownParts.length > 6;
+    const compactRows = shownParts.length > 4;
     const splitTable = shownParts.length > 8;
     let partRows = shownParts.map(ps => {
         const pp = Math.round(((ps.correct ?? ps.score) / ps.total) * 100);
@@ -1034,14 +1034,14 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
         </div>
         <div class="rc-body" style="display:flex;gap:24px;align-items:${splitTable || compactRows ? 'flex-start' : 'center'}">
             <div class="rc-ring-col" style="flex:0 0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 12px">
-                <svg width="160" height="160" viewBox="0 0 130 130" style="display:inline-block">
+                <svg class="rc-ring" width="160" height="160" viewBox="0 0 130 130" style="display:inline-block">
                     <circle cx="65" cy="65" r="54" fill="none" stroke="#e2e8f0" stroke-width="10"/>
                     <circle cx="65" cy="65" r="54" fill="none" stroke="${totalColor}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${circumference}" stroke-dashoffset="${offset}" transform="rotate(-90 65 65)" style="transition:stroke-dashoffset 1s ease"/>
                     <text x="65" y="58" text-anchor="middle" style="font-size:32px;font-weight:800;fill:${totalColor}">${pct}%</text>
                     <text x="65" y="78" text-anchor="middle" style="font-size:20px;font-weight:600;fill:#64748b">${totalScore}/${totalMax}</text>
                 </svg>
-                <div style="font-size:28px;margin-top:4px">${emoji}</div>
-                ${shields !== null && shields !== undefined ? `<div style="text-align:center;margin-top:10px;padding:10px 16px;background:linear-gradient(135deg,#fffbeb,#fef3c7);border-radius:14px;border:1px solid #fde68a">
+                <div class="rc-emoji" style="font-size:28px;margin-top:4px">${emoji}</div>
+                ${shields !== null && shields !== undefined ? `<div class="rc-shield" style="text-align:center;margin-top:10px;padding:10px 16px;background:linear-gradient(135deg,#fffbeb,#fef3c7);border-radius:14px;border:1px solid #fde68a">
                     <div style="margin-bottom:4px">${renderShieldIcons(shields)}</div>
                     <div style="font-size:20px;font-weight:800;color:#b45309">${shields}/5 khiên</div>
                 </div>` : ''}
@@ -1504,17 +1504,17 @@ async function loadPartExerciseList(materialId, folderId, folder, subfolder, con
         <p class="text-slate-500">${exercises.length} bài tập</p>
         <button onclick="toggleExerciseMultiSelect()" class="px-4 py-2 rounded-xl font-bold border-2 transition-all" style="border-color:var(--theme-color);color:var(--theme-color);background:white;" id="btn-exercise-multi-select"><i class="fa-solid fa-list-check mr-2"></i>Chọn nhiều</button>
     </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4" id="exercise-grid">`;
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="exercise-grid">`;
     exercises.forEach((ex, idx) => {
         const icon = (ex.skill === 'listening' || subfolder.partSkill === 'listening' || (ex.part.audio)) ? 'fa-headphones' : 'fa-book-open';
         html += `
             <div class="bg-white rounded-2xl p-5 border-2 shadow-sm hover-bounce cursor-pointer group relative overflow-hidden part-exercise-card transition-all" style="background-color: var(--theme-bg-color); border-color: var(--theme-bg-color);"
                  data-part-idx="${idx}" onclick="handleExerciseClick(${idx}, event)">
-                <div class="absolute top-2 left-2 w-6 h-6 rounded-full bg-slate-200 text-slate-500 text-xs font-bold flex items-center justify-center" style="font-size:12px !important;">${idx+1}</div>
+                <div class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white text-slate-500 font-bold flex items-center justify-center shadow-sm" style="font-size:20px">${idx+1}</div>
                 <div class="absolute top-3 right-3 w-7 h-7 rounded-md border-2 border-slate-300 flex items-center justify-center bg-white part-checkbox transition-all hidden" id="part-cb-${idx}">
                 </div>
-                <div class="flex items-start gap-3 pr-8 pl-4">
-                    <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background-color: var(--theme-color); opacity: 0.15;">
+                <div class="flex items-start gap-3 pr-8 pl-8">
+                    <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background-color: color-mix(in srgb, var(--theme-color) 15%, white);">
                         <i class="fa-solid ${icon} text-xl" style="color: var(--theme-color);"></i>
                     </div>
                     <div>
@@ -2454,6 +2454,13 @@ async function askStudentCode(data, title, testType) {
                 icon.style.fontSize = '20px'; icon.style.color = '#94a3b8';
             });
             inputWrap.appendChild(eyeBtn);
+            // Keep the eye inside the input box (the wrapper can be wider than the input)
+            const placeEye = () => {
+                const inp = popup.querySelector('.swal2-input'), wr = inputWrap.getBoundingClientRect(), ir = inp.getBoundingClientRect();
+                eyeBtn.style.right = Math.max(0, wr.right - ir.right + 2) + 'px';
+                eyeBtn.style.top = (ir.top - wr.top + ir.height / 2) + 'px';
+            };
+            placeEye(); setTimeout(placeEye, 350);
         },
         showCancelButton: true,
         cancelButtonText: 'Huỷ',
@@ -3909,7 +3916,7 @@ function renderStoryFill(part) {
         <p class="text-slate-500 italic mb-4 text-sm"><i class="fa-solid fa-info-circle mr-1"></i> ${part.instructions}</p>
         <div class="bg-white rounded-2xl p-4 shadow-sm border mb-4">
             <h4 class="font-bold text-slate-600 mb-3" style="font-size:20px;"><i class="fa-solid fa-list mr-1 text-indigo-500"></i><i class="fa-solid fa-spell-check ml-1 mr-1 text-indigo-500"></i> Word box</h4>
-            <div class="grid grid-cols-2 gap-2" style="grid-template-columns: repeat(${half}, 1fr);">`;
+            <div class="sf-bank grid grid-cols-2 gap-2" style="grid-template-columns: repeat(${half}, minmax(0, 1fr));">`;
     allWords.forEach((w, idx) => {
         const imgSrc = part.wordImages && part.wordImages[w] ? part.wordImages[w] : '';
         const isExample = idx === 0;
@@ -3988,10 +3995,11 @@ function renderGrammarCloze(part) {
     html += `<div class="resp-row">`;
 
     // Passage LEFT (65%)
-    html += `<div class="resp-col" style="width:65%"><div class="bg-white rounded-2xl p-6 shadow-sm border h-full"><div class="prose max-w-none leading-relaxed text-slate-700" style="font-size:20px;">`;
+    const gcOpts = Math.max(3, ...part.items.map(it => it.options.length), part.example ? part.example.options.length : 0);
+    html += `<div class="resp-col" style="width:${gcOpts > 3 ? 58 : 65}%"><div class="bg-white rounded-2xl p-6 shadow-sm border h-full"><div class="prose max-w-none leading-relaxed text-slate-700" style="font-size:20px;">`;
     if (part.passage) {
         let blankIdx = 0;
-        let rendered = part.passage.replace(/\.{4,}/g, () => {
+        let rendered = part.passage.replace(/(?:\(\d+\)\s*)?\.{4,}/g, () => {
             const i = blankIdx++;
             const item = part.items[i];
             if (!item) return '..........';
@@ -4037,13 +4045,11 @@ function renderGrammarCloze(part) {
     html += `</div></div></div>`;
 
     // Options table RIGHT (35%) — clickable MCQ
-    html += `<div class="resp-col" style="width:35%"><div class="bg-white rounded-2xl shadow-sm border overflow-hidden">
+    html += `<div class="resp-col" style="width:${gcOpts > 3 ? 42 : 35}%"><div class="gc-opts bg-white rounded-2xl shadow-sm border" style="overflow-x:auto">
         <table class="w-full" style="font-size:20px;">
             <thead><tr class="bg-turtle-50">
                 <th class="p-3 text-left text-turtle-700 font-bold w-12">#</th>
-                <th class="p-3 text-center text-turtle-700 font-bold">A</th>
-                <th class="p-3 text-center text-turtle-700 font-bold">B</th>
-                <th class="p-3 text-center text-turtle-700 font-bold">C</th>
+                ${'ABCDEF'.slice(0, gcOpts).split('').map(L => `<th class="p-3 text-center text-turtle-700 font-bold">${L}</th>`).join('')}
             </tr></thead><tbody>`;
     if (part.example) {
         html += `<tr class="bg-green-50">
@@ -5865,7 +5871,7 @@ function renderFullTestSkillTabs() {
                 <i class="fa-solid fa-headphones"></i> Listening ${lisDone ? '<i class="fa-solid fa-check ml-1"></i>' : ''}
             </button>
             <button class="px-6 py-2.5 rounded-xl font-bold flex items-center gap-2 transition-all ${readActive ? 'bg-purple-500 text-white shadow-md' : 'bg-slate-100 text-slate-400'}" style="font-size:20px;cursor:default;">
-                <i class="fa-solid fa-book-open"></i> Reading & Writing ${!readActive ? '<i class="fa-solid fa-lock ml-1" style="font-size:14px"></i>' : ''}
+                <i class="fa-solid fa-book-open"></i> Reading<span class="ft-rw-long">&nbsp;&amp; Writing</span> ${!readActive ? '<i class="fa-solid fa-lock ml-1" style="font-size:14px"></i>' : ''}
             </button>`;
     } else {
         container.innerHTML = `
@@ -5873,7 +5879,7 @@ function renderFullTestSkillTabs() {
                 <i class="fa-solid fa-headphones"></i> Listening
             </button>
             <button onclick="switchFullTestSkill('reading')" class="px-6 py-2.5 rounded-xl font-bold flex items-center gap-2 transition-all ${readActive ? 'bg-purple-500 text-white shadow-md' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}" style="font-size:20px">
-                <i class="fa-solid fa-book-open"></i> Reading & Writing
+                <i class="fa-solid fa-book-open"></i> Reading<span class="ft-rw-long">&nbsp;&amp; Writing</span>
             </button>`;
     }
 }
