@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS2 - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "It's **half-price** if you bring a friend.",
+            "t": "Two can go for the price of one.",
+            "qnum": "1B",
+            "explain": "half + half = one price."
+          },
+          {
+            "id": 2,
+            "q": "**Can I borrow yours**?",
+            "t": "I'd like you to lend me one.",
+            "qnum": "2C",
+            "explain": "borrow and lend go together."
+          },
+          {
+            "id": 3,
+            "q": "**Pick up those clothes** from the floor.",
+            "t": "Please tidy your bedroom.",
+            "qnum": "3B",
+            "explain": "tidy = put things in the right place."
+          },
+          {
+            "id": 4,
+            "q": "There's **no hot food** today.",
+            "t": "You can't have everything you want.",
+            "qnum": "4B",
+            "explain": "Some kinds of food won't be available."
+          },
+          {
+            "id": 5,
+            "q": "The day **has changed to Monday**.",
+            "t": "There's some new information.",
+            "qnum": "5C",
+            "explain": "She is telling Hannah something new."
+          },
+          {
+            "id": 6,
+            "q": "Get them here, **or you can print them**.",
+            "t": "There are two ways to do this.",
+            "qnum": "6A",
+            "explain": "or = this way or another way."
+          },
+          {
+            "id": 7,
+            "q": "**You missed tennis club** today.",
+            "t": "You weren't there this afternoon.",
+            "qnum": "Text",
+            "explain": "miss = not go to."
+          },
+          {
+            "id": 8,
+            "q": "**Make sure** you've got your homework.",
+            "t": "Check that it's in your bag.",
+            "qnum": "Text",
+            "explain": "make sure = check."
+          },
+          {
+            "id": 9,
+            "q": "**I've lost** my textbook.",
+            "t": "I don't know where it is.",
+            "qnum": "Text",
+            "explain": "lose = not be able to find."
+          },
+          {
+            "id": 10,
+            "q": "It's **available January only**.",
+            "t": "You can't get this in February.",
+            "qnum": "Text",
+            "explain": "only = not at any other time."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "We'll **book with this company again**.",
+            "t": "We want another holiday like this.",
+            "qnum": "7C",
+            "explain": "again = one more time."
+          },
+          {
+            "id": 12,
+            "q": "**I really improved**.",
+            "t": "I got better.",
+            "qnum": "8A",
+            "explain": "improve = get better."
+          },
+          {
+            "id": 13,
+            "q": "They **met some really nice people**.",
+            "t": "My parents made new friends.",
+            "qnum": "9C",
+            "explain": "David made friends too, but the question asks about parents."
+          },
+          {
+            "id": 14,
+            "q": "That was **my favourite part**.",
+            "t": "I liked the second week best.",
+            "qnum": "10A",
+            "explain": "favourite = the thing you like best."
+          },
+          {
+            "id": 15,
+            "q": "The hotel was **really crowded**.",
+            "t": "There were too many people.",
+            "qnum": "11B",
+            "explain": "crowded = full of people."
+          },
+          {
+            "id": 16,
+            "q": "It **sounded a bit scary**.",
+            "t": "I was worried at first.",
+            "qnum": "12A",
+            "explain": "scary = it makes you afraid."
+          },
+          {
+            "id": 17,
+            "q": "I found it and **showed my parents**.",
+            "t": "It was my idea.",
+            "qnum": "13C",
+            "explain": "He found the website first."
+          },
+          {
+            "id": 18,
+            "q": "It wasn't **as difficult as it looked**.",
+            "t": "It was easier than I thought.",
+            "qnum": "Text",
+            "explain": "not as difficult = easier."
+          },
+          {
+            "id": 19,
+            "q": "We usually have **quiet holidays**.",
+            "t": "We don't often do exciting things.",
+            "qnum": "Text",
+            "explain": "quiet is the opposite of exciting here."
+          },
+          {
+            "id": 20,
+            "q": "It was **hard to get a seat**.",
+            "t": "We couldn't find a place to sit.",
+            "qnum": "Text",
+            "explain": "seat = a place to sit."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I **always had someone to be with**.",
+            "t": "I was never lonely.",
+            "qnum": "14A",
+            "explain": "lonely = sad because you are alone."
+          },
+          {
+            "id": 22,
+            "q": "There are **only three in my class**.",
+            "t": "We don't have many students.",
+            "qnum": "15C",
+            "explain": "three = not many."
+          },
+          {
+            "id": 23,
+            "q": "There **wasn't enough for me to do**.",
+            "t": "I got bored.",
+            "qnum": "16A",
+            "explain": "nothing to do = bored."
+          },
+          {
+            "id": 24,
+            "q": "I **always feel sick on a boat**.",
+            "t": "I don't enjoy going fishing.",
+            "qnum": "17B",
+            "explain": "feel sick = feel ill."
+          },
+          {
+            "id": 25,
+            "q": "I **had some difficult times**.",
+            "t": "Life wasn't always easy.",
+            "qnum": "18B",
+            "explain": "difficult is the opposite of easy."
+          },
+          {
+            "id": 26,
+            "q": "**Everybody knows everybody** here.",
+            "t": "It's a very small place.",
+            "qnum": "Text",
+            "explain": "In a small place, you know all the people."
+          },
+          {
+            "id": 27,
+            "q": "When I was a child, **life was great**.",
+            "t": "I was very happy then.",
+            "qnum": "Text",
+            "explain": "great = very good."
+          },
+          {
+            "id": 28,
+            "q": "I'm **planning to live here**.",
+            "t": "I don't want to leave the island.",
+            "qnum": "Text",
+            "explain": "plan to do = want to do in the future."
+          },
+          {
+            "id": 29,
+            "q": "We have **friends all over the world**.",
+            "t": "We can chat with people far away.",
+            "qnum": "Text",
+            "explain": "all over the world = in many countries."
+          },
+          {
+            "id": 30,
+            "q": "There **aren't many jobs**.",
+            "t": "It's hard to find work.",
+            "qnum": "Text",
+            "explain": "a job = work."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "It's half-price if you come with a friend.",
+          "b": "Two people can come for the price of one.",
+          "answer": "S",
+          "explain": "half-price for two people = the price of one."
+        },
+        {
+          "num": 2,
+          "a": "I always had someone to be with.",
+          "b": "I was never lonely.",
+          "answer": "S",
+          "explain": "someone to be with = not lonely."
+        },
+        {
+          "num": 3,
+          "a": "No hot food today, only drinks and sandwiches.",
+          "b": "The café is closed today.",
+          "answer": "D",
+          "explain": "The café is open, but it has no hot food."
+        },
+        {
+          "num": 4,
+          "a": "There wasn't enough for me to do.",
+          "b": "I got bored.",
+          "answer": "S",
+          "explain": "not enough to do = bored."
+        },
+        {
+          "num": 5,
+          "a": "We're planning to go there again.",
+          "b": "We don't want to go back.",
+          "answer": "D",
+          "explain": "again = they want to go back."
+        },
+        {
+          "num": 6,
+          "a": "You can collect it from the office or print it at home.",
+          "b": "There is only one way to get it.",
+          "answer": "D",
+          "explain": "or = there are two ways."
+        },
+        {
+          "num": 7,
+          "a": "The hotel was really crowded.",
+          "b": "There were too many people at the hotel.",
+          "answer": "S",
+          "explain": "crowded = too many people."
+        },
+        {
+          "num": 8,
+          "a": "Can I borrow yours?",
+          "b": "Can you lend me yours?",
+          "answer": "S",
+          "explain": "borrow and lend go together: I borrow, you lend."
+        },
+        {
+          "num": 9,
+          "a": "You missed tennis club today.",
+          "b": "You were at tennis club today.",
+          "answer": "D",
+          "explain": "miss = not go to."
+        },
+        {
+          "num": 10,
+          "a": "It wasn't as difficult as it looked.",
+          "b": "It was harder than I thought.",
+          "answer": "D",
+          "explain": "not as difficult = easier."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "CITY SWIMMING POOL\n\nHalf-price when you come with a friend!\n\nOffer available in June only",
+          "question": "In June,",
+          "options": [
+            "children can swim for free.",
+            "two people can swim for the price of one.",
+            "the pool will be open longer."
+          ],
+          "answer": 1,
+          "explain": "half-price with a friend = two for the price of one."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Holly,\n\nI've lost my dictionary! Can I borrow yours so I can finish my homework? Will you be at home at 6 p.m.?\n\nJack",
+          "question": "Why did Jack write this message?",
+          "options": [
+            "to ask Holly to help with his homework",
+            "to ask if Holly has found his dictionary",
+            "to ask Holly to lend him something"
+          ],
+          "answer": 2,
+          "explain": "Can I borrow yours? = Can you lend me something?"
+        },
+        {
+          "num": 3,
+          "textType": "Email",
+          "text": "Hi Hugo,\n\nYou missed chess club today. The day of the competition has changed to Friday. Can you still come?\n\nKate",
+          "question": "Kate wants to",
+          "options": [
+            "give Hugo some new information.",
+            "ask why Hugo missed the club.",
+            "change the day of chess club."
+          ],
+          "answer": 0,
+          "explain": "the day has changed = new information. The day of the competition has changed, not the day of the club."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Sam,\n\nI'll be home at 5. Make sure you've done your homework, and pick up those toys from the living room floor before I get back.\n\nDad",
+          "question": "What does Sam's dad want him to do?",
+          "options": [
+            "go to the shop",
+            "play with his toys",
+            "tidy the living room"
+          ],
+          "answer": 2,
+          "explain": "pick up those toys from the floor = tidy the room. B repeats “toys” to trick you."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: The place where I live",
+          "textId": "g5",
+          "text": "A Callum\nI live in the centre of a big city. I like it, but it's always crowded. In summer, there are so many tourists that it's hard to walk down my street!\n\nB Daisy\nOur village has only thirty houses, but I'm never lonely. My cousins live next door, so I always have someone to play with. The nearest shop is a long way away.\n\nC Leon\nI live in a small town by the sea. When I was little, I loved it, but now there isn't enough for me to do. There's no cinema, and the sports centre has closed.",
+          "question": "Who gets bored with the place?",
+          "options": [
+            "Callum",
+            "Daisy",
+            "Leon"
+          ],
+          "answer": 2,
+          "explain": "there isn't enough for me to do = gets bored."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: The place where I live",
+          "textId": "g5",
+          "text": "A Callum\nI live in the centre of a big city. I like it, but it's always crowded. In summer, there are so many tourists that it's hard to walk down my street!\n\nB Daisy\nOur village has only thirty houses, but I'm never lonely. My cousins live next door, so I always have someone to play with. The nearest shop is a long way away.\n\nC Leon\nI live in a small town by the sea. When I was little, I loved it, but now there isn't enough for me to do. There's no cinema, and the sports centre has closed.",
+          "question": "Who says there are too many people?",
+          "options": [
+            "Callum",
+            "Daisy",
+            "Leon"
+          ],
+          "answer": 0,
+          "explain": "crowded, so many tourists = too many people."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: The place where I live",
+          "textId": "g5",
+          "text": "A Callum\nI live in the centre of a big city. I like it, but it's always crowded. In summer, there are so many tourists that it's hard to walk down my street!\n\nB Daisy\nOur village has only thirty houses, but I'm never lonely. My cousins live next door, so I always have someone to play with. The nearest shop is a long way away.\n\nC Leon\nI live in a small town by the sea. When I was little, I loved it, but now there isn't enough for me to do. There's no cinema, and the sports centre has closed.",
+          "question": "Who has family near?",
+          "options": [
+            "Callum",
+            "Daisy",
+            "Leon"
+          ],
+          "answer": 1,
+          "explain": "My cousins live next door = family near."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Erin, 16, lives on a small island. “When I was little, life was great,” she says. “Everybody knows everybody here, so I always had someone to play with. There are only five of us in my class. When I became a teenager, it was more difficult, because there wasn't enough for me to do. I've been fishing with my dad, but I always feel sick on a boat, so I might become a teacher.”",
+          "question": "What does Erin say about when she was little?",
+          "options": [
+            "She was never lonely.",
+            "She wanted to leave the island.",
+            "She had lots of lessons."
+          ],
+          "answer": 0,
+          "explain": "always had someone to play with = never lonely."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Erin, 16, lives on a small island. “When I was little, life was great,” she says. “Everybody knows everybody here, so I always had someone to play with. There are only five of us in my class. When I became a teenager, it was more difficult, because there wasn't enough for me to do. I've been fishing with my dad, but I always feel sick on a boat, so I might become a teacher.”",
+          "question": "What does Erin say about her class?",
+          "options": [
+            "It's online.",
+            "It's very small.",
+            "It's boring."
+          ],
+          "answer": 1,
+          "explain": "only five of us = very small."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Erin, 16, lives on a small island. “When I was little, life was great,” she says. “Everybody knows everybody here, so I always had someone to play with. There are only five of us in my class. When I became a teenager, it was more difficult, because there wasn't enough for me to do. I've been fishing with my dad, but I always feel sick on a boat, so I might become a teacher.”",
+          "question": "Why might Erin become a teacher?",
+          "options": [
+            "She loves her school.",
+            "Her dad wants her to teach.",
+            "She doesn't enjoy going fishing."
+          ],
+          "answer": 2,
+          "explain": "feel sick on a boat = doesn't enjoy fishing."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "She ______ she didn't want to be a doctor.",
+          "options": [
+            "planned",
+            "decided",
+            "preferred"
+          ],
+          "answer": 1,
+          "explain": "decided – decide (that) + a sentence. Plan and prefer go with to do."
+        },
+        {
+          "num": 2,
+          "question": "He ______ an old motorbike for £200.",
+          "options": [
+            "paid",
+            "bought",
+            "spent"
+          ],
+          "answer": 1,
+          "explain": "bought – buy sth. Pay and spend go with money: pay £200."
+        },
+        {
+          "num": 3,
+          "question": "We ______ the box with old books.",
+          "options": [
+            "filled",
+            "carried",
+            "collected"
+          ],
+          "answer": 0,
+          "explain": "filled – fill sth with sth."
+        },
+        {
+          "num": 4,
+          "question": "The river is 500 kilometres ______.",
+          "options": [
+            "large",
+            "far",
+            "long"
+          ],
+          "answer": 2,
+          "explain": "long – long for roads, rivers and trips."
+        },
+        {
+          "num": 5,
+          "question": "My neighbour ______ loud music every evening.",
+          "options": [
+            "plays",
+            "puts",
+            "sends"
+          ],
+          "answer": 0,
+          "explain": "plays – play music."
+        },
+        {
+          "num": 6,
+          "question": "My sister often ______ me her bike.",
+          "options": [
+            "borrows",
+            "lends",
+            "belongs"
+          ],
+          "answer": 1,
+          "explain": "lends – lend sb sth = let sb borrow it."
+        },
+        {
+          "num": 7,
+          "question": "My grandfather was a teacher ______ 42 years.",
+          "options": [
+            "since",
+            "during",
+            "for"
+          ],
+          "answer": 2,
+          "explain": "for – for + how long."
+        },
+        {
+          "num": 8,
+          "question": "She made the old bus ______ a small café.",
+          "options": [
+            "into",
+            "onto",
+            "over"
+          ],
+          "answer": 0,
+          "explain": "into – make A into B = change A so it is B."
+        },
+        {
+          "num": 9,
+          "question": "These books are for children of ______ ages.",
+          "options": [
+            "every",
+            "all",
+            "each"
+          ],
+          "answer": 1,
+          "explain": "all – of all ages = young and old."
+        },
+        {
+          "num": 10,
+          "question": "His ______ finished after 40 years as a doctor.",
+          "options": [
+            "lesson",
+            "journey",
+            "career"
+          ],
+          "answer": 2,
+          "explain": "career – career = your work over many years."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Ellie,",
+        "I'm on holiday {{1}} my family and we {{2}} having a great time! Our hotel is really nice, and {{3}} is a beautiful beach near it. The weather here is much warmer {{4}} it is at home.",
+        "{{5}} rained yesterday, so we went to a games centre. It was a {{6}} of fun, and we might go again {{7}} the weather is bad tomorrow. We're planning {{8}} do some shopping in the town centre {{9}} {{10}} weekend. See you soon!",
+        "Sophie"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "with",
+          "explain": "with sb = together"
+        },
+        {
+          "num": 2,
+          "answer": "are",
+          "explain": "we are having"
+        },
+        {
+          "num": 3,
+          "answer": "there",
+          "explain": "there is + one thing"
+        },
+        {
+          "num": 4,
+          "answer": "than",
+          "explain": "comparative + than: warmer than"
+        },
+        {
+          "num": 5,
+          "answer": "It",
+          "explain": "Use it to talk about the weather. Capital I: it starts the sentence."
+        },
+        {
+          "num": 6,
+          "answer": "lot",
+          "altAnswers": [
+            "load"
+          ],
+          "explain": "a lot of fun"
+        },
+        {
+          "num": 7,
+          "answer": "if",
+          "explain": "if the weather is bad"
+        },
+        {
+          "num": 8,
+          "answer": "to",
+          "explain": "plan to do sth"
+        },
+        {
+          "num": 9,
+          "answer": "at",
+          "explain": "at the weekend"
+        },
+        {
+          "num": 10,
+          "answer": "the",
+          "explain": "at the weekend"
+        }
+      ]
+    }
+  ]
+}

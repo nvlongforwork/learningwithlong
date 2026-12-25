@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS2 - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "The gym's **not available** tomorrow.",
+            "t": "We'll practise in a different place.",
+            "qnum": "1C",
+            "explain": "not available = you can't use it."
+          },
+          {
+            "id": 2,
+            "q": "I'm **still feeling ill**.",
+            "t": "I may not be well enough to go.",
+            "qnum": "2B",
+            "explain": "still = I was ill before, and I'm ill now."
+          },
+          {
+            "id": 3,
+            "q": "**Learn how to make** websites.",
+            "t": "You can get better at this here.",
+            "qnum": "3A",
+            "explain": "learn how to = get better at."
+          },
+          {
+            "id": 4,
+            "q": "**If you haven't finished**, don't worry.",
+            "t": "You can have some extra time.",
+            "qnum": "4C",
+            "explain": "Students can finish by Monday."
+          },
+          {
+            "id": 5,
+            "q": "Can I **invite him for supper**?",
+            "t": "I'd like to bring my friend home.",
+            "qnum": "5A",
+            "explain": "supper = a meal in the evening."
+          },
+          {
+            "id": 6,
+            "q": "**Did I leave** my sunglasses there?",
+            "t": "I want to know if you have them.",
+            "qnum": "6C",
+            "explain": "leave = forget to take."
+          },
+          {
+            "id": 7,
+            "q": "We've **both done all our homework**.",
+            "t": "There's no more school work to do.",
+            "qnum": "Text",
+            "explain": "both = the two of us."
+          },
+          {
+            "id": 8,
+            "q": "**I'll let the teacher know**.",
+            "t": "I'm going to tell her.",
+            "qnum": "Text",
+            "explain": "let sb know = tell sb."
+          },
+          {
+            "id": 9,
+            "q": "**I'll decide tomorrow**.",
+            "t": "I'm not sure at the moment.",
+            "qnum": "Text",
+            "explain": "decide = choose what to do."
+          },
+          {
+            "id": 10,
+            "q": "**Check the kitchen table**.",
+            "t": "Please look there for me.",
+            "qnum": "Text",
+            "explain": "check = look to see if it is there."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "There are **classes every Saturday**.",
+            "t": "You can do a course at the weekend.",
+            "qnum": "7B",
+            "explain": "Saturday is at the weekend."
+          },
+          {
+            "id": 12,
+            "q": "Learn what you **should and shouldn't eat**.",
+            "t": "Some foods are better for you.",
+            "qnum": "8C",
+            "explain": "should = it's a good idea."
+          },
+          {
+            "id": 13,
+            "q": "Children can come **with their parents**.",
+            "t": "The whole family can take a class.",
+            "qnum": "9A",
+            "explain": "parents + children = a family."
+          },
+          {
+            "id": 14,
+            "q": "A **professional chef** visits the school.",
+            "t": "Someone special comes to teach.",
+            "qnum": "10A",
+            "explain": "professional chef = cooking is this person's job."
+          },
+          {
+            "id": 15,
+            "q": "There are **online videos**.",
+            "t": "You can watch how to do it at home.",
+            "qnum": "11C",
+            "explain": "The videos show you how to cook."
+          },
+          {
+            "id": 16,
+            "q": "They **carefully pack their dishes**.",
+            "t": "They take home the food they made.",
+            "qnum": "12B",
+            "explain": "pack = put in a bag or a box."
+          },
+          {
+            "id": 17,
+            "q": "They go **to the local market**.",
+            "t": "They do some shopping.",
+            "qnum": "13A",
+            "explain": "You buy food at a market."
+          },
+          {
+            "id": 18,
+            "q": "Everyone **has a meal together**.",
+            "t": "They all sit down and eat.",
+            "qnum": "Text",
+            "explain": "have a meal = eat."
+          },
+          {
+            "id": 19,
+            "q": "They **post them on the school website**.",
+            "t": "You can see their photos there.",
+            "qnum": "Text",
+            "explain": "post = put online."
+          },
+          {
+            "id": 20,
+            "q": "The school is **very popular**.",
+            "t": "Call soon if you want a place.",
+            "qnum": "Text",
+            "explain": "popular = many people want to go there."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I wanted to **do everything he did**.",
+            "t": "I wanted to be like my brother.",
+            "qnum": "14B",
+            "explain": "do everything he did = be like him."
+          },
+          {
+            "id": 22,
+            "q": "I was **scared of hurting myself**.",
+            "t": "I felt worried.",
+            "qnum": "15C",
+            "explain": "scared = worried."
+          },
+          {
+            "id": 23,
+            "q": "**Because of all the gymnastics**, I was fit.",
+            "t": "Another sport helped me.",
+            "qnum": "16A",
+            "explain": "because of = this is the reason."
+          },
+          {
+            "id": 24,
+            "q": "They couldn't believe **how good I was**.",
+            "t": "I was much better than before.",
+            "qnum": "17A",
+            "explain": "They were surprised, because she had improved a lot."
+          },
+          {
+            "id": 25,
+            "q": "There's **always something new to learn**.",
+            "t": "I never get bored.",
+            "qnum": "18C",
+            "explain": "New things are interesting."
+          },
+          {
+            "id": 26,
+            "q": "I **decided to be brave**.",
+            "t": "I tried not to be afraid.",
+            "qnum": "Text",
+            "explain": "brave = you do it, but you are afraid."
+          },
+          {
+            "id": 27,
+            "q": "I **didn't enjoy it at all**.",
+            "t": "I hated my first lesson.",
+            "qnum": "Text",
+            "explain": "not at all = not even a little."
+          },
+          {
+            "id": 28,
+            "q": "**We moved to Italy** for nine months.",
+            "t": "We lived in another country for a time.",
+            "qnum": "Text",
+            "explain": "move = go to live in a new place."
+          },
+          {
+            "id": 29,
+            "q": "**My dad paid for** a lesson.",
+            "t": "It didn't cost me any money.",
+            "qnum": "Text",
+            "explain": "Her dad gave the money."
+          },
+          {
+            "id": 30,
+            "q": "I learned it in **just a couple of hours**.",
+            "t": "It was very quick.",
+            "qnum": "Text",
+            "explain": "a couple of = two or about two."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I was scared of hurting myself.",
+          "b": "I was worried about having an accident.",
+          "answer": "S",
+          "explain": "scared = worried."
+        },
+        {
+          "num": 2,
+          "a": "The gym isn't available, so we'll practise in the hall.",
+          "b": "Practice isn't in the usual place.",
+          "answer": "S",
+          "explain": "The new place is the hall, not the gym."
+        },
+        {
+          "num": 3,
+          "a": "Come and learn how to make websites!",
+          "b": "You must already know how to make websites.",
+          "answer": "D",
+          "explain": "Come and learn = you don't need to know it already."
+        },
+        {
+          "num": 4,
+          "a": "I'm still feeling ill.",
+          "b": "I'm not well yet.",
+          "answer": "S",
+          "explain": "still ill = not well yet."
+        },
+        {
+          "num": 5,
+          "a": "There's always something new to learn.",
+          "b": "I never get bored of it.",
+          "answer": "S",
+          "explain": "If there's always something new, you don't get bored."
+        },
+        {
+          "num": 6,
+          "a": "The school has classes every Saturday.",
+          "b": "The school is closed at weekends.",
+          "answer": "D",
+          "explain": "Saturday is at the weekend."
+        },
+        {
+          "num": 7,
+          "a": "Can I invite Joe for supper?",
+          "b": "I'd like to bring Joe home for a meal.",
+          "answer": "S",
+          "explain": "supper = a meal in the evening."
+        },
+        {
+          "num": 8,
+          "a": "It wasn't difficult for me because I was fit.",
+          "b": "It was hard for me at first.",
+          "answer": "D",
+          "explain": "wasn't difficult is the opposite of hard."
+        },
+        {
+          "num": 9,
+          "a": "If you haven't finished, bring it to me on Monday.",
+          "b": "You can't have any more time.",
+          "answer": "D",
+          "explain": "You can have more time, until Monday."
+        },
+        {
+          "num": 10,
+          "a": "They pack their dishes and take them home.",
+          "b": "They eat their dishes at the school.",
+          "answer": "D",
+          "explain": "take home = not eat there."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Email",
+          "text": "Dear swimmers,\n\nThe school pool's not available tomorrow because of repairs, but we can use the one at the sports centre after 5 p.m.\n\nMr Stone",
+          "question": "Tomorrow, the swimmers will",
+          "options": [
+            "start earlier than usual.",
+            "have no practice.",
+            "be in a different place."
+          ],
+          "answer": 2,
+          "explain": "not available, use the one at the sports centre = a different place."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Dad,\n\nI'm at basketball practice with Josh. Can I invite him for dinner afterwards? We've both done all our homework.\n\nEthan",
+          "question": "Ethan wants to",
+          "options": [
+            "bring Josh home with him.",
+            "do his homework with Josh.",
+            "have dinner at Josh's house."
+          ],
+          "answer": 0,
+          "explain": "invite him for dinner = bring him home. B: the homework is already done."
+        },
+        {
+          "num": 3,
+          "textType": "Email",
+          "text": "To: All students\n\nI'd like to have your stories this Thursday if possible. If you haven't finished, bring them to my office by Monday morning.\n\nMs Reid",
+          "question": "Ms Reid says that students",
+          "options": [
+            "should start their stories on Monday.",
+            "can have some extra time to finish.",
+            "must come to her office on Thursday."
+          ],
+          "answer": 1,
+          "explain": "If you haven't finished … by Monday = extra time."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Amber,\n\nDid I leave my maths book at your house? It's got my name on it. If you find it, can you bring it to school tomorrow?\n\nSean",
+          "question": "Sean wants to know if Amber",
+          "options": [
+            "can help him with maths.",
+            "has got his book.",
+            "is coming to school tomorrow."
+          ],
+          "answer": 1,
+          "explain": "Did I leave my book at your house? = Have you got my book?"
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A class or a club I go to",
+          "textId": "g5",
+          "text": "A Phoebe\nI go to an art club every Saturday morning. We use the internet to find ideas, and then we paint. I leave my pictures at the club because our flat is very small.\n\nB Harris\nMy mum and I do a cooking class together on Tuesdays. We make different dishes, and then everyone eats together. It's fun, but washing the plates isn't!\n\nC Elsie\nI'm in a sewing club on Mondays. We make bags and clothes, and we can take them home with us. Last month a famous designer came to teach us. It was amazing!",
+          "question": "Who goes to a club at the weekend?",
+          "options": [
+            "Phoebe",
+            "Harris",
+            "Elsie"
+          ],
+          "answer": 0,
+          "explain": "every Saturday = at the weekend."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A class or a club I go to",
+          "textId": "g5",
+          "text": "A Phoebe\nI go to an art club every Saturday morning. We use the internet to find ideas, and then we paint. I leave my pictures at the club because our flat is very small.\n\nB Harris\nMy mum and I do a cooking class together on Tuesdays. We make different dishes, and then everyone eats together. It's fun, but washing the plates isn't!\n\nC Elsie\nI'm in a sewing club on Mondays. We make bags and clothes, and we can take them home with us. Last month a famous designer came to teach us. It was amazing!",
+          "question": "Who can take home the things they make?",
+          "options": [
+            "Phoebe",
+            "Harris",
+            "Elsie"
+          ],
+          "answer": 2,
+          "explain": "we can take them home with us. Phoebe leaves her pictures at the club."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A class or a club I go to",
+          "textId": "g5",
+          "text": "A Phoebe\nI go to an art club every Saturday morning. We use the internet to find ideas, and then we paint. I leave my pictures at the club because our flat is very small.\n\nB Harris\nMy mum and I do a cooking class together on Tuesdays. We make different dishes, and then everyone eats together. It's fun, but washing the plates isn't!\n\nC Elsie\nI'm in a sewing club on Mondays. We make bags and clothes, and we can take them home with us. Last month a famous designer came to teach us. It was amazing!",
+          "question": "Who goes to a class with someone in the family?",
+          "options": [
+            "Phoebe",
+            "Harris",
+            "Elsie"
+          ],
+          "answer": 1,
+          "explain": "My mum and I = with someone in the family."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I first tried skating when I was eight,” says Kim. “My older sister was already really good, and I always wanted to do everything she did. I was scared of hurting myself. But because of all my dancing, I was strong and fit, and soon I was able to stay on my feet. Now I skate every week. There's always something new to learn!”",
+          "question": "Why did Kim want to try skating?",
+          "options": [
+            "to be like her sister",
+            "to get strong and fit",
+            "to make new friends"
+          ],
+          "answer": 0,
+          "explain": "do everything she did = be like her."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I first tried skating when I was eight,” says Kim. “My older sister was already really good, and I always wanted to do everything she did. I was scared of hurting myself. But because of all my dancing, I was strong and fit, and soon I was able to stay on my feet. Now I skate every week. There's always something new to learn!”",
+          "question": "How did Kim feel at first?",
+          "options": [
+            "bored",
+            "angry",
+            "worried"
+          ],
+          "answer": 2,
+          "explain": "scared of hurting myself = worried."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I first tried skating when I was eight,” says Kim. “My older sister was already really good, and I always wanted to do everything she did. I was scared of hurting myself. But because of all my dancing, I was strong and fit, and soon I was able to stay on my feet. Now I skate every week. There's always something new to learn!”",
+          "question": "What does Kim say about skating now?",
+          "options": [
+            "She thinks it's too easy.",
+            "She never gets bored of it.",
+            "She only goes with her sister."
+          ],
+          "answer": 1,
+          "explain": "always something new to learn = never gets bored."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "There was a ______ group of tourists at the museum.",
+          "options": [
+            "high",
+            "full",
+            "large"
+          ],
+          "answer": 2,
+          "explain": "large – a large group = many people together."
+        },
+        {
+          "num": 2,
+          "question": "There are many different ______ of rice in Asia.",
+          "options": [
+            "kinds",
+            "ways",
+            "things"
+          ],
+          "answer": 0,
+          "explain": "kinds – kinds of = types of."
+        },
+        {
+          "num": 3,
+          "question": "She lived in Brighton for ______ years.",
+          "options": [
+            "lots",
+            "much",
+            "several"
+          ],
+          "answer": 2,
+          "explain": "several – several + a plural noun = some. Lots needs of; much is for things you can't count."
+        },
+        {
+          "num": 4,
+          "question": "Thousands of people ______ our town every summer.",
+          "options": [
+            "visit",
+            "go",
+            "arrive"
+          ],
+          "answer": 0,
+          "explain": "visit – visit + a place, with no preposition."
+        },
+        {
+          "num": 5,
+          "question": "Can you ______ why you were late?",
+          "options": [
+            "describe",
+            "explain",
+            "discuss"
+          ],
+          "answer": 1,
+          "explain": "explain – explain why = give the reason."
+        },
+        {
+          "num": 6,
+          "question": "The film was three hours long. ______, I didn't feel bored.",
+          "options": [
+            "Especially",
+            "However",
+            "Instead"
+          ],
+          "answer": 1,
+          "explain": "However – However joins two opposite ideas."
+        },
+        {
+          "num": 7,
+          "question": "Bees fly ______ flower to flower.",
+          "options": [
+            "of",
+            "by",
+            "from"
+          ],
+          "answer": 2,
+          "explain": "from – from one place to another."
+        },
+        {
+          "num": 8,
+          "question": "The number of bees has ______ by 50%.",
+          "options": [
+            "fallen",
+            "lost",
+            "left"
+          ],
+          "answer": 0,
+          "explain": "fallen – a number falls = it gets smaller."
+        },
+        {
+          "num": 9,
+          "question": "My parents are worried ______ my exam.",
+          "options": [
+            "on",
+            "about",
+            "with"
+          ],
+          "answer": 1,
+          "explain": "about – worried about sth."
+        },
+        {
+          "num": 10,
+          "question": "In the ______, we may all have robots.",
+          "options": [
+            "past",
+            "history",
+            "future"
+          ],
+          "answer": 2,
+          "explain": "future – in the future = after now."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Jamie,",
+        "Have you {{1}} played table tennis? I played it at my old school, and it {{2}} really good fun! We liked it more {{3}} all the other sports. I'd like to start {{4}} club here. What {{5}} you think? Tom",
+        "Hi Tom,",
+        "That sounds like {{6}} great idea! {{7}} don't you make a poster and ask Mr Hall to put it {{8}} in the sports hall? I'm sure {{9}} are lots of students who'd love {{10}} learn. Jamie"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "ever",
+          "explain": "Have you ever …? = at any time in your life"
+        },
+        {
+          "num": 2,
+          "answer": "was",
+          "altAnswers": [
+            "is"
+          ],
+          "explain": "it was good fun"
+        },
+        {
+          "num": 3,
+          "answer": "than",
+          "explain": "more than"
+        },
+        {
+          "num": 4,
+          "answer": "a",
+          "explain": "a club"
+        },
+        {
+          "num": 5,
+          "answer": "do",
+          "explain": "What do you think?"
+        },
+        {
+          "num": 6,
+          "answer": "a",
+          "explain": "a great idea"
+        },
+        {
+          "num": 7,
+          "answer": "Why",
+          "explain": "Why don't you …? = here's an idea"
+        },
+        {
+          "num": 8,
+          "answer": "up",
+          "explain": "put up a poster = put it on the wall"
+        },
+        {
+          "num": 9,
+          "answer": "there",
+          "explain": "there are lots of"
+        },
+        {
+          "num": 10,
+          "answer": "to",
+          "explain": "would love to do sth"
+        }
+      ]
+    }
+  ]
+}

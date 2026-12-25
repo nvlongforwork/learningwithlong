@@ -1,0 +1,650 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS2 - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "It's **your first time**.",
+            "t": "You've never done this before.",
+            "qnum": "1C",
+            "explain": "the first time = never before."
+          },
+          {
+            "id": 2,
+            "q": "Please tell her **if interested**.",
+            "t": "She'd like to know who wants to come.",
+            "qnum": "2C",
+            "explain": "interested = wants to do it."
+          },
+          {
+            "id": 3,
+            "q": "You **left your maths book** here.",
+            "t": "I've found something of yours.",
+            "qnum": "3C",
+            "explain": "leave = forget to take. Max didn't borrow it."
+          },
+          {
+            "id": 4,
+            "q": "You must **complete an online form**.",
+            "t": "Fill it in on the website.",
+            "qnum": "4A",
+            "explain": "complete a form = fill in a form."
+          },
+          {
+            "id": 5,
+            "q": "There's **some pasta in the fridge**.",
+            "t": "I've made your dinner.",
+            "qnum": "5B",
+            "explain": "She has left some food ready."
+          },
+          {
+            "id": 6,
+            "q": "**We need some articles**.",
+            "t": "We're looking for writers.",
+            "qnum": "6B",
+            "explain": "Writers write articles."
+          },
+          {
+            "id": 7,
+            "q": "**I'm working late** tonight.",
+            "t": "I won't be home at the usual time.",
+            "qnum": "5C",
+            "explain": "work late = finish later than usual. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 8,
+            "q": "**Turn the heating on**.",
+            "t": "It will make the room warmer.",
+            "qnum": "Text",
+            "explain": "heating = it makes a house warm."
+          },
+          {
+            "id": 9,
+            "q": "Dad's **rented a small boat**.",
+            "t": "He's paid to use it for two days.",
+            "qnum": "Text",
+            "explain": "rent = pay to use something for some time."
+          },
+          {
+            "id": 10,
+            "q": "I'll **bring it to school** tomorrow.",
+            "t": "You can have it when I see you.",
+            "qnum": "Text",
+            "explain": "bring = take it with me to you."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "**From our room, we could see** hills.",
+            "t": "We had a great view.",
+            "qnum": "7B",
+            "explain": "a view = what you can see."
+          },
+          {
+            "id": 12,
+            "q": "I was **glad when we finally arrived**.",
+            "t": "I didn't enjoy the journey.",
+            "qnum": "8A",
+            "explain": "The journey was long and the bus was crowded."
+          },
+          {
+            "id": 13,
+            "q": "I got **things to take back home**.",
+            "t": "I bought some gifts for my friends.",
+            "qnum": "9B",
+            "explain": "They are for her friends, so they are gifts."
+          },
+          {
+            "id": 14,
+            "q": "Rain is **perfect for catching fish**.",
+            "t": "Bad weather made me happy.",
+            "qnum": "10C",
+            "explain": "perfect = very, very good."
+          },
+          {
+            "id": 15,
+            "q": "It was **my first time on a horse**.",
+            "t": "I'd never tried riding before.",
+            "qnum": "11A",
+            "explain": "the first time = a new activity."
+          },
+          {
+            "id": 16,
+            "q": "We went with **another family**.",
+            "t": "They're good friends of ours.",
+            "qnum": "12A",
+            "explain": "a family we're close to = good friends."
+          },
+          {
+            "id": 17,
+            "q": "Canada is **great for fishing**.",
+            "t": "That's why we went there.",
+            "qnum": "13C",
+            "explain": "This is the reason for the trip."
+          },
+          {
+            "id": 18,
+            "q": "The bus **was crowded**.",
+            "t": "There were too many people on it.",
+            "qnum": "Text",
+            "explain": "crowded = full of people."
+          },
+          {
+            "id": 19,
+            "q": "It was **a non-stop flight**.",
+            "t": "We didn't have to change planes.",
+            "qnum": "Text",
+            "explain": "non-stop = with no stops."
+          },
+          {
+            "id": 20,
+            "q": "We **put up our tent** near a lake.",
+            "t": "We camped by the water.",
+            "qnum": "Text",
+            "explain": "When you camp, you sleep in a tent."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I can **see the sea** from my window.",
+            "t": "I live by the water.",
+            "qnum": "14A",
+            "explain": "by the water = near the sea."
+          },
+          {
+            "id": 22,
+            "q": "I was **on buses and planes a lot**.",
+            "t": "I was always travelling.",
+            "qnum": "15B",
+            "explain": "Buses and planes take you to other places."
+          },
+          {
+            "id": 23,
+            "q": "There's **less noise then**.",
+            "t": "It's quieter at that time.",
+            "qnum": "16C",
+            "explain": "less noise = quieter."
+          },
+          {
+            "id": 24,
+            "q": "**I'm older now**.",
+            "t": "My music is more adult.",
+            "qnum": "17C",
+            "explain": "adult = for older people."
+          },
+          {
+            "id": 25,
+            "q": "I like **chatting with fans**.",
+            "t": "I enjoy meeting people who like me.",
+            "qnum": "18A",
+            "explain": "chat with = meet and talk to."
+          },
+          {
+            "id": 26,
+            "q": "I **always feel a bit scared**.",
+            "t": "I'm nervous before every concert.",
+            "qnum": "Text",
+            "explain": "scared = nervous, afraid."
+          },
+          {
+            "id": 27,
+            "q": "He **started his career** in a band.",
+            "t": "It was his first work as a singer.",
+            "qnum": "Text",
+            "explain": "career = your work over many years."
+          },
+          {
+            "id": 28,
+            "q": "There **wasn't much to do**.",
+            "t": "I was bored on those journeys.",
+            "qnum": "Text",
+            "explain": "not much to do = boring."
+          },
+          {
+            "id": 29,
+            "q": "It's **always warm and sunny**.",
+            "t": "The weather is nice every day.",
+            "qnum": "Text",
+            "explain": "warm and sunny = nice weather."
+          },
+          {
+            "id": 30,
+            "q": "I **did 150 concerts** last year.",
+            "t": "I sang about three times a week.",
+            "qnum": "Text",
+            "explain": "150 concerts in 52 weeks = about three a week."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "The journey was long and the bus was crowded.",
+          "b": "It was a short, comfortable journey.",
+          "answer": "D",
+          "explain": "long is the opposite of short. A crowded bus isn't comfortable."
+        },
+        {
+          "num": 2,
+          "a": "The bus wasn't crowded.",
+          "b": "There were too many people on the bus.",
+          "answer": "D",
+          "explain": "not crowded = there weren't many people."
+        },
+        {
+          "num": 3,
+          "a": "It doesn't matter that it's your first time.",
+          "b": "It's not a problem that you've never done it before.",
+          "answer": "S",
+          "explain": "it doesn't matter = it's not a problem; the first time = never before."
+        },
+        {
+          "num": 4,
+          "a": "I'm working late tonight.",
+          "b": "I'll be home at the usual time.",
+          "answer": "D",
+          "explain": "work late = come home later than usual."
+        },
+        {
+          "num": 5,
+          "a": "We went with another family we're close to.",
+          "b": "We went on holiday with friends.",
+          "answer": "S",
+          "explain": "a family we're close to = good friends."
+        },
+        {
+          "num": 6,
+          "a": "From my room, I can see the mountains.",
+          "b": "I have a view of the mountains.",
+          "answer": "S",
+          "explain": "I can see … from my room = I have a view of …"
+        },
+        {
+          "num": 7,
+          "a": "You must complete a form first.",
+          "b": "You need to fill in a form before you start.",
+          "answer": "S",
+          "explain": "complete a form = fill in a form."
+        },
+        {
+          "num": 8,
+          "a": "We need some articles for our magazine.",
+          "b": "We need people to read our magazine.",
+          "answer": "D",
+          "explain": "We need people to WRITE articles, not to read them."
+        },
+        {
+          "num": 9,
+          "a": "There's less noise in the morning.",
+          "b": "It's quieter in the morning.",
+          "answer": "S",
+          "explain": "less noise = quieter."
+        },
+        {
+          "num": 10,
+          "a": "I always feel a bit scared before a concert.",
+          "b": "I never feel nervous before a concert.",
+          "answer": "D",
+          "explain": "always is the opposite of never."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Chloe,\n\nCan you come cycling with us on Saturday? My brother can lend you a bike. It doesn't matter that it's your first time!\n\nMia",
+          "question": "Mia says it's not a problem that Chloe",
+          "options": [
+            "has never cycled before.",
+            "doesn't like cycling.",
+            "will be late on Saturday."
+          ],
+          "answer": 0,
+          "explain": "it doesn't matter = it's not a problem; your first time = never before."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "DRAWING CLASSES\n\nWednesdays, Room 4A\n\nPlease tell Mr Dixon by Monday if interested",
+          "question": "Mr Dixon",
+          "options": [
+            "is changing the room for the class.",
+            "wants to know who would like to come.",
+            "gives lessons on Mondays."
+          ],
+          "answer": 1,
+          "explain": "tell me if interested = wants to know who would like to come."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Kate,\n\nYou left your English book in the music room. I'll give it to you at lunchtime.\n\nLuke",
+          "question": "",
+          "options": [
+            "Luke wants to borrow Kate's book.",
+            "Luke is looking for the music room.",
+            "Luke has found Kate's book."
+          ],
+          "answer": 2,
+          "explain": "You left … I'll give it to you = has found it."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Ben,\n\nI'm working late, so I'll be back at about 8. There's some soup in the fridge. Turn the heating on if you're cold.\n\nDad",
+          "question": "Ben's dad",
+          "options": [
+            "will be home at the usual time.",
+            "has left some food for Ben.",
+            "has a problem with the heating."
+          ],
+          "answer": 1,
+          "explain": "some soup in the fridge = has left some food. A: he's working late."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My last holiday",
+          "textId": "g5",
+          "text": "A Erin\nWe stayed in a small hotel in the mountains. I learned to ski there. I'd never done it before, and I fell lots of times! But by the end of the week I was quite good.\n\nB Jacob\nI went to the beach with my parents and our neighbours. We've known them for years and we're very close. It was cloudy every day, so we played games.\n\nC Lola\nIt was a long way to our campsite and the train was full. I was so glad when we finally got there! After that, I had a great time. I swam every morning.",
+          "question": "Who didn't enjoy the journey?",
+          "options": [
+            "Erin",
+            "Jacob",
+            "Lola"
+          ],
+          "answer": 2,
+          "explain": "so glad when we finally got there = didn't enjoy the journey."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My last holiday",
+          "textId": "g5",
+          "text": "A Erin\nWe stayed in a small hotel in the mountains. I learned to ski there. I'd never done it before, and I fell lots of times! But by the end of the week I was quite good.\n\nB Jacob\nI went to the beach with my parents and our neighbours. We've known them for years and we're very close. It was cloudy every day, so we played games.\n\nC Lola\nIt was a long way to our campsite and the train was full. I was so glad when we finally got there! After that, I had a great time. I swam every morning.",
+          "question": "Who tried a new activity?",
+          "options": [
+            "Erin",
+            "Jacob",
+            "Lola"
+          ],
+          "answer": 0,
+          "explain": "never done it before = a new activity."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My last holiday",
+          "textId": "g5",
+          "text": "A Erin\nWe stayed in a small hotel in the mountains. I learned to ski there. I'd never done it before, and I fell lots of times! But by the end of the week I was quite good.\n\nB Jacob\nI went to the beach with my parents and our neighbours. We've known them for years and we're very close. It was cloudy every day, so we played games.\n\nC Lola\nIt was a long way to our campsite and the train was full. I was so glad when we finally got there! After that, I had a great time. I swam every morning.",
+          "question": "Who went on holiday with friends as well as family?",
+          "options": [
+            "Erin",
+            "Jacob",
+            "Lola"
+          ],
+          "answer": 1,
+          "explain": "our neighbours … we're very close = friends."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, we went to Spain with another family we're close to,” says Owen. “It was a long journey and the bus was crowded, so I was really glad when we finally arrived. From our room, we could see the sea. We tried surfing. It was my first time, but by the end of the holiday I was quite good. I also found some things to take back for my grandparents.”",
+          "question": "Who did Owen go on holiday with?",
+          "options": [
+            "only his parents",
+            "his family and some friends",
+            "his grandparents"
+          ],
+          "answer": 1,
+          "explain": "another family we're close to = friends."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, we went to Spain with another family we're close to,” says Owen. “It was a long journey and the bus was crowded, so I was really glad when we finally arrived. From our room, we could see the sea. We tried surfing. It was my first time, but by the end of the holiday I was quite good. I also found some things to take back for my grandparents.”",
+          "question": "What does Owen say about the journey?",
+          "options": [
+            "He didn't enjoy it.",
+            "It was quick.",
+            "He saw the sea from the bus."
+          ],
+          "answer": 0,
+          "explain": "long, crowded, glad when we finally arrived = didn't enjoy it."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, we went to Spain with another family we're close to,” says Owen. “It was a long journey and the bus was crowded, so I was really glad when we finally arrived. From our room, we could see the sea. We tried surfing. It was my first time, but by the end of the holiday I was quite good. I also found some things to take back for my grandparents.”",
+          "question": "What did Owen try for the first time?",
+          "options": [
+            "fishing",
+            "horse riding",
+            "surfing"
+          ],
+          "answer": 2,
+          "explain": "It was my first time = he tried it for the first time."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "I ______ some milk to my coffee.",
+          "options": [
+            "made",
+            "put",
+            "added"
+          ],
+          "answer": 2,
+          "explain": "added – add sth to sth. Put goes with in: put milk in coffee."
+        },
+        {
+          "num": 2,
+          "question": "This word ______ from French.",
+          "options": [
+            "comes",
+            "begins",
+            "starts"
+          ],
+          "answer": 0,
+          "explain": "comes – come from = start in this place or language."
+        },
+        {
+          "num": 3,
+          "question": "I ______ tea to coffee.",
+          "options": [
+            "prefer",
+            "think",
+            "decide"
+          ],
+          "answer": 0,
+          "explain": "prefer – prefer A to B = like A more than B."
+        },
+        {
+          "num": 4,
+          "question": "This tree is 20 metres ______.",
+          "options": [
+            "tall",
+            "long",
+            "large"
+          ],
+          "answer": 0,
+          "explain": "tall – tall for people, trees and buildings."
+        },
+        {
+          "num": 5,
+          "question": "Rice is very ______ in our country.",
+          "options": [
+            "wonderful",
+            "important",
+            "advanced"
+          ],
+          "answer": 1,
+          "explain": "important – We don't say “very wonderful”, because wonderful already means “very good”."
+        },
+        {
+          "num": 6,
+          "question": "This plant is ______ in food and medicine.",
+          "options": [
+            "done",
+            "used",
+            "got"
+          ],
+          "answer": 1,
+          "explain": "used – be used in = people use it in."
+        },
+        {
+          "num": 7,
+          "question": "This drink was ______ in 1886.",
+          "options": [
+            "found",
+            "invented",
+            "learned"
+          ],
+          "answer": 1,
+          "explain": "invented – invent = make something new for the first time."
+        },
+        {
+          "num": 8,
+          "question": "It's a hot place that ______ a lot of rain.",
+          "options": [
+            "goes",
+            "makes",
+            "gets"
+          ],
+          "answer": 2,
+          "explain": "gets – get a lot of rain = it rains often."
+        },
+        {
+          "num": 9,
+          "question": "People often ______ these nuts as gifts.",
+          "options": [
+            "give",
+            "put",
+            "tell"
+          ],
+          "answer": 0,
+          "explain": "give – give sth as a gift."
+        },
+        {
+          "num": 10,
+          "question": "Bananas ______ in hot countries.",
+          "options": [
+            "build",
+            "grow",
+            "do"
+          ],
+          "answer": 1,
+          "explain": "grow – Plants and trees grow."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Adam,",
+        "I've got some news {{1}} you! We've just moved {{2}} a new flat. It's a lot bigger {{3}} our old one, and I really like {{4}}. My bedroom is at {{5}} top, so I can see a long way. Dad says he'll buy me a desk {{6}} the school holiday begins.",
+        "I'm starting {{7}} a new school next week. I hope I'll {{8}} able to make new friends. {{9}} you have any news? I'd love to hear {{10}} you.",
+        "Leo"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "explain": "some news for you"
+        },
+        {
+          "num": 2,
+          "answer": "into",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "move into a flat"
+        },
+        {
+          "num": 3,
+          "answer": "than",
+          "explain": "comparative + than: bigger than"
+        },
+        {
+          "num": 4,
+          "answer": "it",
+          "explain": "it = the new flat"
+        },
+        {
+          "num": 5,
+          "answer": "the",
+          "explain": "at the top = in the highest place"
+        },
+        {
+          "num": 6,
+          "answer": "when",
+          "altAnswers": [
+            "after",
+            "before"
+          ],
+          "explain": "a time word: when the holiday begins"
+        },
+        {
+          "num": 7,
+          "answer": "at",
+          "explain": "start at a school"
+        },
+        {
+          "num": 8,
+          "answer": "be",
+          "explain": "will be able to"
+        },
+        {
+          "num": 9,
+          "answer": "Do",
+          "explain": "Do you have …?"
+        },
+        {
+          "num": 10,
+          "answer": "from",
+          "explain": "hear from sb = get a message"
+        }
+      ]
+    }
+  ]
+}

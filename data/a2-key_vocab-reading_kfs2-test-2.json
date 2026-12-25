@@ -1,0 +1,649 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS2 - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**I have bottles of water** for everyone.",
+            "t": "You don't need to bring a drink.",
+            "qnum": "1A",
+            "explain": "There is water for all the students."
+          },
+          {
+            "id": 2,
+            "q": "Ride it **in town** or in the countryside.",
+            "t": "You can use it in different places.",
+            "qnum": "2C",
+            "explain": "A town and the countryside are different places."
+          },
+          {
+            "id": 3,
+            "q": "It's **available to download**.",
+            "t": "You can get it online.",
+            "qnum": "3A",
+            "explain": "download = get it from the internet."
+          },
+          {
+            "id": 4,
+            "q": "You can **take out any books**.",
+            "t": "Students may borrow them.",
+            "qnum": "4C",
+            "explain": "take out a book = borrow it from a library."
+          },
+          {
+            "id": 5,
+            "q": "Friday is **the last day** for this.",
+            "t": "Do it by the end of this week.",
+            "qnum": "4C",
+            "explain": "the last day = not later than this day."
+          },
+          {
+            "id": 6,
+            "q": "You can **upload it instead**.",
+            "t": "Post it on the internet.",
+            "qnum": "5B",
+            "explain": "upload = post online."
+          },
+          {
+            "id": 7,
+            "q": "**I'll be there soon after that**.",
+            "t": "You'll see me later this evening.",
+            "qnum": "6A",
+            "explain": "soon after = a short time later."
+          },
+          {
+            "id": 8,
+            "q": "**Don't forget a jacket**.",
+            "t": "It won't be very warm.",
+            "qnum": "Text",
+            "explain": "You need a jacket when it isn't warm."
+          },
+          {
+            "id": 9,
+            "q": "It has **new tyres and lights**.",
+            "t": "Some parts of the bike aren't old.",
+            "qnum": "Text",
+            "explain": "tyres = the black parts of the wheels."
+          },
+          {
+            "id": 10,
+            "q": "**I hope your cold's better**.",
+            "t": "Are you feeling well again?",
+            "qnum": "Text",
+            "explain": "Here, a cold = you are ill."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "Beginners need to **go in autumn**.",
+            "t": "It's best at one time of year.",
+            "qnum": "7B",
+            "explain": "Autumn is one of the four times of year."
+          },
+          {
+            "id": 12,
+            "q": "He's **a famous surfer**.",
+            "t": "Many people know this sportsman.",
+            "qnum": "8C",
+            "explain": "famous = well known."
+          },
+          {
+            "id": 13,
+            "q": "The town has **a wildlife park**.",
+            "t": "You can do something different there.",
+            "qnum": "9A",
+            "explain": "You can see animals when you aren't surfing."
+          },
+          {
+            "id": 14,
+            "q": "**It rains a lot** in summer.",
+            "t": "The weather is often wet.",
+            "qnum": "10C",
+            "explain": "rain = wet weather."
+          },
+          {
+            "id": 15,
+            "q": "The camps **don't cost much**.",
+            "t": "You can stay there cheaply.",
+            "qnum": "11B",
+            "explain": "not cost much = cheap."
+          },
+          {
+            "id": 16,
+            "q": "Many people **haven't heard** about it.",
+            "t": "It isn't well known.",
+            "qnum": "12C",
+            "explain": "If people haven't heard of it, it isn't well known."
+          },
+          {
+            "id": 17,
+            "q": "You can **easily walk** to the beach.",
+            "t": "It's near enough to go on foot.",
+            "qnum": "13A",
+            "explain": "walk = go on foot."
+          },
+          {
+            "id": 18,
+            "q": "It's **very popular with surfers**.",
+            "t": "A lot of them go there.",
+            "qnum": "Text",
+            "explain": "popular = many people like it."
+          },
+          {
+            "id": 19,
+            "q": "**Book for at least three days**.",
+            "t": "Don't stay for only one or two.",
+            "qnum": "Text",
+            "explain": "at least three = three or more."
+          },
+          {
+            "id": 20,
+            "q": "It's excellent for **beginner surfers**.",
+            "t": "You can learn the sport there.",
+            "qnum": "Text",
+            "explain": "beginner = a person who is just starting."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "She always **planned to go back**.",
+            "t": "She wanted to visit it a second time.",
+            "qnum": "14A",
+            "explain": "go back = go there again."
+          },
+          {
+            "id": 22,
+            "q": "This one **had a real bath**.",
+            "t": "The bathroom was a surprise.",
+            "qnum": "15B",
+            "explain": "Most campsites have only showers."
+          },
+          {
+            "id": 23,
+            "q": "**Hearing them** was the best thing.",
+            "t": "I enjoyed listening to the animals.",
+            "qnum": "16B",
+            "explain": "hear = listen to."
+          },
+          {
+            "id": 24,
+            "q": "I **couldn't get any good photos**.",
+            "t": "They were hard to see.",
+            "qnum": "17C",
+            "explain": "The lions were in long grass."
+          },
+          {
+            "id": 25,
+            "q": "I'll try it **with some friends**.",
+            "t": "Next time I won't go with Mum.",
+            "qnum": "18A",
+            "explain": "She'd like to go with friends next time."
+          },
+          {
+            "id": 26,
+            "q": "It was **my first time camping**.",
+            "t": "I'd never slept in a tent before.",
+            "qnum": "Text",
+            "explain": "the first time = never before."
+          },
+          {
+            "id": 27,
+            "q": "There was **a camp chef**.",
+            "t": "We didn't have to cook.",
+            "qnum": "Text",
+            "explain": "chef = a person who cooks."
+          },
+          {
+            "id": 28,
+            "q": "They were **really noisy**.",
+            "t": "It wasn't easy to sleep.",
+            "qnum": "Text",
+            "explain": "noisy is the opposite of quiet."
+          },
+          {
+            "id": 29,
+            "q": "They **didn't look scary**.",
+            "t": "I wasn't afraid of them.",
+            "qnum": "17A",
+            "explain": "scary = it makes you afraid. In the test, this idea is in a wrong answer."
+          },
+          {
+            "id": 30,
+            "q": "He **didn't let us get close**.",
+            "t": "We had to stay away from them.",
+            "qnum": "Text",
+            "explain": "get close = go near."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "Friday is the last day to take out books.",
+          "b": "You should borrow books by the end of Friday.",
+          "answer": "S",
+          "explain": "take out = borrow; the last day = by the end of."
+        },
+        {
+          "num": 2,
+          "a": "She always planned to go back to Japan.",
+          "b": "She wanted to visit Japan for a second time.",
+          "answer": "S",
+          "explain": "go back = go there again."
+        },
+        {
+          "num": 3,
+          "a": "You can upload your project.",
+          "b": "You can post your project online.",
+          "answer": "S",
+          "explain": "upload = post online."
+        },
+        {
+          "num": 4,
+          "a": "You can easily walk to the beach.",
+          "b": "You need a car to get to the beach.",
+          "answer": "D",
+          "explain": "You can walk, so you don't need a car."
+        },
+        {
+          "num": 5,
+          "a": "I have bottles of water for everyone.",
+          "b": "Please bring your own water.",
+          "answer": "D",
+          "explain": "for everyone = you don't need your own water."
+        },
+        {
+          "num": 6,
+          "a": "The hotel doesn't cost much.",
+          "b": "The hotel isn't expensive.",
+          "answer": "S",
+          "explain": "not cost much = not expensive."
+        },
+        {
+          "num": 7,
+          "a": "The animals were noisy, but I loved hearing them.",
+          "b": "I didn't like the noise of the animals.",
+          "answer": "D",
+          "explain": "The real feeling comes after “but”: loved."
+        },
+        {
+          "num": 8,
+          "a": "The lions didn't look scary.",
+          "b": "The lions looked dangerous.",
+          "answer": "D",
+          "explain": "didn't look scary = didn't look dangerous."
+        },
+        {
+          "num": 9,
+          "a": "It rains a lot here in summer.",
+          "b": "Summers are dry here.",
+          "answer": "D",
+          "explain": "rain a lot is the opposite of dry."
+        },
+        {
+          "num": 10,
+          "a": "Not many people have heard of this beach.",
+          "b": "This beach isn't well known.",
+          "answer": "S",
+          "explain": "If not many people have heard of it, it isn't well known."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "SCHOOL LIBRARY\n\nIf you would like to take out any books for the holiday, Wednesday is the last day you can do this.",
+          "question": "",
+          "options": [
+            "The library is closed on Wednesday.",
+            "You must return all books on Wednesday.",
+            "You should borrow holiday books by the end of Wednesday."
+          ],
+          "answer": 2,
+          "explain": "take out = borrow; the last day = by the end of. B repeats “books” to trick you."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Alfie,\n\nI hope you're feeling better. Ms Hart said don't worry about bringing your homework to class. You can upload it instead.\n\nRyan",
+          "question": "What should Alfie do?",
+          "options": [
+            "put his homework online",
+            "give his homework to Ryan",
+            "bring his homework to school"
+          ],
+          "answer": 0,
+          "explain": "upload = put online."
+        },
+        {
+          "num": 3,
+          "textType": "Advert",
+          "text": "SKATEBOARD FOR SALE – £15\n\nOne year old, with new wheels\n\nGood for streets or skate parks\n\nContact Ben",
+          "question": "",
+          "options": [
+            "The skateboard has a few problems.",
+            "You can use the skateboard in different places.",
+            "Call Ben to find out the price."
+          ],
+          "answer": 1,
+          "explain": "streets or skate parks = different places. C: we know the price already."
+        },
+        {
+          "num": 4,
+          "textType": "Notice",
+          "text": "SCHOOL TRIP – FRIDAY\n\nBring sandwiches and don't forget a raincoat!\n\nWe have fruit and bottles of water for everyone.",
+          "question": "Students need to bring",
+          "options": [
+            "something to drink.",
+            "some fruit.",
+            "something for wet weather."
+          ],
+          "answer": 2,
+          "explain": "raincoat = for wet weather. The school has the water and the fruit."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My favourite beach",
+          "textId": "g5",
+          "text": "A Connor\nIt's a beautiful beach, but not many tourists have heard of it. You can only get there by boat, and it isn't cheap. When it's sunny, the water is as clear as glass.\n\nB Jasmine\nFrom my grandparents' house, you can easily walk to the beach in five minutes. There are lots of cafés there, so it gets very busy in summer. I love it!\n\nC Reece\nIt rains a lot at my favourite beach, but I don't mind! I go there to surf, and the waves are fantastic. My uncle drives me there because it's far from home.",
+          "question": "Who can get to the beach on foot?",
+          "options": [
+            "Connor",
+            "Jasmine",
+            "Reece"
+          ],
+          "answer": 1,
+          "explain": "easily walk = on foot."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My favourite beach",
+          "textId": "g5",
+          "text": "A Connor\nIt's a beautiful beach, but not many tourists have heard of it. You can only get there by boat, and it isn't cheap. When it's sunny, the water is as clear as glass.\n\nB Jasmine\nFrom my grandparents' house, you can easily walk to the beach in five minutes. There are lots of cafés there, so it gets very busy in summer. I love it!\n\nC Reece\nIt rains a lot at my favourite beach, but I don't mind! I go there to surf, and the waves are fantastic. My uncle drives me there because it's far from home.",
+          "question": "Who talks about wet weather?",
+          "options": [
+            "Connor",
+            "Jasmine",
+            "Reece"
+          ],
+          "answer": 2,
+          "explain": "It rains a lot = wet weather."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My favourite beach",
+          "textId": "g5",
+          "text": "A Connor\nIt's a beautiful beach, but not many tourists have heard of it. You can only get there by boat, and it isn't cheap. When it's sunny, the water is as clear as glass.\n\nB Jasmine\nFrom my grandparents' house, you can easily walk to the beach in five minutes. There are lots of cafés there, so it gets very busy in summer. I love it!\n\nC Reece\nIt rains a lot at my favourite beach, but I don't mind! I go there to surf, and the waves are fantastic. My uncle drives me there because it's far from home.",
+          "question": "Who says the beach isn't well known?",
+          "options": [
+            "Connor",
+            "Jasmine",
+            "Reece"
+          ],
+          "answer": 0,
+          "explain": "not many tourists have heard of it = isn't well known."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, Dad and I went camping by a lake,” says Megan. “It was my first time, but Dad already knew the place. He went there as a teenager and he always planned to go back one day. At night, I loved lying in my tent and listening to the birds. One morning we saw some monkeys. They were hiding in a tree, so I couldn't get any good photos of them.”",
+          "question": "Why did Megan's dad choose this place?",
+          "options": [
+            "He saw it on a website.",
+            "He wanted to go there again.",
+            "Megan asked to go there."
+          ],
+          "answer": 1,
+          "explain": "planned to go back = wanted to go there again."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, Dad and I went camping by a lake,” says Megan. “It was my first time, but Dad already knew the place. He went there as a teenager and he always planned to go back one day. At night, I loved lying in my tent and listening to the birds. One morning we saw some monkeys. They were hiding in a tree, so I couldn't get any good photos of them.”",
+          "question": "What did Megan enjoy at night?",
+          "options": [
+            "sleeping in a real bed",
+            "sitting by a fire",
+            "hearing the birds"
+          ],
+          "answer": 2,
+          "explain": "listening to the birds = hearing the birds."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, Dad and I went camping by a lake,” says Megan. “It was my first time, but Dad already knew the place. He went there as a teenager and he always planned to go back one day. At night, I loved lying in my tent and listening to the birds. One morning we saw some monkeys. They were hiding in a tree, so I couldn't get any good photos of them.”",
+          "question": "What does Megan say about the monkeys?",
+          "options": [
+            "They were hard to see.",
+            "They were noisy at night.",
+            "They looked dangerous."
+          ],
+          "answer": 0,
+          "explain": "hiding in a tree, couldn't get any good photos = hard to see."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "If you visit York, don't ______ the old castle.",
+          "options": [
+            "leave",
+            "miss",
+            "lose"
+          ],
+          "answer": 1,
+          "explain": "miss – don't miss = you must see it."
+        },
+        {
+          "num": 2,
+          "question": "Fresh bread is ______ to customers every morning.",
+          "options": [
+            "paid",
+            "bought",
+            "sold"
+          ],
+          "answer": 2,
+          "explain": "sold – be sold to sb. The customers buy it."
+        },
+        {
+          "num": 3,
+          "question": "Your ice cream will melt! Eat it ______.",
+          "options": [
+            "immediately",
+            "suddenly",
+            "actually"
+          ],
+          "answer": 0,
+          "explain": "immediately – immediately = now, with no waiting."
+        },
+        {
+          "num": 4,
+          "question": "This bike ______ to my sister.",
+          "options": [
+            "keeps",
+            "belongs",
+            "lends"
+          ],
+          "answer": 1,
+          "explain": "belongs – belong to sb = it is this person's."
+        },
+        {
+          "num": 5,
+          "question": "There are always people ______ for the bus here.",
+          "options": [
+            "asking",
+            "thinking",
+            "waiting"
+          ],
+          "answer": 2,
+          "explain": "waiting – wait for sth."
+        },
+        {
+          "num": 6,
+          "question": "My uncle has a small ______ selling shoes.",
+          "options": [
+            "business",
+            "career",
+            "occupation"
+          ],
+          "answer": 0,
+          "explain": "business – a small business = a small company or shop."
+        },
+        {
+          "num": 7,
+          "question": "The shop is open ______ from 8 a.m. to 6 p.m.",
+          "options": [
+            "day",
+            "daily",
+            "days"
+          ],
+          "answer": 1,
+          "explain": "daily – daily = every day."
+        },
+        {
+          "num": 8,
+          "question": "The town is famous ______ its biscuits.",
+          "options": [
+            "of",
+            "with",
+            "for"
+          ],
+          "answer": 2,
+          "explain": "for – famous for sth."
+        },
+        {
+          "num": 9,
+          "question": "I'd like a ______ of tea, please.",
+          "options": [
+            "cup",
+            "plate",
+            "piece"
+          ],
+          "answer": 0,
+          "explain": "cup – a cup of tea."
+        },
+        {
+          "num": 10,
+          "question": "The bakery is in the ______ of the city.",
+          "options": [
+            "half",
+            "middle",
+            "part"
+          ],
+          "answer": 1,
+          "explain": "middle – in the middle of = in the centre of."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Harry,",
+        "Let's take a picnic with us {{1}} we go to the beach tomorrow. The weather is going {{2}} {{3}} really nice. I'll make {{4}} few sandwiches, so can you bring {{5}} drinks? Lewis",
+        "Hi Lewis,",
+        "That sounds {{6}} a great idea! I can get them {{7}} my way. Would you prefer cola {{8}} orange juice? The shop near my house sells both of {{9}}. I'll bring my football {{10}} I can find it. Harry"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "when",
+          "explain": "a time word: when we go"
+        },
+        {
+          "num": 2,
+          "answer": "to",
+          "explain": "be going to do sth"
+        },
+        {
+          "num": 3,
+          "answer": "be",
+          "explain": "going to be + adjective"
+        },
+        {
+          "num": 4,
+          "answer": "a",
+          "explain": "a few = some"
+        },
+        {
+          "num": 5,
+          "answer": "some",
+          "altAnswers": [
+            "the"
+          ],
+          "explain": "some drinks"
+        },
+        {
+          "num": 6,
+          "answer": "like",
+          "explain": "sound like a good idea"
+        },
+        {
+          "num": 7,
+          "answer": "on",
+          "explain": "on my way = when I'm coming"
+        },
+        {
+          "num": 8,
+          "answer": "or",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "A or B? (prefer A to B is also possible)"
+        },
+        {
+          "num": 9,
+          "answer": "them",
+          "explain": "both of them = the two things"
+        },
+        {
+          "num": 10,
+          "answer": "if",
+          "explain": "only when I can find it"
+        }
+      ]
+    }
+  ]
+}
