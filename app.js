@@ -2456,6 +2456,7 @@ async function askStudentCode(data, title, testType) {
         }
         else if (testType === 'reading') { isExamMode = false; openReadingTest(data, title); }
         else if (testType === 'quiz') { isExamMode = false; openMultipleChoiceQuiz(data, title); }
+        else if (testType === 'vocabseq') { isExamMode = false; window.openVocabSequence(data, title); }
         else { isExamMode = false; openListeningTest(data, title); }
         return;
     }

@@ -82,6 +82,9 @@
             + '<button id="vs-back" style="width:48px;height:48px;border-radius:50%;border:2px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#475569" aria-label="Quay lại"><i class="fa-solid ' + (backFn ? 'fa-arrow-left' : 'fa-xmark') + '"></i></button>'
             + '<div style="flex:1;min-width:180px"><div style="font-weight:800;color:#1e293b;font-size:22px">' + esc(data.title) + '</div>'
             + (sub ? '<div style="color:#64748b;font-size:20px">' + esc(sub) + '</div>' : '') + '</div>'
+            + (backFn && teacher() && state ? '<div style="display:flex;gap:8px">'
+                + '<button class="vs-th-nav" data-d="-1" ' + (state.i > 0 ? '' : 'disabled') + ' style="border-radius:12px;padding:8px 14px;font-size:20px;font-weight:700;border:2px solid #c4b5fd;background:' + (state.i > 0 ? '#ede9fe' : '#f8fafc') + ';color:' + (state.i > 0 ? '#6d28d9' : '#cbd5e1') + ';cursor:pointer"><i class="fa-solid fa-arrow-left"></i> Trước</button>'
+                + '<button class="vs-th-nav" data-d="1" ' + (state.i < data.exercises.length - 1 ? '' : 'disabled') + ' style="border-radius:12px;padding:8px 14px;font-size:20px;font-weight:700;border:2px solid #c4b5fd;background:' + (state.i < data.exercises.length - 1 ? '#ede9fe' : '#f8fafc') + ';color:' + (state.i < data.exercises.length - 1 ? '#6d28d9' : '#cbd5e1') + ';cursor:pointer">Next <i class="fa-solid fa-arrow-right"></i></button></div>' : '')
             + '<div style="display:flex;align-items:center;gap:10px;color:#334155;font-size:20px"><i class="fa-solid fa-user-check" style="color:' + color() + '"></i><b>' + esc(s.name) + eng + '</b>'
             + (s.class ? '<span style="color:#cbd5e1">|</span><span>' + esc(s.class) + '</span>' : '') + '</div></div>';
     }
@@ -130,15 +133,29 @@
         let html = header(ex.title, true) + '<div style="max-width:1000px;margin:0 auto;padding:20px 16px 120px">'
             + '<p style="color:#475569;margin-bottom:18px;font-style:italic"><i class="fa-solid fa-circle-info" style="color:' + color() + '"></i> ' + esc(ex.instructions) + '</p>'
             + (state.review ? '<div style="background:#eff6ff;border:2px solid #bfdbfe;color:#1e40af;border-radius:16px;padding:12px 16px;margin-bottom:16px;font-weight:700"><i class="fa-solid fa-eye"></i> Đang xem đáp án và giải thích</div>' : '')
-            + '<div id="vs-body"></div></div>';
+            + '<div id="vs-body"></div>' + teacherNav() + '</div>';
         root.innerHTML = html;
         root.scrollTop = 0;
         bindBack(confirmLeave);
+        const tp = document.getElementById('vs-t-prev'), tn = document.getElementById('vs-t-next');
+        if (tp) tp.onclick = () => startExercise(state.i - 1);
+        if (tn) tn.onclick = () => startExercise(state.i + 1);
+        root.querySelectorAll('.vs-th-nav').forEach(b => b.onclick = () => { if (!b.disabled) startExercise(state.i + (+b.dataset.d)); });
         const body = document.getElementById('vs-body');
         if (ex.type === 'vs-match') renderMatch(body);
         else if (ex.type === 'vs-samediff') renderSameDiff(body);
         else if (ex.type === 'vs-mc') renderMC(body);
         else if (ex.type === 'vs-fill') renderFill(body);
+    }
+    // Teacher mode only: move between exercises without submitting
+    function teacherNav() {
+        if (!teacher()) return '';
+        const i = state.i, n = data.exercises.length;
+        const b = (id, on, html) => '<button id="' + id + '" ' + (on ? '' : 'disabled') + ' style="' + btnCss(on ? '#7c3aed' : '#cbd5e1') + ';font-size:20px;padding:10px 20px">' + html + '</button>';
+        return '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;padding-top:18px;border-top:2px dashed #ddd6fe">'
+            + b('vs-t-prev', i > 0, '<i class="fa-solid fa-arrow-left"></i> Bài trước')
+            + '<span style="color:#7c3aed;font-weight:700;font-size:20px"><i class="fa-solid fa-chalkboard-user"></i> Giáo viên · Bài ' + (i + 1) + '/' + n + '</span>'
+            + b('vs-t-next', i < n - 1, 'Bài tiếp <i class="fa-solid fa-arrow-right"></i>') + '</div>';
     }
     function submitBar(label) {
         if (state.review) return '<div style="display:flex;gap:12px;justify-content:center;margin-top:24px"><button id="vs-home" style="' + btnCss('#475569') + '"><i class="fa-solid fa-list"></i> Về danh sách bài</button></div>';
