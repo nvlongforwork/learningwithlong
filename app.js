@@ -99,6 +99,9 @@ const materialsData = [
             { id: 'test-5', name: 'Test 5', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]},
+        { id: 'vocab-reading', name: 'Vocabulary for Reading', subfolders: [
+            { id: 'kfs-test-1', name: 'KFS - Test 1' }
+        ]},
         { id: 'gap-filling', name: 'Listening Dictation', subfolders: [
             { id: 'test-1', name: 'KFS - Test 1' },
             { id: 'test-2', name: 'KFS - Test 2' },
@@ -1744,6 +1747,13 @@ async function openFullscreenQuiz(title, materialId, folderId) {
             return;
         }
 
+        if (data && data.type === 'vocab-sequence' && typeof window.openVocabSequence === 'function') {
+            Swal.close();
+            fullTestMode = false;
+            askStudentCode(data, title, 'vocabseq');
+            return;
+        }
+
         if (!data || data.length === 0) {
             throw new Error('Dữ liệu rỗng');
         }
@@ -2173,7 +2183,7 @@ function wordToDigit(s) { return s.replace(/\b(zero|one|two|three|four|five|six|
 function digitToWord(s) { return s.replace(/\b(\d+)\b/g, m => digitWords[m] || m); }
 const _aM={'pre-a1-starters':'S','a1-movers':'M','a2-flyers':'F','a2-key':'K','b1-preliminary':'B','compact-a2-key':'C','compact-b1-preliminary':'P','moet-6':'V','vocabulary':'Y'};
 const _aMR=Object.fromEntries(Object.entries(_aM).map(([k,v])=>[v,k]));
-const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6','gap-filling':'gf','starters':'st','movers':'mv','flyers':'fl'};
+const _aF={'authentic-tests':'at','collins-for-movers':'cm','collins-for-flyers':'cf','collins-for-starters':'cs','i-dictionary':'id','compact-a2-key':'ck','compact-b1-preliminary':'cp','complete-a2-key':'ca','movers-1':'m1','flyers-1':'f1','lop-6':'l6','gap-filling':'gf','vocab-reading':'vr','starters':'st','movers':'mv','flyers':'fl'};
 const _aFR=Object.fromEntries(Object.entries(_aF).map(([k,v])=>[v,k]));
 const _aSP=[['reading-part-','r'],['listening-part-','l'],['writing-part-','w'],['speaking-part-','s'],['rw-part-','p'],['test-','t'],['unit-','u'],['de-','d']];
 function _aSC(s){for(const[f,c]of _aSP){if(s.startsWith(f))return c+s.slice(f.length);}return s;}
@@ -2499,6 +2509,9 @@ async function askStudentCode(data, title, testType) {
     } else if (testType === 'quiz') {
         isExamMode = false;
         openMultipleChoiceQuiz(data, title);
+    } else if (testType === 'vocabseq') {
+        isExamMode = false;
+        window.openVocabSequence(data, title);
     } else {
         isExamMode = false;
         openListeningTest(data, title);

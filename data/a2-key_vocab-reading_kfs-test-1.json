@@ -1,0 +1,448 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Find the words in the text",
+      "instructions": "Đề đã dùng từ khác để nói cùng một ý. Nối cụm trong câu hỏi / đáp án (cột trái) với cụm có nghĩa giống trong bài đọc (cột phải). Nối đúng thì cặp từ biến mất, nối sai sẽ báo đỏ và vẫn tính là 1 lần sai.",
+      "leftLabel": "Trong câu hỏi / đáp án",
+      "rightLabel": "Trong bài đọc",
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "get it from the school office",
+            "t": "Collect",
+            "qnum": "1B",
+            "explain": "“Collect” ở đây là đến lấy, không phải sưu tầm."
+          },
+          {
+            "id": 2,
+            "q": "isn't able to use her usual room",
+            "t": "closed for repairs",
+            "qnum": "2C",
+            "explain": "Phòng đang sửa thì không dùng được."
+          },
+          {
+            "id": 3,
+            "q": "only a few types of food will be available",
+            "t": "We can still serve sandwiches and salads",
+            "qnum": "3C",
+            "explain": "Bếp chỉ nghỉ nấu món nóng (hot lunches), vẫn còn hai loại đồ ăn."
+          },
+          {
+            "id": 4,
+            "q": "visit her",
+            "t": "bring it round",
+            "qnum": "4A",
+            "explain": "“Bring it round” = mang đến nhà ai, nên phải ghé nhà."
+          },
+          {
+            "id": 5,
+            "q": "it is still possible for them to come",
+            "t": "some tickets left",
+            "qnum": "5B",
+            "explain": "Còn vé nghĩa là vẫn đi được."
+          },
+          {
+            "id": 6,
+            "q": "teach club members something new",
+            "t": "learn to use software",
+            "qnum": "6A",
+            "explain": "Học sinh muốn học, nên thầy đề nghị dạy: learn ↔ teach."
+          },
+          {
+            "id": 7,
+            "q": "the way the book ends",
+            "t": "the last few pages",
+            "qnum": "7C",
+            "explain": "Kojo thích cả cuốn, trừ (except) mấy trang cuối."
+          },
+          {
+            "id": 8,
+            "q": "enjoyed the pictures",
+            "t": "loved looking at the drawings",
+            "qnum": "8B",
+            "explain": "Jian cũng nhắc “pictures” nhưng không nói thích."
+          },
+          {
+            "id": 9,
+            "q": "how he got the book",
+            "t": "a neighbour gave me",
+            "qnum": "9A",
+            "explain": "Cho biết sách từ đâu mà có: hàng xóm cho."
+          },
+          {
+            "id": 10,
+            "q": "lives which are different from his own",
+            "t": "a place which I knew nothing about",
+            "qnum": "10C",
+            "explain": "Nơi mình không biết gì thì cuộc sống ở đó khác với mình."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "what happens in the story",
+            "t": "about two friends who play a game",
+            "qnum": "11A",
+            "explain": "Kojo cũng viết “What happens” nhưng không kể chuyện gì xảy ra."
+          },
+          {
+            "id": 12,
+            "q": "not very well-known",
+            "t": "not many people have heard of it",
+            "qnum": "12B",
+            "explain": "Tác giả nổi tiếng, nhưng cuốn này thì không."
+          },
+          {
+            "id": 13,
+            "q": "felt sad",
+            "t": "quite upset",
+            "qnum": "13A",
+            "explain": "Buồn vì sách đã hết."
+          },
+          {
+            "id": 14,
+            "q": "the advice she got",
+            "t": "told me what I was doing wrong",
+            "qnum": "14A",
+            "explain": "Chỉ ra chỗ sai cũng là cho lời khuyên."
+          },
+          {
+            "id": 15,
+            "q": "her parents",
+            "t": "Her mother and father",
+            "qnum": "15C",
+            "explain": "Pat chỉ cần hỏi xin (just ask them). Hàng xóm cho bò con, không cho sữa."
+          },
+          {
+            "id": 16,
+            "q": "more people know about",
+            "t": "find out about",
+            "qnum": "16A",
+            "explain": "Nhờ giải thưởng, khách hàng biết đến họ."
+          },
+          {
+            "id": 17,
+            "q": "being successful at school",
+            "t": "doing well in my studies",
+            "qnum": "17B",
+            "explain": "do well = làm tốt; studies = việc học."
+          },
+          {
+            "id": 18,
+            "q": "the most important thing",
+            "t": "matters more",
+            "qnum": "17B",
+            "explain": "“Matter” là động từ: quan trọng."
+          },
+          {
+            "id": 19,
+            "q": "part of a cheese-making business",
+            "t": "we started selling cheese",
+            "qnum": "18C",
+            "explain": "Câu hỏi ý chính: phải đọc cả bài. Bài kể từ lúc Pat làm sữa chua khi còn nhỏ đến lúc cùng gia đình bán phô mai."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Hai câu có cùng nghĩa không? Chọn SAME (giống) hoặc DIFFERENT (khác).",
+      "items": [
+        {
+          "num": 1,
+          "a": "Mum will pick us up after the match.",
+          "b": "Mum will collect us when the match finishes.",
+          "answer": "S",
+          "explain": "pick up = collect; after = when … finishes."
+        },
+        {
+          "num": 2,
+          "a": "There are a few seats left on the bus.",
+          "b": "The bus is full.",
+          "answer": "D",
+          "explain": "“left” = còn lại. Xe vẫn còn chỗ."
+        },
+        {
+          "num": 3,
+          "a": "The gym is closed for repairs today.",
+          "b": "You can't use the gym today.",
+          "answer": "S",
+          "explain": "closed for repairs = can't use."
+        },
+        {
+          "num": 4,
+          "a": "The café can still serve cold food.",
+          "b": "The café isn't serving any food.",
+          "answer": "D",
+          "explain": "“still serve” = vẫn bán đồ ăn nguội."
+        },
+        {
+          "num": 5,
+          "a": "Not many people have heard of this singer.",
+          "b": "This singer is very famous.",
+          "answer": "D",
+          "explain": "Ít người biết là KHÔNG nổi tiếng."
+        },
+        {
+          "num": 6,
+          "a": "Linh was upset when her cat ran away.",
+          "b": "Linh felt sad when her cat ran away.",
+          "answer": "S",
+          "explain": "upset = sad."
+        },
+        {
+          "num": 7,
+          "a": "My neighbour gave me an old bike.",
+          "b": "I bought a bike from my neighbour.",
+          "answer": "D",
+          "explain": "“gave” = cho, không phải mua."
+        },
+        {
+          "num": 8,
+          "a": "I loved the book except the last few pages.",
+          "b": "I didn't like the way the book ended.",
+          "answer": "S",
+          "explain": "except the last few pages = không thích đoạn kết."
+        },
+        {
+          "num": 9,
+          "a": "Shall I bring your jacket round this evening?",
+          "b": "Do you want me to come to your house with your jacket?",
+          "answer": "S",
+          "explain": "bring … round = mang đến nhà."
+        },
+        {
+          "num": 10,
+          "a": "Football is fun, but my studies matter more for now.",
+          "b": "Football is the most important thing for me at the moment.",
+          "answer": "D",
+          "explain": "Phần sau “but” mới là điều quan trọng: việc học."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "Bài đọc mới, nhưng dùng các cụm từ em vừa học. Chọn A, B hoặc C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "SCHOOL LIBRARY\n\nThis room is closed for repairs. Please use the computer room until Thursday.",
+          "question": "",
+          "options": [
+            "Students can't use the library at the moment.",
+            "The computer room is being repaired.",
+            "The library is only open on Thursdays."
+          ],
+          "answer": 0,
+          "explain": "closed for repairs = can't use. B sai vì phòng đang sửa là thư viện. C lấy lại từ “Thursday” để bẫy."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Nam,\n\nI've finished our poster! Shall I bring it round after dinner so you can see it?\n\nMai",
+          "question": "Mai …",
+          "options": [
+            "wants Nam to help her finish the poster.",
+            "is offering to come to Nam's house.",
+            "is inviting Nam to have dinner with her."
+          ],
+          "answer": 1,
+          "explain": "bring it round = come to his house. A sai vì Mai đã làm xong. C lấy lại từ “dinner” để bẫy."
+        },
+        {
+          "num": 3,
+          "textType": "Email",
+          "text": "To: All drama club members\n\nThere are still ten tickets left for Friday's show. Please tell your friends!\n\nMs Hoa",
+          "question": "What should the club members do?",
+          "options": [
+            "buy ten tickets each",
+            "ask Ms Hoa for free tickets",
+            "let people know that they can still come to the show"
+          ],
+          "answer": 2,
+          "explain": "tickets left = can still come; tell = let … know."
+        },
+        {
+          "num": 4,
+          "textType": "Short article",
+          "textId": "minh",
+          "text": "Minh started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. That was great, but doing well in my studies matters more for now.”",
+          "question": "Minh got better at swimming",
+          "options": [
+            "by watching other swimmers.",
+            "by practising on his own.",
+            "by listening to his coach's advice."
+          ],
+          "answer": 2,
+          "explain": "told me what I was doing wrong = advice."
+        },
+        {
+          "num": 5,
+          "textType": "Short article",
+          "textId": "minh",
+          "text": "Minh started swimming when he was six. “I wasn't very good,” he says, “but my coach told me what I was doing wrong, and I slowly got better. Last month I won a prize. That was great, but doing well in my studies matters more for now.”",
+          "question": "What is the most important thing for Minh at the moment?",
+          "options": [
+            "winning more prizes",
+            "being successful at school",
+            "finding a new coach"
+          ],
+          "answer": 1,
+          "explain": "doing well in my studies = being successful at school; matters more = the most important; for now = at the moment."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "Ba từ có nghĩa gần giống nhau, nhưng chỉ một từ đi được với phần còn lại của câu. Chọn từ đúng.",
+      "items": [
+        {
+          "num": 1,
+          "question": "My sister spends a lot of time ______ about animals.",
+          "options": [
+            "learning",
+            "studying",
+            "understanding"
+          ],
+          "answer": 0,
+          "explain": "learning. spend time + V-ing. Chỉ “learn” đi với “about”; “study animals” không có “about”."
+        },
+        {
+          "num": 2,
+          "question": "Our school won a national ______ for young cooks.",
+          "options": [
+            "game",
+            "match",
+            "competition"
+          ],
+          "answer": 2,
+          "explain": "competition. “win a competition for …”. Game và match là trò chơi, trận đấu."
+        },
+        {
+          "num": 3,
+          "question": "When she was 25, she ______ her own business.",
+          "options": [
+            "became",
+            "turned",
+            "started"
+          ],
+          "answer": 2,
+          "explain": "started. start a business = mở công ty."
+        },
+        {
+          "num": 4,
+          "question": "The internet is a fast ______ of sending photos.",
+          "options": [
+            "plan",
+            "way",
+            "thing"
+          ],
+          "answer": 1,
+          "explain": "way. a way of + V-ing = một cách làm gì."
+        },
+        {
+          "num": 5,
+          "question": "A shop ______ him a lot of money for his old guitar.",
+          "options": [
+            "offered",
+            "took",
+            "sold"
+          ],
+          "answer": 0,
+          "explain": "offered. offer sb money for sth = trả giá cho ai."
+        },
+        {
+          "num": 6,
+          "question": "Not many people write letters these ______.",
+          "options": [
+            "times",
+            "days",
+            "years"
+          ],
+          "answer": 1,
+          "explain": "days. these days = ngày nay, cụm cố định."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Điền MỘT từ vào mỗi chỗ trống. Nhìn cả từ đứng trước và đứng sau.",
+      "paragraphs": [
+        "Hi Anna,",
+        "We're back {{1}} our trip to Da Nang. It was great! It's {{2}} most beautiful city I've ever been to. We went there {{3}} train, and the journey took us {{4}} long time.",
+        "My parents liked the beach best, {{5}} I didn't agree. I loved the mountains, because it was cooler there {{6}} at the beach. The only problem was that {{7}} rained almost every day.",
+        "Let's meet {{8}} a chat soon. I've got a present for you!",
+        "Vy"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "from",
+          "altAnswers": [],
+          "explain": "be back from + nơi chốn, chuyến đi"
+        },
+        {
+          "num": 2,
+          "answer": "the",
+          "altAnswers": [],
+          "explain": "so sánh nhất: the most … I've ever …"
+        },
+        {
+          "num": 3,
+          "answer": "by",
+          "altAnswers": [],
+          "explain": "by + phương tiện, không có a/the"
+        },
+        {
+          "num": 4,
+          "answer": "a",
+          "altAnswers": [],
+          "explain": "take sb a long time"
+        },
+        {
+          "num": 5,
+          "answer": "but",
+          "altAnswers": [
+            "though",
+            "although"
+          ],
+          "explain": "hai ý trái ngược"
+        },
+        {
+          "num": 6,
+          "answer": "than",
+          "altAnswers": [],
+          "explain": "so sánh hơn: cooler … than"
+        },
+        {
+          "num": 7,
+          "answer": "it",
+          "altAnswers": [],
+          "explain": "thời tiết luôn cần chủ ngữ “it”"
+        },
+        {
+          "num": 8,
+          "answer": "for",
+          "altAnswers": [],
+          "explain": "meet for a chat / a coffee / lunch"
+        }
+      ]
+    }
+  ]
+}
