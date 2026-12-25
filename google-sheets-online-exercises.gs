@@ -3,6 +3,7 @@
 //   Sheet 1 (tab thứ nhất, gid=0): kết quả MOET
 //                                  (+ MOVERS/FLYERS/KET như code cũ, nếu có gửi tới đây)
 //   Sheet 2 (tab thứ hai)          : kết quả KET – Listening Dictation
+//   Sheet 3 (tab thứ ba)           : kết quả KET – Vocabulary for Reading
 //
 // Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
 // bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
@@ -15,7 +16,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-dictation-2026-12-25';
+const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-2026-12-25';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -31,6 +32,12 @@ const GAP_HEADERS = [
 // Điểm từng phần: mỗi phần một cột, tên cột = tên phần (vd. "I. Choose the best answer", "Q6-10").
 // Cột của phần nào chưa có sẽ tự được thêm vào cuối bảng. Ô ghi số câu đúng/tổng số câu, vd. 7/10.
 const GAP_SHEET_NAME = 'KET-LISTENING DICTATION';
+const VOCAB_HEADERS = [
+  'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
+  'TỈ LỆ ĐÚNG', 'KẾT QUẢ', 'SỐ LẦN NỐI SAI (BÀI 1)', 'SỐ LẦN BỊ KHOÁ VÌ CHỌN BỪA',
+  'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+];
+const VOCAB_SHEET_NAME = 'KET-VOCAB FOR READING';
 
 // Cột gian lận (thêm vào cả 2 tab; tab cũ chưa có thì tự thêm vào cuối).
 // App đếm cả những thao tác đã bị chặn (copy, dán, chuột phải, chụp màn hình, mở công cụ dev).
@@ -69,12 +76,20 @@ function gapSheet_() {
   }
   return ss.insertSheet(GAP_SHEET_NAME, 1);
 }
+// Sheet 3 = the tab after Sheet 2 (created if missing).
+function vocabSheet_() {
+  const ss = spreadsheet_();
+  const first = moetSheet_(), second = gapSheet_();
+  const other = ss.getSheets().filter(sh => sh.getSheetId() !== first.getSheetId() && sh.getSheetId() !== second.getSheetId());
+  if (other.length) return other[0];
+  return ss.insertSheet(VOCAB_SHEET_NAME, 2);
+}
 
 // Mở link /exec trên trình duyệt để kiểm tra (không ghi dữ liệu).
 function doGet() {
   try {
-    const m = moetSheet_(), g = gapSheet_();
-    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName() });
+    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_();
+    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName() });
   } catch (error) {
     return json_({ ok: false, version: SCRIPT_VERSION, error: String(error.message || error) });
   }
@@ -87,6 +102,7 @@ function doPost(e) {
     const examName = String(data.examName || '').trim().toUpperCase();
     let stt;
     if (category === 'GAP_FILLING') stt = addGapFilling_(data);
+    else if (category === 'VOCAB_READING') stt = addVocabReading_(data);
     else if (examName === 'MOET') stt = addMoet_(data);
     else if (['MOVERS', 'FLYERS', 'KET'].includes(examName)) stt = addLegacyResult_(data);
     else throw new Error('Không rõ loại bài: ' + (category || examName || '(trống)'));
@@ -156,6 +172,9 @@ function pick_(header, f) {
   if (h === 'SỐ LẦN MỞ CÔNG CỤ DEV') return c ? c.devtools : '';
   if (h === 'TỰ ĐỘNG NỘP') return c ? (c.autoSubmitted ? 'CÓ' : 'KHÔNG') : '';
   if (h === 'ĐÁNH GIÁ GIAN LẬN') return c ? c.verdict : '';
+  if (h === 'KẾT QUẢ') return f.verdict || '';
+  if (h.indexOf('NỐI SAI') >= 0) return f.mistakes != null ? f.mistakes : '';
+  if (h.indexOf('CHỌN BỪA') >= 0) return f.spamLocks != null ? f.spamLocks : '';
   if (h === 'STT' || h === 'SỐ THỨ TỰ') return f.stt;
   if (h.indexOf('MÃ') === 0) return f.code;
   if (h.indexOf('TIẾNG ANH') >= 0 || h.indexOf('ENGLISH') >= 0) return f.englishName;
@@ -246,12 +265,12 @@ function ensurePartHeaders_(sheet, headers, partCols) {
   return headers;
 }
 
-function appendRow_(sheet, defaults, fields, parts) {
+function appendRow_(sheet, defaults, fields, parts, noCheat) {
   const lock = LockService.getScriptLock();
   lock.waitLock(30000);
   try {
     const partCols = partColumns_(parts);
-    const headers = ensurePartHeaders_(sheet, ensureHeaders_(sheet, headersOf_(sheet, defaults), CHEAT_HEADERS), partCols);
+    const headers = ensurePartHeaders_(sheet, ensureHeaders_(sheet, headersOf_(sheet, defaults), noCheat ? [] : CHEAT_HEADERS), partCols);
     const partByKey = {};
     partCols.forEach(pc => { partByKey[pc.key] = pc.text; });
     const lastRow = sheet.getLastRow();
@@ -338,6 +357,35 @@ function addGapFilling_(data) {
     note: noteText_(data),
     cheat: cheat_(data)
   }, data.parts);
+}
+
+// ----------------------- KET Vocabulary for Reading -----------------------
+// App gửi: category 'VOCAB_READING', name, englishName, className, studentCode, testTitle,
+//          score, total, passed, mistakes (lần nối sai ở Bài 1), spamLocks, parts[{title, correct, total}], durationSeconds
+
+function addVocabReading_(data) {
+  if ((data.eventType || 'result') !== 'result') return null;
+  const st = requireStudent_(data);
+  const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Vocabulary for Reading';
+  const scoreText = scoreText_(data.score, data.total);
+  const pct = Math.round(Number(data.score) / Number(data.total) * 100);
+  const englishName = String(data.englishName || '').trim();
+  const n = v => { const x = Number(v); return Number.isFinite(x) && x >= 0 ? Math.floor(x) : ''; };
+  return appendRow_(vocabSheet_(), VOCAB_HEADERS, {
+    testTitle: testTitle,
+    skill: 'VOCABULARY FOR READING',
+    name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+    englishName: englishName,
+    className: st.className,
+    code: String(data.studentCode || '').trim(),
+    scoreText: scoreText,
+    percent: pct + '%',
+    verdict: pct >= 90 ? 'PASSED' : 'TRY AGAIN',
+    mistakes: n(data.mistakes),
+    spamLocks: n(data.spamLocks),
+    duration: durationText_(data.durationSeconds),
+    submittedAt: now_()
+  }, data.parts, true);
 }
 
 // Chạy hàm này một lần trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu vào Sheet 2.

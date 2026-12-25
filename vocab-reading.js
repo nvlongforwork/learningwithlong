@@ -41,7 +41,7 @@
     function guardAnswer() {
         const now = Date.now();
         if (now < lockUntil) { showLock(); return false; }
-        if (lastAnswerAt && now - lastAnswerAt < SPAM_GAP_MS) { lockUntil = now + SPAM_LOCK_MS; showLock(); return false; }
+        if (lastAnswerAt && now - lastAnswerAt < SPAM_GAP_MS) { lockUntil = now + SPAM_LOCK_MS; if (state) state.spamLocks = (state.spamLocks || 0) + 1; showLock(); return false; }
         lastAnswerAt = now; return true;
     }
     function showLock() {
@@ -125,7 +125,7 @@
     // ---------- attempt ----------
     function startAttempt() {
         state = {
-            cur: 0, furthest: 0, review: false, startedAt: Date.now(),
+            cur: 0, furthest: 0, review: false, startedAt: Date.now(), spamLocks: 0,
             ex: data.exercises.map(ex => ({
                 answers: {}, mistakes: 0, done: {}, group: 0,
                 order: ex.type === 'vs-match' ? ex.groups.map(g => ({ left: shuffle(g.map(p => p.id)), right: shuffle(g.map(p => p.id)) })) : null
@@ -423,6 +423,7 @@
         p.attempts = (p.attempts || 0) + 1; p.best = Math.max(p.best || 0, pct); p.passed = !!(p.passed || passed);
         saveProgress(p);
         const secs = Math.round((Date.now() - state.startedAt) / 1000);
+        sendResult(parts, correct, total, passed, secs);
         const tStr = Math.floor(secs / 60) + ' phút ' + String(secs % 60).padStart(2, '0') + ' giây';
         const barColor = passed ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
         const rows = parts.map(pt => {
@@ -454,6 +455,28 @@
                 on('vs-r-home', renderHome);
             }
         });
+    }
+
+    // ---------- Google Sheet (Sheet 3 of the online-exercises file) ----------
+    // Short column names so every test writes to the same part columns.
+    const PART_COLS = ['Bài 1 (Match)', 'Bài 2 (Same/Different)', 'Bài 3 (New texts)', 'Bài 4 (Words together)', 'Bài 5 (Little words)'];
+    function sendResult(parts, correct, total, passed, secs) {
+        const url = typeof GAP_FILLING_WEB_APP_URL !== 'undefined' ? GAP_FILLING_WEB_APP_URL : '';
+        const s = student();
+        if (!url || teacher() || !s.name) return;
+        const m = parts.find(p => p.mistakes != null);
+        fetch(url, {
+            method: 'POST', mode: 'no-cors', keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+                category: 'VOCAB_READING', examName: 'KET',
+                name: s.name, englishName: s.englishName || '', className: s.class || '', studentCode: s.code || '',
+                testTitle: data.title, score: correct, total, passed,
+                mistakes: m ? m.mistakes : 0, spamLocks: state.spamLocks || 0,
+                parts: parts.map((p, k) => ({ title: PART_COLS[k] || p.title, correct: p.correct, total: p.total })),
+                durationSeconds: secs, eventType: 'result'
+            })
+        }).catch(e => console.error('Không gửi được kết quả Vocabulary for Reading:', e));
     }
 
     // ---------- entry ----------

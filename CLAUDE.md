@@ -163,6 +163,7 @@
 - Done in order and submitted ONCE: exercises 1-4 have only "Bài tiếp", grey with "còn N câu" until every question of the exercise is answered (a click on the grey button jumps to the first blank), the last exercise has "Nộp bài" (jumps to the first blank anywhere)
 - Pass = total score >= 90% (You Passed / Try Again); answers + explanations only at >= 80% (or teacher). Best result in localStorage `vs_progress_<studentCode>_<title>`
 - Teacher code: every step chip open, Next works with blanks, can submit with blanks
+- Results (students only) go to Sheet 3 "KET-VOCAB FOR READING" of the online-exercises Apps Script (category `VOCAB_READING`, same URL as MOET / Listening Dictation): score, %, PASSED/TRY AGAIN, wrong matches in Bài 1, spam locks, one column per exercise (Bài 1 (Match) … Bài 5 (Little words))
 - Anti-spam: an answer < 2 s after the previous one is refused and locks answering for 5 s
 - Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red; every 3 wrong attempts = 1 wrong question), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
 - Tests: KFS - Test 1-4 (ids kfs-test-1..4), KFS2/KFS3 - Test 1-4 (ids kfs2-test-N / kfs3-test-N), Key 1/Key 2 - Test 1-4 (ids key1-test-N / key2-test-N). Source: teacher docx (Step 1 = 3 parts × 10 pairs with Key/Test/Why; Steps 2-5) + student docx for the **bold** key words in Step 1 (rendered bold). "Now write about you" and the 5-minute quiz are left out
