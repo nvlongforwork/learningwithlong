@@ -2,7 +2,7 @@
 // LEARNING WITH LONG – KẾT QUẢ BÀI TẬP ONLINE
 //   Sheet 1 (tab thứ nhất, gid=0): kết quả MOET
 //                                  (+ MOVERS/FLYERS/KET như code cũ, nếu có gửi tới đây)
-//   Sheet 2 (tab thứ hai)          : kết quả KET – Gap Filling
+//   Sheet 2 (tab thứ hai)          : kết quả KET – Listening Dictation
 //
 // Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
 // bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
@@ -15,7 +15,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-gapfilling-parts-cheat-kfs-2026-12-25';
+const SCRIPT_VERSION = 'online-exercises-moet-dictation-2026-12-25';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -30,7 +30,7 @@ const GAP_HEADERS = [
 ];
 // Điểm từng phần: mỗi phần một cột, tên cột = tên phần (vd. "I. Choose the best answer", "Q6-10").
 // Cột của phần nào chưa có sẽ tự được thêm vào cuối bảng. Ô ghi số câu đúng/tổng số câu, vd. 7/10.
-const GAP_SHEET_NAME = 'KET Gap Filling';
+const GAP_SHEET_NAME = 'KET-LISTENING DICTATION';
 
 // Cột gian lận (thêm vào cả 2 tab; tab cũ chưa có thì tự thêm vào cuối).
 // App đếm cả những thao tác đã bị chặn (copy, dán, chuột phải, chụp màn hình, mở công cụ dev).
@@ -61,7 +61,12 @@ function gapSheet_() {
   const ss = spreadsheet_();
   const first = moetSheet_();
   const other = ss.getSheets().filter(sh => sh.getSheetId() !== first.getSheetId());
-  if (other.length) return other[0];
+  if (other.length) {
+    // "Gap Filling" is now called "Listening Dictation": rename an old tab name once.
+    const sh = other[0], nm = sh.getName();
+    if (/gap\s*-?\s*filling/i.test(nm)) sh.setName(nm.replace(/gap\s*-?\s*filling/i, 'LISTENING DICTATION'));
+    return sh;
+  }
   return ss.insertSheet(GAP_SHEET_NAME, 1);
 }
 
@@ -308,7 +313,7 @@ function addMoet_(data) {
   }, data.parts);
 }
 
-// --------------------------- KET Gap Filling --------------------------
+// ----------------------- KET Listening Dictation -----------------------
 // App gửi: category 'GAP_FILLING', examName 'KET', name, englishName, className,
 //          studentCode, testTitle, score, total, parts[{title, correct, total}],
 //          durationSeconds, violationCount, autoSubmitted
@@ -316,12 +321,12 @@ function addMoet_(data) {
 function addGapFilling_(data) {
   if ((data.eventType || 'result') !== 'result') return null;
   const st = requireStudent_(data);
-  const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Gap Filling';
+  const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Listening Dictation';
   const scoreText = scoreText_(data.score, data.total);
   const englishName = String(data.englishName || '').trim();
   return appendRow_(gapSheet_(), GAP_HEADERS, {
     testTitle: testTitle,
-    skill: 'GAP FILLING',
+    skill: 'LISTENING DICTATION',
     name: englishName ? st.name + ' (' + englishName + ')' : st.name,
     englishName: englishName,
     className: st.className,

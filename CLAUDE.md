@@ -138,7 +138,8 @@
 - Checklist uses bands 1/3/5 for Content, Organisation, Language
 - Score out of 15 (3 criteria × band 5 max)
 
-## Gap Filling (A2 Key → folder `gap-filling`)
+## Listening Dictation (A2 Key → folder id `gap-filling`, shown as "Listening Dictation"; formerly "Gap Filling")
+- Keep the id `gap-filling` (data files, audio paths, assignment links); only the display name changed. Sheet tab: KET-LISTENING DICTATION
 - Data: `data/a2-key_gap-filling_test-{N}.json`, `"type": "reading-test"`, `"skillLabel": "Listening"`
 - One tab per question; a run of questions (6–10, 11–15, 21–25) is one tab. Tab titles `Q1`, `Q6‑10` (non-breaking hyphen)
 - Part type `listening-gap`: `heading`, `audio`, `lines[{speaker, text with {{n}} gaps, cont?}]`, `items[{num, answer, altAnswers, tag A/T/S}]`

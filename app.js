@@ -99,7 +99,7 @@ const materialsData = [
             { id: 'test-5', name: 'Test 5', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
             { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
         ]},
-        { id: 'gap-filling', name: 'Gap Filling', subfolders: [
+        { id: 'gap-filling', name: 'Listening Dictation', subfolders: [
             { id: 'test-1', name: 'KFS - Test 1' },
             { id: 'test-2', name: 'KFS - Test 2' },
             { id: 'test-3', name: 'KFS - Test 3' },
@@ -790,7 +790,7 @@ function sendResultToSlides({ skill, score = null, total = null, listeningCorrec
     }).catch(error => console.error('Không gửi được kết quả:', error));
 }
 
-// Gap Filling (A2 Key) results go to their own spreadsheet tab (Sheet 2 of the online-exercises file).
+// Listening Dictation (A2 Key, folder id 'gap-filling') results go to Sheet 2 of the online-exercises file.
 // Per-part scores of the last submitted reading-flow test ({title, correct, total}), sent with the result.
 let lastReadingPartScores = null;
 function partScoresForSheet() {
@@ -828,7 +828,7 @@ function sendGapFillingResult({ score, total, durationSeconds, testTitle }) {
             autoSubmitted: !!forceAutoSubmit,
             cheat: cheatReport()
         })
-    }).catch(error => console.error('Không gửi được kết quả Gap Filling:', error));
+    }).catch(error => console.error('Không gửi được kết quả Listening Dictation:', error));
 }
 
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxUH3zZS1eTTQiMzRYCkNP4hGKv5d-yl_mCzvYJolFe1S_iBTBg0_tWAgfzmGzU1Mh-yQ/exec';
@@ -4220,7 +4220,7 @@ function renderSentenceTransform(part) {
     content.innerHTML = html;
 }
 
-// --- Gap Filling: listen to a script and fill the gaps (one tab per question) ---
+// --- Listening Dictation (folder id 'gap-filling'): listen to a script and fill the gaps (one tab per question) ---
 const GAP_SPEEDS = [0.75, 0.85, 1, 1.1, 1.25];
 function gapEsc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function getGapSpeed() { const v = parseFloat(localStorage.getItem('gap_speed')); return GAP_SPEEDS.includes(v) ? v : 1; }
