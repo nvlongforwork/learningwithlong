@@ -4,6 +4,8 @@
 //                                  (+ MOVERS/FLYERS/KET như code cũ, nếu có gửi tới đây)
 //   Sheet 2 (tab thứ hai)          : kết quả KET – Listening Dictation
 //   Sheet 3 (tab thứ ba)           : kết quả KET – Vocabulary for Reading
+//   Sheet 4 (tab thứ tư)           : kết quả module VOCABULARY (Quiz, Matching, Anagram,
+//                                    Type the Answer, True/False – mọi cấp độ)
 //
 // Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
 // bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
@@ -16,7 +18,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-2026-12-26';
+const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-games-2026-12-26';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -38,6 +40,12 @@ const VOCAB_HEADERS = [
   'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
 const VOCAB_SHEET_NAME = 'KET-VOCAB FOR READING';
+const GAMES_HEADERS = [
+  'STT', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'CẤP ĐỘ', 'CHỦ ĐỀ', 'DẠNG BÀI',
+  'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU', 'SỐ CÂU SAI', 'SỐ CÂU CHƯA LÀM', 'TỈ LỆ ĐÚNG', 'KẾT QUẢ',
+  'TRẠNG THÁI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+];
+const GAMES_SHEET_NAME = 'VOCABULARY';
 
 // Cột gian lận (thêm vào cả 2 tab; tab cũ chưa có thì tự thêm vào cuối).
 // App đếm cả những thao tác đã bị chặn (copy, dán, chuột phải, chụp màn hình, mở công cụ dev).
@@ -85,11 +93,20 @@ function vocabSheet_() {
   return ss.insertSheet(VOCAB_SHEET_NAME, 2);
 }
 
+// Sheet 4 = the tab after Sheet 3 (created if missing).
+function gamesSheet_() {
+  const ss = spreadsheet_();
+  const used = [moetSheet_(), gapSheet_(), vocabSheet_()].map(sh => sh.getSheetId());
+  const other = ss.getSheets().filter(sh => used.indexOf(sh.getSheetId()) < 0);
+  if (other.length) return other[0];
+  return ss.insertSheet(GAMES_SHEET_NAME, 3);
+}
+
 // Mở link /exec trên trình duyệt để kiểm tra (không ghi dữ liệu).
 function doGet() {
   try {
-    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_();
-    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName() });
+    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_(), w = gamesSheet_();
+    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName(), sheet4: w.getName() });
   } catch (error) {
     return json_({ ok: false, version: SCRIPT_VERSION, error: String(error.message || error) });
   }
@@ -103,6 +120,7 @@ function doPost(e) {
     let stt;
     if (category === 'GAP_FILLING') stt = addGapFilling_(data);
     else if (category === 'VOCAB_READING') stt = addVocabReading_(data);
+    else if (category === 'VOCABULARY') stt = addVocabGame_(data);
     else if (examName === 'MOET') stt = addMoet_(data);
     else if (['MOVERS', 'FLYERS', 'KET'].includes(examName)) stt = addLegacyResult_(data);
     else throw new Error('Không rõ loại bài: ' + (category || examName || '(trống)'));
@@ -164,6 +182,13 @@ function headersOf_(sheet, defaults) {
 function pick_(header, f) {
   const h = header;
   const c = f.cheat;
+  // Sheet 4 (module Vocabulary) – checked first: "DẠNG BÀI", "SỐ CÂU SAI" would match the general rules below
+  if (h === 'CẤP ĐỘ') return f.level || '';
+  if (h === 'CHỦ ĐỀ') return f.topic || '';
+  if (h === 'DẠNG BÀI' || h === 'DẠNG BÀI TẬP') return f.activity || '';
+  if (h === 'SỐ CÂU SAI') return f.wrong != null ? f.wrong : '';
+  if (h === 'SỐ CÂU CHƯA LÀM' || h === 'CHƯA LÀM') return f.notDone != null ? f.notDone : '';
+  if (h === 'TRẠNG THÁI') return f.status || '';
   if (h === 'SỐ LẦN CHUYỂN TAB/ THOÁT APP') return c ? c.tabSwitch : '';
   if (h === 'SỐ LẦN COPY') return c ? c.copy : '';
   if (h === 'SỐ LẦN DÁN') return c ? c.paste : '';
@@ -388,6 +413,44 @@ function addVocabReading_(data) {
     submittedAt: now_(),
     cheat: cheat_(data)
   }, data.parts, false);
+}
+
+// ------------------- Module VOCABULARY (Sheet 4) -------------------
+// App gửi: category 'VOCABULARY', name, englishName, className, studentCode, level, topic, activity,
+//          score (số câu đúng), total, answered (số câu đã làm), autoSubmitted, durationSeconds,
+//          violationCount, cheat{...}
+
+function addVocabGame_(data) {
+  if ((data.eventType || 'result') !== 'result') return null;
+  const st = requireStudent_(data);
+  const total = Number(data.total);
+  const correct = Number(data.score);
+  const scoreText = scoreText_(correct, total);
+  let answered = data.answered === undefined || data.answered === null ? total : Number(data.answered);
+  if (!Number.isInteger(answered) || answered < correct) answered = correct;
+  if (answered > total) answered = total;
+  const pct = Math.round(correct / total * 100);
+  const englishName = String(data.englishName || '').trim();
+  const auto = !!data.autoSubmitted;
+  return appendRow_(gamesSheet_(), GAMES_HEADERS, {
+    name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+    englishName: englishName,
+    className: st.className,
+    code: String(data.studentCode || '').trim(),
+    level: String(data.level || '').trim().slice(0, 40),
+    topic: String(data.topic || '').trim().slice(0, 80),
+    activity: String(data.activity || '').trim().slice(0, 40),
+    testTitle: String(data.topic || '').trim().slice(0, 80),
+    scoreText: scoreText,
+    wrong: answered - correct,
+    notDone: total - answered,
+    percent: pct + '%',
+    verdict: pct >= 90 ? 'PASSED' : 'TRY AGAIN',
+    status: auto ? 'TỰ NỘP (VI PHẠM)' : 'HOÀN THÀNH',
+    duration: durationText_(data.durationSeconds),
+    submittedAt: now_(),
+    cheat: cheat_(data)
+  }, null, false);
 }
 
 // Chạy hàm này một lần trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu vào Sheet 2.

@@ -3747,8 +3747,10 @@ var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbzdZme8EJ_8oN00OT
 
 function sendVocabResult(correct, total, info) {
     info = info || {};
-    if (!VOCAB_SHEET_URL || !dictStudent) return;
+    if (!dictStudent) return;
     if (correct > total) correct = total;
+    sendVocabToOnlineSheet(correct, total, info);
+    if (!VOCAB_SHEET_URL) return;
     var actName = dictCurrentActivity || '';
     var answered = info.answered != null ? Math.min(info.answered, total) : total;
     var status = info.auto ? 'T\u1EF0 N\u1ED8P (vi ph\u1EA1m 3 l\u1EA7n)' : 'Ho\u00E0n th\u00E0nh';
@@ -3782,6 +3784,33 @@ function sendVocabResult(correct, total, info) {
             })
         });
     } catch(e) {}
+}
+
+// Sheet 4 "VOCABULARY" of the online-exercises file (same Apps Script as MOET / Listening Dictation / Vocabulary for Reading)
+function sendVocabToOnlineSheet(correct, total, info) {
+    var url = typeof GAP_FILLING_WEB_APP_URL !== 'undefined' ? GAP_FILLING_WEB_APP_URL : '';
+    if (!url || !dictStudent || dictTeacherMode || !total) return;
+    var vio = window.getViolationReport ? window.getViolationReport() : null;
+    var cheat = vio ? vio.report : null;
+    if (cheat && info.auto) cheat.autoSubmitted = true;
+    try {
+        fetch(url, {
+            method: 'POST', mode: 'no-cors', keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+                category: 'VOCABULARY', eventType: 'result',
+                name: dictStudent.name || '', englishName: dictStudent.englishName || '',
+                className: dictStudent['class'] || '', studentCode: dictStudent.code || '',
+                level: dictCurrentLevel || '', topic: dictCurrentTopic || '', activity: dictCurrentActivity || '',
+                score: correct, total: total,
+                answered: info.answered != null ? Math.min(info.answered, total) : total,
+                autoSubmitted: !!info.auto,
+                durationSeconds: dictTimerSeconds,
+                violationCount: vio ? vio.count : 0,
+                cheat: cheat
+            })
+        });
+    } catch (e) {}
 }
 
 var dictCurrentLevel = '';
@@ -3918,6 +3947,7 @@ var dictRun = 0;   // id of the attempt that is currently allowed to finish
 function startTimer() {
     stopTimer();
     dictRun++;
+    if (window.resetViolationCounts) window.resetViolationCounts();   // each attempt starts with 0 violations
     dictTimerSeconds = 0;
     dictTimerStart = Date.now();
     dictTimerInterval = setInterval(function() {
