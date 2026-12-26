@@ -1,6 +1,6 @@
 // MOET is kept separate so future tests can be added without changing the main app.
 (() => {
-    const MOET_RESULTS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxwoq9TaCuVfQD3qNpOck7EZ604P3Ppp-VvWgeAfoCEh5okaJ2orJ2TQ1B3kNeT-cpVBw/exec';
+    const MOET_RESULTS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbylviwU1QdwmNDrUF_h8N2Wg4lYHlYLMVxQ7Pt4WnaAood81IQtrXTfLmkDAnNMosl9jA/exec';
     const moet = {
         id: 'moet', name: 'MOET',
         description: 'Đề ôn tập tiếng Anh theo khối lớp 6–9.',
