@@ -3914,8 +3914,10 @@ function dictAskCode(onSuccess) {
 
 // --- Timer ---
 var dictTimerStart = 0;
+var dictRun = 0;   // id of the attempt that is currently allowed to finish
 function startTimer() {
     stopTimer();
+    dictRun++;
     dictTimerSeconds = 0;
     dictTimerStart = Date.now();
     dictTimerInterval = setInterval(function() {
@@ -4542,9 +4544,21 @@ function resultPopup(correct, total, onRetry, info) {
         showCancelButton: true,
         cancelButtonText: 'Quay l\u1EA1i',
         width: 690,
+        allowOutsideClick: false,
+        allowEscapeKey: false,
         customClass: { popup: 'rounded-3xl' }
-    }).then(function(r) { if (r.isConfirmed && onRetry) onRetry(); else window.history.back(); });
+    }).then(function(r) {
+        if (r.isConfirmed && onRetry) { onRetry(); return; }
+        // Remove the finished exercise so it cannot be continued (a tab opened from a link has no page to go back to)
+        if (dictContent) dictContent.innerHTML = ketBar('', { noStudent: true })
+            + '<div class="ket-panel" style="text-align:center"><div style="font-size:64px;color:#22c55e"><i class="fa-solid fa-circle-check"></i></div>'
+            + '<h2 style="font-size:32px;font-weight:800;color:#1e293b;margin:12px 0 8px">B\u00E0i \u0111\u00E3 n\u1ED9p</h2>'
+            + '<p style="font-size:22px;color:#64748b">K\u1EBFt qu\u1EA3 \u0111\u00E3 \u0111\u01B0\u1EE3c g\u1EEDi cho gi\u00E1o vi\u00EAn. M\u1EDF l\u1EA1i link \u0111\u1EC3 l\u00E0m l\u1EA1i.</p></div>';
+        window.history.back();
+    });
 }
+
+var dictShowResult = resultPopup;
 
 // progress bar helper
 function progressBar(current, total, color) {
@@ -4554,10 +4568,13 @@ function progressBar(current, total, color) {
 
 // ========== QUIZ ==========
 function renderQuiz(words, container) {
+    // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
+    var myRun, resultPopup = function(c, t, retry, info) { if (myRun !== dictRun) return; dictRun++; dictShowResult(c, t, retry, info); };
     var questions = shuffle(words);
     var current = 0, correct = 0, wrong = 0, answered = false;
     var color = themeColor();
     startTimer();
+    myRun = dictRun;
     enableDictAntiCheat();
     window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderQuiz(words, container); }, { auto: true, answered: correct + wrong }); };
 
@@ -4615,6 +4632,8 @@ function renderQuiz(words, container) {
 
 // ========== MATCHING UP ==========
 function renderMatching(words, container) {
+    // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
+    var myRun, resultPopup = function(c, t, retry, info) { if (myRun !== dictRun) return; dictRun++; dictShowResult(c, t, retry, info); };
     var ROUND_SIZE = 10;
     var allShuffled = shuffle(words);
     var rounds = [];
@@ -4625,6 +4644,7 @@ function renderMatching(words, container) {
     var totalCorrect = 0, totalItems = allShuffled.length, answeredItems = 0;
     var color = themeColor();
     startTimer();
+    myRun = dictRun;
     enableDictAntiCheat();
     window.dictAutoSubmit = function() { resultPopup(totalCorrect, totalItems, function() { renderMatching(words, container); }, { auto: true, answered: answeredItems }); };
 
@@ -4763,10 +4783,13 @@ function renderMatching(words, container) {
 
 // ========== ANAGRAM ==========
 function renderAnagram(words, container) {
+    // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
+    var myRun, resultPopup = function(c, t, retry, info) { if (myRun !== dictRun) return; dictRun++; dictShowResult(c, t, retry, info); };
     var questions = shuffle(words);
     var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
     startTimer();
+    myRun = dictRun;
     enableDictAntiCheat();
     window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderAnagram(words, container); }, { auto: true, answered: correct + wrong }); };
 
@@ -4909,12 +4932,15 @@ function renderAnagram(words, container) {
 
 // ========== TYPE THE ANSWER ==========
 function renderTypeAnswer(words, container) {
+    // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
+    var myRun, resultPopup = function(c, t, retry, info) { if (myRun !== dictRun) return; dictRun++; dictShowResult(c, t, retry, info); };
     var questions = shuffle(words);
     var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
     var mustRetype = false;
     var answered = false;
     startTimer();
+    myRun = dictRun;
     enableDictAntiCheat();
     window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }, { auto: true, answered: correct + wrong }); };
 
@@ -4988,6 +5014,8 @@ function renderTypeAnswer(words, container) {
 
 // ========== TRUE / FALSE ==========
 function renderTrueFalse(words, container) {
+    // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
+    var myRun, resultPopup = function(c, t, retry, info) { if (myRun !== dictRun) return; dictRun++; dictShowResult(c, t, retry, info); };
     var questions = shuffle(words).map(function(q) {
         if (Math.random() > 0.4) return { img: q.img, vi: q.vi, hint: q.hint, shownWord: q.w, correct: true, actualWord: q.w };
         var wrongW = shuffle(words.filter(function(w) { return w.w !== q.w; }))[0];
@@ -4996,6 +5024,7 @@ function renderTrueFalse(words, container) {
     var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
     startTimer();
+    myRun = dictRun;
     enableDictAntiCheat();
     window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTrueFalse(words, container); }, { auto: true, answered: correct + wrong }); };
 
