@@ -2082,11 +2082,15 @@ function resetCheatCounts() { cheatCounts = { copy: 0, paste: 0, rightClick: 0, 
 function countCheat(kind) { if (isTestActive() && !isTeacherMode && kind in cheatCounts) cheatCounts[kind]++; }
 function cheatReport() { return Object.assign({ tabSwitch: tabSwitchCount, autoSubmitted: !!forceAutoSubmit }, cheatCounts); }
 let forceAutoSubmit = false;
+// Lets modules in other files (vocab-reading.js) start a fresh attempt with zero violations
+window.resetViolationCounts = function () { tabSwitchCount = 0; resetCheatCounts(); forceAutoSubmit = false; };
+window.getViolationReport = function () { return { report: cheatReport(), count: tabSwitchCount, max: MAX_TAB_SWITCHES }; };
 let fullscreenActive = false;
 let violationDialogOpen = false;
 
 function isTestActive() {
     if (window.dictExerciseActive) return true;
+    if (window.vsAttemptActive) return true;   // Vocabulary for Reading attempt in progress
     return [
         ['view-quiz', quizSubmitted],
         ['view-listening', listeningSubmitted],
@@ -2118,6 +2122,7 @@ function handleViolation() {
             else if (document.getElementById('view-listening').classList.contains('active') && !listeningSubmitted) { submitListeningTest(); }
             else if (document.getElementById('view-reading').classList.contains('active') && !readingSubmitted) { doSubmitReading(); }
             else if (document.getElementById('view-quiz').classList.contains('active') && !quizSubmitted) { calculateScore(); }
+            else if (window.vsAttemptActive && typeof window.vsAutoSubmit === 'function') { window.vsAutoSubmit(); }
             else if (window.dictExerciseActive && typeof window.dictAutoSubmit === 'function') { window.dictAutoSubmit(); window.dictAutoSubmit = null; }
             else if (window.dictExerciseActive && typeof window.closeDictOverlay === 'function') { window.closeDictOverlay(); }
             forceAutoSubmit = false;

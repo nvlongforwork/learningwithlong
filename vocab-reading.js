@@ -74,6 +74,7 @@
         document.body.style.overflow = 'hidden';
     }
     function closeShell() {
+        window.vsAttemptActive = false;
         const r = document.getElementById('vs-root'); if (r) r.remove();
         const l = document.getElementById('vs-lock'); if (l) l.remove();
         document.body.style.overflow = '';
@@ -101,6 +102,7 @@
     // ---------- home ----------
     function renderHome() {
         state = null;
+        window.vsAttemptActive = false;
         const p = loadProgress();
         const best = p.best;
         const html = '<div style="position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e2e8f0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
@@ -134,6 +136,9 @@
             }))
         };
         lastAnswerAt = 0;
+        // Tab switch / leaving the app: same warnings as the other tests (3 times = auto-submit)
+        if (window.resetViolationCounts) window.resetViolationCounts();
+        window.vsAttemptActive = !teacher();
         renderExercise();
     }
     function goTo(k, focusQ) {
@@ -417,9 +422,15 @@
         ex.items.forEach(it => { const a = st.answers[it.num]; if (ex.type === 'vs-fill' ? fillOk(it, a) : a === it.answer) correct++; });
         return { correct, total: ex.items.length };
     }
-    function finish() {
+    // Called by the app's violation handler after the 3rd tab switch: submit as it is, blanks count as wrong
+    window.vsAutoSubmit = function () { if (state && !state.finished && !state.review) finish(true); };
+    function finish(auto) {
         if (state.finished) return;
         state.finished = true;
+        state.auto = !!auto;
+        window.vsAttemptActive = false;
+        const vio = window.getViolationReport ? window.getViolationReport() : null;
+        if (vio) { state.cheat = vio.report; if (auto) state.cheat.autoSubmitted = true; state.violations = vio.count; }
         const parts = data.exercises.map((ex, k) => Object.assign({ title: ex.title }, scoreOf(k)));
         const correct = parts.reduce((s, p) => s + p.correct, 0), total = parts.reduce((s, p) => s + p.total, 0);
         const pct = Math.round(correct / total * 100);
@@ -446,6 +457,7 @@
             + '<div style="display:inline-flex;align-items:center;gap:10px;padding:10px 28px;border-radius:999px;font-size:30px;font-weight:800;' + (passed ? 'background:#dcfce7;color:#15803d;border:3px solid #86efac' : 'background:#ffedd5;color:#c2410c;border:3px solid #fdba74') + '">'
             + '<i class="fa-solid ' + (passed ? 'fa-circle-check' : 'fa-rotate-right') + '"></i>' + (passed ? 'You Passed' : 'Try Again') + '</div>'
             + '<table style="width:100%;margin-top:18px;border-collapse:collapse;font-size:20px"><thead><tr style="color:#64748b"><th style="text-align:left;padding:6px 10px">Bài</th><th style="padding:6px 10px">Đúng</th><th style="padding:6px 10px">%</th></tr></thead><tbody>' + rows + '</tbody></table>'
+            + (state.auto ? '<div style="margin-top:12px;padding:10px 14px;border-radius:12px;background:#fef2f2;border:2px solid #fecaca;color:#b91c1c;font-weight:700"><i class="fa-solid fa-triangle-exclamation"></i> Bài bị tự nộp do chuyển tab / thoát app quá 3 lần.</div>' : '')
             + (passed ? '' : '<div style="margin-top:12px;color:#64748b">Cần đạt từ ' + passMark() + '% để Passed.</div>')
             + (!canReview ? '<div style="margin-top:8px;color:#b91c1c"><i class="fa-solid fa-lock"></i> Đạt từ ' + reviewMark() + '% mới được xem đáp án và giải thích.</div>' : '')
             + '<div class="vs-result-btns" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px">'
@@ -481,7 +493,8 @@
                 testTitle: data.title, score: correct, total, passed,
                 mistakes: m ? m.mistakes : 0, spamLocks: state.spamLocks || 0,
                 parts: parts.map((p, k) => ({ title: PART_COLS[k] || p.title, correct: p.correct, total: p.total })),
-                durationSeconds: secs, eventType: 'result'
+                durationSeconds: secs, eventType: 'result',
+                violationCount: state.violations || 0, autoSubmitted: !!state.auto, cheat: state.cheat || null
             })
         }).catch(e => console.error('Không gửi được kết quả Vocabulary for Reading:', e));
     }

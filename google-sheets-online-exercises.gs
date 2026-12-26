@@ -16,7 +16,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-2026-12-25';
+const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-2026-12-26';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -361,7 +361,8 @@ function addGapFilling_(data) {
 
 // ----------------------- KET Vocabulary for Reading -----------------------
 // App gửi: category 'VOCAB_READING', name, englishName, className, studentCode, testTitle,
-//          score, total, passed, mistakes (lần nối sai ở Bài 1), spamLocks, parts[{title, correct, total}], durationSeconds
+//          score, total, passed, mistakes (lần nối sai ở Bài 1), spamLocks, parts[{title, correct, total}], durationSeconds,
+//          violationCount, autoSubmitted, cheat{tabSwitch, copy, paste, rightClick, screenshot, devtools, autoSubmitted}
 
 function addVocabReading_(data) {
   if ((data.eventType || 'result') !== 'result') return null;
@@ -384,8 +385,9 @@ function addVocabReading_(data) {
     mistakes: n(data.mistakes),
     spamLocks: n(data.spamLocks),
     duration: durationText_(data.durationSeconds),
-    submittedAt: now_()
-  }, data.parts, true);
+    submittedAt: now_(),
+    cheat: cheat_(data)
+  }, data.parts, false);
 }
 
 // Chạy hàm này một lần trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu vào Sheet 2.
