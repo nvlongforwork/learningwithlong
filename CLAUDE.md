@@ -172,3 +172,4 @@
 - Same chrome as the KET test screens: sticky white top bar `ketBar()` (✕ / ←, "Topic · Activity", student name | class, timer chip, ✓/✗ chip), content in white cards (`.dict-quiz-layout`, `.tf-layout`, `#match-area`), quiz options with A–D letter badges
 - Topic / activity lists: `ketBar` + white `.ket-panel` with title + "Chọn chủ đề / Chọn dạng bài", tiles `.ket-tile` in the material colour
 - Laptop keeps the large projector sizes + zoom control; phones (≤768px) get compact sizes, zoom control hidden
+- Results (Vocabulary Apps Script, sheet "Vocabulary"): `answered` and `status` are sent with every row; an auto-submit after 3 violations is sent with status "TỰ NỘP (vi phạm 3 lần)" and the note in "Dạng bài tập" (the old script counted unanswered questions as wrong). Timer is wall-clock (Date.now). Matching: no picture starts next to its own word, and "Nộp bài" needs at least one pairing

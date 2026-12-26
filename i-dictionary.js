@@ -3745,10 +3745,15 @@ if (vocabMat && vocabMat.folders) {
 // --- Vocabulary Sheet URL ---
 var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbzdZme8EJ_8oN00OTxcow64eweaMOKznr_Xj1mPaTDgR8H14zWYN8Eoo7ukGkVXIUBsGw/exec';
 
-function sendVocabResult(correct, total) {
+function sendVocabResult(correct, total, info) {
+    info = info || {};
     if (!VOCAB_SHEET_URL || !dictStudent) return;
     if (correct > total) correct = total;
     var actName = dictCurrentActivity || '';
+    var answered = info.answered != null ? Math.min(info.answered, total) : total;
+    var status = info.auto ? 'T\u1EF0 N\u1ED8P (vi ph\u1EA1m 3 l\u1EA7n)' : 'Ho\u00E0n th\u00E0nh';
+    // Visible in the current Sheet column "Dạng bài tập" even before the Apps Script is updated
+    if (info.auto) actName += ' \u2014 T\u1EF0 N\u1ED8P do vi ph\u1EA1m, m\u1EDBi l\u00E0m ' + answered + '/' + total + ' c\u00E2u';
     var levelLabel = dictCurrentLevel || '';
     var now = new Date();
     var dateStr = (now.getDate() < 10 ? '0' : '') + now.getDate() + '/'
@@ -3770,6 +3775,8 @@ function sendVocabResult(correct, total) {
                 exerciseType: actName,
                 correct: correct,
                 total: total,
+                answered: answered,
+                status: status,
                 duration: timerStr(),
                 date: dateStr
             })
@@ -3906,11 +3913,13 @@ function dictAskCode(onSuccess) {
 }
 
 // --- Timer ---
+var dictTimerStart = 0;
 function startTimer() {
     stopTimer();
     dictTimerSeconds = 0;
+    dictTimerStart = Date.now();
     dictTimerInterval = setInterval(function() {
-        dictTimerSeconds++;
+        dictTimerSeconds = Math.floor((Date.now() - dictTimerStart) / 1000);
         var el = document.getElementById('dict-timer');
         if (el) {
             var m = Math.floor(dictTimerSeconds / 60);
@@ -3920,7 +3929,10 @@ function startTimer() {
     }, 1000);
 }
 function stopTimer() {
-    if (dictTimerInterval) { clearInterval(dictTimerInterval); dictTimerInterval = null; }
+    if (dictTimerInterval) {
+        clearInterval(dictTimerInterval); dictTimerInterval = null;
+        if (dictTimerStart) dictTimerSeconds = Math.floor((Date.now() - dictTimerStart) / 1000);
+    }
 }
 function timerStr() {
     var m = Math.floor(dictTimerSeconds / 60);
@@ -4469,11 +4481,12 @@ function showEffect(el, isCorrect) {
     document.head.appendChild(st);
 })();
 
-function resultPopup(correct, total, onRetry) {
+function resultPopup(correct, total, onRetry, info) {
+    info = info || {};
     stopTimer();
     disableDictAntiCheat();
     if (typeof exitFullscreen === 'function') exitFullscreen();
-    sendVocabResult(correct, total);
+    sendVocabResult(correct, total, info);
     var timeStr = timerStr();
     if (correct > total) correct = total;
     var pct = Math.round(correct / total * 100);
@@ -4518,7 +4531,8 @@ function resultPopup(correct, total, onRetry) {
             + '<div style="font-size:60px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
             + '<div style="font-size:52px;font-weight:800;color:' + barColor + ';margin-top:12px">' + pct + '%</div>'
             + passHtml
-            + '<div style="font-size:28px;color:#94a3b8;margin-top:4px">\u0110\u00FAng ' + correct + ' / Sai ' + (total - correct) + '</div>'
+            + (info.auto ? '<div style="margin-top:14px;padding:10px 16px;border-radius:12px;background:#fef2f2;border:2px solid #fecaca;color:#b91c1c;font-size:22px;font-weight:700"><i class="fa-solid fa-triangle-exclamation mr-2"></i>B\u00E0i b\u1ECB t\u1EF1 n\u1ED9p do vi ph\u1EA1m \u2014 m\u1EDBi l\u00E0m ' + Math.min(info.answered || 0, total) + '/' + total + ' c\u00E2u</div>' : '')
+            + '<div style="font-size:28px;color:#94a3b8;margin-top:4px">\u0110\u00FAng ' + correct + ' / Sai ' + ((info.answered != null ? Math.min(info.answered, total) : total) - correct) + (info.answered != null && info.answered < total ? ' / Ch\u01B0a l\u00E0m ' + (total - info.answered) : '') + '</div>'
             + '<div style="font-size:30px;color:#94a3b8;margin-top:8px"><i class="fa-solid fa-clock mr-2"></i>' + timeStr + '</div>'
             + '<div style="width:100%;height:24px;background:#e2e8f0;border-radius:99px;margin-top:30px;overflow:hidden">'
             + '<div style="width:' + pct + '%;height:100%;background:' + barColor + ';border-radius:99px;transition:width 0.6s"></div>'
@@ -4545,7 +4559,7 @@ function renderQuiz(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
-    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderQuiz(words, container); }); };
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderQuiz(words, container); }, { auto: true, answered: correct + wrong }); };
 
     function showQ() {
         var q = questions[current];
@@ -4608,17 +4622,24 @@ function renderMatching(words, container) {
         rounds.push(allShuffled.slice(r, r + ROUND_SIZE));
     }
     var currentRound = 0;
-    var totalCorrect = 0, totalItems = allShuffled.length;
+    var totalCorrect = 0, totalItems = allShuffled.length, answeredItems = 0;
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
-    window.dictAutoSubmit = function() { resultPopup(totalCorrect, totalItems, function() { renderMatching(words, container); }); };
+    window.dictAutoSubmit = function() { resultPopup(totalCorrect, totalItems, function() { renderMatching(words, container); }, { auto: true, answered: answeredItems }); };
 
     function renderRound() {
         var items = rounds[currentRound];
         var shuffledWords = shuffle(items.slice());
         var shuffledImgs = shuffle(items.slice());
-        var selectedWord = null, selectedImg = null;
+        // No picture may start next to its own word (otherwise "Nộp bài" without matching scores points)
+        if (items.length > 1) {
+            for (var guard = 0; guard < 50 && shuffledImgs.some(function(im, k) { return im.w === shuffledWords[k].w; }); guard++) shuffledImgs = shuffle(items.slice());
+            shuffledImgs.forEach(function(im, k) {
+                if (im.w === shuffledWords[k].w) { var j = (k + 1) % shuffledImgs.length; var t = shuffledImgs[j]; shuffledImgs[j] = im; shuffledImgs[k] = t; }
+            });
+        }
+        var selectedWord = null, selectedImg = null, swaps = 0;
 
         var roundLabel = rounds.length > 1
             ? ' <span style="color:#94a3b8;font-weight:600">(Round ' + (currentRound + 1) + '/' + rounds.length + ')</span>'
@@ -4699,10 +4720,15 @@ function renderMatching(words, container) {
             container.querySelectorAll('.match-word').forEach(function(w) { w.style.borderColor = '#e2e8f0'; w.style.background = 'white'; });
             container.querySelectorAll('.match-img').forEach(function(im) { im.style.borderColor = '#e2e8f0'; im.style.background = 'white'; });
             selectedWord = null; selectedImg = null;
+            swaps++;
             bindImgClicks();
         }
 
         document.getElementById('match-submit').onclick = function() {
+            if (swaps === 0 && !dictTeacherMode) {
+                Swal.fire({ icon: 'info', title: 'Ch\u01B0a n\u1ED1i c\u1EB7p n\u00E0o', html: '<p style="font-size:20px">B\u1EA5m m\u1ED9t t\u1EEB r\u1ED3i b\u1EA5m h\u00ECnh \u0111\u00FAng \u0111\u1EC3 n\u1ED1i, sau \u0111\u00F3 m\u1EDBi n\u1ED9p b\u00E0i.</p>', confirmButtonText: 'OK', customClass: { container: 'ob-swal-container' } });
+                return;
+            }
             var rows = container.querySelectorAll('.match-row');
             var correctCount = 0;
             rows.forEach(function(row) {
@@ -4717,6 +4743,7 @@ function renderMatching(words, container) {
                 if (ok) showConfetti(row.querySelector('.match-word'));
             });
             totalCorrect += correctCount;
+            answeredItems += items.length;
             if (correctCount < items.length) playSfx('wrong'); else playSfx('correct');
             document.getElementById('match-submit').disabled = true;
             document.getElementById('match-submit').style.opacity = '0.5';
@@ -4741,7 +4768,7 @@ function renderAnagram(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
-    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); };
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderAnagram(words, container); }, { auto: true, answered: correct + wrong }); };
 
     var answered = false;
     function showQ() {
@@ -4889,7 +4916,7 @@ function renderTypeAnswer(words, container) {
     var answered = false;
     startTimer();
     enableDictAntiCheat();
-    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); };
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }, { auto: true, answered: correct + wrong }); };
 
     function showQ() {
         var q = questions[current];
@@ -4970,7 +4997,7 @@ function renderTrueFalse(words, container) {
     var color = themeColor();
     startTimer();
     enableDictAntiCheat();
-    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTrueFalse(words, container); }); };
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, function() { renderTrueFalse(words, container); }, { auto: true, answered: correct + wrong }); };
 
     function showQ() {
         var q = questions[current];
