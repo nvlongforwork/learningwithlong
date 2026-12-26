@@ -3743,6 +3743,7 @@ if (vocabMat && vocabMat.folders) {
 }
 
 // --- Vocabulary Sheet URL ---
+var SEND_TO_OLD_VOCAB_SHEET = false;
 var VOCAB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbzdZme8EJ_8oN00OTxcow64eweaMOKznr_Xj1mPaTDgR8H14zWYN8Eoo7ukGkVXIUBsGw/exec';
 
 function sendVocabResult(correct, total, info) {
@@ -3750,7 +3751,8 @@ function sendVocabResult(correct, total, info) {
     if (!dictStudent) return;
     if (correct > total) correct = total;
     sendVocabToOnlineSheet(correct, total, info);
-    if (!VOCAB_SHEET_URL) return;
+    // The old separate Vocabulary sheet is no longer used (results go to Sheet 4 of the online-exercises file)
+    if (!VOCAB_SHEET_URL || !SEND_TO_OLD_VOCAB_SHEET) return;
     var actName = dictCurrentActivity || '';
     var answered = info.answered != null ? Math.min(info.answered, total) : total;
     var status = info.auto ? 'T\u1EF0 N\u1ED8P (vi ph\u1EA1m 3 l\u1EA7n)' : 'Ho\u00E0n th\u00E0nh';
