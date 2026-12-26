@@ -39,6 +39,7 @@
     // ---------- anti-spam ----------
     let lastAnswerAt = 0, lockUntil = 0, lockTimer = null;
     function guardAnswer() {
+        if (state && state.finished && !state.review) return false;   // submitted: answers are locked
         const now = Date.now();
         if (now < lockUntil) { showLock(); return false; }
         if (lastAnswerAt && now - lastAnswerAt < SPAM_GAP_MS) { lockUntil = now + SPAM_LOCK_MS; if (state) state.spamLocks = (state.spamLocks || 0) + 1; showLock(); return false; }
@@ -188,6 +189,7 @@
     }
     // "Nộp bài" (last exercise only): any blank anywhere -> go to that exercise and question.
     function trySubmit() {
+        if (state.finished) return;   // one submission per attempt
         if (!teacher()) {
             for (let k = 0; k < data.exercises.length; k++) {
                 const miss = firstMissing(k);
@@ -399,7 +401,7 @@
             + ex.paragraphs.map(p => '<p style="margin-bottom:10px">' + esc(p).replace(/\{\{(\d+)\}\}/g, (m, n) => gap(+n)) + '</p>').join('') + '</div>';
         if (state.review) html += '<div style="margin-top:16px;display:grid;gap:8px">' + ex.items.map(it => '<div style="background:white;border-radius:12px;border:2px solid #e2e8f0;padding:10px 14px"><b>(' + it.num + ') ' + esc([it.answer].concat(it.altAnswers || []).join(' / ')) + '</b> – ' + esc(it.explain) + '</div>').join('') + '</div>';
         body.innerHTML = html;
-        body.querySelectorAll('.vs-fill').forEach(inp => inp.oninput = () => { st.answers[inp.dataset.n] = inp.value; updateNextBtn(); stepRefresh(); });
+        body.querySelectorAll('.vs-fill').forEach(inp => { if (state.finished && !state.review) inp.readOnly = true; inp.oninput = () => { if (state.finished) return; st.answers[inp.dataset.n] = inp.value; updateNextBtn(); stepRefresh(); }; });
     }
 
     // ---------- scoring & result ----------
@@ -416,6 +418,8 @@
         return { correct, total: ex.items.length };
     }
     function finish() {
+        if (state.finished) return;
+        state.finished = true;
         const parts = data.exercises.map((ex, k) => Object.assign({ title: ex.title }, scoreOf(k)));
         const correct = parts.reduce((s, p) => s + p.correct, 0), total = parts.reduce((s, p) => s + p.total, 0);
         const pct = Math.round(correct / total * 100);
@@ -450,7 +454,7 @@
             + '<button id="vs-r-home" style="' + btnCss('#64748b') + '"><i class="fa-solid fa-house"></i> Trang đầu</button>'
             + '</div></div>';
         Swal.fire({
-            html, showConfirmButton: false, width: 820, allowOutsideClick: false, customClass: { popup: 'rounded-3xl' },
+            html, showConfirmButton: false, width: 820, allowOutsideClick: false, allowEscapeKey: false, customClass: { popup: 'rounded-3xl' },
             didOpen: () => {
                 const on = (id, fn) => { const b = document.getElementById(id); if (b) b.onclick = () => { Swal.close(); fn(); }; };
                 on('vs-r-review', () => { state.review = true; goTo(0); });
