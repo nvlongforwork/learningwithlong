@@ -3520,6 +3520,8 @@ function doCloseListening() {
 // ============================================================
 let readingData = null;
 let readingAnswers = {};
+// Listening Dictation: tabs the student has checked ("Kiểm tra câu này"). A checked tab is locked.
+let gapChecked = {};
 let activeReadingPart = 0;
 let readingSubmitted = false;
 let readingCanReview = false;
@@ -3532,6 +3534,7 @@ function openReadingTest(data, title) {
     readingCanReview = false;
     readingStartTime = Date.now();
     readingAnswers = {};
+    gapChecked = {};
     readingAudioPlayed = {};
     window._writingScores = null;
     lastAnswerTime = 0; spamWaitUntil = 0; spamPenaltySec = 15;
@@ -3613,6 +3616,7 @@ function renderReadingTabs() {
         readingData.parts.forEach(p => { titleCounts[p.title] = (titleCounts[p.title] || 0) + 1; });
         const sameTitle = readingData.parts.filter((p, idx) => idx <= i && p.title === part.title);
         tab.textContent = titleCounts[part.title] > 1 ? `${part.title} (${sameTitle.length})` : part.title;
+        if (gapChecked[i] && !readingCanReview) { tab.style.whiteSpace = 'nowrap'; tab.insertAdjacentHTML('beforeend', ' <i class="fa-solid fa-lock" style="font-size:20px;opacity:.7"></i>'); }
         tab.onclick = () => { activeReadingPart = i; renderReadingTabs(); renderReadingPart(); };
         tabs.appendChild(tab);
     });
@@ -4303,6 +4307,7 @@ function renderListeningGap(part) {
     const TAGS = { A: ['#16a34a', '#dcfce7', 'Từ dẫn đến đáp án'], T: ['#dc2626', '#fee2e2', 'Bẫy / từ gây nhiễu'], S: ['#2563eb', '#dbeafe', 'Dấu hiệu sắp có đáp án'] };
     const speakerColors = ['#0f766e', '#9333ea', '#c2410c', '#1d4ed8'];
     const speakers = [...new Set(part.lines.map(l => l.speaker))];
+    const checked = !review && !!gapChecked[activeReadingPart];
 
     const blankHtml = num => {
         const i = idxByNum[num];
@@ -4316,6 +4321,10 @@ function renderListeningGap(part) {
                 + `<span class="px-2 rounded-lg font-semibold ${ok ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700 line-through'}" style="font-size:20px">${gapEsc(answers[i]) || '—'}</span>`
                 + (ok ? '' : `<span class="px-2 rounded-lg font-bold text-green-700 bg-green-50" style="font-size:20px">${gapEsc(it.answer)}</span>`)
                 + `<span title="${t[2]}" class="rounded-md font-bold px-1.5" style="font-size:20px;color:${t[0]};background:${t[1]}">${it.tag}</span></span>`;
+        }
+        if (checked) {
+            const ok = matchAnswerList(answers[i], [it.answer, ...(it.altAnswers || [])]);
+            return `<span class="inline-flex items-baseline align-baseline">${label}<input type="text" class="gap-input gap-checked" value="${gapEsc(answers[i])}" readonly tabindex="-1" aria-label="Gap ${num} ${ok ? 'đúng' : 'sai'}" style="width:170px;max-width:60vw;font-size:20px;padding:2px 10px;border:none;border-bottom:3px solid ${ok ? '#16a34a' : '#dc2626'};background:${ok ? '#dcfce7' : '#fee2e2'};color:${ok ? '#15803d' : '#b91c1c'};font-weight:700;border-radius:8px 8px 0 0;outline:none"><i class="fa-solid ${ok ? 'fa-check text-green-600' : 'fa-xmark text-red-600'} ml-1" style="font-size:20px"></i></span>`;
         }
         return `<span class="inline-flex items-baseline align-baseline">${label}<input type="text" class="gap-input" value="${gapEsc(answers[i])}" ${readingSubmitted ? 'readonly' : `oninput="readingAnswers[${activeReadingPart}][${i}]=this.value"`} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Gap ${num}" style="width:170px;max-width:60vw;font-size:20px;padding:2px 10px;border:none;border-bottom:3px solid var(--theme-color, #2B7A8C);background:#f8fafc;border-radius:8px 8px 0 0;outline:none"></span>`;
     };
@@ -4342,11 +4351,49 @@ function renderListeningGap(part) {
         html += `<div class="gap-line flex gap-3"><span class="font-bold shrink-0" style="min-width:90px;color:${color}">${ln.cont ? '' : gapEsc(ln.speaker) + ':'}</span><span class="min-w-0">${body}</span></div>`;
     });
     html += `</div>`;
+    // Check this question: once per tab, then the tab is locked (right/wrong marks only, no answers)
+    if (!review && !readingSubmitted) {
+        if (checked) {
+            const right = part.items.filter((it, i) => matchAnswerList(answers[i], [it.answer, ...(it.altAnswers || [])])).length;
+            const all = right === part.items.length;
+            html += `<div class="gap-check-result mt-4 rounded-2xl border-2 px-4 py-3 font-bold flex items-center gap-3" style="font-size:20px;${all ? 'background:#f0fdf4;border-color:#86efac;color:#15803d' : 'background:#fff7ed;border-color:#fdba74;color:#c2410c'}">`
+                + `<i class="fa-solid ${all ? 'fa-circle-check' : 'fa-circle-info'}" style="font-size:24px"></i>`
+                + `<span>Đã kiểm tra: đúng ${right}/${part.items.length} ô. Câu này đã được khoá.</span></div>`;
+        } else {
+            html += `<div class="mt-4 flex flex-wrap items-center gap-3">`
+                + `<button type="button" id="gap-check-btn" onclick="gapCheckPart()" class="rounded-xl font-bold text-white px-5 py-3 shadow" style="font-size:20px;background:#16a34a"><i class="fa-solid fa-spell-check mr-2"></i>Kiểm tra câu này</button>`
+                + `<span class="text-slate-500" style="font-size:20px">Mỗi câu chỉ kiểm tra được 1 lần, sau đó không sửa được.</span></div>`;
+        }
+    }
     html += `</div>`;
     content.innerHTML = html;
     const a = document.getElementById('gap-audio');
     if (a) a.addEventListener('loadedmetadata', () => setGapSpeed(getGapSpeed()));
     setGapSpeed(speed);
+}
+
+// "Kiểm tra câu này" in Listening Dictation: all gaps of the tab must be filled; checking locks the tab.
+function gapCheckPart() {
+    const idx = activeReadingPart;
+    const part = readingData && readingData.parts[idx];
+    if (!part || part.type !== 'listening-gap' || readingSubmitted || gapChecked[idx]) return;
+    const answers = readingAnswers[idx] || [];
+    const blanks = part.items.map((it, i) => (String(answers[i] || '').trim() ? null : it.num)).filter(n => n !== null);
+    if (blanks.length) {
+        Swal.fire({ icon: 'info', title: 'Chưa điền đủ', html: `<p style="font-size:20px">Em còn <b>${blanks.length}</b> ô trống: ${blanks.map(n => '(' + n + ')').join(', ')}.<br>Điền hết rồi mới kiểm tra.</p>`, confirmButtonText: 'OK' })
+            .then(() => { const inp = [...document.querySelectorAll('#reading-content .gap-input')].find(e => !e.value.trim()); if (inp) inp.focus(); });
+        return;
+    }
+    Swal.fire({
+        icon: 'question', title: 'Kiểm tra câu này?',
+        html: '<p style="font-size:20px">Sau khi kiểm tra, câu này sẽ bị <b>khoá</b> và không sửa được nữa.</p>',
+        showCancelButton: true, confirmButtonText: 'Kiểm tra', cancelButtonText: 'Xem lại', confirmButtonColor: '#16a34a'
+    }).then(r => {
+        if (!r.isConfirmed || readingSubmitted) return;
+        gapChecked[idx] = true;
+        renderReadingTabs();
+        renderReadingPart();
+    });
 }
 
 function renderErrorCorrection(part) {

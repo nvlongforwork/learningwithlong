@@ -155,6 +155,7 @@
 - When a word stays unclear after rewording, try another voice for that tab (Fable read "cheese"/"Me too" badly; Lily read "too hot" badly) — check with Whisper
 - Audio path: `{media}/audio/a2-key-gap-filling/<test folder>/q{n}.mp3`
 - Speed buttons 0.75×–1.25× (saved in localStorage `gap_speed`); audio can be replayed
+- "Kiểm tra câu này" button under each tab (`gapCheckPart()`, state `gapChecked[partIdx]`, reset in `openReadingTest`): only when every gap of the tab is filled, after a confirm; checking LOCKS the tab (inputs read-only, lock icon on the tab) and marks each gap green ✓ / red ✗ without showing answers (answers still only in review ≥80%). Score = the locked answers
 - Prices: students have no "£" key — put "£" as the item `prefix` (shown before the gap) and store only the amount as the answer, e.g. `{"prefix": "£", "answer": "6.50", "altAnswers": ["six pounds fifty", ...]}`. Same rule for every fill-in exercise: "£" goes in the label/prefix, never in the answer
 
 ## Vocabulary for Reading (A2 Key → folder `vocab-reading`)
