@@ -1,0 +1,995 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS 1 - Test 2",
+  "moduleName": "Vocabulary for Listening",
+  "category": "VOCAB_LISTENING",
+  "partCols": [
+    "Bài 1 (Match)",
+    "Bài 2 (Real answer)",
+    "Bài 3 (What next)",
+    "Bài 4 (Numbers)",
+    "Bài 5 (Little words)",
+    "Bài 6 (24 phrases)"
+  ],
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the words that mean the same",
+      "instructions": "Look at the bold words. Which words on the right can you use in their place? Match each sentence with its meaning.",
+      "leftLabel": "You hear …",
+      "rightLabel": "The bold words mean …",
+      "groupTitles": [
+        "Short conversations",
+        "One person giving information",
+        "Two people talking",
+        "Short talks and conversations",
+        "A longer conversation"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I **went for a walk** with Gran.",
+            "t": "walked in the park",
+            "qnum": "Q1",
+            "explain": "a walk = you go on foot, for fun."
+          },
+          {
+            "id": 2,
+            "q": "It **doesn't look like** a dog.",
+            "t": "isn't similar to",
+            "qnum": "Q1",
+            "explain": "look like = be similar to."
+          },
+          {
+            "id": 3,
+            "q": "They **ran away before I could** wave.",
+            "t": "were gone when I wanted to",
+            "qnum": "Q1",
+            "explain": "So he hasn't got a photo of them."
+          },
+          {
+            "id": 4,
+            "q": "She's **changed her job**.",
+            "t": "started work in a new place",
+            "qnum": "Q2",
+            "explain": "change = have a new one. The old job is wrong now."
+          },
+          {
+            "id": 5,
+            "q": "**Do you mean** the big one?",
+            "t": "Are you talking about",
+            "qnum": "Q2",
+            "explain": "We ask this to check."
+          },
+          {
+            "id": 6,
+            "q": "**That sounds more like** art!",
+            "t": "I think that's really",
+            "qnum": "Q3",
+            "explain": "sound like = seem to be."
+          },
+          {
+            "id": 7,
+            "q": "**Are you good at it**?",
+            "t": "Do you do it well",
+            "qnum": "Q4",
+            "explain": "be good at sth = do it well."
+          },
+          {
+            "id": 8,
+            "q": "**This is my first time**.",
+            "t": "I've never done this before",
+            "qnum": "Q4",
+            "explain": "first time = it's new."
+          },
+          {
+            "id": 9,
+            "q": "He **won't let me** use it.",
+            "t": "says I can't",
+            "qnum": "Q4",
+            "explain": "let = say that sb can do sth."
+          },
+          {
+            "id": 10,
+            "q": "**You had the last piece**.",
+            "t": "You ate it, and there's no more",
+            "qnum": "Q5",
+            "explain": "had = ate. So this is what he ate!"
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "Monday? No, **you'll need more time**.",
+            "t": "that's too soon for you",
+            "qnum": "Q6–10",
+            "explain": "So Monday isn't the answer."
+          },
+          {
+            "id": 12,
+            "q": "**For your last homework**, you drew cats.",
+            "t": "The time before this",
+            "qnum": "Q6",
+            "explain": "last homework = not the new one!"
+          },
+          {
+            "id": 13,
+            "q": "**Get all the information you can**.",
+            "t": "Learn as much as possible",
+            "qnum": "Q6",
+            "explain": "get information = read and find out."
+          },
+          {
+            "id": 14,
+            "q": "**Start by reading this**.",
+            "t": "Look at this book first",
+            "qnum": "Q7",
+            "explain": "start is the opposite of finish."
+          },
+          {
+            "id": 15,
+            "q": "**Don't go on to** page 20.",
+            "t": "Stop! Please don't read",
+            "qnum": "Q7",
+            "explain": "go on = continue. So this isn't the page."
+          },
+          {
+            "id": 16,
+            "q": "You can **learn more online**.",
+            "t": "find other facts on the internet",
+            "qnum": "Q8",
+            "explain": "online = on the internet."
+          },
+          {
+            "id": 17,
+            "q": "That one's **less useful**.",
+            "t": "not so good for you",
+            "qnum": "Q8",
+            "explain": "less is the opposite of more."
+          },
+          {
+            "id": 18,
+            "q": "**Don't bother with** that.",
+            "t": "You don't need to look at",
+            "qnum": "Q8",
+            "explain": "don't bother = it isn't necessary."
+          },
+          {
+            "id": 19,
+            "q": "**Last time, you wrote** 90 words.",
+            "t": "The number before was",
+            "qnum": "Q9",
+            "explain": "last time … but now = the second number is the answer."
+          },
+          {
+            "id": 20,
+            "q": "**One more thing** – bring a pen.",
+            "t": "There's something else",
+            "qnum": "Q10",
+            "explain": "After this phrase, listen for the last answer."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "**Can anyone go**?",
+            "t": "Is it for all people",
+            "qnum": "Q11",
+            "explain": "anyone = all people."
+          },
+          {
+            "id": 22,
+            "q": "You **need to be at least** ten.",
+            "t": "can't be younger than",
+            "qnum": "Q11",
+            "explain": "at least ten = ten or older."
+          },
+          {
+            "id": 23,
+            "q": "It's **less fun** for them.",
+            "t": "not so exciting",
+            "qnum": "Q11",
+            "explain": "fun = something you enjoy."
+          },
+          {
+            "id": 24,
+            "q": "I do it **even if I'm not sure**.",
+            "t": "when I think I can't",
+            "qnum": "Q12",
+            "explain": "not sure = maybe yes, maybe no."
+          },
+          {
+            "id": 25,
+            "q": "I've **started to make friends**.",
+            "t": "met some nice people",
+            "qnum": "Q12",
+            "explain": "make friends = start to know people and like them."
+          },
+          {
+            "id": 26,
+            "q": "**I'm bored with** this game.",
+            "t": "I don't like playing",
+            "qnum": "Q13",
+            "explain": "bored = you want to do sth different."
+          },
+          {
+            "id": 27,
+            "q": "**I've never done that**!",
+            "t": "It's new for me",
+            "qnum": "Q13",
+            "explain": "never = not one time."
+          },
+          {
+            "id": 28,
+            "q": "I'm **a strong swimmer**.",
+            "t": "very good in the water",
+            "qnum": "Q13",
+            "explain": "He can already swim well."
+          },
+          {
+            "id": 29,
+            "q": "It's **something to dry yourself with**.",
+            "t": "a thing you use after a shower",
+            "qnum": "Q14",
+            "explain": "What do you use when you're wet?"
+          },
+          {
+            "id": 30,
+            "q": "Food **is included**.",
+            "t": "is part of the price",
+            "qnum": "Q14",
+            "explain": "included = you don't pay more for it."
+          }
+        ],
+        [
+          {
+            "id": 31,
+            "q": "I've got **plenty**, thanks.",
+            "t": "lots",
+            "qnum": "Q16",
+            "explain": "plenty = more than enough."
+          },
+          {
+            "id": 32,
+            "q": "I don't want to **make it worse**.",
+            "t": "feel even more ill",
+            "qnum": "Q16",
+            "explain": "worse is the opposite of better."
+          },
+          {
+            "id": 33,
+            "q": "I'm **getting a cold**.",
+            "t": "starting to feel ill",
+            "qnum": "Q16",
+            "explain": "a cold = you sneeze and cough."
+          },
+          {
+            "id": 34,
+            "q": "Are you **looking forward to** it?",
+            "t": "excited about",
+            "qnum": "Q17",
+            "explain": "look forward to = be happy about sth in the future."
+          },
+          {
+            "id": 35,
+            "q": "It got **boring after a while**.",
+            "t": "less interesting later",
+            "qnum": "Q17",
+            "explain": "after a while = after some time."
+          },
+          {
+            "id": 36,
+            "q": "You'll have a new coach **for a while**.",
+            "t": "until the old one comes back",
+            "qnum": "Q18",
+            "explain": "for a while = for some time."
+          },
+          {
+            "id": 37,
+            "q": "**He'll be taking you instead**.",
+            "t": "You'll have him as a teacher now",
+            "qnum": "Q18",
+            "explain": "instead = in place of the other person."
+          },
+          {
+            "id": 38,
+            "q": "**It's just I'd love to** go home.",
+            "t": "The only problem is, I want to",
+            "qnum": "Q19",
+            "explain": "After this phrase you hear how he feels."
+          },
+          {
+            "id": 39,
+            "q": "They **only had big ones left**.",
+            "t": "didn't have any more small ones",
+            "qnum": "Q20",
+            "explain": "left = still there."
+          },
+          {
+            "id": 40,
+            "q": "I **couldn't afford it**.",
+            "t": "didn't have enough money",
+            "qnum": "Q20",
+            "explain": "afford = have enough money to buy."
+          }
+        ],
+        [
+          {
+            "id": 41,
+            "q": "**Why not** ask your teacher?",
+            "t": "It's a good idea to",
+            "qnum": "Q21–25",
+            "explain": "Why not …? = here's an idea."
+          },
+          {
+            "id": 42,
+            "q": "There are shops **around town**.",
+            "t": "in different streets here",
+            "qnum": "Q21–25",
+            "explain": "around = in many places."
+          },
+          {
+            "id": 43,
+            "q": "**I'll ask if I can** put one there.",
+            "t": "I want them to let me",
+            "qnum": "Q21",
+            "explain": "ask if = is it OK?"
+          },
+          {
+            "id": 44,
+            "q": "He's **still a member**.",
+            "t": "in the club, like before",
+            "qnum": "Q22",
+            "explain": "still = it hasn't changed."
+          },
+          {
+            "id": 45,
+            "q": "I'm **meeting him later**.",
+            "t": "going to see him after this",
+            "qnum": "Q22",
+            "explain": "later = not now."
+          },
+          {
+            "id": 46,
+            "q": "He can **ask the staff**.",
+            "t": "talk to the people who work there",
+            "qnum": "Q23",
+            "explain": "staff = the workers in a shop or a hotel."
+          },
+          {
+            "id": 47,
+            "q": "He **needs to borrow** a book.",
+            "t": "wants to take home",
+            "qnum": "Q24",
+            "explain": "Where do you go when you want to borrow a book?"
+          },
+          {
+            "id": 48,
+            "q": "**Next time he goes**, he'll ask.",
+            "t": "When he's there again",
+            "qnum": "Q24",
+            "explain": "next time = in the future."
+          },
+          {
+            "id": 49,
+            "q": "**She'll help, I'm sure**.",
+            "t": "I know she'll say yes",
+            "qnum": "Q25",
+            "explain": "I'm sure = I know it."
+          },
+          {
+            "id": 50,
+            "q": "All her **neighbours** will see it.",
+            "t": "people who live near",
+            "qnum": "Q25",
+            "explain": "neighbour = sb who lives next to you."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-mc",
+      "title": "Bài 2 – Be careful! Which is the real answer?",
+      "instructions": "The first thing you hear is often a trap. Read each conversation and choose the correct answer.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Conversation",
+          "text": "“Your dad's a driver, isn't he?” “He's changed his job. He works in a bank now.”",
+          "question": "Where does her dad work now?",
+          "options": [
+            "on a bus",
+            "in a bank",
+            "in a shop"
+          ],
+          "answer": 1,
+          "explain": "“He works in a bank now” – changed his job = the old job is wrong."
+        },
+        {
+          "num": 2,
+          "textType": "Conversation",
+          "text": "“We wrote a poem in English, and in science we planted some seeds.”",
+          "question": "What did they do in science?",
+          "options": [
+            "planted seeds",
+            "watched a film",
+            "wrote a poem"
+          ],
+          "answer": 0,
+          "explain": "“in science we planted some seeds” – Two lessons, two things. Check the lesson."
+        },
+        {
+          "num": 3,
+          "textType": "Conversation",
+          "text": "“Would you like an apple?” “Can I have some bread?” “Sorry, you ate it all this morning!”",
+          "question": "What did he eat this morning?",
+          "options": [
+            "an egg",
+            "some bread",
+            "an apple"
+          ],
+          "answer": 1,
+          "explain": "“you ate it all this morning” – it = the bread. The question is about the morning."
+        },
+        {
+          "num": 4,
+          "textType": "Conversation",
+          "text": "“Last week you read about fish. Now I'd like you to read about snakes.”",
+          "question": "What must they read about now?",
+          "options": [
+            "fish",
+            "horses",
+            "snakes"
+          ],
+          "answer": 2,
+          "explain": "“Now I'd like you to read about snakes” – last week = before."
+        },
+        {
+          "num": 5,
+          "textType": "Conversation",
+          "text": "“Read page 24. Don't go on to page 25!”",
+          "question": "Which page must they read?",
+          "options": [
+            "page 14",
+            "page 24",
+            "page 25"
+          ],
+          "answer": 1,
+          "explain": "“Read page 24” – don't go on = stop here."
+        },
+        {
+          "num": 6,
+          "textType": "Conversation",
+          "text": "“You can join when you're 8, but it's really best for children of 10 or 11.”",
+          "question": "Who is the club best for?",
+          "options": [
+            "children of 8",
+            "children of 10 or 11",
+            "children over 12"
+          ],
+          "answer": 1,
+          "explain": "“it's really best for” – can join = possible, but not the best."
+        },
+        {
+          "num": 7,
+          "textType": "Conversation",
+          "text": "“I play tennis with my mum every day, and I'm bored! I'd love to try climbing.”",
+          "question": "What does he want to do?",
+          "options": [
+            "go swimming",
+            "go climbing",
+            "play tennis"
+          ],
+          "answer": 1,
+          "explain": "“I'd love to try climbing” – bored = he doesn't want to do it any more."
+        },
+        {
+          "num": 8,
+          "textType": "Conversation",
+          "text": "“Have you got too much homework?” “No, I finished it. But my bike's broken, and it's too far to walk.”",
+          "question": "Why can't she come?",
+          "options": [
+            "It's raining.",
+            "Her bike's broken.",
+            "She's got homework."
+          ],
+          "answer": 1,
+          "explain": "“my bike's broken” – No = the first idea is wrong."
+        },
+        {
+          "num": 9,
+          "textType": "Conversation",
+          "text": "“We won't go to the castle again. This time we'll see how they make chocolate!”",
+          "question": "Where are they going to go?",
+          "options": [
+            "to a zoo",
+            "to a chocolate factory",
+            "to a castle"
+          ],
+          "answer": 1,
+          "explain": "“This time we'll see” – again = the last trip."
+        },
+        {
+          "num": 10,
+          "textType": "Conversation",
+          "text": "“The brown boots were lovely, but they hurt my feet. So I got the black ones.”",
+          "question": "Why didn't she buy the brown boots?",
+          "options": [
+            "They were too expensive.",
+            "They were ugly.",
+            "They hurt her feet."
+          ],
+          "answer": 2,
+          "explain": "“they hurt my feet” – lovely, but … = the problem comes next."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – What do you hear next?",
+      "instructions": "Read what the first person says. Choose the best answer, A or B.",
+      "items": [
+        {
+          "num": 1,
+          "question": "\"Do you like this photo?\"",
+          "options": [
+            "\"Yes, it's page fifteen!\"",
+            "\"Yes, it's amazing!\""
+          ],
+          "answer": 1,
+          "explain": "photo … amazing"
+        },
+        {
+          "num": 2,
+          "question": "\"Your dad works at the hospital, doesn't he?\"",
+          "options": [
+            "\"Not now. He's changed his socks.\"",
+            "\"Not now. He's changed his job.\""
+          ],
+          "answer": 1,
+          "explain": "works … job"
+        },
+        {
+          "num": 3,
+          "question": "\"Have you ever been skiing?\"",
+          "options": [
+            "\"No, but I'd like to.\"",
+            "\"No, but I'd like two eggs.\""
+          ],
+          "answer": 0,
+          "explain": "Have you ever …? No, but I'd like to."
+        },
+        {
+          "num": 4,
+          "question": "\"Would you like some grapes?\"",
+          "options": [
+            "\"Can I have a banana instead?\"",
+            "\"Can I have a number instead?\""
+          ],
+          "answer": 0,
+          "explain": "grapes … a banana"
+        },
+        {
+          "num": 5,
+          "question": "\"Do I need to bring any money?\"",
+          "options": [
+            "\"No, everything is outside.\"",
+            "\"No, everything is included.\""
+          ],
+          "answer": 1,
+          "explain": "money … included = you don't pay more."
+        },
+        {
+          "num": 6,
+          "question": "\"Are you coming to the park?\"",
+          "options": [
+            "\"I can't. I'm helping my mum.\"",
+            "\"I can't. I've got a long street.\""
+          ],
+          "answer": 0,
+          "explain": "I can't. Then listen for the reason."
+        },
+        {
+          "num": 7,
+          "question": "\"Are you looking forward to the trip?\"",
+          "options": [
+            "\"Yes! It's going to be fun.\"",
+            "\"Yes! It's going to be wet paint.\""
+          ],
+          "answer": 0,
+          "explain": "look forward to … fun"
+        },
+        {
+          "num": 8,
+          "question": "\"How are you?\"",
+          "options": [
+            "\"I'm really green. I sold my race!\"",
+            "\"I'm really happy. I won my race!\""
+          ],
+          "answer": 1,
+          "explain": "How are you? Listen for a feeling."
+        },
+        {
+          "num": 9,
+          "question": "\"Did you get the red jumper?\"",
+          "options": [
+            "\"No, they didn't have my size.\"",
+            "\"No, they didn't have my bus.\""
+          ],
+          "answer": 0,
+          "explain": "jumper … size"
+        },
+        {
+          "num": 10,
+          "question": "\"Can you help me with the posters?\"",
+          "options": [
+            "\"Of course. I'll fall on one in the snow.\"",
+            "\"Of course. I'll put one in the shop.\""
+          ],
+          "answer": 1,
+          "explain": "posters … put one"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-fill",
+      "title": "Bài 4 – Numbers, times and places (Part 2)",
+      "instructions": "You will hear these sentences. What do you write on the test paper? Write a number, a time, a date or one word.",
+      "paragraphs": [
+        "1. “Now I'd like you to find out about whales, not birds.” → Find out about: {{1}}",
+        "2. “It's on page fifty-eight. Don't go on to page fifty-nine.” → Page: {{2}}",
+        "3. “There's a good website called www.animals.com. The one called www.earth.com is less useful.” → Website: www. {{3}} .com",
+        "4. “Last time you wrote 100 words, but now I'd like 180.” → Number of words: {{4}}",
+        "5. “You don't need a photo, but I'd like you to include a map.” → Include: a {{5}}",
+        "6. “Your new teacher will be here from Monday the fourteenth.” → New teacher starts: Monday the {{6}}",
+        "7. “You'll now have art at quarter to eleven, not at ten.” → Art lesson: {{7}} a.m.",
+        "8. “Your classroom is B, nineteen.” → Room: {{8}}",
+        "9. “The club is three kilometres from the town centre.” → Distance: {{9}} km",
+        "10. “I run round the track fifteen times every day.” → Number of times: {{10}}"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "whales",
+          "altAnswers": [],
+          "explain": "not birds = the wrong word."
+        },
+        {
+          "num": 2,
+          "answer": "58",
+          "altAnswers": [],
+          "explain": "Don't go on = stop here."
+        },
+        {
+          "num": 3,
+          "answer": "animals",
+          "altAnswers": [],
+          "explain": "less useful = the wrong one."
+        },
+        {
+          "num": 4,
+          "answer": "180",
+          "altAnswers": [],
+          "explain": "last time = before."
+        },
+        {
+          "num": 5,
+          "answer": "map",
+          "altAnswers": [],
+          "explain": "don't need = the wrong word."
+        },
+        {
+          "num": 6,
+          "answer": "14th",
+          "altAnswers": [
+            "14"
+          ],
+          "explain": "fourTEENTH is strong at the end."
+        },
+        {
+          "num": 7,
+          "answer": "10.45",
+          "altAnswers": [
+            "10:45"
+          ],
+          "explain": "not at ten = the old time."
+        },
+        {
+          "num": 8,
+          "answer": "B19",
+          "altAnswers": [],
+          "explain": "Write the letter and the number together."
+        },
+        {
+          "num": 9,
+          "answer": "3",
+          "altAnswers": [],
+          "explain": "three kilometres = 3 km."
+        },
+        {
+          "num": 10,
+          "answer": "15",
+          "altAnswers": [],
+          "explain": "fifTEEN, not FIFty."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words that are hard to hear",
+      "instructions": "People say these words very fast. Write ONE word in each gap in the phone message.",
+      "paragraphs": [
+        "Hi Ruby, it's Ben. I'm having a great holiday! I go to {{1}} music club every day. It's not far {{2}} my house. Would you like to come {{3}} me? It's fun!",
+        "You don't need to bring any food, because lunch {{4}} included. They sell drinks, so take some money {{5}} you. I'm not very good {{6}} singing, but that's OK!",
+        "I went {{7}} a walk with my dog last night, and I lost my blue hat! I think it's {{8}} your garden. Can you have a look? I'm looking forward {{9}} seeing you {{10}} Friday. Bye!"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "a",
+          "altAnswers": [
+            "the"
+          ],
+          "explain": "one club"
+        },
+        {
+          "num": 2,
+          "answer": "from",
+          "altAnswers": [],
+          "explain": "not far from = near"
+        },
+        {
+          "num": 3,
+          "answer": "with",
+          "altAnswers": [],
+          "explain": "come with me"
+        },
+        {
+          "num": 4,
+          "answer": "is",
+          "altAnswers": [],
+          "explain": "lunch is included = you don't pay more"
+        },
+        {
+          "num": 5,
+          "answer": "with",
+          "altAnswers": [],
+          "explain": "take sth with you"
+        },
+        {
+          "num": 6,
+          "answer": "at",
+          "altAnswers": [],
+          "explain": "good at + -ing"
+        },
+        {
+          "num": 7,
+          "answer": "for",
+          "altAnswers": [],
+          "explain": "go for a walk"
+        },
+        {
+          "num": 8,
+          "answer": "in",
+          "altAnswers": [],
+          "explain": "in the garden"
+        },
+        {
+          "num": 9,
+          "answer": "to",
+          "altAnswers": [],
+          "explain": "look forward to + -ing"
+        },
+        {
+          "num": 10,
+          "answer": "on",
+          "altAnswers": [
+            "this",
+            "next"
+          ],
+          "explain": "on + a day; we can also say this Friday"
+        }
+      ]
+    },
+    {
+      "id": "ex6",
+      "type": "vs-match",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
+      "leftLabel": "Phrase",
+      "rightLabel": "Nghĩa tiếng Việt",
+      "groupTitles": [
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
+      ],
+      "groups": [
+        [
+          {
+            "id": 101,
+            "q": "**go for a walk**",
+            "t": "đi dạo",
+            "qnum": "",
+            "explain": "Say it: Let's go for a walk."
+          },
+          {
+            "id": 102,
+            "q": "**look like**",
+            "t": "trông giống như",
+            "qnum": "",
+            "explain": "Say it: It looks like a camel."
+          },
+          {
+            "id": 103,
+            "q": "**change your job**",
+            "t": "đổi việc",
+            "qnum": "",
+            "explain": "Say it: She's changed her job."
+          },
+          {
+            "id": 104,
+            "q": "**be good at sth**",
+            "t": "giỏi việc gì",
+            "qnum": "",
+            "explain": "Say it: I'm not good at drawing."
+          },
+          {
+            "id": 105,
+            "q": "**let sb do sth**",
+            "t": "cho phép ai làm việc gì",
+            "qnum": "",
+            "explain": "Say it: Mum won't let me go."
+          },
+          {
+            "id": 106,
+            "q": "**the last piece**",
+            "t": "miếng cuối cùng",
+            "qnum": "",
+            "explain": "Say it: Who ate the last piece?"
+          }
+        ],
+        [
+          {
+            "id": 107,
+            "q": "**give sb some information**",
+            "t": "cho ai biết thông tin",
+            "qnum": "",
+            "explain": "Say it: I'll give you some information."
+          },
+          {
+            "id": 108,
+            "q": "**start by doing sth**",
+            "t": "bắt đầu bằng việc gì",
+            "qnum": "",
+            "explain": "Say it: Start by reading this."
+          },
+          {
+            "id": 109,
+            "q": "**go on to page …**",
+            "t": "chuyển sang trang …",
+            "qnum": "",
+            "explain": "Say it: Don't go on to page ten."
+          },
+          {
+            "id": 110,
+            "q": "**learn more online**",
+            "t": "tìm hiểu thêm trên mạng",
+            "qnum": "",
+            "explain": "Say it: You can learn more online."
+          },
+          {
+            "id": 111,
+            "q": "**don't bother with sth**",
+            "t": "không cần để ý đến cái gì",
+            "qnum": "",
+            "explain": "Say it: Don't bother with that one."
+          },
+          {
+            "id": 112,
+            "q": "**one more thing**",
+            "t": "còn một điều nữa",
+            "qnum": "",
+            "explain": "Say it: One more thing – bring a pen."
+          }
+        ],
+        [
+          {
+            "id": 113,
+            "q": "**at least 11**",
+            "t": "ít nhất là 11",
+            "qnum": "",
+            "explain": "Say it: You must be at least ten."
+          },
+          {
+            "id": 114,
+            "q": "**make friends**",
+            "t": "kết bạn",
+            "qnum": "",
+            "explain": "Say it: I've made some friends."
+          },
+          {
+            "id": 115,
+            "q": "**be included**",
+            "t": "đã bao gồm (trong giá)",
+            "qnum": "",
+            "explain": "Say it: Lunch is included."
+          },
+          {
+            "id": 116,
+            "q": "**make sth worse**",
+            "t": "làm cho cái gì tệ hơn",
+            "qnum": "",
+            "explain": "Say it: Don't make it worse!"
+          },
+          {
+            "id": 117,
+            "q": "**get a cold**",
+            "t": "bị cảm",
+            "qnum": "",
+            "explain": "Say it: I think I'm getting a cold."
+          },
+          {
+            "id": 118,
+            "q": "**look forward to sth**",
+            "t": "mong chờ điều gì",
+            "qnum": "",
+            "explain": "Say it: I'm looking forward to Sunday."
+          }
+        ],
+        [
+          {
+            "id": 119,
+            "q": "**get boring**",
+            "t": "trở nên chán",
+            "qnum": "",
+            "explain": "Say it: The game got boring."
+          },
+          {
+            "id": 120,
+            "q": "**for a while**",
+            "t": "trong một thời gian",
+            "qnum": "",
+            "explain": "Say it: He's away for a while."
+          },
+          {
+            "id": 121,
+            "q": "**can't afford sth**",
+            "t": "không đủ tiền mua cái gì",
+            "qnum": "",
+            "explain": "Say it: I can't afford it."
+          },
+          {
+            "id": 122,
+            "q": "**a member of**",
+            "t": "thành viên của",
+            "qnum": "",
+            "explain": "Say it: She's a member of the club."
+          },
+          {
+            "id": 123,
+            "q": "**ask the staff**",
+            "t": "hỏi nhân viên",
+            "qnum": "",
+            "explain": "Say it: Why not ask the staff?"
+          },
+          {
+            "id": 124,
+            "q": "**borrow a book**",
+            "t": "mượn sách",
+            "qnum": "",
+            "explain": "Say it: Can I borrow a book?"
+          }
+        ]
+      ]
+    }
+  ]
+}
