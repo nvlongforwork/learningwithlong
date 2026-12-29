@@ -816,186 +816,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
             "q": "**not a good idea**",
-            "t": "we shouldn't do it",
+            "t": "không phải ý hay",
             "qnum": "",
             "explain": "Say it: Sorry, not a good idea."
           },
           {
             "id": 102,
             "q": "**surprise sb with sth**",
-            "t": "give it as a secret",
+            "t": "làm ai bất ngờ bằng cái gì",
             "qnum": "",
             "explain": "Say it: Let's surprise her with a cake."
           },
           {
             "id": 103,
             "q": "**the following day**",
-            "t": "the day after that",
+            "t": "ngày hôm sau",
             "qnum": "",
             "explain": "Say it: We left the following day."
           },
           {
             "id": 104,
             "q": "**join a club**",
-            "t": "become part of it",
+            "t": "tham gia câu lạc bộ",
             "qnum": "",
             "explain": "Say it: I'd like to join the club."
           },
           {
             "id": 105,
             "q": "**right after**",
-            "t": "when that finishes",
+            "t": "ngay sau",
             "qnum": "",
             "explain": "Say it: Come right after lunch."
           },
           {
             "id": 106,
             "q": "**not that good at sth**",
-            "t": "a bit bad at it",
+            "t": "không giỏi việc gì lắm",
             "qnum": "",
             "explain": "Say it: I'm not that good at maths."
-          },
+          }
+        ],
+        [
           {
             "id": 107,
             "q": "**have sth on**",
-            "t": "be wearing it",
+            "t": "đang mặc cái gì",
             "qnum": "",
             "explain": "Say it: She had a hat on."
           },
           {
             "id": 108,
             "q": "**look sth up**",
-            "t": "find information about it",
+            "t": "tra cứu cái gì",
             "qnum": "",
             "explain": "Say it: Let's look it up!"
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**make notes**",
-            "t": "write down important things",
+            "t": "ghi chú",
             "qnum": "",
             "explain": "Say it: Please make notes."
           },
           {
             "id": 110,
             "q": "**give a talk**",
-            "t": "speak to a group",
+            "t": "nói, thuyết trình trước mọi người",
             "qnum": "",
             "explain": "Say it: I have to give a short talk."
           },
           {
             "id": 111,
             "q": "**no more than**",
-            "t": "this number or less",
+            "t": "không quá, tối đa",
             "qnum": "",
             "explain": "Say it: It's no more than five minutes."
           },
           {
             "id": 112,
             "q": "**go over sth**",
-            "t": "look at it again",
+            "t": "xem lại cái gì",
             "qnum": "",
             "explain": "Say it: Let's go over our ideas."
-          },
+          }
+        ],
+        [
           {
             "id": 113,
             "q": "**it's such a pity**",
-            "t": "I'm very sorry about it",
+            "t": "thật là tiếc",
             "qnum": "",
             "explain": "Say it: It's such a pity you can't come."
           },
           {
             "id": 114,
             "q": "**be stuck on a bus**",
-            "t": "have to stay there a long time",
+            "t": "bị kẹt trên xe buýt",
             "qnum": "",
             "explain": "Say it: We were stuck on the bus."
           },
           {
             "id": 115,
             "q": "**go by air**",
-            "t": "fly",
+            "t": "đi bằng máy bay",
             "qnum": "",
             "explain": "Say it: Going by air is fast."
           },
           {
             "id": 116,
             "q": "**find out more**",
-            "t": "get more information",
+            "t": "tìm hiểu thêm",
             "qnum": "",
             "explain": "Say it: I want to find out more."
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**avoid waiting**",
-            "t": "not have to wait",
+            "t": "tránh phải chờ đợi",
             "qnum": "",
             "explain": "Say it: Book now to avoid waiting."
           },
           {
             "id": 118,
             "q": "**ruin a day**",
-            "t": "make it very bad",
+            "t": "phá hỏng một ngày",
             "qnum": "",
             "explain": "Say it: The rain can ruin your day."
-          },
+          }
+        ],
+        [
           {
             "id": 119,
-            "q": "**not like our last ...**",
-            "t": "different from the one before",
+            "q": "**not like our last …**",
+            "t": "không giống … trước của chúng ta",
             "qnum": "",
             "explain": "Say it: He's not like our last boss."
           },
           {
             "id": 120,
             "q": "**if you ask me**",
-            "t": "I think",
+            "t": "theo tôi thì",
             "qnum": "",
             "explain": "Say it: If you ask me, it's too small."
           },
           {
             "id": 121,
             "q": "**have a lot of experience**",
-            "t": "have done it many times",
+            "t": "có nhiều kinh nghiệm",
             "qnum": "",
             "explain": "Say it: She has a lot of experience."
           },
           {
             "id": 122,
             "q": "**used to live**",
-            "t": "lived there before",
+            "t": "trước đây từng sống",
             "qnum": "",
             "explain": "Say it: We used to live here."
           },
           {
             "id": 123,
             "q": "**get there**",
-            "t": "arrive",
+            "t": "đến nơi",
             "qnum": "",
             "explain": "Say it: When we got there, it was closed."
           },
           {
             "id": 124,
             "q": "**walk by**",
-            "t": "go past",
+            "t": "đi ngang qua",
             "qnum": "",
             "explain": "Say it: People walked by all day."
           }

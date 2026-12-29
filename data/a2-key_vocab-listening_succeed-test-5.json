@@ -825,186 +825,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
             "q": "**a ten-minute drive**",
-            "t": "ten minutes by car",
+            "t": "mười phút lái xe",
             "qnum": "",
             "explain": "Say it: It's only a ten-minute drive."
           },
           {
             "id": 102,
             "q": "**get changed**",
-            "t": "put on other clothes",
+            "t": "thay quần áo",
             "qnum": "",
             "explain": "Say it: I need to get changed."
           },
           {
             "id": 103,
             "q": "**miss a class**",
-            "t": "not go to it",
+            "t": "nghỉ, lỡ một buổi học",
             "qnum": "",
             "explain": "Say it: I'm missing my English class."
           },
           {
             "id": 104,
             "q": "**the big day**",
-            "t": "the important day",
+            "t": "ngày trọng đại",
             "qnum": "",
             "explain": "Say it: Tomorrow is the big day!"
           },
           {
             "id": 105,
             "q": "**not any available**",
-            "t": "no free ones",
+            "t": "không còn cái nào trống",
             "qnum": "",
             "explain": "Say it: There weren't any available."
           },
           {
             "id": 106,
             "q": "**outdoors**",
-            "t": "not inside a building",
+            "t": "ở ngoài trời",
             "qnum": "",
             "explain": "Say it: Let's do something outdoors."
-          },
+          }
+        ],
+        [
           {
             "id": 107,
             "q": "**put sth back**",
-            "t": "return it to its place",
+            "t": "đặt cái gì về chỗ cũ",
             "qnum": "",
             "explain": "Say it: Please put it back."
           },
           {
             "id": 108,
             "q": "**you mustn't**",
-            "t": "don't do it",
+            "t": "bạn không được phép",
             "qnum": "",
             "explain": "Say it: You mustn't eat in here."
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**follow the arrows**",
-            "t": "go where they show you",
+            "t": "đi theo các mũi tên",
             "qnum": "",
             "explain": "Say it: Follow the arrows."
           },
           {
             "id": 110,
             "q": "**the nearest**",
-            "t": "the closest",
+            "t": "gần nhất",
             "qnum": "",
             "explain": "Say it: Go to the nearest shop."
           },
           {
             "id": 111,
             "q": "**instead**",
-            "t": "and not the other thing",
+            "t": "thay vào đó",
             "qnum": "",
             "explain": "Say it: Take the stairs instead."
           },
           {
             "id": 112,
             "q": "**as usual**",
-            "t": "like every day",
+            "t": "như thường lệ",
             "qnum": "",
             "explain": "Say it: We'll start at nine as usual."
-          },
+          }
+        ],
+        [
           {
             "id": 113,
             "q": "**no need**",
-            "t": "you don't have to",
+            "t": "không cần đâu",
             "qnum": "",
             "explain": "Say it: No need! I can walk."
           },
           {
             "id": 114,
             "q": "**just outside**",
-            "t": "right next to the door",
+            "t": "ngay bên ngoài",
             "qnum": "",
             "explain": "Say it: The bus stops just outside."
           },
           {
             "id": 115,
             "q": "**no one to talk to**",
-            "t": "no friends to chat with",
+            "t": "không có ai để nói chuyện",
             "qnum": "",
             "explain": "Say it: I have no one to talk to."
           },
           {
             "id": 116,
             "q": "**save money**",
-            "t": "not spend it",
+            "t": "tiết kiệm tiền",
             "qnum": "",
             "explain": "Say it: I save ten pounds a week."
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**change your mind**",
-            "t": "think something different",
+            "t": "đổi ý",
             "qnum": "",
             "explain": "Say it: She'll never change her mind."
           },
           {
             "id": 118,
             "q": "**I couldn't agree more**",
-            "t": "you're 100% right",
+            "t": "tôi hoàn toàn đồng ý",
             "qnum": "",
             "explain": "Say it: I couldn't agree more!"
-          },
+          }
+        ],
+        [
           {
             "id": 119,
             "q": "**keep getting better**",
-            "t": "be nicer and nicer",
+            "t": "ngày càng hay hơn, tốt hơn",
             "qnum": "",
             "explain": "Say it: It just kept getting better."
           },
           {
             "id": 120,
             "q": "**be on time**",
-            "t": "not be late",
+            "t": "đúng giờ",
             "qnum": "",
             "explain": "Say it: Don't worry, we'll be on time."
           },
           {
             "id": 121,
             "q": "**do your best**",
-            "t": "try very hard",
+            "t": "cố gắng hết sức",
             "qnum": "",
             "explain": "Say it: Always do your best."
           },
           {
             "id": 122,
             "q": "**feel a bit down**",
-            "t": "not be very happy",
+            "t": "cảm thấy hơi buồn",
             "qnum": "",
             "explain": "Say it: I'm feeling a bit down."
           },
           {
             "id": 123,
             "q": "**fall off sth**",
-            "t": "drop to the ground from it",
+            "t": "ngã khỏi cái gì",
             "qnum": "",
             "explain": "Say it: He fell off his bike."
           },
           {
             "id": 124,
             "q": "**at least**",
-            "t": "one good thing is that",
+            "t": "ít ra thì",
             "qnum": "",
             "explain": "Say it: At least it isn't broken."
           }

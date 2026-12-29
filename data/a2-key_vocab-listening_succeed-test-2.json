@@ -814,186 +814,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
             "q": "**come this way**",
-            "t": "walk over here",
+            "t": "đi về phía này",
             "qnum": "",
             "explain": "Say it: I hope he doesn't come this way."
           },
           {
             "id": 102,
             "q": "**next to sb**",
-            "t": "beside sb",
+            "t": "bên cạnh ai",
             "qnum": "",
             "explain": "Say it: She's standing next to Tom."
           },
           {
             "id": 103,
-            "q": "**not ... yet**",
-            "t": "it isn't ready now",
+            "q": "**not … yet**",
+            "t": "vẫn chưa …",
             "qnum": "",
             "explain": "Say it: I haven't finished yet."
           },
           {
             "id": 104,
             "q": "**be mad**",
-            "t": "be very angry",
+            "t": "rất tức giận",
             "qnum": "",
             "explain": "Say it: She'll be mad at me!"
           },
           {
             "id": 105,
             "q": "**be tired of sth**",
-            "t": "not want it any more",
+            "t": "chán ngán cái gì",
             "qnum": "",
             "explain": "Say it: I'm so tired of salad."
           },
           {
             "id": 106,
             "q": "**have the same as sb**",
-            "t": "eat or drink what they have",
+            "t": "ăn/uống món giống ai",
             "qnum": "",
             "explain": "Say it: I'll have the same as you."
-          },
+          }
+        ],
+        [
           {
             "id": 107,
             "q": "**if you don't mind**",
-            "t": "if that's OK with you",
+            "t": "nếu bạn không phiền",
             "qnum": "",
             "explain": "Say it: I'll sit here, if you don't mind."
           },
           {
             "id": 108,
             "q": "**less crowded**",
-            "t": "not so busy",
+            "t": "ít đông đúc hơn",
             "qnum": "",
             "explain": "Say it: It's less crowded on Monday."
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**pick sb up**",
-            "t": "take them in your car",
+            "t": "đón ai (bằng xe)",
             "qnum": "",
             "explain": "Say it: I can pick you up at six."
           },
           {
             "id": 110,
             "q": "**almost a year**",
-            "t": "a bit less than a year",
+            "t": "gần một năm",
             "qnum": "",
             "explain": "Say it: I've had it for almost a year."
           },
           {
             "id": 111,
             "q": "**if she doesn't answer**",
-            "t": "if she isn't at the phone",
+            "t": "nếu cô ấy không nghe máy",
             "qnum": "",
             "explain": "Say it: If she doesn't answer, email her."
           },
           {
             "id": 112,
             "q": "**suit sb**",
-            "t": "be a good time for them",
+            "t": "tiện, phù hợp với ai",
             "qnum": "",
             "explain": "Say it: Does Thursday suit you?"
-          },
+          }
+        ],
+        [
           {
             "id": 113,
             "q": "**maybe next time**",
-            "t": "perhaps on another day",
+            "t": "có lẽ để lần sau",
             "qnum": "",
             "explain": "Say it: Maybe next time we can swim."
           },
           {
             "id": 114,
             "q": "**a bit boring**",
-            "t": "not very interesting",
+            "t": "hơi chán",
             "qnum": "",
             "explain": "Say it: The film was a bit boring."
           },
           {
             "id": 115,
             "q": "**remember to do sth**",
-            "t": "don't forget to do it",
+            "t": "nhớ làm việc gì",
             "qnum": "",
             "explain": "Say it: Remember to pack a towel."
           },
           {
             "id": 116,
             "q": "**catch a cold**",
-            "t": "become ill",
+            "t": "bị cảm lạnh",
             "qnum": "",
             "explain": "Say it: Don't catch a cold!"
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**can't wait to do sth**",
-            "t": "really want to do it",
+            "t": "nóng lòng muốn làm việc gì",
             "qnum": "",
             "explain": "Say it: I can't wait to see you!"
           },
           {
             "id": 118,
             "q": "**call in sick**",
-            "t": "phone to say you're ill",
+            "t": "gọi điện xin nghỉ ốm",
             "qnum": "",
             "explain": "Say it: He called in sick today."
-          },
+          }
+        ],
+        [
           {
             "id": 119,
             "q": "**on my own**",
-            "t": "with no help",
+            "t": "một mình, tự làm",
             "qnum": "",
             "explain": "Say it: I did it on my own."
           },
           {
             "id": 120,
             "q": "**a couple of months**",
-            "t": "about two months",
+            "t": "khoảng hai tháng",
             "qnum": "",
             "explain": "Say it: It took a couple of months."
           },
           {
             "id": 121,
-            "q": "**that's why ...**",
-            "t": "this is the reason",
+            "q": "**that's why …**",
+            "t": "đó là lý do vì sao …",
             "qnum": "",
             "explain": "Say it: That's why I love it."
           },
           {
             "id": 122,
             "q": "**teach sb how to do sth**",
-            "t": "help them learn it",
+            "t": "dạy ai cách làm việc gì",
             "qnum": "",
             "explain": "Say it: Can you teach me how to cook?"
           },
           {
             "id": 123,
             "q": "**be scared**",
-            "t": "be afraid",
+            "t": "sợ hãi",
             "qnum": "",
             "explain": "Say it: Don't be scared!"
           },
           {
             "id": 124,
             "q": "**think of doing sth**",
-            "t": "maybe do it",
+            "t": "đang nghĩ đến việc làm gì",
             "qnum": "",
             "explain": "Say it: I'm thinking of learning French."
           }

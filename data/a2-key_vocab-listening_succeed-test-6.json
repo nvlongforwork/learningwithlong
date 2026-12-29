@@ -822,186 +822,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
-            "q": "**perhaps we could ...**",
-            "t": "maybe we can ...",
+            "q": "**perhaps we could …**",
+            "t": "có lẽ chúng ta có thể …",
             "qnum": "",
             "explain": "Say it: Perhaps we could swim."
           },
           {
             "id": 102,
             "q": "**have enough**",
-            "t": "not need any more",
+            "t": "có đủ",
             "qnum": "",
             "explain": "Say it: Have we got enough milk?"
           },
           {
             "id": 103,
-            "q": "**I was thinking of ...**",
-            "t": "this was my idea",
+            "q": "**I was thinking of …**",
+            "t": "tôi đang nghĩ đến …",
             "qnum": "",
             "explain": "Say it: I was thinking of a picnic."
           },
           {
             "id": 104,
             "q": "**loads of**",
-            "t": "lots of",
+            "t": "rất nhiều",
             "qnum": "",
             "explain": "Say it: She's got loads of shoes!"
           },
           {
             "id": 105,
             "q": "**keep sb warm**",
-            "t": "stop them from feeling cold",
+            "t": "giữ ấm cho ai",
             "qnum": "",
             "explain": "Say it: It'll keep you warm."
           },
           {
             "id": 106,
             "q": "**smell good**",
-            "t": "make you want to eat it",
+            "t": "có mùi thơm",
             "qnum": "",
             "explain": "Say it: Mmm! Something smells good!"
-          },
+          }
+        ],
+        [
           {
             "id": 107,
             "q": "**turn sth on**",
-            "t": "make it start",
+            "t": "bật cái gì lên",
             "qnum": "",
             "explain": "Say it: I can't turn on the light."
           },
           {
             "id": 108,
             "q": "**stay open**",
-            "t": "not close",
+            "t": "vẫn mở cửa",
             "qnum": "",
             "explain": "Say it: It'll stay open till ten."
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**on your left**",
-            "t": "not on the right",
+            "t": "ở bên trái bạn",
             "qnum": "",
             "explain": "Say it: It's on your left."
           },
           {
             "id": 110,
             "q": "**on weekdays**",
-            "t": "from Monday to Friday",
+            "t": "vào các ngày trong tuần (thứ 2–6)",
             "qnum": "",
             "explain": "Say it: It's closed on weekdays."
           },
           {
             "id": 111,
             "q": "**pick sth up**",
-            "t": "go and get it",
+            "t": "lấy, nhận cái gì",
             "qnum": "",
             "explain": "Say it: You can pick up a map."
           },
           {
             "id": 112,
             "q": "**under the age of 12**",
-            "t": "younger than 12",
+            "t": "dưới 12 tuổi",
             "qnum": "",
             "explain": "Say it: It's for children under twelve."
-          },
+          }
+        ],
+        [
           {
             "id": 113,
             "q": "**go out of fashion**",
-            "t": "stop being popular",
+            "t": "lỗi thời, lỗi mốt",
             "qnum": "",
             "explain": "Say it: They never go out of fashion."
           },
           {
             "id": 114,
             "q": "**be my size**",
-            "t": "not too big, not too small",
+            "t": "vừa cỡ của tôi",
             "qnum": "",
             "explain": "Say it: Are they your size?"
           },
           {
             "id": 115,
             "q": "**try sth on**",
-            "t": "wear it to see if it's right",
+            "t": "mặc thử cái gì",
             "qnum": "",
             "explain": "Say it: Can I try them on?"
           },
           {
             "id": 116,
             "q": "**be down to £20**",
-            "t": "cost less now",
+            "t": "giảm xuống còn 20 bảng",
             "qnum": "",
             "explain": "Say it: They're now down to twenty pounds."
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**drop sth**",
-            "t": "let it fall",
+            "t": "đánh rơi cái gì",
             "qnum": "",
             "explain": "Say it: I think I've dropped my pen."
           },
           {
             "id": 118,
             "q": "**be there for sb**",
-            "t": "help them when they need it",
+            "t": "luôn sẵn sàng giúp đỡ ai",
             "qnum": "",
             "explain": "Say it: She's always there for me."
-          },
+          }
+        ],
+        [
           {
             "id": 119,
             "q": "**start to improve**",
-            "t": "begin to get better",
+            "t": "bắt đầu tiến bộ",
             "qnum": "",
             "explain": "Say it: I started to improve."
           },
           {
             "id": 120,
             "q": "**get tired of sth**",
-            "t": "stop enjoying it",
+            "t": "trở nên chán cái gì",
             "qnum": "",
             "explain": "Say it: I got tired of running."
           },
           {
             "id": 121,
             "q": "**have just opened**",
-            "t": "be new",
+            "t": "vừa mới mở cửa",
             "qnum": "",
             "explain": "Say it: A bookshop has just opened."
           },
           {
             "id": 122,
             "q": "**no way!**",
-            "t": "I really don't want to!",
+            "t": "không đời nào!",
             "qnum": "",
             "explain": "Say it: No way! It's too cold!"
           },
           {
             "id": 123,
             "q": "**take ages**",
-            "t": "take a very long time",
+            "t": "mất rất nhiều thời gian",
             "qnum": "",
             "explain": "Say it: It'll take ages to cook."
           },
           {
             "id": 124,
             "q": "**no money left**",
-            "t": "you have spent it all",
+            "t": "không còn tiền",
             "qnum": "",
             "explain": "Say it: I've got no money left."
           }

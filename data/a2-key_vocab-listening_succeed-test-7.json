@@ -809,186 +809,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
             "q": "**do the housework**",
-            "t": "clean the house",
+            "t": "làm việc nhà",
             "qnum": "",
             "explain": "Say it: I helped Mum do the housework."
           },
           {
             "id": 102,
             "q": "**no easy task**",
-            "t": "hard to do",
+            "t": "không phải việc dễ",
             "qnum": "",
             "explain": "Say it: It's no easy task!"
           },
           {
             "id": 103,
-            "q": "**I wish I had ...**",
-            "t": "I'm sorry that I didn't",
+            "q": "**I wish I had …**",
+            "t": "ước gì tôi đã …",
             "qnum": "",
             "explain": "Say it: I wish I had gone home."
           },
           {
             "id": 104,
             "q": "**not feel too good**",
-            "t": "feel a bit ill",
+            "t": "cảm thấy không khỏe lắm",
             "qnum": "",
             "explain": "Say it: I don't feel too good."
           },
           {
             "id": 105,
             "q": "**something's wrong**",
-            "t": "there's a problem",
+            "t": "có gì đó không ổn",
             "qnum": "",
             "explain": "Say it: I think something's wrong."
           },
           {
             "id": 106,
-            "q": "**I'd better ...**",
-            "t": "I should ...",
+            "q": "**I'd better …**",
+            "t": "tôi nên … thì hơn",
             "qnum": "",
             "explain": "Say it: I'd better go now."
-          },
+          }
+        ],
+        [
           {
             "id": 107,
-            "q": "**it was going to be ...**",
-            "t": "this was the old plan",
+            "q": "**it was going to be …**",
+            "t": "ban đầu dự định là …",
             "qnum": "",
             "explain": "Say it: It was going to be on Monday."
           },
           {
             "id": 108,
             "q": "**just under £5.00**",
-            "t": "a little less than £5.00",
+            "t": "chưa đến 5 bảng một chút",
             "qnum": "",
             "explain": "Say it: I paid just under five pounds."
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**any date that suits you**",
-            "t": "a day that is good for you",
+            "t": "bất kỳ ngày nào tiện cho bạn",
             "qnum": "",
             "explain": "Say it: Choose any date that suits you."
           },
           {
             "id": 110,
             "q": "**between 18 and 25**",
-            "t": "not younger than 18 or older than 25",
+            "t": "từ 18 đến 25",
             "qnum": "",
             "explain": "Say it: Are you between twelve and sixteen?"
           },
           {
             "id": 111,
             "q": "**at least 22**",
-            "t": "22 or more",
+            "t": "ít nhất là 22",
             "qnum": "",
             "explain": "Say it: You have to be at least twenty."
           },
           {
             "id": 112,
             "q": "**if you're interested**",
-            "t": "if you want to do it",
+            "t": "nếu bạn quan tâm",
             "qnum": "",
             "explain": "Say it: If you're interested, call me."
-          },
+          }
+        ],
+        [
           {
             "id": 113,
             "q": "**used to do sth**",
-            "t": "did it before, but not now",
+            "t": "trước đây từng làm việc gì",
             "qnum": "",
             "explain": "Say it: We used to live here."
           },
           {
             "id": 114,
             "q": "**nothing like that**",
-            "t": "very different",
+            "t": "không hề giống như vậy",
             "qnum": "",
             "explain": "Say it: It's nothing like that!"
           },
           {
             "id": 115,
             "q": "**three quarters of an hour**",
-            "t": "45 minutes",
+            "t": "45 phút",
             "qnum": "",
             "explain": "Say it: It takes three quarters of an hour."
           },
           {
             "id": 116,
             "q": "**get started**",
-            "t": "begin",
+            "t": "bắt đầu làm",
             "qnum": "",
             "explain": "Say it: Come on, let's get started!"
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**last-minute tickets**",
-            "t": "you buy them just before",
+            "t": "vé mua sát giờ",
             "qnum": "",
             "explain": "Say it: We got last-minute tickets."
           },
           {
             "id": 118,
             "q": "**should have booked earlier**",
-            "t": "booked too late",
+            "t": "đáng lẽ nên đặt sớm hơn",
             "qnum": "",
             "explain": "Say it: We should have booked earlier."
-          },
+          }
+        ],
+        [
           {
             "id": 119,
             "q": "**a bit worried**",
-            "t": "not feeling very calm",
+            "t": "hơi lo lắng",
             "qnum": "",
             "explain": "Say it: She seemed a bit worried."
           },
           {
             "id": 120,
             "q": "**that explains it**",
-            "t": "now I understand why",
+            "t": "thảo nào, ra là vậy",
             "qnum": "",
             "explain": "Say it: Ah, that explains it!"
           },
           {
             "id": 121,
             "q": "**stay away from sth**",
-            "t": "don't go near it",
+            "t": "tránh xa cái gì",
             "qnum": "",
             "explain": "Say it: Stay away from the road."
           },
           {
             "id": 122,
             "q": "**be delayed**",
-            "t": "be late",
+            "t": "bị trễ, bị hoãn giờ",
             "qnum": "",
             "explain": "Say it: My train was delayed."
           },
           {
             "id": 123,
             "q": "**stay up late**",
-            "t": "not go to bed early",
+            "t": "thức khuya",
             "qnum": "",
             "explain": "Say it: Did you stay up late?"
           },
           {
             "id": 124,
             "q": "**have trouble doing sth**",
-            "t": "it's hard for you",
+            "t": "gặp khó khăn khi làm việc gì",
             "qnum": "",
             "explain": "Say it: I had trouble typing."
           }

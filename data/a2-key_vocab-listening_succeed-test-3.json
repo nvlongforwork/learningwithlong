@@ -813,186 +813,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
             "q": "**feel hungry**",
-            "t": "want to eat",
+            "t": "cảm thấy đói",
             "qnum": "",
             "explain": "Say it: I'm feeling really hungry."
           },
           {
             "id": 102,
             "q": "**a bit of sth**",
-            "t": "a little, a small piece",
+            "t": "một chút cái gì",
             "qnum": "",
             "explain": "Say it: I just had a bit of cake."
           },
           {
             "id": 103,
-            "q": "**I should have ...**",
-            "t": "I'm sorry that I didn't",
+            "q": "**I should have …**",
+            "t": "đáng lẽ tôi nên …",
             "qnum": "",
             "explain": "Say it: I should have brought a coat."
           },
           {
             "id": 104,
             "q": "**arrange to do sth**",
-            "t": "make a plan to do it",
+            "t": "hẹn, sắp xếp làm việc gì",
             "qnum": "",
             "explain": "Say it: I've arranged to meet him."
           },
           {
             "id": 105,
             "q": "**stay in**",
-            "t": "not go out",
+            "t": "ở nhà, không ra ngoài",
             "qnum": "",
             "explain": "Say it: Let's stay in tonight."
           },
           {
             "id": 106,
-            "q": "**be changed to ...**",
-            "t": "have a new time or day",
+            "q": "**be changed to …**",
+            "t": "được đổi sang …",
             "qnum": "",
             "explain": "Say it: It's been changed to Friday."
-          },
+          }
+        ],
+        [
           {
             "id": 107,
             "q": "**be on my way**",
-            "t": "be coming now",
+            "t": "tôi đang trên đường đến",
             "qnum": "",
             "explain": "Say it: Wait for me! I'm on my way!"
           },
           {
             "id": 108,
             "q": "**rather than**",
-            "t": "and not",
+            "t": "thay vì",
             "qnum": "",
             "explain": "Say it: Let's walk rather than drive."
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**enter a competition**",
-            "t": "take part in it",
+            "t": "tham gia một cuộc thi",
             "qnum": "",
             "explain": "Say it: Why don't we enter the race?"
           },
           {
             "id": 110,
             "q": "**let sb know**",
-            "t": "tell them",
+            "t": "báo cho ai biết",
             "qnum": "",
             "explain": "Say it: Let me know today."
           },
           {
             "id": 111,
             "q": "**find out about sth**",
-            "t": "hear of something new",
+            "t": "tìm hiểu, biết được về cái gì",
             "qnum": "",
             "explain": "Say it: I found out about a club."
           },
           {
             "id": 112,
             "q": "**just opposite**",
-            "t": "right across the road",
+            "t": "ngay đối diện",
             "qnum": "",
             "explain": "Say it: It's just opposite the school."
-          },
+          }
+        ],
+        [
           {
             "id": 113,
             "q": "**neither**",
-            "t": "not one and not the other",
+            "t": "không cái nào trong hai cái",
             "qnum": "",
             "explain": "Say it: Neither! I went with Tom."
           },
           {
             "id": 114,
             "q": "**live next door**",
-            "t": "be sb's neighbour",
+            "t": "sống ngay nhà bên cạnh",
             "qnum": "",
             "explain": "Say it: She lives next door to me."
           },
           {
             "id": 115,
             "q": "**not be keen on sth**",
-            "t": "not like it very much",
+            "t": "không thích cái gì lắm",
             "qnum": "",
             "explain": "Say it: I'm not keen on fish."
           },
           {
             "id": 116,
             "q": "**give sth a try**",
-            "t": "do it to see if you like it",
+            "t": "thử làm việc gì",
             "qnum": "",
             "explain": "Say it: Come on, give it a try!"
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**could have been better**",
-            "t": "wasn't very good",
+            "t": "không được tốt lắm",
             "qnum": "",
             "explain": "Say it: The food could have been better."
           },
           {
             "id": 118,
             "q": "**far away from**",
-            "t": "not near",
+            "t": "xa (nơi nào đó)",
             "qnum": "",
             "explain": "Say it: It's far away from the beach."
-          },
+          }
+        ],
+        [
           {
             "id": 119,
             "q": "**know what you're talking about**",
-            "t": "know a lot about it",
+            "t": "hiểu rõ điều mình đang nói",
             "qnum": "",
             "explain": "Say it: He knows what he's talking about."
           },
           {
             "id": 120,
             "q": "**return sth**",
-            "t": "take it back to the shop",
+            "t": "trả lại hàng",
             "qnum": "",
             "explain": "Say it: I'd like to return this hat."
           },
           {
             "id": 121,
             "q": "**other than that**",
-            "t": "that's the only problem",
+            "t": "ngoài điều đó ra",
             "qnum": "",
             "explain": "Say it: Other than that, it's great."
           },
           {
             "id": 122,
             "q": "**in such a hurry**",
-            "t": "trying to be so fast",
+            "t": "vội vàng như vậy",
             "qnum": "",
             "explain": "Say it: Why are you in such a hurry?"
           },
           {
             "id": 123,
             "q": "**not anything special**",
-            "t": "just OK",
+            "t": "không có gì đặc biệt",
             "qnum": "",
             "explain": "Say it: It wasn't anything special."
           },
           {
             "id": 124,
             "q": "**except for**",
-            "t": "but not",
+            "t": "ngoại trừ",
             "qnum": "",
             "explain": "Say it: I liked it except for the end."
           }

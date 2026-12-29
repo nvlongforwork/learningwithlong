@@ -822,186 +822,189 @@
     {
       "id": "ex6",
       "type": "vs-match",
-      "title": "Bài 6 – My 24 phrases",
-      "instructions": "Match each phrase with what it means.",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
       "leftLabel": "Phrase",
-      "rightLabel": "It means …",
+      "rightLabel": "Nghĩa tiếng Việt",
       "groupTitles": [
-        "Phrases 1–8",
-        "Phrases 9–16",
-        "Phrases 17–24"
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
       ],
       "groups": [
         [
           {
             "id": 101,
             "q": "**that early**",
-            "t": "so early",
+            "t": "sớm như vậy",
             "qnum": "",
             "explain": "Say it: You don't need to be that early."
           },
           {
             "id": 102,
             "q": "**half an hour**",
-            "t": "thirty minutes",
+            "t": "nửa tiếng",
             "qnum": "",
             "explain": "Say it: It's only half an hour."
           },
           {
             "id": 103,
-            "q": "**such a small ...**",
-            "t": "a very small ...",
+            "q": "**such a small …**",
+            "t": "một … nhỏ như vậy",
             "qnum": "",
             "explain": "Say it: It was such a small meal!"
           },
           {
             "id": 104,
             "q": "**it could be worse**",
-            "t": "it isn't that bad",
+            "t": "vẫn chưa đến nỗi tệ",
             "qnum": "",
             "explain": "Say it: Well, it could be worse."
           },
           {
             "id": 105,
             "q": "**have a look**",
-            "t": "see what is there",
+            "t": "nhìn thử, xem thử",
             "qnum": "",
             "explain": "Say it: Let's have a look."
           },
           {
             "id": 106,
             "q": "**on sale**",
-            "t": "cheaper than usual",
+            "t": "đang giảm giá",
             "qnum": "",
             "explain": "Say it: These shirts are on sale."
-          },
+          }
+        ],
+        [
           {
             "id": 107,
             "q": "**a bit warmer**",
-            "t": "a little warmer",
+            "t": "ấm hơn một chút",
             "qnum": "",
             "explain": "Say it: I need something a bit warmer."
           },
           {
             "id": 108,
-            "q": "**No, actually ...**",
-            "t": "the first idea isn't right",
+            "q": "**No, actually …**",
+            "t": "Không, thật ra …",
             "qnum": "",
             "explain": "Say it: No, actually, I'm looking for a hat."
-          }
-        ],
-        [
+          },
           {
             "id": 109,
             "q": "**couldn't have been better**",
-            "t": "it was excellent",
+            "t": "không thể tuyệt hơn được nữa",
             "qnum": "",
             "explain": "Say it: The trip couldn't have been better!"
           },
           {
             "id": 110,
             "q": "**luckily**",
-            "t": "this was good news",
+            "t": "may mắn thay",
             "qnum": "",
             "explain": "Say it: Luckily, it didn't rain."
           },
           {
             "id": 111,
             "q": "**at the latest**",
-            "t": "not after this time",
+            "t": "muộn nhất là",
             "qnum": "",
             "explain": "Say it: Be here by ten at the latest."
           },
           {
             "id": 112,
             "q": "**get a discount**",
-            "t": "pay less",
+            "t": "được bớt tiền",
             "qnum": "",
             "explain": "Say it: We get a three-pound discount."
-          },
+          }
+        ],
+        [
           {
             "id": 113,
-            "q": "**I'd rather ...**",
-            "t": "I prefer this",
+            "q": "**I'd rather …**",
+            "t": "tôi thích … hơn",
             "qnum": "",
             "explain": "Say it: I'd rather watch the football."
           },
           {
             "id": 114,
             "q": "**plenty of time**",
-            "t": "a lot of time",
+            "t": "nhiều thời gian",
             "qnum": "",
             "explain": "Say it: We've got plenty of time."
           },
           {
             "id": 115,
             "q": "**keep breaking down**",
-            "t": "stop working again and again",
+            "t": "cứ bị hỏng hoài",
             "qnum": "",
             "explain": "Say it: My car kept breaking down."
           },
           {
             "id": 116,
-            "q": "**I've always dreamt of ...**",
-            "t": "I've wanted this for a long time",
+            "q": "**I've always dreamt of …**",
+            "t": "tôi luôn mơ ước được …",
             "qnum": "",
             "explain": "Say it: I've always dreamt of flying."
-          }
-        ],
-        [
+          },
           {
             "id": 117,
             "q": "**quite a few**",
-            "t": "a lot",
+            "t": "khá nhiều",
             "qnum": "",
             "explain": "Say it: There are quite a few jobs."
           },
           {
             "id": 118,
             "q": "**get stuck in traffic**",
-            "t": "you can't move: too many cars",
+            "t": "bị kẹt xe",
             "qnum": "",
             "explain": "Say it: We got stuck in traffic."
-          },
+          }
+        ],
+        [
           {
             "id": 119,
             "q": "**start without me**",
-            "t": "don't wait for me",
+            "t": "cứ bắt đầu trước, không cần đợi tôi",
             "qnum": "",
             "explain": "Say it: Please start without me."
           },
           {
             "id": 120,
             "q": "**look great on you**",
-            "t": "you look good in it",
+            "t": "bạn mặc trông rất đẹp",
             "qnum": "",
             "explain": "Say it: Red looks great on you."
           },
           {
             "id": 121,
             "q": "**make sure**",
-            "t": "check",
+            "t": "kiểm tra cho chắc chắn",
             "qnum": "",
             "explain": "Say it: I want to make sure it's right."
           },
           {
             "id": 122,
             "q": "**suggest doing sth**",
-            "t": "say \"Let's do this!\"",
+            "t": "đề nghị làm việc gì",
             "qnum": "",
             "explain": "Say it: He suggested having a party."
           },
           {
             "id": 123,
             "q": "**last time**",
-            "t": "before, not now",
+            "t": "lần trước",
             "qnum": "",
             "explain": "Say it: She did that last time."
           },
           {
             "id": 124,
-            "q": "**I thought I was going to ...**",
-            "t": "the plan has changed",
+            "q": "**I thought I was going to …**",
+            "t": "tôi đã tưởng là mình sẽ …",
             "qnum": "",
             "explain": "Say it: I thought I was going to win!"
           }

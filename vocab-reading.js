@@ -299,7 +299,7 @@
             const on = k === g;
             return '<button class="vs-tab" data-k="' + k + '" style="border-radius:14px;padding:8px 18px;font-weight:800;font-size:20px;cursor:pointer;border:2px solid ' + (on ? color() : '#cbd5e1') + ';background:' + (on ? color() : 'white') + ';color:' + (on ? 'white' : '#334155') + '">Phần ' + (k + 1) + '<span class="vs-tab-left">' + (left ? '<span class="vs-dot"> · </span>còn ' + left : ' ✓') + '</span></button>';
         }).join('') + '<div class="vs-mist-wrap" style="margin-left:auto;align-self:center;color:#64748b">Số lần sai: <b id="vs-mist" style="color:#dc2626">' + st.mistakes + '</b> <span style="color:#94a3b8">(3 lần = 1 câu sai)</span></div></div>';
-        if (ex.groupTitles && ex.groupTitles[g]) html += '<div style="font-weight:800;color:' + color() + ';font-size:22px;margin-bottom:12px">Part ' + (g + 1) + ' – ' + esc(ex.groupTitles[g]) + '</div>';
+        if (ex.groupTitles && ex.groupTitles[g]) html += '<div style="font-weight:800;color:' + color() + ';font-size:22px;margin-bottom:12px">' + (/^Parts? \d/.test(ex.groupTitles[g]) ? '' : 'Part ' + (g + 1) + ' – ') + esc(ex.groupTitles[g]) + '</div>';
         if (!remaining) {
             html += '<div style="background:#dcfce7;border-radius:20px;padding:24px;text-align:center;color:#15803d;font-weight:800;font-size:24px">✓ Xong phần ' + (g + 1) + '!'
                 + (totalLeft ? ' Chuyển sang phần còn lại để làm tiếp.' : ' Bấm "Bài tiếp" để sang bài sau.') + '</div>';
