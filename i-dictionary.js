@@ -3989,7 +3989,10 @@ function ketBar(rightHtml, opts) {
     opts = opts || {};
     var title = opts.title != null ? opts.title
         : (dictCurrentActivity && dictCurrentTopic ? '<span class="ket-t-topic">' + esc(dictCurrentTopic) + ' \u00B7 </span>' + esc(dictCurrentActivity) : esc(dictCurrentTopic || dictCurrentActivity || ''));
-    var btn = opts.arrow
+    // Students may not go up to a parent of the link they were given: no back arrow there
+    if (opts.backHash && window.studentMayOpen && !window.studentMayOpen(opts.backHash)) opts.backHash = null, opts.noBack = true;
+    var btn = opts.noBack ? '<span class="ket-x" aria-hidden="true" style="visibility:hidden"></span>'
+        : opts.arrow
         ? '<button class="ket-x" onclick="window.history.back()" title="Quay l\u1EA1i"><i class="fa-solid fa-arrow-left"></i></button>'
         : opts.backHash
         ? '<button class="ket-x" onclick="window.location.hash=\'' + opts.backHash + '\'" title="Quay l\u1EA1i"><i class="fa-solid fa-arrow-left"></i></button>'

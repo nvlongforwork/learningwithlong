@@ -18,6 +18,12 @@
 - Teacher bypass code: `968903` — sets `isTeacherMode = true`, no restrictions (can always view answers)
 - Student code input: NO placeholder text (empty input field)
 
+## Student Link Scope (no going up to a parent link)
+- Not logged in (no teacher code `3106`) and not `isTeacherMode`: every link a student opens is remembered in localStorage `elm_student_link_roots` (steps material/folder/subfolder/skill + a `?assign=` / `?selection=` step; `?dict=` Vocabulary links map to vocabulary/<folder>/<topic>/<activity>)
+- `handleRouting()` → `checkStudentScope()`: the link itself and pages inside it open; a PARENT of a remembered link is blocked ("Không mở được trang này") and the student is sent back to that link (`?dict=` links are reloaded); an unrelated new link becomes a new root
+- I Dictionary `ketBar()` hides the ← back arrow when `window.studentMayOpen(backHash)` is false
+- Client-side only: a different device / private window with a typed parent link is not caught
+
 ## Answer Review Restriction
 - Students must score >= 80% to view answers ("Xem lại bài làm")
 - If score < 80%, the review button is disabled and a lock message is shown

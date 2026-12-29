@@ -562,6 +562,58 @@ function renderDetail(pathString) {
     }
 }
 
+// --- Phạm vi link của học sinh ---
+// Học sinh (chưa đăng nhập mã giáo viên) chỉ được mở link được giao và các trang bên trong nó.
+// Mỗi link mở lần đầu được nhớ trên máy (localStorage). Sửa link để đi lên thư mục cha của một
+// link đã nhận -> bị chặn và đưa về lại link đó. Một link mới khác hẳn (bài giao sau) vẫn mở được.
+const STUDENT_SCOPE_KEY = 'elm_student_link_roots';
+function studentScopeActive() { return !isLoggedIn && !isTeacherMode; }
+// Each root: { s: [steps], u: 'the link as it was opened' }
+function readScopeRoots() { try { const v = JSON.parse(localStorage.getItem(STUDENT_SCOPE_KEY) || '[]'); return Array.isArray(v) ? v.filter(x => x && Array.isArray(x.s)) : []; } catch (e) { return []; } }
+function saveScopeRoots(list) { try { localStorage.setItem(STUDENT_SCOPE_KEY, JSON.stringify(list.slice(-60))); } catch (e) {} }
+// A link as a list of steps: material / folder / subfolder / skill, plus one extra step for a
+// selection query (?assign=, ?selection=) so the plain folder page counts as its parent.
+function linkSteps(hash, search) {
+    hash = hash || ''; search = search || '';
+    let path = '', query = '';
+    if (hash.startsWith('#/a/')) {
+        const info = decodeAssign(hash.slice(4));
+        if (!info) return null;
+        path = [info.materialId, info.folderId, info.subfolderId].join('/'); query = 'assign=' + info.assign;
+    } else if (hash.startsWith('#/material/')) {
+        const rest = hash.slice('#/material/'.length).split('?');
+        path = rest[0]; query = rest[1] || '';
+    } else if (/[?&]dict=/.test(search)) {
+        try {
+            const p = {};
+            atob(search.split('dict=')[1].split('&')[0]).split('&').forEach(kv => { const i = kv.indexOf('='); p[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); });
+            const levelToFolder = { 'pre-a1-starters': 'starters', 'a1-movers': 'movers', 'a2-flyers': 'flyers', 'a2-key': 'a2-key' };
+            path = ['vocabulary', levelToFolder[p.mat] || p.mat, p.topic, p.act].join('/');
+        } catch (e) { return null; }
+    } else return null;
+    const steps = path.split('/').map(x => decodeURIComponent(x)).filter(Boolean);
+    const sel = (query.match(/(?:^|&)(assign|selection)=[^&]*/) || [])[0];
+    if (sel) steps.push('?' + sel.replace(/^&/, ''));
+    return steps;
+}
+const isPrefixOf = (a, b) => a.length <= b.length && a.every((x, i) => x === b[i]);
+// true = may open; false = it is a parent of a link the student was given
+function checkStudentScope(steps, remember) {
+    if (!steps || !studentScopeActive()) return true;
+    const roots = readScopeRoots();
+    if (roots.some(root => isPrefixOf(root.s, steps))) return true;                        // the link itself or inside it
+    const parentOf = roots.filter(root => steps.length < root.s.length && isPrefixOf(steps, root.s));
+    if (parentOf.length) { checkStudentScope.blockedFor = parentOf[parentOf.length - 1]; return false; }  // a parent
+    if (remember) { roots.push({ s: steps, u: window.location.search + window.location.hash }); saveScopeRoots(roots); }  // a new link
+    return true;
+}
+window.studentMayOpen = function (hash) { return checkStudentScope(linkSteps(hash, ''), false); };
+// The link the student was given (the one whose parent they tried to open)
+function scopeReturnUrl() {
+    const root = checkStudentScope.blockedFor || readScopeRoots().slice(-1)[0];
+    return root && root.u ? root.u : '#/';
+}
+
 // --- Router (Quản lý chuyển trang bằng URL Hash) ---
 // Giúp tạo ra các link duy nhất cho từng bài tập
 function handleRouting() {
@@ -573,6 +625,17 @@ function handleRouting() {
         }
     }
     const hash = window.location.hash || '#/';
+
+    // Học sinh: không được mở thư mục cha của link đã được giao
+    if (!checkStudentScope(linkSteps(hash, window.location.search), true)) {
+        const back = scopeReturnUrl();
+        if (back.indexOf('dict=') >= 0) { window.location.replace(window.location.pathname + back); return; }   // Vocabulary link: reload it
+        history.replaceState(null, '', window.location.pathname + back);
+        handleRouting();
+        // shown after the page is drawn again (some pages close open popups while drawing)
+        setTimeout(() => Swal.fire({ icon: 'warning', title: 'Không mở được trang này', html: '<p style="font-size:20px">Em chỉ được mở đúng link bài tập mà thầy cô đã gửi.</p>', confirmButtonText: 'Quay lại bài tập', allowOutsideClick: false }), 400);
+        return;
+    }
 
     // Ẩn tất cả view trước khi hiển thị view mới
     document.querySelectorAll('.view-section').forEach(el => el.classList.remove('active'));
