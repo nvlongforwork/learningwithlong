@@ -4,9 +4,11 @@
 //                                  (+ MOVERS/FLYERS/KET như code cũ, nếu có gửi tới đây)
 //   Sheet 2 (tab thứ hai)          : kết quả KET – Listening Dictation
 //   Sheet 3 (tab thứ ba)           : kết quả KET – Vocabulary for Reading
-//   Sheet 4 (tab thứ tư)           : kết quả module VOCABULARY (Quiz, Matching, Anagram,
+//   Sheet 4 (tab thứ tư)           : kết quả KET – Vocabulary for Listening
+//   Sheet 5 (tab thứ năm)          : kết quả module VOCABULARY (Quiz, Matching, Anagram,
 //                                    Type the Answer, True/False – mọi cấp độ)
-//   Sheet 5 (tab thứ năm)          : kết quả KET – Vocabulary for Listening
+//   Sheet 4 và 5 được tìm theo TÊN tab ("KET-VOCAB FOR LISTENING", "VOCABULARY") và tự xếp
+//   đúng thứ tự 4 → 5; tab nào chưa có sẽ tự được tạo. Dữ liệu cũ không bị di chuyển.
 //
 // Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
 // bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
@@ -19,7 +21,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-games-listening-2026-12-29';
+const SCRIPT_VERSION = 'online-exercises-v5-listening-sheet4-vocabulary-sheet5-2026-12-29';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -100,29 +102,46 @@ function vocabSheet_() {
   return ss.insertSheet(VOCAB_SHEET_NAME, 2);
 }
 
-// Sheet 4 = the tab after Sheet 3 (created if missing).
-function gamesSheet_() {
+// Sheet 4 = Vocabulary for Listening, Sheet 5 = VOCABULARY (module Vocabulary).
+// Found by tab name (or by their header row if a tab was renamed), then kept in that order.
+function findTab_(name, headerMark) {
   const ss = spreadsheet_();
-  const used = [moetSheet_(), gapSheet_(), vocabSheet_()].map(sh => sh.getSheetId());
-  const other = ss.getSheets().filter(sh => used.indexOf(sh.getSheetId()) < 0);
-  if (other.length) return other[0];
-  return ss.insertSheet(GAMES_SHEET_NAME, 3);
+  const sheets = ss.getSheets();
+  const byName = sheets.find(sh => normHeader_(sh.getName()) === normHeader_(name));
+  if (byName) return byName;
+  return sheets.slice(3).find(sh => {
+    const width = Math.max(sh.getLastColumn(), 1);
+    const row = sh.getRange(1, 1, 1, width).getValues()[0].map(normHeader_);
+    return headerMark.every(h => row.indexOf(h) >= 0);
+  }) || null;
 }
-
-// Sheet 5 = the tab after Sheet 4 (created if missing).
-function listenSheet_() {
+function placeTab_(sheet, position) {   // position: 1-based tab number
   const ss = spreadsheet_();
-  const used = [moetSheet_(), gapSheet_(), vocabSheet_(), gamesSheet_()].map(sh => sh.getSheetId());
-  const other = ss.getSheets().filter(sh => used.indexOf(sh.getSheetId()) < 0);
-  if (other.length) return other[0];
-  return ss.insertSheet(LISTEN_SHEET_NAME, 4);
+  const idx = ss.getSheets().map(sh => sh.getSheetId()).indexOf(sheet.getSheetId());
+  if (idx !== position - 1 && ss.getSheets().length >= position) {
+    ss.setActiveSheet(sheet);
+    ss.moveActiveSheet(position);
+  }
+  return sheet;
+}
+function listenSheet_() {
+  vocabSheet_();   // make sure Sheets 1-3 exist first
+  let sh = findTab_(LISTEN_SHEET_NAME, ['SỐ LẦN NỐI SAI (BÀI 1 + BÀI 6)']);
+  if (!sh) sh = spreadsheet_().insertSheet(LISTEN_SHEET_NAME, 3);
+  return placeTab_(sh, 4);
+}
+function gamesSheet_() {
+  const listen = listenSheet_();
+  let sh = findTab_(GAMES_SHEET_NAME, ['CẤP ĐỘ', 'CHỦ ĐỀ', 'DẠNG BÀI']);
+  if (!sh || sh.getSheetId() === listen.getSheetId()) sh = spreadsheet_().insertSheet(GAMES_SHEET_NAME, 4);
+  return placeTab_(sh, 5);
 }
 
 // Mở link /exec trên trình duyệt để kiểm tra (không ghi dữ liệu).
 function doGet() {
   try {
-    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_(), w = gamesSheet_(), l = listenSheet_();
-    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName(), sheet4: w.getName(), sheet5: l.getName() });
+    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_(), l = listenSheet_(), w = gamesSheet_();
+    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName(), sheet4: l.getName(), sheet5: w.getName() });
   } catch (error) {
     return json_({ ok: false, version: SCRIPT_VERSION, error: String(error.message || error) });
   }
