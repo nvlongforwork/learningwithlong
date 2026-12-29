@@ -400,7 +400,11 @@
     }
 
     // ---------- Exercise 5: fill one word ----------
-    function fillOk(it, v) { return [it.answer].concat(it.altAnswers || []).some(a => norm(a) === norm(v)); }
+    function fillOk(it, v) {
+        // "digits": phone numbers / 2,300 – spaces, dashes and commas do not matter
+        if (it.digits) { const d = String(v || '').replace(/\D/g, ''); return d !== '' && d === String(it.answer).replace(/\D/g, ''); }
+        return [it.answer].concat(it.altAnswers || []).some(a => norm(a) === norm(v));
+    }
     function renderFill(body) {
         const ex = cur(), st = es();
         const byNum = {}; ex.items.forEach(it => byNum[it.num] = it);

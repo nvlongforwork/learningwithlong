@@ -1,0 +1,1012 @@
+{
+  "type": "vocab-sequence",
+  "title": "A2 Succeed Test 6",
+  "moduleName": "Vocabulary for Listening",
+  "category": "VOCAB_LISTENING",
+  "partCols": [
+    "Bài 1 (Match)",
+    "Bài 2 (Real answer)",
+    "Bài 3 (What next)",
+    "Bài 4 (Numbers)",
+    "Bài 5 (Little words)",
+    "Bài 6 (24 phrases)"
+  ],
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the words that mean the same",
+      "instructions": "Look at the bold words. Which words on the right can you use in their place? Match each sentence with its meaning.",
+      "leftLabel": "You hear …",
+      "rightLabel": "The bold words mean …",
+      "groupTitles": [
+        "Short conversations",
+        "One person giving information",
+        "Two people talking",
+        "Short talks and conversations",
+        "A longer conversation"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Perhaps we could** go for a walk.",
+            "t": "Maybe we can",
+            "qnum": "Q1",
+            "explain": "perhaps = maybe."
+          },
+          {
+            "id": 2,
+            "q": "I'll make sure I **have enough** drinks.",
+            "t": "don't need any more",
+            "qnum": "Q1",
+            "explain": "enough = as much as I need."
+          },
+          {
+            "id": 3,
+            "q": "**I was thinking of** a funny film.",
+            "t": "My idea was",
+            "qnum": "Q2",
+            "explain": "think of sth = have an idea."
+          },
+          {
+            "id": 4,
+            "q": "It's **a better idea than** yours.",
+            "t": "a nicer plan than",
+            "qnum": "Q2",
+            "explain": "better than = not as bad as."
+          },
+          {
+            "id": 5,
+            "q": "**Next time I choose**!",
+            "t": "The next one is my choice",
+            "qnum": "Q2",
+            "explain": "choose = say which one you want."
+          },
+          {
+            "id": 6,
+            "q": "She's got **loads of** hats.",
+            "t": "lots of",
+            "qnum": "Q3",
+            "explain": "loads of = lots of = many."
+          },
+          {
+            "id": 7,
+            "q": "This coat will **keep her warm**.",
+            "t": "stop her from feeling cold",
+            "qnum": "Q3",
+            "explain": "warm is the opposite of cold."
+          },
+          {
+            "id": 8,
+            "q": "Something in the oven **smells good**!",
+            "t": "must be nice to eat",
+            "qnum": "Q4",
+            "explain": "You smell with your nose."
+          },
+          {
+            "id": 9,
+            "q": "**Would you rather** have soup?",
+            "t": "Do you want to",
+            "qnum": "Q4",
+            "explain": "would rather = prefer."
+          },
+          {
+            "id": 10,
+            "q": "I can't **turn on** the TV.",
+            "t": "start",
+            "qnum": "Q5",
+            "explain": "turn on is the opposite of turn off."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "The shop will **stay open** until May.",
+            "t": "not close",
+            "qnum": "Q6–10",
+            "explain": "open is the opposite of closed."
+          },
+          {
+            "id": 12,
+            "q": "**If you get here by car**, park there.",
+            "t": "If you drive",
+            "qnum": "Q7",
+            "explain": "by car = driving."
+          },
+          {
+            "id": 13,
+            "q": "You'll see it **on your left**.",
+            "t": "not on your right",
+            "qnum": "Q6",
+            "explain": "left is the opposite of right."
+          },
+          {
+            "id": 14,
+            "q": "**I repeat**: the car park is closed.",
+            "t": "I'll say it again",
+            "qnum": "Q7",
+            "explain": "repeat = say again. It's your second chance to hear it."
+          },
+          {
+            "id": 15,
+            "q": "It's **about 5 minutes' walk** from here.",
+            "t": "near enough to go on foot",
+            "qnum": "Q7",
+            "explain": "about = a little more or less."
+          },
+          {
+            "id": 16,
+            "q": "You can **pick up** a map here.",
+            "t": "take",
+            "qnum": "Q8",
+            "explain": "pick up = go and get."
+          },
+          {
+            "id": 17,
+            "q": "You can **view it online**.",
+            "t": "see it on our website",
+            "qnum": "Q8",
+            "explain": "view = look at."
+          },
+          {
+            "id": 18,
+            "q": "It's closed **on weekdays**.",
+            "t": "from Monday to Friday",
+            "qnum": "Q8",
+            "explain": "weekdays = not Saturday or Sunday."
+          },
+          {
+            "id": 19,
+            "q": "It's for children **under the age of 10**.",
+            "t": "nine years old or younger",
+            "qnum": "Q9",
+            "explain": "under is the opposite of over."
+          },
+          {
+            "id": 20,
+            "q": "**For more information**, call us.",
+            "t": "If you want to know more",
+            "qnum": "Q10",
+            "explain": "After this phrase you often hear a phone number."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "Black shoes **never go out of fashion**.",
+            "t": "are always popular",
+            "qnum": "Q11",
+            "explain": "in fashion = popular now."
+          },
+          {
+            "id": 22,
+            "q": "These bags are **our most popular**.",
+            "t": "the ones that people like best",
+            "qnum": "Q11",
+            "explain": "popular = many people like it."
+          },
+          {
+            "id": 23,
+            "q": "I'd like **something more comfortable**.",
+            "t": "a softer, easier one",
+            "qnum": "Q11",
+            "explain": "It means: this one isn't comfortable."
+          },
+          {
+            "id": 24,
+            "q": "“Red or green?” “**I'm afraid neither**.”",
+            "t": "Sorry, not red and not green",
+            "qnum": "Q12",
+            "explain": "I'm afraid = I'm sorry."
+          },
+          {
+            "id": 25,
+            "q": "Red **matches my shirt better**.",
+            "t": "looks nicer with my shirt",
+            "qnum": "Q12",
+            "explain": "match = go well together."
+          },
+          {
+            "id": 26,
+            "q": "These jeans **are my size**.",
+            "t": "aren't too big for me",
+            "qnum": "Q13",
+            "explain": "size = how big or small."
+          },
+          {
+            "id": 27,
+            "q": "I'd like to **try them on**, please.",
+            "t": "wear them for a minute",
+            "qnum": "Q13",
+            "explain": "try on = wear sth to see if it's right."
+          },
+          {
+            "id": 28,
+            "q": "They were £30 but **are now down to** £20.",
+            "t": "now cost only",
+            "qnum": "Q14",
+            "explain": "down = less money than before."
+          },
+          {
+            "id": 29,
+            "q": "I **don't carry that much** with me.",
+            "t": "haven't got so much money",
+            "qnum": "Q14",
+            "explain": "carry = have it in your bag or pocket."
+          },
+          {
+            "id": 30,
+            "q": "**Unfortunately, we'll be closed**.",
+            "t": "Sorry, the shop won't be open",
+            "qnum": "Q15",
+            "explain": "unfortunately = this is bad news."
+          }
+        ],
+        [
+          {
+            "id": 31,
+            "q": "**You're in early** today!",
+            "t": "You got here before the others",
+            "qnum": "Q16",
+            "explain": "early is the opposite of late."
+          },
+          {
+            "id": 32,
+            "q": "**At first** I wanted to walk.",
+            "t": "Before I changed my mind",
+            "qnum": "Q16",
+            "explain": "At first = the old plan. Listen for the new one."
+          },
+          {
+            "id": 33,
+            "q": "I'd **never be here on time** by car.",
+            "t": "always be late",
+            "qnum": "Q16",
+            "explain": "never … on time = always late."
+          },
+          {
+            "id": 34,
+            "q": "I think **I've dropped my pen**.",
+            "t": "my pen is on the floor",
+            "qnum": "Q17",
+            "explain": "drop sth = let it fall."
+          },
+          {
+            "id": 35,
+            "q": "**Could you have a look**?",
+            "t": "Can you see if it's there?",
+            "qnum": "Q17",
+            "explain": "have a look = look."
+          },
+          {
+            "id": 36,
+            "q": "My gran will **be there for me**.",
+            "t": "help me when I need it",
+            "qnum": "Q18",
+            "explain": "be there for sb = help them."
+          },
+          {
+            "id": 37,
+            "q": "His advice never **seemed to work for me**.",
+            "t": "helped me very much",
+            "qnum": "Q18",
+            "explain": "work = be useful."
+          },
+          {
+            "id": 38,
+            "q": "That's when I **started to improve**.",
+            "t": "got better",
+            "qnum": "Q18",
+            "explain": "improve = get better."
+          },
+          {
+            "id": 39,
+            "q": "I **got tired of** running alone.",
+            "t": "stopped enjoying",
+            "qnum": "Q19",
+            "explain": "get tired of sth = not like it any more."
+          },
+          {
+            "id": 40,
+            "q": "A bookshop **has just opened** here.",
+            "t": "is new",
+            "qnum": "Q20",
+            "explain": "just = a very short time ago."
+          }
+        ],
+        [
+          {
+            "id": 41,
+            "q": "Let's do something **indoors**.",
+            "t": "inside",
+            "qnum": "Q21",
+            "explain": "indoors is the opposite of outdoors."
+          },
+          {
+            "id": 42,
+            "q": "“Let's swim!” “**No way**!”",
+            "t": "I really don't want to",
+            "qnum": "Q21",
+            "explain": "No way! = no, no, no!"
+          },
+          {
+            "id": 43,
+            "q": "They **haven't cleaned it yet**.",
+            "t": "still need to wash it",
+            "qnum": "Q21",
+            "explain": "You don't hear “dirty”."
+          },
+          {
+            "id": 44,
+            "q": "**There's always** the park.",
+            "t": "Another idea is",
+            "qnum": "Q22",
+            "explain": "There's always … = we can do this if we want."
+          },
+          {
+            "id": 45,
+            "q": "It's **full of people**.",
+            "t": "very busy",
+            "qnum": "Q22",
+            "explain": "full is the opposite of empty."
+          },
+          {
+            "id": 46,
+            "q": "It will **take ages to** get there.",
+            "t": "be a long time before we",
+            "qnum": "Q22",
+            "explain": "ages = a very long time."
+          },
+          {
+            "id": 47,
+            "q": "I've **got no money left**.",
+            "t": "spent everything",
+            "qnum": "Q23",
+            "explain": "no … left = there isn't any more."
+          },
+          {
+            "id": 48,
+            "q": "**That leaves** the library.",
+            "t": "The only other place is",
+            "qnum": "Q24",
+            "explain": "that leaves = this is the last idea."
+          },
+          {
+            "id": 49,
+            "q": "It's not **warm enough** to swim.",
+            "t": "as hot as we need",
+            "qnum": "Q24",
+            "explain": "not warm enough = too cold."
+          },
+          {
+            "id": 50,
+            "q": "That's **not exciting at all**.",
+            "t": "really boring",
+            "qnum": "Q25",
+            "explain": "exciting is the opposite of boring."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-mc",
+      "title": "Bài 2 – Be careful! Which is the real answer?",
+      "instructions": "The first thing you hear is often a trap. Read each conversation and choose the correct answer.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Conversation",
+          "text": "“Are we meeting at the park?” “The weather won't be good. Come to my house instead.”",
+          "question": "Where will they meet?",
+          "options": [
+            "at the park",
+            "at her house",
+            "at a café"
+          ],
+          "answer": 1,
+          "explain": "“Come to my house instead” – instead = and not at the park."
+        },
+        {
+          "num": 2,
+          "textType": "Conversation",
+          "text": "“I was thinking of a comedy.” “We saw one last week! What about the film with the animals?” “OK.”",
+          "question": "What will they watch?",
+          "options": [
+            "a film with animals",
+            "a comedy",
+            "a love story"
+          ],
+          "answer": 0,
+          "explain": "“What about the film with the animals” – I was thinking of = the first idea."
+        },
+        {
+          "num": 3,
+          "textType": "Conversation",
+          "text": "“I wanted to buy her a hat, but it was too expensive. Then I saw this book!”",
+          "question": "What did he buy?",
+          "options": [
+            "a hat",
+            "a scarf",
+            "a book"
+          ],
+          "answer": 2,
+          "explain": "“Then I saw this book” – wanted to = but he didn't."
+        },
+        {
+          "num": 4,
+          "textType": "Conversation",
+          "text": "“Is it the fridge again?” “Not this time. I can't turn on the TV.”",
+          "question": "What's the problem?",
+          "options": [
+            "the fridge",
+            "the TV",
+            "the lights"
+          ],
+          "answer": 1,
+          "explain": "“Not this time” – Not this time = the first idea is wrong."
+        },
+        {
+          "num": 5,
+          "textType": "Conversation",
+          "text": "“They were £40, but now they're down to £25. Oh, sorry, £28!”",
+          "question": "How much are they now?",
+          "options": [
+            "£25",
+            "£28",
+            "£40"
+          ],
+          "answer": 1,
+          "explain": "“Oh, sorry” – Oh, sorry = the number before this was wrong."
+        },
+        {
+          "num": 6,
+          "textType": "Conversation",
+          "text": "“I've lost my glasses! Can you have a look? Oh, no need to! They're on my head!”",
+          "question": "Where were her glasses?",
+          "options": [
+            "on her head",
+            "in her bag",
+            "on the floor"
+          ],
+          "answer": 0,
+          "explain": "“They're on my head” – Wait until the end of the story."
+        },
+        {
+          "num": 7,
+          "textType": "Conversation",
+          "text": "“Did you drive here today?” “I was thinking about it, but there were no problems with the buses!”",
+          "question": "How did he come?",
+          "options": [
+            "by car",
+            "on foot",
+            "by bus"
+          ],
+          "answer": 2,
+          "explain": "“there were no problems with the buses” – I was thinking about it = but he didn't do it."
+        },
+        {
+          "num": 8,
+          "textType": "Conversation",
+          "text": "“I watched lots of videos, but they didn't help. Then my uncle taught me, and I got better!”",
+          "question": "How did she get better?",
+          "options": [
+            "She watched videos.",
+            "Her uncle helped her.",
+            "She read a book."
+          ],
+          "answer": 1,
+          "explain": "“Then my uncle taught me” – didn't help = this isn't the answer."
+        },
+        {
+          "num": 9,
+          "textType": "Conversation",
+          "text": "“I'm at work on Monday and Tuesday, so it'll have to be the day after that.”",
+          "question": "When can they meet?",
+          "options": [
+            "on Wednesday",
+            "on Monday",
+            "on Tuesday"
+          ],
+          "answer": 0,
+          "explain": "“the day after that” – You don't hear “Wednesday”. You must think."
+        },
+        {
+          "num": 10,
+          "textType": "Conversation",
+          "text": "“The restaurant is lovely, but it's £30 for a pizza!”",
+          "question": "What's the problem with the restaurant?",
+          "options": [
+            "It's dirty.",
+            "It's noisy.",
+            "It's expensive."
+          ],
+          "answer": 2,
+          "explain": "“it's £30 for a pizza” – You don't hear the word “expensive”."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – What do you hear next?",
+      "instructions": "Read what the first person says. Choose the best answer, A or B.",
+      "items": [
+        {
+          "num": 1,
+          "question": "\"Have you decided what to do on your birthday?\"",
+          "options": [
+            "\"Perhaps we could do something outdoors.\"",
+            "\"Perhaps it's under the age of twelve.\""
+          ],
+          "answer": 0,
+          "explain": "perhaps we could = here's an idea."
+        },
+        {
+          "num": 2,
+          "question": "\"Did you get something for Mum?\"",
+          "options": [
+            "\"Yes, it's on your left.\"",
+            "\"Yes, I found some nice earrings.\""
+          ],
+          "answer": 1,
+          "explain": "get something = buy a present."
+        },
+        {
+          "num": 3,
+          "question": "\"Something smells good! What's for dinner?\"",
+          "options": [
+            "\"I'm making some soup.\"",
+            "\"I'm working on weekdays.\""
+          ],
+          "answer": 0,
+          "explain": "dinner = food."
+        },
+        {
+          "num": 4,
+          "question": "\"What's the problem with the washing machine?\"",
+          "options": [
+            "\"It's full of people.\"",
+            "\"I can't turn it on.\""
+          ],
+          "answer": 1,
+          "explain": "turn on = start."
+        },
+        {
+          "num": 5,
+          "question": "\"Would you like the black one or the blue one?\"",
+          "options": [
+            "\"I'm afraid neither. I prefer green.\"",
+            "\"I'm afraid not. We're closed.\""
+          ],
+          "answer": 0,
+          "explain": "neither = not black and not blue."
+        },
+        {
+          "num": 6,
+          "question": "\"Can I come back on Sunday?\"",
+          "options": [
+            "\"Unfortunately, we'll be closed then.\"",
+            "\"Unfortunately, it matches my shirt.\""
+          ],
+          "answer": 0,
+          "explain": "closed = you can't come on that day."
+        },
+        {
+          "num": 7,
+          "question": "\"How did you get here today?\"",
+          "options": [
+            "\"I repeat, that's double L.\"",
+            "\"I walked. It's only five minutes.\""
+          ],
+          "answer": 1,
+          "explain": "How did you get here? Listen for a way to travel."
+        },
+        {
+          "num": 8,
+          "question": "\"Let's go swimming!\"",
+          "options": [
+            "\"No way! The water's freezing!\"",
+            "\"No way! It's a great idea!\""
+          ],
+          "answer": 0,
+          "explain": "No way! = I don't want to. Then listen for the reason."
+        },
+        {
+          "num": 9,
+          "question": "\"How long will it take to get there?\"",
+          "options": [
+            "\"It'll never go out of fashion.\"",
+            "\"It'll take ages. There's so much traffic.\""
+          ],
+          "answer": 1,
+          "explain": "How long …? Listen for a time."
+        },
+        {
+          "num": 10,
+          "question": "\"Would you like to go to the zoo?\"",
+          "options": [
+            "\"Sorry, I've just opened it.\"",
+            "\"Sorry, I've got no money left.\""
+          ],
+          "answer": 1,
+          "explain": "no money left = he can't pay for a ticket."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-fill",
+      "title": "Bài 4 – Numbers, times and places (Part 2)",
+      "instructions": "You will hear these sentences. What do you write on the test paper? Write a number, a time, a date or one word.",
+      "paragraphs": [
+        "1. “You'll find the café on your right, next to the school.” → Where: next to the {{1}}",
+        "2. “You can park at the Phillips car park. That's P-H-I-double L-I-P-S.” → Parking at: {{2}} car park",
+        "3. “On Saturdays, we're open from ten to a quarter past eleven at night.” → Closes on Saturdays at: {{3}} p.m.",
+        "4. “Adult tickets are £8.50, and children's tickets are £4.75.” → Children's tickets: £ {{4}}",
+        "5. “Call us on 3-2-double 6-9-0-5.” → Phone number: {{5}}",
+        "6. “It's open from the first of April until the thirtieth of September.” → Opening: 1st {{6}}",
+        "7. “Group tickets are sixty pounds for ten people.” → Group tickets: £ {{7}}",
+        "8. “They were £70, but now they're down to £55. Sorry, £45!” → Cost now: £ {{8}}",
+        "9. “On weekdays, we open at four. On Saturdays, it's half past two.” → Opens on weekdays at: {{9}} p.m.",
+        "10. “The ticket office is on the second floor, opposite the lifts.” → Ticket office: opposite the {{10}}"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "school",
+          "altAnswers": [],
+          "explain": "next to = beside."
+        },
+        {
+          "num": 2,
+          "answer": "Phillips",
+          "altAnswers": [],
+          "explain": "double L = ll. Ph sounds like f."
+        },
+        {
+          "num": 3,
+          "answer": "11.15",
+          "altAnswers": [
+            "11:15",
+            "23.15",
+            "23:15"
+          ],
+          "explain": "from … to … = the second time is the end."
+        },
+        {
+          "num": 4,
+          "answer": "4.75",
+          "altAnswers": [
+            "4,75"
+          ],
+          "explain": "You hear two prices. Check who pays."
+        },
+        {
+          "num": 5,
+          "answer": "3266905",
+          "altAnswers": [],
+          "explain": "double 6 = 66. For 0, people often say “oh”.",
+          "digits": true
+        },
+        {
+          "num": 6,
+          "answer": "April",
+          "altAnswers": [],
+          "explain": "You hear two months. Which one is the start?"
+        },
+        {
+          "num": 7,
+          "answer": "60",
+          "altAnswers": [
+            "60.00"
+          ],
+          "explain": "ten = the people, not the price."
+        },
+        {
+          "num": 8,
+          "answer": "45",
+          "altAnswers": [
+            "45.00"
+          ],
+          "explain": "Sorry = the number before this was wrong."
+        },
+        {
+          "num": 9,
+          "answer": "4.00",
+          "altAnswers": [
+            "4:00",
+            "04.00",
+            "04:00",
+            "16.00",
+            "16:00"
+          ],
+          "explain": "weekdays = Monday to Friday."
+        },
+        {
+          "num": 10,
+          "answer": "lifts",
+          "altAnswers": [],
+          "explain": "opposite = facing it."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words that are hard to hear",
+      "instructions": "People say these words very fast. Write ONE word in each gap in the phone message.",
+      "paragraphs": [
+        "Hi Finn, it's Becky! I've spent all day looking {{1}} a present {{2}} Dad. He's got loads {{3}} hats, so I wanted to buy him a shirt. But the nice ones were all {{4}} expensive!",
+        "Then I saw a great pair {{5}} socks. They were £30, but now they're down {{6}} £15! They'll keep him warm when he goes fishing.",
+        "Can you help me {{7}} dinner tonight? I'm thinking {{8}} making pasta. I'll make sure we have {{9}} food for everyone. Call me {{10}} you get this message. Bye!"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "altAnswers": [],
+          "explain": "look for sth = try to find it"
+        },
+        {
+          "num": 2,
+          "answer": "for",
+          "altAnswers": [],
+          "explain": "a present for sb"
+        },
+        {
+          "num": 3,
+          "answer": "of",
+          "altAnswers": [],
+          "explain": "loads of = lots of"
+        },
+        {
+          "num": 4,
+          "answer": "too",
+          "altAnswers": [
+            "so"
+          ],
+          "explain": "too expensive = he couldn't buy them"
+        },
+        {
+          "num": 5,
+          "answer": "of",
+          "altAnswers": [],
+          "explain": "a pair of socks"
+        },
+        {
+          "num": 6,
+          "answer": "to",
+          "altAnswers": [],
+          "explain": "down to £15 = now only £15"
+        },
+        {
+          "num": 7,
+          "answer": "with",
+          "altAnswers": [
+            "make",
+            "cook"
+          ],
+          "explain": "help sb with sth"
+        },
+        {
+          "num": 8,
+          "answer": "of",
+          "altAnswers": [
+            "about"
+          ],
+          "explain": "think of doing sth"
+        },
+        {
+          "num": 9,
+          "answer": "enough",
+          "altAnswers": [
+            "some"
+          ],
+          "explain": "enough food = as much as we need"
+        },
+        {
+          "num": 10,
+          "answer": "when",
+          "altAnswers": [
+            "if",
+            "after"
+          ],
+          "explain": "call me when you can"
+        }
+      ]
+    },
+    {
+      "id": "ex6",
+      "type": "vs-match",
+      "title": "Bài 6 – My 24 phrases",
+      "instructions": "Match each phrase with what it means.",
+      "leftLabel": "Phrase",
+      "rightLabel": "It means …",
+      "groupTitles": [
+        "Phrases 1–8",
+        "Phrases 9–16",
+        "Phrases 17–24"
+      ],
+      "groups": [
+        [
+          {
+            "id": 101,
+            "q": "**perhaps we could ...**",
+            "t": "maybe we can ...",
+            "qnum": "",
+            "explain": "Say it: Perhaps we could swim."
+          },
+          {
+            "id": 102,
+            "q": "**have enough**",
+            "t": "not need any more",
+            "qnum": "",
+            "explain": "Say it: Have we got enough milk?"
+          },
+          {
+            "id": 103,
+            "q": "**I was thinking of ...**",
+            "t": "this was my idea",
+            "qnum": "",
+            "explain": "Say it: I was thinking of a picnic."
+          },
+          {
+            "id": 104,
+            "q": "**loads of**",
+            "t": "lots of",
+            "qnum": "",
+            "explain": "Say it: She's got loads of shoes!"
+          },
+          {
+            "id": 105,
+            "q": "**keep sb warm**",
+            "t": "stop them from feeling cold",
+            "qnum": "",
+            "explain": "Say it: It'll keep you warm."
+          },
+          {
+            "id": 106,
+            "q": "**smell good**",
+            "t": "make you want to eat it",
+            "qnum": "",
+            "explain": "Say it: Mmm! Something smells good!"
+          },
+          {
+            "id": 107,
+            "q": "**turn sth on**",
+            "t": "make it start",
+            "qnum": "",
+            "explain": "Say it: I can't turn on the light."
+          },
+          {
+            "id": 108,
+            "q": "**stay open**",
+            "t": "not close",
+            "qnum": "",
+            "explain": "Say it: It'll stay open till ten."
+          }
+        ],
+        [
+          {
+            "id": 109,
+            "q": "**on your left**",
+            "t": "not on the right",
+            "qnum": "",
+            "explain": "Say it: It's on your left."
+          },
+          {
+            "id": 110,
+            "q": "**on weekdays**",
+            "t": "from Monday to Friday",
+            "qnum": "",
+            "explain": "Say it: It's closed on weekdays."
+          },
+          {
+            "id": 111,
+            "q": "**pick sth up**",
+            "t": "go and get it",
+            "qnum": "",
+            "explain": "Say it: You can pick up a map."
+          },
+          {
+            "id": 112,
+            "q": "**under the age of 12**",
+            "t": "younger than 12",
+            "qnum": "",
+            "explain": "Say it: It's for children under twelve."
+          },
+          {
+            "id": 113,
+            "q": "**go out of fashion**",
+            "t": "stop being popular",
+            "qnum": "",
+            "explain": "Say it: They never go out of fashion."
+          },
+          {
+            "id": 114,
+            "q": "**be my size**",
+            "t": "not too big, not too small",
+            "qnum": "",
+            "explain": "Say it: Are they your size?"
+          },
+          {
+            "id": 115,
+            "q": "**try sth on**",
+            "t": "wear it to see if it's right",
+            "qnum": "",
+            "explain": "Say it: Can I try them on?"
+          },
+          {
+            "id": 116,
+            "q": "**be down to £20**",
+            "t": "cost less now",
+            "qnum": "",
+            "explain": "Say it: They're now down to twenty pounds."
+          }
+        ],
+        [
+          {
+            "id": 117,
+            "q": "**drop sth**",
+            "t": "let it fall",
+            "qnum": "",
+            "explain": "Say it: I think I've dropped my pen."
+          },
+          {
+            "id": 118,
+            "q": "**be there for sb**",
+            "t": "help them when they need it",
+            "qnum": "",
+            "explain": "Say it: She's always there for me."
+          },
+          {
+            "id": 119,
+            "q": "**start to improve**",
+            "t": "begin to get better",
+            "qnum": "",
+            "explain": "Say it: I started to improve."
+          },
+          {
+            "id": 120,
+            "q": "**get tired of sth**",
+            "t": "stop enjoying it",
+            "qnum": "",
+            "explain": "Say it: I got tired of running."
+          },
+          {
+            "id": 121,
+            "q": "**have just opened**",
+            "t": "be new",
+            "qnum": "",
+            "explain": "Say it: A bookshop has just opened."
+          },
+          {
+            "id": 122,
+            "q": "**no way!**",
+            "t": "I really don't want to!",
+            "qnum": "",
+            "explain": "Say it: No way! It's too cold!"
+          },
+          {
+            "id": 123,
+            "q": "**take ages**",
+            "t": "take a very long time",
+            "qnum": "",
+            "explain": "Say it: It'll take ages to cook."
+          },
+          {
+            "id": 124,
+            "q": "**no money left**",
+            "t": "you have spent it all",
+            "qnum": "",
+            "explain": "Say it: I've got no money left."
+          }
+        ]
+      ]
+    }
+  ]
+}

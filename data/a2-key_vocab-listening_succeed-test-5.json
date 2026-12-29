@@ -1,0 +1,1015 @@
+{
+  "type": "vocab-sequence",
+  "title": "A2 Succeed Test 5",
+  "moduleName": "Vocabulary for Listening",
+  "category": "VOCAB_LISTENING",
+  "partCols": [
+    "Bài 1 (Match)",
+    "Bài 2 (Real answer)",
+    "Bài 3 (What next)",
+    "Bài 4 (Numbers)",
+    "Bài 5 (Little words)",
+    "Bài 6 (24 phrases)"
+  ],
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the words that mean the same",
+      "instructions": "Look at the bold words. Which words on the right can you use in their place? Match each sentence with its meaning.",
+      "leftLabel": "You hear …",
+      "rightLabel": "The bold words mean …",
+      "groupTitles": [
+        "Short conversations",
+        "One person giving information",
+        "Two people talking",
+        "Short talks and conversations",
+        "A longer conversation"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I'm **working nights** this week.",
+            "t": "at work in the evenings",
+            "qnum": "Q1",
+            "explain": "work nights = work when other people sleep."
+          },
+          {
+            "id": 2,
+            "q": "It's **only a ten-minute drive**.",
+            "t": "ten minutes by car",
+            "qnum": "Q1",
+            "explain": "a ten-minute drive, a five-minute walk"
+          },
+          {
+            "id": 3,
+            "q": "I need time **to get changed**.",
+            "t": "to put on other clothes",
+            "qnum": "Q1",
+            "explain": "get changed = change your clothes."
+          },
+          {
+            "id": 4,
+            "q": "I'm **missing** the maths class today.",
+            "t": "not going to",
+            "qnum": "Q2",
+            "explain": "miss a class = not be there."
+          },
+          {
+            "id": 5,
+            "q": "**The big day** is tomorrow!",
+            "t": "The important day",
+            "qnum": "Q2",
+            "explain": "the big day = a wedding, a show, a match …"
+          },
+          {
+            "id": 6,
+            "q": "There **weren't any available**.",
+            "t": "were no free ones",
+            "qnum": "Q3",
+            "explain": "available = you can have it or use it."
+          },
+          {
+            "id": 7,
+            "q": "Let's do something **outdoors**.",
+            "t": "outside",
+            "qnum": "Q4",
+            "explain": "outdoors is the opposite of indoors."
+          },
+          {
+            "id": 8,
+            "q": "**What about going to** the park?",
+            "t": "Would you like to go to",
+            "qnum": "Q4",
+            "explain": "What about …? = here's a new idea."
+          },
+          {
+            "id": 9,
+            "q": "**He must have taken** my pen again!",
+            "t": "I'm sure he has",
+            "qnum": "Q5",
+            "explain": "must have = I'm sure it happened."
+          },
+          {
+            "id": 10,
+            "q": "Please **put it back on** the shelf.",
+            "t": "return it to",
+            "qnum": "Q5",
+            "explain": "put back = put it where it was before."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "This will **take just a minute**.",
+            "t": "be very quick",
+            "qnum": "Q6–10",
+            "explain": "just = only."
+          },
+          {
+            "id": 12,
+            "q": "**As you know**, we have a test today.",
+            "t": "You've already heard that",
+            "qnum": "Q6–10",
+            "explain": "This isn't new information."
+          },
+          {
+            "id": 13,
+            "q": "I need to **tell you what to do**.",
+            "t": "explain everything to you",
+            "qnum": "Q6–10",
+            "explain": "After this phrase, the rules begin."
+          },
+          {
+            "id": 14,
+            "q": "**You mustn't** shout in here.",
+            "t": "Don't",
+            "qnum": "Q6",
+            "explain": "mustn't = don't do it."
+          },
+          {
+            "id": 15,
+            "q": "**Leave all your things behind**.",
+            "t": "Don't take your bags",
+            "qnum": "Q6",
+            "explain": "leave behind = not take with you."
+          },
+          {
+            "id": 16,
+            "q": "**Follow the arrows to** the door.",
+            "t": "Look at the signs and go to",
+            "qnum": "Q7",
+            "explain": "follow = go where they show you."
+          },
+          {
+            "id": 17,
+            "q": "Go to **the nearest** shop.",
+            "t": "the closest",
+            "qnum": "Q7",
+            "explain": "near = close. The paper may use the other word."
+          },
+          {
+            "id": 18,
+            "q": "**Move out of** the room quietly.",
+            "t": "Leave",
+            "qnum": "Q8",
+            "explain": "move out of = get out of, leave."
+          },
+          {
+            "id": 19,
+            "q": "Take the stairs **instead**.",
+            "t": "and not the lift",
+            "qnum": "Q8",
+            "explain": "instead = in place of the other thing."
+          },
+          {
+            "id": 20,
+            "q": "We start at two **as usual**.",
+            "t": "like every day",
+            "qnum": "Q10",
+            "explain": "as usual = nothing is different."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "“Shall I drive you?” “**No need**.”",
+            "t": "I don't have to go by car",
+            "qnum": "Q11",
+            "explain": "no need = you don't have to do it."
+          },
+          {
+            "id": 22,
+            "q": "The bus stop is **just outside** the school.",
+            "t": "right next to",
+            "qnum": "Q11",
+            "explain": "just outside = very near the door."
+          },
+          {
+            "id": 23,
+            "q": "I **spend so much time** on homework.",
+            "t": "use a lot of hours",
+            "qnum": "Q12",
+            "explain": "spend time on sth"
+          },
+          {
+            "id": 24,
+            "q": "I have **no one to talk to**.",
+            "t": "no friends here",
+            "qnum": "Q12",
+            "explain": "no one = nobody."
+          },
+          {
+            "id": 25,
+            "q": "It's **one of the main reasons** I left.",
+            "t": "a big part of why",
+            "qnum": "Q12",
+            "explain": "main = most important."
+          },
+          {
+            "id": 26,
+            "q": "I **save another £10** a week.",
+            "t": "keep ten pounds more",
+            "qnum": "Q13",
+            "explain": "another = more."
+          },
+          {
+            "id": 27,
+            "q": "My job **is tiring**.",
+            "t": "makes me want to rest",
+            "qnum": "Q14",
+            "explain": "tiring = it makes you tired."
+          },
+          {
+            "id": 28,
+            "q": "**I wish she would** give us a break.",
+            "t": "I'd love her to",
+            "qnum": "Q15",
+            "explain": "I wish = I want it, but it isn't true now."
+          },
+          {
+            "id": 29,
+            "q": "She'll **never change her mind**.",
+            "t": "always think the same",
+            "qnum": "Q15",
+            "explain": "change your mind = think something different."
+          },
+          {
+            "id": 30,
+            "q": "**I couldn't agree more**!",
+            "t": "You're 100% right",
+            "qnum": "Q15",
+            "explain": "The word “couldn't” is a trap. It means yes!"
+          }
+        ],
+        [
+          {
+            "id": 31,
+            "q": "Time seemed to **go a bit slower**.",
+            "t": "move less quickly",
+            "qnum": "Q16",
+            "explain": "slow is the opposite of quick."
+          },
+          {
+            "id": 32,
+            "q": "It **just kept getting better**.",
+            "t": "was nicer and nicer",
+            "qnum": "Q16",
+            "explain": "keep doing sth = not stop."
+          },
+          {
+            "id": 33,
+            "q": "**Towards the end**, I was tired.",
+            "t": "Near the finish",
+            "qnum": "Q16",
+            "explain": "the beginning – the middle – the end"
+          },
+          {
+            "id": 34,
+            "q": "We saw things **we'd never seen before**.",
+            "t": "that were new to us",
+            "qnum": "Q17",
+            "explain": "never before = the first time."
+          },
+          {
+            "id": 35,
+            "q": "He **made me agree to go**.",
+            "t": "said I had to come, so I did",
+            "qnum": "Q17",
+            "explain": "make sb do sth"
+          },
+          {
+            "id": 36,
+            "q": "That **doesn't leave us much time**.",
+            "t": "means we have to hurry",
+            "qnum": "Q18",
+            "explain": "not much time = only a little time."
+          },
+          {
+            "id": 37,
+            "q": "Don't worry, we'll **be on time**.",
+            "t": "not be late",
+            "qnum": "Q18",
+            "explain": "on time is the opposite of late."
+          },
+          {
+            "id": 38,
+            "q": "I need you to **do your best**.",
+            "t": "try as hard as you can",
+            "qnum": "Q19",
+            "explain": "do your best = work as well as you can."
+          },
+          {
+            "id": 39,
+            "q": "**You must have met** my sister.",
+            "t": "I'm sure you know",
+            "qnum": "Q20",
+            "explain": "must have = I'm sure it happened."
+          },
+          {
+            "id": 40,
+            "q": "They've **been seeing each other**.",
+            "t": "been boyfriend and girlfriend",
+            "qnum": "Q20",
+            "explain": "see each other = go out together."
+          }
+        ],
+        [
+          {
+            "id": 41,
+            "q": "I'm **feeling a bit down**.",
+            "t": "not very happy",
+            "qnum": "Q21–25",
+            "explain": "down = a little sad."
+          },
+          {
+            "id": 42,
+            "q": "He **fell off** his horse.",
+            "t": "dropped to the ground from",
+            "qnum": "Q21",
+            "explain": "fall off a bike, a horse, a chair"
+          },
+          {
+            "id": 43,
+            "q": "She was **in a lot of pain**.",
+            "t": "hurting badly",
+            "qnum": "Q21",
+            "explain": "pain = what you feel when something hurts."
+          },
+          {
+            "id": 44,
+            "q": "**Luckily**, he's OK.",
+            "t": "The good news is that",
+            "qnum": "Q21",
+            "explain": "After “luckily” you hear good news."
+          },
+          {
+            "id": 45,
+            "q": "She can't walk **without her back hurting**.",
+            "t": "because of a pain in her back",
+            "qnum": "Q22",
+            "explain": "hurt = give you pain."
+          },
+          {
+            "id": 46,
+            "q": "**At least** it isn't broken.",
+            "t": "One good thing is that",
+            "qnum": "Q22",
+            "explain": "at least = it could be worse."
+          },
+          {
+            "id": 47,
+            "q": "He **had a temperature**.",
+            "t": "was hot and ill",
+            "qnum": "Q23",
+            "explain": "You have a temperature when you are ill."
+          },
+          {
+            "id": 48,
+            "q": "**That's good to hear**.",
+            "t": "I'm happy about that",
+            "qnum": "Q24",
+            "explain": "We say this after good news."
+          },
+          {
+            "id": 49,
+            "q": "Are you **feeling any better**?",
+            "t": "not as ill as before",
+            "qnum": "Q25",
+            "explain": "better is the opposite of worse."
+          },
+          {
+            "id": 50,
+            "q": "The soup **hurt my stomach**.",
+            "t": "gave me a stomach ache",
+            "qnum": "Q25",
+            "explain": "hurt my stomach = stomach ache."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-mc",
+      "title": "Bài 2 – Be careful! Which is the real answer?",
+      "instructions": "The first thing you hear is often a trap. Read each conversation and choose the correct answer.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Conversation",
+          "text": "“The film finishes at nine. If I'm home by half past, that's OK. I start work at ten.”",
+          "question": "What time does she start work?",
+          "options": [
+            "9.00",
+            "9.30",
+            "10.00"
+          ],
+          "answer": 2,
+          "explain": "“I start work at ten” – You hear three times. Check what each time is for."
+        },
+        {
+          "num": 2,
+          "textType": "Conversation",
+          "text": "“Today's Monday, so we've only got one more day. The race is tomorrow!”",
+          "question": "When is the race?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Wednesday"
+          ],
+          "answer": 1,
+          "explain": "“The race is tomorrow” – You don't hear “Tuesday”. Tomorrow = the day after today."
+        },
+        {
+          "num": 3,
+          "textType": "Conversation",
+          "text": "“The hotel was cheaper, but there weren't any rooms. So we stayed with my aunt.”",
+          "question": "Where did they stay?",
+          "options": [
+            "at their aunt's house",
+            "in a hotel",
+            "in a tent"
+          ],
+          "answer": 0,
+          "explain": "“So we stayed with my aunt” – After “So” you hear what really happened."
+        },
+        {
+          "num": 4,
+          "textType": "Conversation",
+          "text": "“Shall we go to the park?” “It's too cold. What about the cinema?” “OK, good idea.”",
+          "question": "Where will they go?",
+          "options": [
+            "to the park",
+            "to a café",
+            "to the cinema"
+          ],
+          "answer": 2,
+          "explain": "“What about the cinema” – too cold = no. What about …? = the new idea."
+        },
+        {
+          "num": 5,
+          "textType": "Conversation",
+          "text": "“I think I left my keys in my bag.” “Look, they're on the chair! Shall I put them in your bag?”",
+          "question": "Where were the keys?",
+          "options": [
+            "on the chair",
+            "in her bag",
+            "on the table"
+          ],
+          "answer": 0,
+          "explain": "“they're on the chair” – I think = she isn't sure."
+        },
+        {
+          "num": 6,
+          "textType": "Conversation",
+          "text": "“£8 an hour was good, but £10 is better!”",
+          "question": "How much does he earn now?",
+          "options": [
+            "£2",
+            "£8",
+            "£10"
+          ],
+          "answer": 2,
+          "explain": "“£10 is better” – was = before; is = now."
+        },
+        {
+          "num": 7,
+          "textType": "Conversation",
+          "text": "“Does your dad drive you to school?” “No need! The bus stops just outside my house.”",
+          "question": "How does she go to school?",
+          "options": [
+            "by car",
+            "on foot",
+            "by bus"
+          ],
+          "answer": 2,
+          "explain": "“The bus stops just outside” – No need = the first idea is wrong."
+        },
+        {
+          "num": 8,
+          "textType": "Conversation",
+          "text": "“The beginning was slow, but then it just kept getting better and better.”",
+          "question": "Which part didn't he enjoy?",
+          "options": [
+            "the beginning",
+            "the middle",
+            "the end"
+          ],
+          "answer": 0,
+          "explain": "“The beginning was slow” – The question has “didn't”. Listen for the bad part."
+        },
+        {
+          "num": 9,
+          "textType": "Conversation",
+          "text": "“We usually finish at four, but today we'll stay until half past five.”",
+          "question": "When will they finish today?",
+          "options": [
+            "4.00",
+            "5.00",
+            "5.30"
+          ],
+          "answer": 2,
+          "explain": "“but today we'll stay until” – usually = other days, not today."
+        },
+        {
+          "num": 10,
+          "textType": "Conversation",
+          "text": "“Did you break your arm?” “No, luckily! I only hurt my hand.”",
+          "question": "What did he hurt?",
+          "options": [
+            "his arm",
+            "his hand",
+            "his leg"
+          ],
+          "answer": 1,
+          "explain": "“I only hurt my hand” – No = the first idea is wrong."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – What do you hear next?",
+      "instructions": "Read what the first person says. Choose the best answer, A or B.",
+      "items": [
+        {
+          "num": 1,
+          "question": "\"How about going to the cinema tonight?\"",
+          "options": [
+            "\"I'd love to, but I'm working.\"",
+            "\"I'd love to, but I fell off it.\""
+          ],
+          "answer": 0,
+          "explain": "I'd love to, but … = no, sorry."
+        },
+        {
+          "num": 2,
+          "question": "\"Is everything ready for the play?\"",
+          "options": [
+            "\"Yes! The big day is tomorrow!\"",
+            "\"Yes! He was in a lot of pain.\""
+          ],
+          "answer": 0,
+          "explain": "the big day = the day of the play."
+        },
+        {
+          "num": 3,
+          "question": "\"I've lost my phone!\"",
+          "options": [
+            "\"Look! It must have a temperature.\"",
+            "\"Look! Here it is, on the chair.\""
+          ],
+          "answer": 1,
+          "explain": "lost … Here it is = he has found it."
+        },
+        {
+          "num": 4,
+          "question": "\"Do you drive to work?\"",
+          "options": [
+            "\"No need. I work from home.\"",
+            "\"No need. It's really boring.\""
+          ],
+          "answer": 0,
+          "explain": "no need = I don't have to."
+        },
+        {
+          "num": 5,
+          "question": "\"How do we get out of here?\"",
+          "options": [
+            "\"Do your best and win!\"",
+            "\"Follow the arrows to the door.\""
+          ],
+          "answer": 1,
+          "explain": "follow the arrows = go where they show you."
+        },
+        {
+          "num": 6,
+          "question": "\"Hurry up! The film starts soon!\"",
+          "options": [
+            "\"Don't worry, we'll be on time.\"",
+            "\"Don't worry, I love art.\""
+          ],
+          "answer": 0,
+          "explain": "on time = not late."
+        },
+        {
+          "num": 7,
+          "question": "\"My new job is much better!\"",
+          "options": [
+            "\"I'm sorry to hear that.\"",
+            "\"That's great! Congratulations!\""
+          ],
+          "answer": 1,
+          "explain": "better = good news."
+        },
+        {
+          "num": 8,
+          "question": "\"I think we should leave now.\"",
+          "options": [
+            "\"I couldn't agree more! Let's go.\"",
+            "\"I couldn't sleep in the tent.\""
+          ],
+          "answer": 0,
+          "explain": "I couldn't agree more = yes, you're right."
+        },
+        {
+          "num": 9,
+          "question": "\"Did you hear about Sam?\"",
+          "options": [
+            "\"Yes, he's a ten-minute drive.\"",
+            "\"Yes, he hurt his foot.\""
+          ],
+          "answer": 1,
+          "explain": "hear about sb = get news of them."
+        },
+        {
+          "num": 10,
+          "question": "\"Are you feeling any better?\"",
+          "options": [
+            "\"Yes, there weren't any available.\"",
+            "\"Yes, the doctor gave me some medicine.\""
+          ],
+          "answer": 1,
+          "explain": "better, doctor, medicine = he was ill."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-fill",
+      "title": "Bài 4 – Numbers, times and places (Part 2)",
+      "instructions": "You will hear these sentences. What do you write on the test paper? Write a number, a time, a date or one word.",
+      "paragraphs": [
+        "1. “You mustn't eat in here.” → Don't: {{1}}",
+        "2. “Go to the nearest bus stop.” → Go to the closest: bus {{2}}",
+        "3. “Floor One, go to the park. Floor Two, go to the car park.” → Meeting point for 1st floor: the {{3}}",
+        "4. “The meeting is between ten and a quarter to twelve.” → Meeting ends at: {{4}}",
+        "5. “Be at your desks by twenty-five past nine.” → Be at your desk by: {{5}} a.m.",
+        "6. “I earn twenty-one thousand, five hundred pounds a year.” → Money: £ {{6}}",
+        "7. “The match is at seven, not at six.” → Match starts at: {{7}} p.m.",
+        "8. “Don't use the lifts. Take the stairs instead.” → Use the: {{8}}",
+        "9. “The practice will be on Wednesday, the second of May.” → Date: {{9}} May",
+        "10. “We start again at two o'clock and finish at half past four.” → Finish at: {{10}} p.m."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "eat",
+          "altAnswers": [],
+          "explain": "mustn't = don't."
+        },
+        {
+          "num": 2,
+          "answer": "stop",
+          "altAnswers": [],
+          "explain": "nearest = closest."
+        },
+        {
+          "num": 3,
+          "answer": "park",
+          "altAnswers": [],
+          "explain": "You hear two places. Check which floor you need."
+        },
+        {
+          "num": 4,
+          "answer": "11.45",
+          "altAnswers": [
+            "11:45"
+          ],
+          "explain": "between ten and … = the second time is the end."
+        },
+        {
+          "num": 5,
+          "answer": "9.25",
+          "altAnswers": [
+            "9:25",
+            "09.25",
+            "09:25"
+          ],
+          "explain": "twenty-five past nine = 9.25."
+        },
+        {
+          "num": 6,
+          "answer": "21,500",
+          "altAnswers": [],
+          "explain": "twenty-one thousand, five hundred = 21,500.",
+          "digits": true
+        },
+        {
+          "num": 7,
+          "answer": "7.00",
+          "altAnswers": [
+            "7:00",
+            "07.00",
+            "07:00",
+            "19.00",
+            "19:00"
+          ],
+          "explain": "not at six = the wrong time."
+        },
+        {
+          "num": 8,
+          "answer": "stairs",
+          "altAnswers": [],
+          "explain": "instead = in place of the lifts."
+        },
+        {
+          "num": 9,
+          "answer": "2",
+          "altAnswers": [
+            "2nd"
+          ],
+          "explain": "the second = 2nd."
+        },
+        {
+          "num": 10,
+          "answer": "4.30",
+          "altAnswers": [
+            "4:30",
+            "04.30",
+            "04:30",
+            "16.30",
+            "16:30"
+          ],
+          "explain": "start and finish: check which time you need."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words that are hard to hear",
+      "instructions": "People say these words very fast. Write ONE word in each gap in the phone message.",
+      "paragraphs": [
+        "Hi Emma, it's Jake. Are you feeling {{1}} better? I heard that you fell {{2}} your bike. I hope you aren't {{3}} a lot of pain!",
+        "We've got a match tomorrow {{4}} seven. I know we usually finish practice {{5}} four, but today we stayed {{6}} half past five! I'm so tired, but I want to {{7}} my best.",
+        "Can you come {{8}} watch us? The sports centre is only {{9}} five-minute drive from your house. Let me know what you think {{10}} it. Bye!"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "any",
+          "altAnswers": [
+            "much"
+          ],
+          "explain": "Are you feeling any better?"
+        },
+        {
+          "num": 2,
+          "answer": "off",
+          "altAnswers": [],
+          "explain": "fall off a bike"
+        },
+        {
+          "num": 3,
+          "answer": "in",
+          "altAnswers": [],
+          "explain": "be in pain = something hurts"
+        },
+        {
+          "num": 4,
+          "answer": "at",
+          "altAnswers": [],
+          "explain": "at + a time"
+        },
+        {
+          "num": 5,
+          "answer": "at",
+          "altAnswers": [
+            "around",
+            "by"
+          ],
+          "explain": "at four, around four"
+        },
+        {
+          "num": 6,
+          "answer": "until",
+          "altAnswers": [
+            "till"
+          ],
+          "explain": "stay until half past five = not leave before then"
+        },
+        {
+          "num": 7,
+          "answer": "do",
+          "altAnswers": [],
+          "explain": "do your best"
+        },
+        {
+          "num": 8,
+          "answer": "and",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "come and watch us"
+        },
+        {
+          "num": 9,
+          "answer": "a",
+          "altAnswers": [],
+          "explain": "a five-minute drive"
+        },
+        {
+          "num": 10,
+          "answer": "of",
+          "altAnswers": [
+            "about"
+          ],
+          "explain": "think of sth"
+        }
+      ]
+    },
+    {
+      "id": "ex6",
+      "type": "vs-match",
+      "title": "Bài 6 – My 24 phrases",
+      "instructions": "Match each phrase with what it means.",
+      "leftLabel": "Phrase",
+      "rightLabel": "It means …",
+      "groupTitles": [
+        "Phrases 1–8",
+        "Phrases 9–16",
+        "Phrases 17–24"
+      ],
+      "groups": [
+        [
+          {
+            "id": 101,
+            "q": "**a ten-minute drive**",
+            "t": "ten minutes by car",
+            "qnum": "",
+            "explain": "Say it: It's only a ten-minute drive."
+          },
+          {
+            "id": 102,
+            "q": "**get changed**",
+            "t": "put on other clothes",
+            "qnum": "",
+            "explain": "Say it: I need to get changed."
+          },
+          {
+            "id": 103,
+            "q": "**miss a class**",
+            "t": "not go to it",
+            "qnum": "",
+            "explain": "Say it: I'm missing my English class."
+          },
+          {
+            "id": 104,
+            "q": "**the big day**",
+            "t": "the important day",
+            "qnum": "",
+            "explain": "Say it: Tomorrow is the big day!"
+          },
+          {
+            "id": 105,
+            "q": "**not any available**",
+            "t": "no free ones",
+            "qnum": "",
+            "explain": "Say it: There weren't any available."
+          },
+          {
+            "id": 106,
+            "q": "**outdoors**",
+            "t": "not inside a building",
+            "qnum": "",
+            "explain": "Say it: Let's do something outdoors."
+          },
+          {
+            "id": 107,
+            "q": "**put sth back**",
+            "t": "return it to its place",
+            "qnum": "",
+            "explain": "Say it: Please put it back."
+          },
+          {
+            "id": 108,
+            "q": "**you mustn't**",
+            "t": "don't do it",
+            "qnum": "",
+            "explain": "Say it: You mustn't eat in here."
+          }
+        ],
+        [
+          {
+            "id": 109,
+            "q": "**follow the arrows**",
+            "t": "go where they show you",
+            "qnum": "",
+            "explain": "Say it: Follow the arrows."
+          },
+          {
+            "id": 110,
+            "q": "**the nearest**",
+            "t": "the closest",
+            "qnum": "",
+            "explain": "Say it: Go to the nearest shop."
+          },
+          {
+            "id": 111,
+            "q": "**instead**",
+            "t": "and not the other thing",
+            "qnum": "",
+            "explain": "Say it: Take the stairs instead."
+          },
+          {
+            "id": 112,
+            "q": "**as usual**",
+            "t": "like every day",
+            "qnum": "",
+            "explain": "Say it: We'll start at nine as usual."
+          },
+          {
+            "id": 113,
+            "q": "**no need**",
+            "t": "you don't have to",
+            "qnum": "",
+            "explain": "Say it: No need! I can walk."
+          },
+          {
+            "id": 114,
+            "q": "**just outside**",
+            "t": "right next to the door",
+            "qnum": "",
+            "explain": "Say it: The bus stops just outside."
+          },
+          {
+            "id": 115,
+            "q": "**no one to talk to**",
+            "t": "no friends to chat with",
+            "qnum": "",
+            "explain": "Say it: I have no one to talk to."
+          },
+          {
+            "id": 116,
+            "q": "**save money**",
+            "t": "not spend it",
+            "qnum": "",
+            "explain": "Say it: I save ten pounds a week."
+          }
+        ],
+        [
+          {
+            "id": 117,
+            "q": "**change your mind**",
+            "t": "think something different",
+            "qnum": "",
+            "explain": "Say it: She'll never change her mind."
+          },
+          {
+            "id": 118,
+            "q": "**I couldn't agree more**",
+            "t": "you're 100% right",
+            "qnum": "",
+            "explain": "Say it: I couldn't agree more!"
+          },
+          {
+            "id": 119,
+            "q": "**keep getting better**",
+            "t": "be nicer and nicer",
+            "qnum": "",
+            "explain": "Say it: It just kept getting better."
+          },
+          {
+            "id": 120,
+            "q": "**be on time**",
+            "t": "not be late",
+            "qnum": "",
+            "explain": "Say it: Don't worry, we'll be on time."
+          },
+          {
+            "id": 121,
+            "q": "**do your best**",
+            "t": "try very hard",
+            "qnum": "",
+            "explain": "Say it: Always do your best."
+          },
+          {
+            "id": 122,
+            "q": "**feel a bit down**",
+            "t": "not be very happy",
+            "qnum": "",
+            "explain": "Say it: I'm feeling a bit down."
+          },
+          {
+            "id": 123,
+            "q": "**fall off sth**",
+            "t": "drop to the ground from it",
+            "qnum": "",
+            "explain": "Say it: He fell off his bike."
+          },
+          {
+            "id": 124,
+            "q": "**at least**",
+            "t": "one good thing is that",
+            "qnum": "",
+            "explain": "Say it: At least it isn't broken."
+          }
+        ]
+      ]
+    }
+  ]
+}
