@@ -73,8 +73,13 @@
         document.body.appendChild(root);
         document.body.style.overflow = 'hidden';
     }
+    function leaveFullscreen() {
+        // exitFullscreen() clears the "in full screen" flag first, so leaving it here is not counted as a violation
+        if (typeof exitFullscreen === 'function' && (document.fullscreenElement || document.webkitFullscreenElement || (typeof fullscreenActive !== 'undefined' && fullscreenActive))) exitFullscreen();
+    }
     function closeShell() {
         window.vsAttemptActive = false;
+        leaveFullscreen();
         const r = document.getElementById('vs-root'); if (r) r.remove();
         const l = document.getElementById('vs-lock'); if (l) l.remove();
         document.body.style.overflow = '';
@@ -103,6 +108,7 @@
     function renderHome() {
         state = null;
         window.vsAttemptActive = false;
+        leaveFullscreen();
         const p = loadProgress();
         const best = p.best;
         const html = '<div style="position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e2e8f0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
@@ -139,6 +145,9 @@
         // Tab switch / leaving the app: same warnings as the other tests (3 times = auto-submit)
         if (window.resetViolationCounts) window.resetViolationCounts();
         window.vsAttemptActive = !teacher();
+        // Full screen like the other tests (called from the "Bắt đầu" / "Làm lại" click, so the browser allows it)
+        if (typeof toggleAntiCopy === 'function') toggleAntiCopy(true);
+        if (typeof enterFullscreen === 'function') enterFullscreen();
         renderExercise();
     }
     function goTo(k, focusQ) {
@@ -429,6 +438,7 @@
         state.finished = true;
         state.auto = !!auto;
         window.vsAttemptActive = false;
+        leaveFullscreen();
         const vio = window.getViolationReport ? window.getViolationReport() : null;
         if (vio) { state.cheat = vio.report; if (auto) state.cheat.autoSubmitted = true; state.violations = vio.count; }
         const parts = data.exercises.map((ex, k) => Object.assign({ title: ex.title }, scoreOf(k)));
