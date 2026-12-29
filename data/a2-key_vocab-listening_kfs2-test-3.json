@@ -1,0 +1,1010 @@
+{
+  "type": "vocab-sequence",
+  "title": "KFS 2 - Test 3",
+  "moduleName": "Vocabulary for Listening",
+  "category": "VOCAB_LISTENING",
+  "partCols": [
+    "Bài 1 (Match)",
+    "Bài 2 (Real answer)",
+    "Bài 3 (What next)",
+    "Bài 4 (Numbers)",
+    "Bài 5 (Little words)",
+    "Bài 6 (24 phrases)"
+  ],
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the words that mean the same",
+      "instructions": "Look at the bold words. Which words on the right can you use in their place? Match each sentence with its meaning.",
+      "leftLabel": "You hear …",
+      "rightLabel": "The bold words mean …",
+      "groupTitles": [
+        "Short conversations",
+        "One person giving information",
+        "Two people talking",
+        "Short talks and conversations",
+        "A longer conversation"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**That's the usual problem**.",
+            "t": "It happens a lot",
+            "qnum": "Q1",
+            "explain": "usual = normal. Listen for “but”."
+          },
+          {
+            "id": 2,
+            "q": "I **woke up late**.",
+            "t": "slept too long",
+            "qnum": "Q1",
+            "explain": "late is the opposite of early."
+          },
+          {
+            "id": 3,
+            "q": "It was **quite scary** but fun.",
+            "t": "a little dangerous,",
+            "qnum": "Q1",
+            "explain": "scary = it makes you afraid."
+          },
+          {
+            "id": 4,
+            "q": "**You're free to meet** at one.",
+            "t": "You have time to see me",
+            "qnum": "Q2",
+            "explain": "free = not busy."
+          },
+          {
+            "id": 5,
+            "q": "**How about just after**?",
+            "t": "Is it OK right when that finishes",
+            "qnum": "Q2",
+            "explain": "just after = immediately after."
+          },
+          {
+            "id": 6,
+            "q": "**That gives us nearly** an hour.",
+            "t": "We'll have a bit less than",
+            "qnum": "Q2",
+            "explain": "nearly = almost."
+          },
+          {
+            "id": 7,
+            "q": "**It was a bit too sweet for me**.",
+            "t": "There was more sugar in it than I like",
+            "qnum": "Q3",
+            "explain": "too sweet = he didn't like it."
+          },
+          {
+            "id": 8,
+            "q": "**I haven't got enough** milk.",
+            "t": "I need a little more",
+            "qnum": "Q4",
+            "explain": "not enough = you must buy some!"
+          },
+          {
+            "id": 9,
+            "q": "I've **already packed it**.",
+            "t": "put it in my bag before this",
+            "qnum": "Q4",
+            "explain": "already = it's done. So she doesn't need it."
+          },
+          {
+            "id": 10,
+            "q": "**I've come to pick you up**.",
+            "t": "I'm here with the car to take you home",
+            "qnum": "Q5",
+            "explain": "pick sb up = meet them and take them home."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "**It'll probably be** hot.",
+            "t": "I think it's going to be",
+            "qnum": "Q6–10",
+            "explain": "probably = I think so."
+          },
+          {
+            "id": 12,
+            "q": "We're going on Monday **instead**.",
+            "t": "and not on the other day",
+            "qnum": "Q6–10",
+            "explain": "instead = the first day is wrong."
+          },
+          {
+            "id": 13,
+            "q": "**Please be here at** six.",
+            "t": "You must arrive by",
+            "qnum": "Q6",
+            "explain": "This is the time the students need."
+          },
+          {
+            "id": 14,
+            "q": "**You don't need to bring any**.",
+            "t": "Leave it at home, we've got lots",
+            "qnum": "Q7",
+            "explain": "So this isn't the answer."
+          },
+          {
+            "id": 15,
+            "q": "**There's nowhere to buy** a drink.",
+            "t": "You won't find a shop with",
+            "qnum": "Q7",
+            "explain": "nowhere = no place."
+          },
+          {
+            "id": 16,
+            "q": "**Have some fruit with you**.",
+            "t": "Take apples and bananas in your bag",
+            "qnum": "Q7",
+            "explain": "have sth with you = bring it."
+          },
+          {
+            "id": 17,
+            "q": "**The journey isn't very long**.",
+            "t": "We'll soon be there",
+            "qnum": "Q8",
+            "explain": "journey = the way from A to B."
+          },
+          {
+            "id": 18,
+            "q": "**When we get to** the lake, we'll eat.",
+            "t": "After we arrive at",
+            "qnum": "Q8",
+            "explain": "get to = arrive at."
+          },
+          {
+            "id": 19,
+            "q": "You **won't need to** wear a hat.",
+            "t": "don't have to",
+            "qnum": "Q9",
+            "explain": "won't need = the wrong answer!"
+          },
+          {
+            "id": 20,
+            "q": "It's £10 **for the whole day**.",
+            "t": "from morning to evening",
+            "qnum": "Q10",
+            "explain": "whole = all of it."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "It's **outside** the bank.",
+            "t": "in front of",
+            "qnum": "Q11",
+            "explain": "outside is the opposite of inside."
+          },
+          {
+            "id": 22,
+            "q": "We **have to be all in** white.",
+            "t": "must wear only things that are",
+            "qnum": "Q12",
+            "explain": "all in white = all the clothes are white."
+          },
+          {
+            "id": 23,
+            "q": "He's **the same size as you**.",
+            "t": "not bigger or smaller than you are",
+            "qnum": "Q12",
+            "explain": "So his things are OK for you."
+          },
+          {
+            "id": 24,
+            "q": "**You can borrow mine**.",
+            "t": "Take mine and give it back later",
+            "qnum": "Q12",
+            "explain": "borrow = take for a short time."
+          },
+          {
+            "id": 25,
+            "q": "**I don't know him well** yet.",
+            "t": "I haven't talked to him much",
+            "qnum": "Q13",
+            "explain": "know sb well = know them for a long time."
+          },
+          {
+            "id": 26,
+            "q": "His ideas are **always clear**.",
+            "t": "easy to follow every time",
+            "qnum": "Q13",
+            "explain": "clear = easy to understand."
+          },
+          {
+            "id": 27,
+            "q": "**So take some** apples.",
+            "t": "That's why it's good to bring",
+            "qnum": "Q14",
+            "explain": "After “take” you hear the answer."
+          },
+          {
+            "id": 28,
+            "q": "I **feel sick** on buses.",
+            "t": "don't feel well when I travel",
+            "qnum": "Q14",
+            "explain": "feel sick = your stomach isn't OK."
+          },
+          {
+            "id": 29,
+            "q": "**I'm glad we've got** a map.",
+            "t": "It's good that there's",
+            "qnum": "Q15",
+            "explain": "glad = happy."
+          },
+          {
+            "id": 30,
+            "q": "I **didn't think I was good enough**.",
+            "t": "was sure that they were all better",
+            "qnum": "Q15",
+            "explain": "So now he's surprised!"
+          }
+        ],
+        [
+          {
+            "id": 31,
+            "q": "**Work in pairs**, please.",
+            "t": "Do it two and two",
+            "qnum": "Q16",
+            "explain": "a pair = two people or things."
+          },
+          {
+            "id": 32,
+            "q": "**Please start immediately**.",
+            "t": "Begin now, don't wait",
+            "qnum": "Q16",
+            "explain": "immediately = now."
+          },
+          {
+            "id": 33,
+            "q": "**It shouldn't be necessary to** stay late.",
+            "t": "I'm sure you won't have to",
+            "qnum": "Q16",
+            "explain": "necessary = you must do it."
+          },
+          {
+            "id": 34,
+            "q": "**It's not got too many** pages.",
+            "t": "This is a short book, with few",
+            "qnum": "Q17",
+            "explain": "not too many = a small number."
+          },
+          {
+            "id": 35,
+            "q": "They're **based on facts**.",
+            "t": "about things that really happened",
+            "qnum": "Q17",
+            "explain": "a fact = something true."
+          },
+          {
+            "id": 36,
+            "q": "It **teaches you a lot**.",
+            "t": "helps you learn many things",
+            "qnum": "Q17",
+            "explain": "The paper may say “useful”."
+          },
+          {
+            "id": 37,
+            "q": "**It rained constantly**.",
+            "t": "The bad weather never stopped",
+            "qnum": "Q18",
+            "explain": "constantly = all the time."
+          },
+          {
+            "id": 38,
+            "q": "**That didn't matter**.",
+            "t": "It wasn't a problem for me",
+            "qnum": "Q18",
+            "explain": "So this isn't the worst thing."
+          },
+          {
+            "id": 39,
+            "q": "**What I hated most was** the food.",
+            "t": "The worst thing for me was",
+            "qnum": "Q18",
+            "explain": "After this phrase you hear the answer."
+          },
+          {
+            "id": 40,
+            "q": "My phone **battery ran out**.",
+            "t": "stopped because it had no power",
+            "qnum": "Q20",
+            "explain": "run out = there isn't any more."
+          }
+        ],
+        [
+          {
+            "id": 41,
+            "q": "**Did you enjoy that**?",
+            "t": "Was it fun for you",
+            "qnum": "Q21–25",
+            "explain": "enjoy = like doing sth."
+          },
+          {
+            "id": 42,
+            "q": "We were **frightened**.",
+            "t": "scared",
+            "qnum": "Q21–25",
+            "explain": "frightened = afraid."
+          },
+          {
+            "id": 43,
+            "q": "There **weren't many people**.",
+            "t": "were only a few visitors there",
+            "qnum": "Q21",
+            "explain": "So it wasn't crowded."
+          },
+          {
+            "id": 44,
+            "q": "Eating there **costs so much**.",
+            "t": "is really not cheap",
+            "qnum": "Q21",
+            "explain": "The paper may say “expensive”."
+          },
+          {
+            "id": 45,
+            "q": "**It sounds boring but it wasn't**.",
+            "t": "You won't believe it, but it was fun",
+            "qnum": "Q22",
+            "explain": "After “but” you hear the real opinion."
+          },
+          {
+            "id": 46,
+            "q": "They'll be **perfect for** my book.",
+            "t": "just what I need in",
+            "qnum": "Q22",
+            "explain": "The paper may say “useful”."
+          },
+          {
+            "id": 47,
+            "q": "It was so loud that **we didn't stay long**.",
+            "t": "we went home after ten minutes",
+            "qnum": "Q23",
+            "explain": "loud = with a lot of noise."
+          },
+          {
+            "id": 48,
+            "q": "**Mum told me not to** run.",
+            "t": "My mother said I mustn't",
+            "qnum": "Q24",
+            "explain": "not to do sth = don't do it."
+          },
+          {
+            "id": 49,
+            "q": "**I've always wanted to** see them.",
+            "t": "For years it was my dream to",
+            "qnum": "Q24",
+            "explain": "always = for all my life."
+          },
+          {
+            "id": 50,
+            "q": "He **really made us laugh**.",
+            "t": "was so funny",
+            "qnum": "Q25",
+            "explain": "make sb laugh = be funny."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-mc",
+      "title": "Bài 2 – Be careful! Which is the real answer?",
+      "instructions": "The first thing you hear is often a trap. Read each conversation and choose the correct answer.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Conversation",
+          "text": "“Did you walk to school?” “No, my bike's broken, but my uncle drove me here.”",
+          "question": "How did he get to school?",
+          "options": [
+            "by car",
+            "on foot",
+            "by bike"
+          ],
+          "answer": 0,
+          "explain": "“my uncle drove me here” – No, … but = the real answer comes next."
+        },
+        {
+          "num": 2,
+          "textType": "Conversation",
+          "text": "“The lesson finishes at 2.30, and my train's at 4. Let's meet just after the lesson.”",
+          "question": "When will they meet?",
+          "options": [
+            "2.00",
+            "2.30",
+            "4.00"
+          ],
+          "answer": 1,
+          "explain": "“just after the lesson” – just after = when the lesson finishes."
+        },
+        {
+          "num": 3,
+          "textType": "Conversation",
+          "text": "“The soup was too salty, but the fish was lovely!”",
+          "question": "What did she like?",
+          "options": [
+            "the fish",
+            "the soup",
+            "the bread"
+          ],
+          "answer": 0,
+          "explain": "“the fish was lovely” – too salty = she didn't like it."
+        },
+        {
+          "num": 4,
+          "textType": "Conversation",
+          "text": "“I've got a torch, and I've packed my socks. But I can't find my sun hat. I'll buy a new one.”",
+          "question": "What does he need to buy?",
+          "options": [
+            "some socks",
+            "a sun hat",
+            "a torch"
+          ],
+          "answer": 1,
+          "explain": "“I'll buy a new one” – I've got, I've packed = he doesn't need these."
+        },
+        {
+          "num": 5,
+          "textType": "Conversation",
+          "text": "“There are drinks on the train, but take a sandwich or some fruit.”",
+          "question": "What should they take?",
+          "options": [
+            "food",
+            "drinks",
+            "money"
+          ],
+          "answer": 0,
+          "explain": "“take a sandwich or some fruit” – There are drinks = they don't need to bring them."
+        },
+        {
+          "num": 6,
+          "textType": "Conversation",
+          "text": "“It costs £3 to go in, and £2 for the bus. So bring £5, please.”",
+          "question": "How much should they bring?",
+          "options": [
+            "£2",
+            "£3",
+            "£5"
+          ],
+          "answer": 2,
+          "explain": "“So bring £5” – You hear three prices. After “So” you hear the total."
+        },
+        {
+          "num": 7,
+          "textType": "Conversation",
+          "text": "“He isn't very funny, but he always listens to us.”",
+          "question": "What does she say about her coach?",
+          "options": [
+            "He's always late.",
+            "He's funny.",
+            "He listens."
+          ],
+          "answer": 2,
+          "explain": "“he always listens to us” – isn't = the wrong idea."
+        },
+        {
+          "num": 8,
+          "textType": "Conversation",
+          "text": "“The hotel was old and it was a bit cold. But the worst thing was the food!”",
+          "question": "What was the worst thing?",
+          "options": [
+            "the hotel",
+            "the food",
+            "the weather"
+          ],
+          "answer": 1,
+          "explain": "“the worst thing was the food” – worst = more bad than all the others."
+        },
+        {
+          "num": 9,
+          "textType": "Conversation",
+          "text": "“I didn't practise much, and I went to bed late. But I ate a really good breakfast!”",
+          "question": "What did he do before the race?",
+          "options": [
+            "He practised a lot.",
+            "He slept a lot.",
+            "He ate well."
+          ],
+          "answer": 2,
+          "explain": "“I ate a really good breakfast” – didn't, late = the wrong ideas."
+        },
+        {
+          "num": 10,
+          "textType": "Conversation",
+          "text": "“I thought the show would be scary, but I laughed all the time.”",
+          "question": "What was the show like?",
+          "options": [
+            "funny",
+            "scary",
+            "boring"
+          ],
+          "answer": 0,
+          "explain": "“I laughed all the time” – I thought … but = it wasn't true."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – What do you hear next?",
+      "instructions": "Read what the first person says. Choose the best answer, A or B.",
+      "items": [
+        {
+          "num": 1,
+          "question": "\"Was your train late?\"",
+          "options": [
+            "\"No, I woke up late.\"",
+            "\"No, I packed it late.\""
+          ],
+          "answer": 0,
+          "explain": "late … woke up"
+        },
+        {
+          "num": 2,
+          "question": "\"How was your meal last night?\"",
+          "options": [
+            "\"Lovely! My aunt's a great station.\"",
+            "\"Lovely! My aunt's a great cook.\""
+          ],
+          "answer": 1,
+          "explain": "meal … cook"
+        },
+        {
+          "num": 3,
+          "question": "\"Are you ready for the trip?\"",
+          "options": [
+            "\"Almost. I can't find my camera.\"",
+            "\"Almost. I can't find my journey.\""
+          ],
+          "answer": 0,
+          "explain": "ready … can't find"
+        },
+        {
+          "num": 4,
+          "question": "\"Where are you?\"",
+          "options": [
+            "\"I'm on my mobile game board.\"",
+            "\"I'm on my way home.\""
+          ],
+          "answer": 1,
+          "explain": "Where …? Listen for a place."
+        },
+        {
+          "num": 5,
+          "question": "\"I haven't got any white shorts.\"",
+          "options": [
+            "\"You can boil mine.\"",
+            "\"You can borrow mine.\""
+          ],
+          "answer": 1,
+          "explain": "shorts … borrow"
+        },
+        {
+          "num": 6,
+          "question": "\"Do you think we'll win?\"",
+          "options": [
+            "\"Yes, we've got a great team!\"",
+            "\"Yes, we've got a great toothbrush!\""
+          ],
+          "answer": 0,
+          "explain": "win … team"
+        },
+        {
+          "num": 7,
+          "question": "\"What books have you read recently?\"",
+          "options": [
+            "\"One about a famous singer.\"",
+            "\"One about ten pounds each.\""
+          ],
+          "answer": 0,
+          "explain": "books … about a singer"
+        },
+        {
+          "num": 8,
+          "question": "\"Have you been on holiday this summer?\"",
+          "options": [
+            "\"Not yet. We're going in pairs of socks.\"",
+            "\"Not yet. We're going next week.\""
+          ],
+          "answer": 1,
+          "explain": "holiday … next week"
+        },
+        {
+          "num": 9,
+          "question": "\"Well done! You played so well.\"",
+          "options": [
+            "\"Thanks! I was lucky.\"",
+            "\"Thanks! I was closed.\""
+          ],
+          "answer": 0,
+          "explain": "Well done! … Thanks!"
+        },
+        {
+          "num": 10,
+          "question": "\"Why didn't you come to the match?\"",
+          "options": [
+            "\"I didn't see your sweet dessert.\"",
+            "\"I didn't see your message.\""
+          ],
+          "answer": 1,
+          "explain": "Why …? Listen for a reason."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-fill",
+      "title": "Bài 4 – Numbers, times and places (Part 2)",
+      "instructions": "You will hear these sentences. What do you write on the test paper? Write a number, a time, a date or one word.",
+      "paragraphs": [
+        "1. “The bus leaves at half past eight. Please be here at ten past eight.” → Be at school: {{1}} a.m.",
+        "2. “You don't need to bring water, but have some fruit with you.” → Bring: {{2}}",
+        "3. “When we get to the park, I'll give you all a notebook.” → Students get: a {{3}}",
+        "4. “It's going to be cold, so you'll need a jumper. You won't need boots.” → Should wear: a {{4}}",
+        "5. “It costs two pounds fifty to get in, but for the whole day it's five pounds seventy.” → Total cost: £ {{5}}",
+        "6. “We're not going on Wednesday. We're going on Friday instead.” → Day: {{6}}",
+        "7. “I have to get the bus at five to four.” → Bus: {{7}} p.m.",
+        "8. “The match starts at twenty past two.” → Match: {{8}} p.m.",
+        "9. “The book's got a hundred and fifteen pages.” → Pages: {{9}}",
+        "10. “Please bring the money to school by the ninth.” → Bring the money by: the {{10}}"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "8.10",
+          "altAnswers": [
+            "8:10",
+            "08.10",
+            "08:10"
+          ],
+          "explain": "half past eight = when the bus leaves."
+        },
+        {
+          "num": 2,
+          "answer": "fruit",
+          "altAnswers": [],
+          "explain": "don't need = the wrong word."
+        },
+        {
+          "num": 3,
+          "answer": "notebook",
+          "altAnswers": [],
+          "explain": "give you = you'll receive it."
+        },
+        {
+          "num": 4,
+          "answer": "jumper",
+          "altAnswers": [],
+          "explain": "won't need = the wrong word."
+        },
+        {
+          "num": 5,
+          "answer": "5.70",
+          "altAnswers": [
+            "5,70"
+          ],
+          "explain": "the whole day = everything together."
+        },
+        {
+          "num": 6,
+          "answer": "Friday",
+          "altAnswers": [],
+          "explain": "instead = the first day is wrong."
+        },
+        {
+          "num": 7,
+          "answer": "3.55",
+          "altAnswers": [
+            "3:55",
+            "03.55",
+            "03:55",
+            "15.55",
+            "15:55"
+          ],
+          "explain": "five to four = 5 minutes before 4."
+        },
+        {
+          "num": 8,
+          "answer": "2.20",
+          "altAnswers": [
+            "2:20",
+            "02.20",
+            "02:20",
+            "14.20",
+            "14:20"
+          ],
+          "explain": "twenty past two = 2.20."
+        },
+        {
+          "num": 9,
+          "answer": "115",
+          "altAnswers": [],
+          "explain": "a hundred and fifTEEN, not fifty."
+        },
+        {
+          "num": 10,
+          "answer": "9th",
+          "altAnswers": [
+            "9"
+          ],
+          "explain": "by = not later than."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words that are hard to hear",
+      "instructions": "People say these words very fast. Write ONE word in each gap in the phone message.",
+      "paragraphs": [
+        "Hi Megan, it's Ryan. Are you ready {{1}} the match tomorrow? The bus leaves {{2}} outside the library at nine, so please don't {{3}} late!",
+        "We have to be all {{4}} blue. If you haven't got a blue shirt, you can borrow one {{5}} my sister. She's the same size as {{6}}.",
+        "It'll be cold, so take a coat with you. I'm going to listen {{7}} music on the way. Mum's making {{8}} cake for everyone! I'm glad you're {{9}} our team. Call me if you have {{10}} questions. Bye!"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "altAnswers": [],
+          "explain": "ready for sth"
+        },
+        {
+          "num": 2,
+          "answer": "from",
+          "altAnswers": [],
+          "explain": "leave from a place"
+        },
+        {
+          "num": 3,
+          "answer": "be",
+          "altAnswers": [],
+          "explain": "don't be late"
+        },
+        {
+          "num": 4,
+          "answer": "in",
+          "altAnswers": [],
+          "explain": "all in blue = all the clothes are blue"
+        },
+        {
+          "num": 5,
+          "answer": "from",
+          "altAnswers": [],
+          "explain": "borrow sth from sb"
+        },
+        {
+          "num": 6,
+          "answer": "you",
+          "altAnswers": [],
+          "explain": "the same size as you"
+        },
+        {
+          "num": 7,
+          "answer": "to",
+          "altAnswers": [],
+          "explain": "listen to music"
+        },
+        {
+          "num": 8,
+          "answer": "a",
+          "altAnswers": [
+            "some"
+          ],
+          "explain": "one cake"
+        },
+        {
+          "num": 9,
+          "answer": "in",
+          "altAnswers": [
+            "on"
+          ],
+          "explain": "in our team; we can also say on our team"
+        },
+        {
+          "num": 10,
+          "answer": "any",
+          "altAnswers": [],
+          "explain": "any questions"
+        }
+      ]
+    },
+    {
+      "id": "ex6",
+      "type": "vs-match",
+      "title": "Bài 6 – Match the phrases with their Vietnamese meanings",
+      "instructions": "Match each phrase with its Vietnamese meaning. (sb = somebody, sth = something)",
+      "leftLabel": "Phrase",
+      "rightLabel": "Nghĩa tiếng Việt",
+      "groupTitles": [
+        "Parts 1 and 2 (1–6)",
+        "Parts 1 and 2 (7–12)",
+        "Parts 3, 4 and 5 (1–6)",
+        "Parts 3, 4 and 5 (7–12)"
+      ],
+      "groups": [
+        [
+          {
+            "id": 101,
+            "q": "**wake up late**",
+            "t": "dậy muộn",
+            "qnum": "",
+            "explain": "Say it: I woke up late today."
+          },
+          {
+            "id": 102,
+            "q": "**quite scary**",
+            "t": "khá đáng sợ",
+            "qnum": "",
+            "explain": "Say it: The film was quite scary."
+          },
+          {
+            "id": 103,
+            "q": "**be free to meet**",
+            "t": "rảnh để gặp",
+            "qnum": "",
+            "explain": "Say it: Are you free to meet?"
+          },
+          {
+            "id": 104,
+            "q": "**just after**",
+            "t": "ngay sau",
+            "qnum": "",
+            "explain": "Say it: It's just after lunch."
+          },
+          {
+            "id": 105,
+            "q": "**too sweet for me**",
+            "t": "quá ngọt đối với tôi",
+            "qnum": "",
+            "explain": "Say it: It's too sweet for me."
+          },
+          {
+            "id": 106,
+            "q": "**not have enough**",
+            "t": "không có đủ",
+            "qnum": "",
+            "explain": "Say it: I haven't got enough milk."
+          }
+        ],
+        [
+          {
+            "id": 107,
+            "q": "**get off**",
+            "t": "xuống (xe, tàu)",
+            "qnum": "",
+            "explain": "Say it: I know where to get off."
+          },
+          {
+            "id": 108,
+            "q": "**leave sb a message**",
+            "t": "để lại lời nhắn cho ai",
+            "qnum": "",
+            "explain": "Say it: Please leave me a message."
+          },
+          {
+            "id": 109,
+            "q": "**nowhere to buy food**",
+            "t": "không có chỗ nào mua đồ ăn",
+            "qnum": "",
+            "explain": "Say it: There's nowhere to buy food."
+          },
+          {
+            "id": 110,
+            "q": "**have sth with you**",
+            "t": "mang theo cái gì",
+            "qnum": "",
+            "explain": "Say it: Have some water with you."
+          },
+          {
+            "id": 111,
+            "q": "**when we get to …**",
+            "t": "khi chúng ta đến …",
+            "qnum": "",
+            "explain": "Say it: When we get to the lake, we'll eat."
+          },
+          {
+            "id": 112,
+            "q": "**the whole day**",
+            "t": "cả ngày",
+            "qnum": "",
+            "explain": "Say it: We were there the whole day."
+          }
+        ],
+        [
+          {
+            "id": 113,
+            "q": "**be all in white**",
+            "t": "mặc toàn đồ trắng",
+            "qnum": "",
+            "explain": "Say it: We're all in white."
+          },
+          {
+            "id": 114,
+            "q": "**the same size as**",
+            "t": "cùng cỡ với",
+            "qnum": "",
+            "explain": "Say it: He's the same size as me."
+          },
+          {
+            "id": 115,
+            "q": "**borrow sth**",
+            "t": "mượn cái gì",
+            "qnum": "",
+            "explain": "Say it: Can I borrow your pen?"
+          },
+          {
+            "id": 116,
+            "q": "**feel sick**",
+            "t": "thấy buồn nôn, mệt",
+            "qnum": "",
+            "explain": "Say it: I feel sick on boats."
+          },
+          {
+            "id": 117,
+            "q": "**good enough**",
+            "t": "đủ giỏi",
+            "qnum": "",
+            "explain": "Say it: I'm not good enough."
+          },
+          {
+            "id": 118,
+            "q": "**work in pairs**",
+            "t": "làm việc theo cặp",
+            "qnum": "",
+            "explain": "Say it: Let's work in pairs."
+          }
+        ],
+        [
+          {
+            "id": 119,
+            "q": "**based on facts**",
+            "t": "dựa trên sự thật",
+            "qnum": "",
+            "explain": "Say it: It's based on facts."
+          },
+          {
+            "id": 120,
+            "q": "**rain constantly**",
+            "t": "mưa liên tục",
+            "qnum": "",
+            "explain": "Say it: It rained constantly."
+          },
+          {
+            "id": 121,
+            "q": "**that doesn't matter**",
+            "t": "chuyện đó không quan trọng",
+            "qnum": "",
+            "explain": "Say it: Don't worry, that doesn't matter."
+          },
+          {
+            "id": 122,
+            "q": "**the battery ran out**",
+            "t": "bị hết pin",
+            "qnum": "",
+            "explain": "Say it: My battery ran out."
+          },
+          {
+            "id": 123,
+            "q": "**be frightened**",
+            "t": "sợ hãi",
+            "qnum": "",
+            "explain": "Say it: We were all frightened."
+          },
+          {
+            "id": 124,
+            "q": "**tell sb not to do sth**",
+            "t": "bảo ai đừng làm việc gì",
+            "qnum": "",
+            "explain": "Say it: Mum told me not to run."
+          }
+        ]
+      ]
+    }
+  ]
+}

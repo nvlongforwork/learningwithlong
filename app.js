@@ -151,7 +151,11 @@ const materialsData = [
             { id: 'kfs1-test-1', name: 'KFS 1 - Test 1' },
             { id: 'kfs1-test-2', name: 'KFS 1 - Test 2' },
             { id: 'kfs1-test-3', name: 'KFS 1 - Test 3' },
-            { id: 'kfs1-test-4', name: 'KFS 1 - Test 4' }
+            { id: 'kfs1-test-4', name: 'KFS 1 - Test 4' },
+            { id: 'kfs2-test-1', name: 'KFS 2 - Test 1' },
+            { id: 'kfs2-test-2', name: 'KFS 2 - Test 2' },
+            { id: 'kfs2-test-3', name: 'KFS 2 - Test 3' },
+            { id: 'kfs2-test-4', name: 'KFS 2 - Test 4' }
         ]},
         { id: 'gap-filling', name: 'Listening Dictation', subfolders: [
             { id: 'test-1', name: 'KFS - Test 1' },
