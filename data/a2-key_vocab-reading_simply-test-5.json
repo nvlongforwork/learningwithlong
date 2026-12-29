@@ -1,0 +1,652 @@
+{
+  "type": "vocab-sequence",
+  "title": "Simply - Test 5",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I can't come to **your birthday party**.",
+            "t": "You have invited friends tonight.",
+            "qnum": "1A",
+            "explain": "When you have a party, you invite friends."
+          },
+          {
+            "id": 2,
+            "q": "It will **start at 3 and not at 4**.",
+            "t": "The match is an hour early.",
+            "qnum": "2C",
+            "explain": "3 is one hour before 4."
+          },
+          {
+            "id": 3,
+            "q": "You must be **over 10 years old**.",
+            "t": "A child of eight can't join.",
+            "qnum": "3C",
+            "explain": "over 10 = older than 10."
+          },
+          {
+            "id": 4,
+            "q": "**Buy any 3 CDs for £15**.",
+            "t": "They cost £5 each.",
+            "qnum": "4B",
+            "explain": "3 × £5 = £15."
+          },
+          {
+            "id": 5,
+            "q": "**Please can you close** the windows?",
+            "t": "I need your help at home.",
+            "qnum": "5B",
+            "explain": "Please can you …? = asking for help."
+          },
+          {
+            "id": 6,
+            "q": "**Get 50% off** every Thursday.",
+            "t": "It's half price on that day.",
+            "qnum": "6B",
+            "explain": "50% off = half price."
+          },
+          {
+            "id": 7,
+            "q": "We are **looking for new members**.",
+            "t": "We want more people in our club.",
+            "qnum": "Text",
+            "explain": "member = a person in a club."
+          },
+          {
+            "id": 8,
+            "q": "Music books **also available**.",
+            "t": "You can buy other things here too.",
+            "qnum": "Text",
+            "explain": "also = too; available = you can buy them."
+          },
+          {
+            "id": 9,
+            "q": "There's **a big storm coming**.",
+            "t": "The weather will be very bad soon.",
+            "qnum": "Text",
+            "explain": "storm = very bad weather."
+          },
+          {
+            "id": 10,
+            "q": "I'm **getting home late** tonight.",
+            "t": "Don't wait for me to have dinner.",
+            "qnum": "Text",
+            "explain": "late = not at the usual time."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It **uses a lot of petrol**.",
+            "t": "This car is expensive to run.",
+            "qnum": "7B",
+            "explain": "You pay for the petrol every time."
+          },
+          {
+            "id": 12,
+            "q": "The car **has eight seats**.",
+            "t": "It's good for a large family.",
+            "qnum": "8A",
+            "explain": "eight seats = room for eight people."
+          },
+          {
+            "id": 13,
+            "q": "There's room for **one small bag**.",
+            "t": "You can't take much shopping.",
+            "qnum": "9B",
+            "explain": "one small bag = not much."
+          },
+          {
+            "id": 14,
+            "q": "It's only **good for short journeys**.",
+            "t": "Don't use it for long trips.",
+            "qnum": "10C",
+            "explain": "short is the opposite of long."
+          },
+          {
+            "id": 15,
+            "q": "Children **can watch films** in the back.",
+            "t": "Passengers won't get bored.",
+            "qnum": "11A",
+            "explain": "A film is interesting, so you aren't bored."
+          },
+          {
+            "id": 16,
+            "q": "It's **used for racing** other fast cars.",
+            "t": "You'll see it at sports events.",
+            "qnum": "12B",
+            "explain": "Racing is a sport."
+          },
+          {
+            "id": 17,
+            "q": "You **don't have to spend a lot** on it.",
+            "t": "This is the cheapest one to buy.",
+            "qnum": "13C",
+            "explain": "not spend a lot = cheap."
+          },
+          {
+            "id": 18,
+            "q": "It **can travel very fast**.",
+            "t": "Other cars are slower.",
+            "qnum": "Text",
+            "explain": "fast is the opposite of slow."
+          },
+          {
+            "id": 19,
+            "q": "There's **plenty of room** for luggage.",
+            "t": "You can take lots of big bags.",
+            "qnum": "Text",
+            "explain": "plenty of room = a lot of space."
+          },
+          {
+            "id": 20,
+            "q": "Car parks are **free for electric cars**.",
+            "t": "You don't pay to leave it there.",
+            "qnum": "Text",
+            "explain": "Here, free = you don't pay."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "Most of us **are texting**.",
+            "t": "We're sending messages to people.",
+            "qnum": "14B",
+            "explain": "text = send a message on the phone."
+          },
+          {
+            "id": 22,
+            "q": "It **makes the hands** hurt.",
+            "t": "Your fingers may give you problems.",
+            "qnum": "15B",
+            "explain": "Your fingers are part of your hand."
+          },
+          {
+            "id": 23,
+            "q": "Teens who do this are **always tired**.",
+            "t": "They can't sleep very well.",
+            "qnum": "16C",
+            "explain": "You are tired when you don't sleep well."
+          },
+          {
+            "id": 24,
+            "q": "They're available **around the clock**.",
+            "t": "You can call them all day and night.",
+            "qnum": "17A",
+            "explain": "around the clock = 24 hours a day."
+          },
+          {
+            "id": 25,
+            "q": "My friends **take a long time** to answer.",
+            "t": "I feel unhappy because I have to wait.",
+            "qnum": "18C",
+            "explain": "take a long time = not be quick."
+          },
+          {
+            "id": 26,
+            "q": "**Instead of talking**, we use our phones.",
+            "t": "We don't have conversations.",
+            "qnum": "Text",
+            "explain": "instead of talking = we don't talk."
+          },
+          {
+            "id": 27,
+            "q": "We forget things we're **supposed to do**.",
+            "t": "We don't finish our homework.",
+            "qnum": "Text",
+            "explain": "supposed to do sth = you should do it."
+          },
+          {
+            "id": 28,
+            "q": "They **may have headaches**.",
+            "t": "Their heads sometimes hurt.",
+            "qnum": "Text",
+            "explain": "a headache = when your head hurts."
+          },
+          {
+            "id": 29,
+            "q": "It **makes me feel popular**.",
+            "t": "I think that lots of people like me.",
+            "qnum": "Text",
+            "explain": "popular = many people like you."
+          },
+          {
+            "id": 30,
+            "q": "They keep their phones **near them** at night.",
+            "t": "The phone is next to the bed.",
+            "qnum": "Text",
+            "explain": "near = next to or not far."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "There's plenty of room in the car.",
+          "b": "The car is too small for all of us.",
+          "answer": "D",
+          "explain": "plenty of room = a lot of space."
+        },
+        {
+          "num": 2,
+          "a": "He's always tired.",
+          "b": "He never feels tired.",
+          "answer": "D",
+          "explain": "always is the opposite of never."
+        },
+        {
+          "num": 3,
+          "a": "Instead of talking, they looked at their phones.",
+          "b": "They looked at their phones and didn't talk.",
+          "answer": "S",
+          "explain": "instead of talking = they didn't talk."
+        },
+        {
+          "num": 4,
+          "a": "The bike is only good for short journeys.",
+          "b": "The bike is perfect for long trips.",
+          "answer": "D",
+          "explain": "short is the opposite of long."
+        },
+        {
+          "num": 5,
+          "a": "The helpline is available around the clock.",
+          "b": "The helpline is closed at night.",
+          "answer": "D",
+          "explain": "around the clock = all day and all night."
+        },
+        {
+          "num": 6,
+          "a": "The match will start at 2 and not at 3.",
+          "b": "The match will start an hour earlier.",
+          "answer": "S",
+          "explain": "2 is one hour before 3."
+        },
+        {
+          "num": 7,
+          "a": "You must be over 12 to join the club.",
+          "b": "A ten-year-old can join the club.",
+          "answer": "D",
+          "explain": "over 12 = older than 12."
+        },
+        {
+          "num": 8,
+          "a": "This car is expensive to run.",
+          "b": "This car costs a lot of money to use.",
+          "answer": "S",
+          "explain": "run a car = pay for the petrol and other things."
+        },
+        {
+          "num": 9,
+          "a": "Buy any three books for £12.",
+          "b": "The books cost £4 each if you buy three.",
+          "answer": "S",
+          "explain": "3 × £4 = £12."
+        },
+        {
+          "num": 10,
+          "a": "She took a long time to answer my text.",
+          "b": "I waited a long time for her answer.",
+          "answer": "S",
+          "explain": "take a long time = not be quick."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Alison,\n\nI'm really sorry, but I can't come to your party tonight. Mum's car won't start! Happy birthday! I'll see you tomorrow and bring your present.\n\nFay",
+          "question": "Fay says that",
+          "options": [
+            "she's having a party tonight.",
+            "she can drive Alison home.",
+            "she'll meet Alison tomorrow."
+          ],
+          "answer": 2,
+          "explain": "I'll see you tomorrow = she'll meet Alison. The party is Alison's."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "SWIMMING COMPETITION\n\nToday's races will start at 1 p.m. and not at 2 p.m.\n\nPlease be ready at 12.30.",
+          "question": "What time will the races start?",
+          "options": [
+            "at half past twelve",
+            "an hour earlier than planned",
+            "an hour later than planned"
+          ],
+          "answer": 1,
+          "explain": "1 p.m. is one hour before 2 p.m."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "DRAMA CLUB\n\nWe are looking for new members!\n\nYou must be over 11 years old.\n\nCall Mr Dean on 555-2130",
+          "question": "",
+          "options": [
+            "A nine-year-old can't join the club.",
+            "The club is only for 11-year-olds.",
+            "The club has too many members."
+          ],
+          "answer": 0,
+          "explain": "over 11 = older than 11, so nine is too young."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Nathan,\n\nI'll be home late tonight. It's going to be very cold, so please can you turn the heating on?\n\nDad",
+          "question": "Why did Dad write this message?",
+          "options": [
+            "to tell Nathan to come home",
+            "to ask Nathan to do something",
+            "to say that he's cold"
+          ],
+          "answer": 1,
+          "explain": "please can you …? = asking him to do something."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My family's car",
+          "textId": "g5",
+          "text": "A Hugo\nOur car is very small and electric. It's great in the city, because you can park for free! But it's only good for short journeys. Dad takes the train when he goes far.\n\nB Edie\nThere are seven of us, so we need a big car! There's plenty of room for our bags. I love long trips, because I can watch films in the back.\n\nC Percy\nMum's sports car is red and very fast! There are only two seats, so my sister and I can't go in it together. It uses a lot of petrol, too.",
+          "question": "Whose car is expensive to run?",
+          "options": [
+            "Hugo",
+            "Edie",
+            "Percy"
+          ],
+          "answer": 2,
+          "explain": "uses a lot of petrol = expensive to run."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My family's car",
+          "textId": "g5",
+          "text": "A Hugo\nOur car is very small and electric. It's great in the city, because you can park for free! But it's only good for short journeys. Dad takes the train when he goes far.\n\nB Edie\nThere are seven of us, so we need a big car! There's plenty of room for our bags. I love long trips, because I can watch films in the back.\n\nC Percy\nMum's sports car is red and very fast! There are only two seats, so my sister and I can't go in it together. It uses a lot of petrol, too.",
+          "question": "Whose car is good for a large family?",
+          "options": [
+            "Hugo",
+            "Edie",
+            "Percy"
+          ],
+          "answer": 1,
+          "explain": "There are seven of them, and it's a big car."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My family's car",
+          "textId": "g5",
+          "text": "A Hugo\nOur car is very small and electric. It's great in the city, because you can park for free! But it's only good for short journeys. Dad takes the train when he goes far.\n\nB Edie\nThere are seven of us, so we need a big car! There's plenty of room for our bags. I love long trips, because I can watch films in the back.\n\nC Percy\nMum's sports car is red and very fast! There are only two seats, so my sister and I can't go in it together. It uses a lot of petrol, too.",
+          "question": "Whose car isn't good for long trips?",
+          "options": [
+            "Hugo",
+            "Edie",
+            "Percy"
+          ],
+          "answer": 0,
+          "explain": "only good for short journeys = not good for long trips."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My phone was always in my hand,” says Lexi. “I kept it near me at night, so I could answer texts around the clock. I was always tired, and my hands hurt! I didn't do my homework, and I was sad when my friends took a long time to answer. Then Mum gave me an idea. Now I turn off my phone at eight every evening. I talk to my family instead of texting, and I sleep really well!”",
+          "question": "What problem did Lexi have?",
+          "options": [
+            "Her phone was broken.",
+            "She had no friends.",
+            "Her hands hurt."
+          ],
+          "answer": 2,
+          "explain": "I was always tired, and my hands hurt."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My phone was always in my hand,” says Lexi. “I kept it near me at night, so I could answer texts around the clock. I was always tired, and my hands hurt! I didn't do my homework, and I was sad when my friends took a long time to answer. Then Mum gave me an idea. Now I turn off my phone at eight every evening. I talk to my family instead of texting, and I sleep really well!”",
+          "question": "When did Lexi feel sad?",
+          "options": [
+            "when she turned off her phone",
+            "when she had to wait for an answer",
+            "when she talked to her family"
+          ],
+          "answer": 1,
+          "explain": "my friends took a long time to answer = she had to wait."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My phone was always in my hand,” says Lexi. “I kept it near me at night, so I could answer texts around the clock. I was always tired, and my hands hurt! I didn't do my homework, and I was sad when my friends took a long time to answer. Then Mum gave me an idea. Now I turn off my phone at eight every evening. I talk to my family instead of texting, and I sleep really well!”",
+          "question": "What does Lexi do now?",
+          "options": [
+            "She stops using her phone in the evening.",
+            "She sends more texts.",
+            "She sleeps with her phone."
+          ],
+          "answer": 0,
+          "explain": "turn off my phone at eight every evening = stop using it."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "Teenagers ______ a lot of time on their phones.",
+          "options": [
+            "spend",
+            "give",
+            "offer"
+          ],
+          "answer": 0,
+          "explain": "spend – spend time on sth."
+        },
+        {
+          "num": 2,
+          "question": "Phones in 1990 were not as ______ as phones today.",
+          "options": [
+            "informed",
+            "improved",
+            "advanced"
+          ],
+          "answer": 2,
+          "explain": "advanced – advanced = new and very clever."
+        },
+        {
+          "num": 3,
+          "question": "Shopping online ______ time and money.",
+          "options": [
+            "shares",
+            "saves",
+            "serves"
+          ],
+          "answer": 1,
+          "explain": "saves – save time = do it faster."
+        },
+        {
+          "num": 4,
+          "question": "I was ill. That's ______ I didn't come to school.",
+          "options": [
+            "why",
+            "how",
+            "where"
+          ],
+          "answer": 0,
+          "explain": "why – That's why … = this is the reason."
+        },
+        {
+          "num": 5,
+          "question": "My grandparents live very close ______ our school.",
+          "options": [
+            "over",
+            "after",
+            "to"
+          ],
+          "answer": 2,
+          "explain": "to – close to = near."
+        },
+        {
+          "num": 6,
+          "question": "My teacher ______ me to understand maths.",
+          "options": [
+            "makes",
+            "helps",
+            "keeps"
+          ],
+          "answer": 1,
+          "explain": "helps – help sb to do sth. Make has no to: make me laugh."
+        },
+        {
+          "num": 7,
+          "question": "I love to ______ with my friends after school.",
+          "options": [
+            "say",
+            "chat",
+            "tell"
+          ],
+          "answer": 1,
+          "explain": "chat – chat with sb = talk in a friendly way."
+        },
+        {
+          "num": 8,
+          "question": "I ______ you a text last night. Did you get it?",
+          "options": [
+            "sent",
+            "said",
+            "spoke"
+          ],
+          "answer": 0,
+          "explain": "sent – send sb a text."
+        },
+        {
+          "num": 9,
+          "question": "In the ______, people wrote letters to their friends.",
+          "options": [
+            "last",
+            "before",
+            "past"
+          ],
+          "answer": 2,
+          "explain": "past – in the past = a long time ago."
+        },
+        {
+          "num": 10,
+          "question": "The house was empty. There was ______ at home.",
+          "options": [
+            "anybody",
+            "nobody",
+            "somebody"
+          ],
+          "answer": 1,
+          "explain": "nobody – nobody = no people."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Simon,",
+        "How {{1}} you? It's my birthday {{2}} Sunday, and I've decided {{3}} have a party! I'm inviting all my friends, and you know some of {{4}} already. {{5}} you like to come, too?",
+        "My dad will make the food. He's very good {{6}} cooking! My house is next to the park, and it's {{7}} a blue front door. {{8}} you bring some music with {{9}}? I really hope you {{10}} come!",
+        "Lorna"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "are",
+          "explain": "How are you?"
+        },
+        {
+          "num": 2,
+          "answer": "on",
+          "altAnswers": [
+            "this",
+            "next"
+          ],
+          "explain": "on + a day; we can also say this Sunday"
+        },
+        {
+          "num": 3,
+          "answer": "to",
+          "explain": "decide to do sth"
+        },
+        {
+          "num": 4,
+          "answer": "them",
+          "explain": "them = my friends"
+        },
+        {
+          "num": 5,
+          "answer": "Would",
+          "explain": "Would you like to …? Capital W: it starts the sentence."
+        },
+        {
+          "num": 6,
+          "answer": "at",
+          "explain": "good at + -ing"
+        },
+        {
+          "num": 7,
+          "answer": "got",
+          "explain": "it's got = it has"
+        },
+        {
+          "num": 8,
+          "answer": "Can",
+          "altAnswers": [
+            "Could",
+            "Will",
+            "Would"
+          ],
+          "explain": "asking sb to do sth"
+        },
+        {
+          "num": 9,
+          "answer": "you",
+          "explain": "bring sth with you"
+        },
+        {
+          "num": 10,
+          "answer": "can",
+          "explain": "I hope you can come"
+        }
+      ]
+    }
+  ]
+}

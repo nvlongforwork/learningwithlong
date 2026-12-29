@@ -127,7 +127,12 @@ const materialsData = [
             { id: 'succeed-test-5', name: 'Succeed - Test 5' },
             { id: 'succeed-test-6', name: 'Succeed - Test 6' },
             { id: 'succeed-test-7', name: 'Succeed - Test 7' },
-            { id: 'succeed-test-8', name: 'Succeed - Test 8' }
+            { id: 'succeed-test-8', name: 'Succeed - Test 8' },
+            { id: 'simply-test-1', name: 'Simply - Test 1' },
+            { id: 'simply-test-2', name: 'Simply - Test 2' },
+            { id: 'simply-test-3', name: 'Simply - Test 3' },
+            { id: 'simply-test-4', name: 'Simply - Test 4' },
+            { id: 'simply-test-5', name: 'Simply - Test 5' }
         ]},
         { id: 'gap-filling', name: 'Listening Dictation', subfolders: [
             { id: 'test-1', name: 'KFS - Test 1' },

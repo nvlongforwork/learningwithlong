@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "Simply - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Can I **borrow your bicycle** tomorrow?",
+            "t": "I need a bike for one day.",
+            "qnum": "1A",
+            "explain": "borrow = use sth and then give it back."
+          },
+          {
+            "id": 2,
+            "q": "Visitors must **see the receptionist**.",
+            "t": "Say why you are at the school.",
+            "qnum": "2B",
+            "explain": "You tell the receptionist what you are doing there."
+          },
+          {
+            "id": 3,
+            "q": "**Let me know** if you want to come.",
+            "t": "Please tell me yes or no.",
+            "qnum": "3C",
+            "explain": "let me know = tell me."
+          },
+          {
+            "id": 4,
+            "q": "**Turn off** your phones before class.",
+            "t": "You can't use them in the lesson.",
+            "qnum": "4B",
+            "explain": "turn off = stop it working."
+          },
+          {
+            "id": 5,
+            "q": "The course will **run for four weeks**.",
+            "t": "It goes on for about a month.",
+            "qnum": "5A",
+            "explain": "four weeks = about a month."
+          },
+          {
+            "id": 6,
+            "q": "**They are very dangerous** animals.",
+            "t": "You can get hurt if you touch them.",
+            "qnum": "6C",
+            "explain": "dangerous is the opposite of safe."
+          },
+          {
+            "id": 7,
+            "q": "If the gate is closed, **ring the bell**.",
+            "t": "Do this when you can't get in.",
+            "qnum": "Text",
+            "explain": "closed = you can't go in."
+          },
+          {
+            "id": 8,
+            "q": "**Always stay with your teacher**.",
+            "t": "Don't go off alone.",
+            "qnum": "Text",
+            "explain": "stay with sb = not go away from them."
+          },
+          {
+            "id": 9,
+            "q": "I **left my bike** at my uncle's house.",
+            "t": "It isn't here with me now.",
+            "qnum": "Text",
+            "explain": "leave sth somewhere = not take it with you."
+          },
+          {
+            "id": 10,
+            "q": "**All students** of both years are welcome.",
+            "t": "Everyone in the school can come.",
+            "qnum": "Text",
+            "explain": "both years = first-year and second-year students."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It **rains a lot** there.",
+            "t": "I might need an umbrella.",
+            "qnum": "7C",
+            "explain": "You use an umbrella in the rain."
+          },
+          {
+            "id": 12,
+            "q": "Blue is **my favourite colour**.",
+            "t": "I like it more than any other.",
+            "qnum": "8A",
+            "explain": "favourite = you like it most."
+          },
+          {
+            "id": 13,
+            "q": "It will be **very cold all the time**.",
+            "t": "I'll need warm clothes in the day, too.",
+            "qnum": "9B",
+            "explain": "all the time = in the day and at night."
+          },
+          {
+            "id": 14,
+            "q": "I'll stay near **the forests in Germany**.",
+            "t": "I have to take my passport.",
+            "qnum": "10C",
+            "explain": "You need a passport when you visit another country."
+          },
+          {
+            "id": 15,
+            "q": "You can sometimes **see dolphins** there.",
+            "t": "I might watch some sea animals.",
+            "qnum": "11A",
+            "explain": "Dolphins live in the sea."
+          },
+          {
+            "id": 16,
+            "q": "It's **the first time** I go on an airplane.",
+            "t": "I've never flown before.",
+            "qnum": "12C",
+            "explain": "the first time = never before."
+          },
+          {
+            "id": 17,
+            "q": "I'm going **with my uncle and aunt**.",
+            "t": "My dad isn't coming with me.",
+            "qnum": "13B",
+            "explain": "with my uncle and aunt = not with my parents."
+          },
+          {
+            "id": 18,
+            "q": "There **will be a lot of snow**.",
+            "t": "Everything will be white.",
+            "qnum": "Text",
+            "explain": "Snow is white."
+          },
+          {
+            "id": 19,
+            "q": "We'll go there **two hours before** the flight.",
+            "t": "We want to arrive early.",
+            "qnum": "Text",
+            "explain": "two hours before = early."
+          },
+          {
+            "id": 20,
+            "q": "It sometimes **gets cold at night**.",
+            "t": "The evenings aren't always warm.",
+            "qnum": "Text",
+            "explain": "cold is the opposite of warm."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "**Twice a year**, there are big rainstorms.",
+            "t": "This happens every six months.",
+            "qnum": "14B",
+            "explain": "A year has twelve months, so twice a year = every six months."
+          },
+          {
+            "id": 22,
+            "q": "Many people have **no electricity**.",
+            "t": "They can't use a lamp or a computer.",
+            "qnum": "15C",
+            "explain": "Lamps and computers need electricity."
+          },
+          {
+            "id": 23,
+            "q": "They built **health centres** on the water.",
+            "t": "People can see a doctor there.",
+            "qnum": "16A",
+            "explain": "A doctor works at a health centre."
+          },
+          {
+            "id": 24,
+            "q": "Each boat has a **computer with internet**.",
+            "t": "Children can find information online.",
+            "qnum": "17C",
+            "explain": "online = on the internet."
+          },
+          {
+            "id": 25,
+            "q": "These schools are **a little different**.",
+            "t": "They're very unusual.",
+            "qnum": "18B",
+            "explain": "different from others = unusual."
+          },
+          {
+            "id": 26,
+            "q": "**At first I didn't like it** here.",
+            "t": "I wasn't happy in the beginning.",
+            "qnum": "Text",
+            "explain": "at first = in the beginning."
+          },
+          {
+            "id": 27,
+            "q": "I **missed all my school friends**.",
+            "t": "I was sad because they were far away.",
+            "qnum": "Text",
+            "explain": "miss sb = be sad because they aren't with you."
+          },
+          {
+            "id": 28,
+            "q": "They thought of **a brilliant idea**.",
+            "t": "It was a very clever plan.",
+            "qnum": "Text",
+            "explain": "brilliant = very, very good."
+          },
+          {
+            "id": 29,
+            "q": "When others close, they **are still open**.",
+            "t": "You can go there all the time.",
+            "qnum": "Text",
+            "explain": "still = now, as before."
+          },
+          {
+            "id": 30,
+            "q": "They **pick up their students** by the river.",
+            "t": "The boat collects the children.",
+            "qnum": "Text",
+            "explain": "pick up = collect."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "We have exams twice a year.",
+          "b": "We have exams every month.",
+          "answer": "D",
+          "explain": "twice a year = two times in twelve months."
+        },
+        {
+          "num": 2,
+          "a": "The course runs for two months.",
+          "b": "The course goes on for about eight weeks.",
+          "answer": "S",
+          "explain": "two months = about eight weeks."
+        },
+        {
+          "num": 3,
+          "a": "It will be very cold all the time.",
+          "b": "The evenings will be cold, but the days will be hot.",
+          "answer": "D",
+          "explain": "all the time = in the day and at night."
+        },
+        {
+          "num": 4,
+          "a": "Please turn off your phone before the film.",
+          "b": "You can use your phone during the film.",
+          "answer": "D",
+          "explain": "turn off = stop it working."
+        },
+        {
+          "num": 5,
+          "a": "All visitors must see the receptionist.",
+          "b": "Visitors can go straight to the classrooms.",
+          "answer": "D",
+          "explain": "must see the receptionist = go there first."
+        },
+        {
+          "num": 6,
+          "a": "This is the first time I've seen the sea.",
+          "b": "I've never seen the sea before.",
+          "answer": "S",
+          "explain": "the first time = never before."
+        },
+        {
+          "num": 7,
+          "a": "Let me know if you want to come.",
+          "b": "Tell me if you'd like to come.",
+          "answer": "S",
+          "explain": "let me know = tell me."
+        },
+        {
+          "num": 8,
+          "a": "I miss my old friends.",
+          "b": "I'm sad because I can't see my old friends.",
+          "answer": "S",
+          "explain": "miss sb = be sad because they aren't with you."
+        },
+        {
+          "num": 9,
+          "a": "At first, I didn't like my new school.",
+          "b": "I liked my new school from the first day.",
+          "answer": "D",
+          "explain": "at first = in the beginning."
+        },
+        {
+          "num": 10,
+          "a": "Green is my favourite colour.",
+          "b": "I like green more than any other colour.",
+          "answer": "S",
+          "explain": "favourite = you like it most."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Theo,\n\nCan I borrow your football boots for the match tomorrow? I left mine at my grandma's house!\n\nJude",
+          "question": "Jude needs",
+          "options": [
+            "to visit his grandma tomorrow.",
+            "some football boots for tomorrow.",
+            "Theo to play in the match."
+          ],
+          "answer": 1,
+          "explain": "borrow your football boots = he needs some boots."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "CITY LIBRARY\n\nTurn off your phone before you go into the reading room.\n\nNoisy visitors must leave.",
+          "question": "",
+          "options": [
+            "You can't use your phone in the reading room.",
+            "You must give your phone to the staff.",
+            "You can only talk quietly on your phone."
+          ],
+          "answer": 0,
+          "explain": "turn off your phone = you can't use it."
+        },
+        {
+          "num": 3,
+          "textType": "Email",
+          "text": "Hi Naomi,\n\nSome of us are having lunch at the new café on Sunday. Would you like to join us? I have to book a table, so please let me know.\n\nFaith",
+          "question": "What should Naomi do?",
+          "options": [
+            "book a table for lunch",
+            "tell Faith about the new café",
+            "tell Faith if she wants to come"
+          ],
+          "answer": 2,
+          "explain": "let me know = tell me if you want to come. Faith will book the table."
+        },
+        {
+          "num": 4,
+          "textType": "Poster",
+          "text": "DANCE CLASS\n\nStarts Monday 3rd May at 5 p.m., for three weeks\n\nBeginners welcome! Cost: £20",
+          "question": "",
+          "options": [
+            "You can join even if you've never danced before.",
+            "There are three classes a week.",
+            "You must be a good dancer."
+          ],
+          "answer": 0,
+          "explain": "beginners welcome = people who are just starting can come. For three weeks = not three times a week."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My next holiday",
+          "textId": "g5",
+          "text": "A Harriet\nI'm going to Canada with my mum. I've never been on a plane before, so I'm very excited! It often rains there in summer, so I'll take my umbrella.\n\nB Louis\nI'm going to a farm with my grandparents, because my parents have to work. It will be cold all day, so I'm taking my gloves. I'll help with the cows!\n\nC Esme\nI'm going to an island with my family. It will be hot, but the evenings can be cool. You can see dolphins from the beach, so I'll take my camera!",
+          "question": "Who is flying for the first time?",
+          "options": [
+            "Harriet",
+            "Louis",
+            "Esme"
+          ],
+          "answer": 0,
+          "explain": "never been on a plane before = the first time."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My next holiday",
+          "textId": "g5",
+          "text": "A Harriet\nI'm going to Canada with my mum. I've never been on a plane before, so I'm very excited! It often rains there in summer, so I'll take my umbrella.\n\nB Louis\nI'm going to a farm with my grandparents, because my parents have to work. It will be cold all day, so I'm taking my gloves. I'll help with the cows!\n\nC Esme\nI'm going to an island with my family. It will be hot, but the evenings can be cool. You can see dolphins from the beach, so I'll take my camera!",
+          "question": "Who might see some sea animals?",
+          "options": [
+            "Harriet",
+            "Louis",
+            "Esme"
+          ],
+          "answer": 2,
+          "explain": "see dolphins = see some sea animals."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My next holiday",
+          "textId": "g5",
+          "text": "A Harriet\nI'm going to Canada with my mum. I've never been on a plane before, so I'm very excited! It often rains there in summer, so I'll take my umbrella.\n\nB Louis\nI'm going to a farm with my grandparents, because my parents have to work. It will be cold all day, so I'm taking my gloves. I'll help with the cows!\n\nC Esme\nI'm going to an island with my family. It will be hot, but the evenings can be cool. You can see dolphins from the beach, so I'll take my camera!",
+          "question": "Who is going on holiday without his or her parents?",
+          "options": [
+            "Harriet",
+            "Louis",
+            "Esme"
+          ],
+          "answer": 1,
+          "explain": "my parents have to work = they aren't coming."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Two years ago, we moved to a small island in Scotland,” says Callie. “At first I didn't like it, because I missed my friends. My school is a little different: it has only nine students, and we go there by boat! The boat picks us up every morning and takes us home after lessons. Twice a year, there are big storms, and the boat can't go out. Then we have our lessons online.”",
+          "question": "How did Callie feel when she first moved?",
+          "options": [
+            "excited",
+            "sad",
+            "afraid"
+          ],
+          "answer": 1,
+          "explain": "I didn't like it, I missed my friends = sad."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Two years ago, we moved to a small island in Scotland,” says Callie. “At first I didn't like it, because I missed my friends. My school is a little different: it has only nine students, and we go there by boat! The boat picks us up every morning and takes us home after lessons. Twice a year, there are big storms, and the boat can't go out. Then we have our lessons online.”",
+          "question": "How do the students get to school?",
+          "options": [
+            "on a boat",
+            "on a bus",
+            "on foot"
+          ],
+          "answer": 0,
+          "explain": "The boat picks us up every morning."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Two years ago, we moved to a small island in Scotland,” says Callie. “At first I didn't like it, because I missed my friends. My school is a little different: it has only nine students, and we go there by boat! The boat picks us up every morning and takes us home after lessons. Twice a year, there are big storms, and the boat can't go out. Then we have our lessons online.”",
+          "question": "What happens every six months?",
+          "options": [
+            "The school closes for cleaning.",
+            "New students come to the school.",
+            "The weather gets very bad."
+          ],
+          "answer": 2,
+          "explain": "twice a year = every six months; big storms = very bad weather."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "Fashions change all the ______.",
+          "options": [
+            "time",
+            "hour",
+            "minute"
+          ],
+          "answer": 0,
+          "explain": "time – all the time = always, again and again."
+        },
+        {
+          "num": 2,
+          "question": "It was cold, so I ______ my baby sister in warm clothes.",
+          "options": [
+            "wore",
+            "dressed",
+            "filled"
+          ],
+          "answer": 1,
+          "explain": "dressed – dress sb in sth = put these clothes on them."
+        },
+        {
+          "num": 3,
+          "question": "My parents ______ me to go to the party. I was so happy!",
+          "options": [
+            "gave",
+            "offered",
+            "allowed"
+          ],
+          "answer": 2,
+          "explain": "allowed – allow sb to do sth = say they can do it."
+        },
+        {
+          "num": 4,
+          "question": "We left the house at eight, and it started to rain ______ after.",
+          "options": [
+            "even",
+            "soon",
+            "yet"
+          ],
+          "answer": 1,
+          "explain": "soon – soon after = a short time later."
+        },
+        {
+          "num": 5,
+          "question": "My aunt ______ lots of photos at the party.",
+          "options": [
+            "put",
+            "took",
+            "caught"
+          ],
+          "answer": 1,
+          "explain": "took – take photos."
+        },
+        {
+          "num": 6,
+          "question": "I ______ trousers to skirts, because they're warmer.",
+          "options": [
+            "think",
+            "hope",
+            "prefer"
+          ],
+          "answer": 2,
+          "explain": "prefer – prefer A to B = like A more than B."
+        },
+        {
+          "num": 7,
+          "question": "He had a big party ______ he was eight.",
+          "options": [
+            "when",
+            "what",
+            "who"
+          ],
+          "answer": 0,
+          "explain": "when – when I was eight = at that age."
+        },
+        {
+          "num": 8,
+          "question": "These shoes are too small now. His feet are ______ fast.",
+          "options": [
+            "building",
+            "raising",
+            "growing"
+          ],
+          "answer": 2,
+          "explain": "growing – grow = get bigger."
+        },
+        {
+          "num": 9,
+          "question": "Long dresses are in ______ again this year.",
+          "options": [
+            "clothes",
+            "fashion",
+            "size"
+          ],
+          "answer": 1,
+          "explain": "fashion – in fashion = popular at the moment."
+        },
+        {
+          "num": 10,
+          "question": "You don't ______ to wear a tie at our school.",
+          "options": [
+            "must",
+            "have",
+            "should"
+          ],
+          "answer": 1,
+          "explain": "have – not have to do sth = you can do it, but it isn't a rule."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Gemma,",
+        "Yesterday I went {{1}} a great trip with my class! We went to Oxford {{2}} train, and we saw so {{3}} interesting things. First, we visited a museum which {{4}} very old. {{5}} you like museums? I love {{6}}!",
+        "Then we {{7}} lunch in a park. It was the {{8}} sandwich I've ever eaten! After lunch, we went {{9}}, and I bought a present for my mum. {{10}} a lovely day!",
+        "See you soon, Hazel"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "on",
+          "explain": "go on a trip"
+        },
+        {
+          "num": 2,
+          "answer": "by",
+          "explain": "by train, by bus, by car"
+        },
+        {
+          "num": 3,
+          "answer": "many",
+          "explain": "so many + a plural noun"
+        },
+        {
+          "num": 4,
+          "answer": "was",
+          "explain": "a museum = it; yesterday = past"
+        },
+        {
+          "num": 5,
+          "answer": "Do",
+          "explain": "Do you like …? Capital D: it starts the sentence."
+        },
+        {
+          "num": 6,
+          "answer": "them",
+          "explain": "them = museums"
+        },
+        {
+          "num": 7,
+          "answer": "had",
+          "altAnswers": [
+            "ate"
+          ],
+          "explain": "have lunch; yesterday = past"
+        },
+        {
+          "num": 8,
+          "answer": "best",
+          "explain": "the best … I've ever eaten"
+        },
+        {
+          "num": 9,
+          "answer": "shopping",
+          "explain": "go shopping"
+        },
+        {
+          "num": 10,
+          "answer": "What",
+          "explain": "What a lovely day! = It was a very nice day."
+        }
+      ]
+    }
+  ]
+}

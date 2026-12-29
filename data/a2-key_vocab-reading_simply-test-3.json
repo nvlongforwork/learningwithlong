@@ -1,0 +1,652 @@
+{
+  "type": "vocab-sequence",
+  "title": "Simply - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Show time: **Saturday and Sunday**, 7 p.m.",
+            "t": "It's on two days of the week.",
+            "qnum": "1B",
+            "explain": "Saturday and Sunday = two days."
+          },
+          {
+            "id": 2,
+            "q": "**Do you want to sit together** on the bus?",
+            "t": "We're both going on the school trip.",
+            "qnum": "2B",
+            "explain": "They can sit together because they are both going."
+          },
+          {
+            "id": 3,
+            "q": "Mondays: **closed all day**.",
+            "t": "You can visit on the other six days.",
+            "qnum": "3A",
+            "explain": "seven days without Monday = six days."
+          },
+          {
+            "id": 4,
+            "q": "There'll be **a delay of twenty minutes**.",
+            "t": "Students will arrive later than usual.",
+            "qnum": "4A",
+            "explain": "delay = when something is late."
+          },
+          {
+            "id": 5,
+            "q": "**Can I ride your new bike**?",
+            "t": "I'd like to use it, please.",
+            "qnum": "5C",
+            "explain": "Can I …? = asking if it is OK."
+          },
+          {
+            "id": 6,
+            "q": "Ask for **the children's menu**.",
+            "t": "There's special food for kids.",
+            "qnum": "6B",
+            "explain": "menu = a list of the food you can order."
+          },
+          {
+            "id": 7,
+            "q": "Children **must be with an adult**.",
+            "t": "They can't come here alone.",
+            "qnum": "Text",
+            "explain": "with an adult = not alone."
+          },
+          {
+            "id": 8,
+            "q": "**Half-price tickets for children**!",
+            "t": "Young people pay less.",
+            "qnum": "Text",
+            "explain": "half-price = you pay less."
+          },
+          {
+            "id": 9,
+            "q": "I'm **not sure yet**.",
+            "t": "I don't know at the moment.",
+            "qnum": "Text",
+            "explain": "not sure = not know."
+          },
+          {
+            "id": 10,
+            "q": "**Buy tickets now**!",
+            "t": "Don't wait! Get them today.",
+            "qnum": "Text",
+            "explain": "now = today, without waiting."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I **want to buy** a bookshelf.",
+            "t": "I don't have one at the moment.",
+            "qnum": "7B",
+            "explain": "He wants to buy one, so he hasn't got one."
+          },
+          {
+            "id": 12,
+            "q": "There's **no room to put a car** in it.",
+            "t": "Our garage is too full.",
+            "qnum": "8C",
+            "explain": "no room = no space, too full."
+          },
+          {
+            "id": 13,
+            "q": "I live **in a small village**.",
+            "t": "My house is in the countryside.",
+            "qnum": "9B",
+            "explain": "A village is in the countryside, not in a city."
+          },
+          {
+            "id": 14,
+            "q": "One bedroom is for **any guests**.",
+            "t": "Visitors can sleep in our house.",
+            "qnum": "10A",
+            "explain": "guest = visitor."
+          },
+          {
+            "id": 15,
+            "q": "We've also got **a second fridge**.",
+            "t": "There are two of these in my house.",
+            "qnum": "11C",
+            "explain": "a second one = one more, so two."
+          },
+          {
+            "id": 16,
+            "q": "My parents park **both their cars** there.",
+            "t": "Our garage is the biggest.",
+            "qnum": "12A",
+            "explain": "both = two. The other garages have room for one car or for no car."
+          },
+          {
+            "id": 17,
+            "q": "I live with **my brother** and my parents.",
+            "t": "There are four people in my home.",
+            "qnum": "13A",
+            "explain": "two parents + brother + me = four."
+          },
+          {
+            "id": 18,
+            "q": "It's **a five-minute walk** to the centre.",
+            "t": "You can go there on foot.",
+            "qnum": "Text",
+            "explain": "walk = go on foot."
+          },
+          {
+            "id": 19,
+            "q": "My uncle is **painting it white**.",
+            "t": "The gate won't be blue any more.",
+            "qnum": "Text",
+            "explain": "The gate was blue before."
+          },
+          {
+            "id": 20,
+            "q": "The shelf is **in the living room**.",
+            "t": "It's in the place where we watch TV.",
+            "qnum": "Text",
+            "explain": "People sit and watch TV in the living room."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "There is **plastic everywhere**.",
+            "t": "It's in the sea, in rivers and on land.",
+            "qnum": "14B",
+            "explain": "everywhere = in all places."
+          },
+          {
+            "id": 22,
+            "q": "They're **too lazy** to use the bins.",
+            "t": "Some tourists aren't careful.",
+            "qnum": "15A",
+            "explain": "lazy = you don't want to do any work."
+          },
+          {
+            "id": 23,
+            "q": "People **feed it with plastic bottles**.",
+            "t": "This unusual fish eats rubbish.",
+            "qnum": "16C",
+            "explain": "The fish is an unusual way to keep the beach clean."
+          },
+          {
+            "id": 24,
+            "q": "It **looks like a piece of art**, but it works.",
+            "t": "It's beautiful and useful.",
+            "qnum": "17B",
+            "explain": "art = beautiful; it works = useful."
+          },
+          {
+            "id": 25,
+            "q": "**Why isn't there a Goby** on every beach?",
+            "t": "Let's stop people leaving rubbish.",
+            "qnum": "18C",
+            "explain": "The writer wants more beaches to do this."
+          },
+          {
+            "id": 26,
+            "q": "The problem is **getting worse and worse**.",
+            "t": "It isn't getting better.",
+            "qnum": "Text",
+            "explain": "worse is the opposite of better."
+          },
+          {
+            "id": 27,
+            "q": "There's **no rubbish there at all**.",
+            "t": "You won't find anything dirty.",
+            "qnum": "Text",
+            "explain": "no … at all = not even a little."
+          },
+          {
+            "id": 28,
+            "q": "It **saves a lot of money**.",
+            "t": "People don't have to pay so much.",
+            "qnum": "Text",
+            "explain": "save money = not spend it."
+          },
+          {
+            "id": 29,
+            "q": "**When it is full**, it is emptied.",
+            "t": "Then they take everything out.",
+            "qnum": "Text",
+            "explain": "empty is the opposite of full."
+          },
+          {
+            "id": 30,
+            "q": "They **decided to do something** about it.",
+            "t": "They wanted to help with the problem.",
+            "qnum": "Text",
+            "explain": "do something about a problem = try to stop it."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I'm not sure yet if I can come.",
+          "b": "I don't know yet if I can come.",
+          "answer": "S",
+          "explain": "not sure = not know."
+        },
+        {
+          "num": 2,
+          "a": "The zoo is closed on Mondays.",
+          "b": "The zoo is open seven days a week.",
+          "answer": "D",
+          "explain": "closed on Mondays = open six days a week."
+        },
+        {
+          "num": 3,
+          "a": "My sister is too lazy to clean her room.",
+          "b": "My sister works hard to keep her room clean.",
+          "answer": "D",
+          "explain": "lazy = you don't want to do any work."
+        },
+        {
+          "num": 4,
+          "a": "There's no room for the car in our garage.",
+          "b": "Our garage is too full for a car.",
+          "answer": "S",
+          "explain": "no room = no space."
+        },
+        {
+          "num": 5,
+          "a": "There will be a delay of thirty minutes.",
+          "b": "The train will be half an hour late.",
+          "answer": "S",
+          "explain": "delay = when something is late."
+        },
+        {
+          "num": 6,
+          "a": "Children must be with an adult.",
+          "b": "Children can visit on their own.",
+          "answer": "D",
+          "explain": "with an adult = not on their own."
+        },
+        {
+          "num": 7,
+          "a": "The noise is getting worse.",
+          "b": "The noise is getting better.",
+          "answer": "D",
+          "explain": "worse is the opposite of better."
+        },
+        {
+          "num": 8,
+          "a": "We live in a small village.",
+          "b": "We live in a big city.",
+          "answer": "D",
+          "explain": "A village is much smaller than a city."
+        },
+        {
+          "num": 9,
+          "a": "There's no rubbish on the beach at all.",
+          "b": "The beach is clean.",
+          "answer": "S",
+          "explain": "no rubbish at all = clean."
+        },
+        {
+          "num": 10,
+          "a": "We have a room for guests.",
+          "b": "Visitors can sleep at our house.",
+          "answer": "S",
+          "explain": "guests = visitors."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "AMAZING MAGIC SHOW\n\nFriday and Saturday, 6 p.m.\n\nHalf-price tickets for children under 12!",
+          "question": "",
+          "options": [
+            "All the tickets are half price.",
+            "You can see the show on two days.",
+            "Children can't see the show."
+          ],
+          "answer": 1,
+          "explain": "Friday and Saturday = two days."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "RIVER BOATS\n\nOpen 10 a.m. to 4 p.m.\n\nTuesdays: closed all day\n\nChildren must be with an adult.",
+          "question": "",
+          "options": [
+            "There are boats on six days of the week.",
+            "Children can go alone.",
+            "The boats are only for adults."
+          ],
+          "answer": 0,
+          "explain": "closed on Tuesdays = open on the other six days."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Hi Robbie,\n\nWhen are you getting your new skateboard? This week or next week? Can I try it when you get it?\n\nDrew",
+          "question": "Why did Drew write this message?",
+          "options": [
+            "to tell Robbie about his skateboard",
+            "to invite Robbie to the park",
+            "to ask if he can use something"
+          ],
+          "answer": 2,
+          "explain": "Can I try it? = asking if he can use it."
+        },
+        {
+          "num": 4,
+          "textType": "Sign",
+          "text": "RIVER CAFÉ\n\nAsk for our children's menu!\n\nEvery child gets a free ice cream with their meal.",
+          "question": "",
+          "options": [
+            "Children can eat for free.",
+            "There are special meals for children.",
+            "Adults get a free ice cream."
+          ],
+          "answer": 1,
+          "explain": "the children's menu = special meals for children. Only the ice cream is free."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My home",
+          "textId": "g5",
+          "text": "A Keira\nI live in a flat in the city with my parents, my grandma and my two sisters. It's always noisy! There's no garage, so my dad parks his car in the street.\n\nB Tobias\nI live with my mum in a small village. We have a garage, but there's no room for our car in it! It's full of old bikes and boxes.\n\nC Nell\nMy parents and I live near the station. It's a five-minute walk. We have a room for guests, because my cousins often stay with us. It's fun!",
+          "question": "Who has a room for visitors?",
+          "options": [
+            "Keira",
+            "Tobias",
+            "Nell"
+          ],
+          "answer": 2,
+          "explain": "a room for guests = a room for visitors."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My home",
+          "textId": "g5",
+          "text": "A Keira\nI live in a flat in the city with my parents, my grandma and my two sisters. It's always noisy! There's no garage, so my dad parks his car in the street.\n\nB Tobias\nI live with my mum in a small village. We have a garage, but there's no room for our car in it! It's full of old bikes and boxes.\n\nC Nell\nMy parents and I live near the station. It's a five-minute walk. We have a room for guests, because my cousins often stay with us. It's fun!",
+          "question": "Who lives in the countryside?",
+          "options": [
+            "Keira",
+            "Tobias",
+            "Nell"
+          ],
+          "answer": 1,
+          "explain": "in a small village = in the countryside."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My home",
+          "textId": "g5",
+          "text": "A Keira\nI live in a flat in the city with my parents, my grandma and my two sisters. It's always noisy! There's no garage, so my dad parks his car in the street.\n\nB Tobias\nI live with my mum in a small village. We have a garage, but there's no room for our car in it! It's full of old bikes and boxes.\n\nC Nell\nMy parents and I live near the station. It's a five-minute walk. We have a room for guests, because my cousins often stay with us. It's fun!",
+          "question": "Who lives with the most people?",
+          "options": [
+            "Keira",
+            "Tobias",
+            "Nell"
+          ],
+          "answer": 0,
+          "explain": "parents, grandma and two sisters = five people."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“There was rubbish everywhere in our park,” says Jenna. “Some people were too lazy to use the bins, and the problem was getting worse. So our art club decided to do something. We made a huge green frog with a big open mouth. The sign says: ‘I'm hungry! Feed me!' Children love feeding it with paper and bottles. Now there's no rubbish in the park at all. The frog looks beautiful, too. I think every park needs one!”",
+          "question": "What does Jenna say about some people?",
+          "options": [
+            "They were too busy.",
+            "They weren't careful with their rubbish.",
+            "They didn't like the park."
+          ],
+          "answer": 1,
+          "explain": "too lazy to use the bins = not careful with their rubbish."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“There was rubbish everywhere in our park,” says Jenna. “Some people were too lazy to use the bins, and the problem was getting worse. So our art club decided to do something. We made a huge green frog with a big open mouth. The sign says: ‘I'm hungry! Feed me!' Children love feeding it with paper and bottles. Now there's no rubbish in the park at all. The frog looks beautiful, too. I think every park needs one!”",
+          "question": "What is the frog for?",
+          "options": [
+            "It's for children to sit on.",
+            "It tells people the time.",
+            "It's for rubbish."
+          ],
+          "answer": 2,
+          "explain": "Children feed it with paper and bottles."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“There was rubbish everywhere in our park,” says Jenna. “Some people were too lazy to use the bins, and the problem was getting worse. So our art club decided to do something. We made a huge green frog with a big open mouth. The sign says: ‘I'm hungry! Feed me!' Children love feeding it with paper and bottles. Now there's no rubbish in the park at all. The frog looks beautiful, too. I think every park needs one!”",
+          "question": "Why did Jenna tell this story?",
+          "options": [
+            "to help keep parks clean",
+            "to sell the frog",
+            "to find new members for the club"
+          ],
+          "answer": 0,
+          "explain": "every park needs one = she wants all parks to be clean."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "A washing machine is a useful ______ for the home.",
+          "options": [
+            "programme",
+            "appliance",
+            "accessory"
+          ],
+          "answer": 1,
+          "explain": "appliance – appliance = a machine for the home."
+        },
+        {
+          "num": 2,
+          "question": "My mum has a ______ life. She never has time to rest.",
+          "options": [
+            "cool",
+            "noisy",
+            "busy"
+          ],
+          "answer": 2,
+          "explain": "busy – a busy life = with a lot to do."
+        },
+        {
+          "num": 3,
+          "question": "Do we really ______ three televisions?",
+          "options": [
+            "need",
+            "think",
+            "collect"
+          ],
+          "answer": 0,
+          "explain": "need – need sth = it is important to have it."
+        },
+        {
+          "num": 4,
+          "question": "He's only three. He can't ______ write his name!",
+          "options": [
+            "also",
+            "even",
+            "such"
+          ],
+          "answer": 1,
+          "explain": "even – can't even = this shows how little he can do."
+        },
+        {
+          "num": 5,
+          "question": "They live a ______ life in the forest, with no car or television.",
+          "options": [
+            "single",
+            "simple",
+            "expensive"
+          ],
+          "answer": 1,
+          "explain": "simple – a simple life = with only a few things."
+        },
+        {
+          "num": 6,
+          "question": "It was a great party. We really ______ ourselves!",
+          "options": [
+            "played",
+            "thanked",
+            "enjoyed"
+          ],
+          "answer": 2,
+          "explain": "enjoyed – enjoy yourself = have a good time."
+        },
+        {
+          "num": 7,
+          "question": "My grandma loves her garden. She can't live ______ it.",
+          "options": [
+            "without",
+            "between",
+            "until"
+          ],
+          "answer": 0,
+          "explain": "without – can't live without sth = it is very important to you."
+        },
+        {
+          "num": 8,
+          "question": "This machine ______ my life easier.",
+          "options": [
+            "does",
+            "makes",
+            "gets"
+          ],
+          "answer": 1,
+          "explain": "makes – make sth easier."
+        },
+        {
+          "num": 9,
+          "question": "She ______ to live on a small island, because she loves the sea.",
+          "options": [
+            "enjoyed",
+            "finished",
+            "chose"
+          ],
+          "answer": 2,
+          "explain": "chose – choose to do sth = decide to do it."
+        },
+        {
+          "num": 10,
+          "question": "Each family ______ at least six children.",
+          "options": [
+            "are",
+            "have",
+            "has"
+          ],
+          "answer": 2,
+          "explain": "has – each + a singular noun + has"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Dear Penny,",
+        "I'm writing {{1}} say thank you for the weekend at your house. It was so nice {{2}} see you again after {{3}} a long time! I really enjoyed our walks {{4}} the countryside. I've {{5}} lots of photos, and I'm sending {{6}} to you by email.",
+        "Next week, I'm {{7}} on a trip to Dublin to visit my cousin. I haven't seen her {{8}} two years. I love Dublin! I hope we {{9}} go there together {{10}} day.",
+        "Thanks again, Sylvia"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "to",
+          "explain": "I'm writing to say … = this is why I'm writing"
+        },
+        {
+          "num": 2,
+          "answer": "to",
+          "explain": "it was nice to see you"
+        },
+        {
+          "num": 3,
+          "answer": "such",
+          "explain": "such a long time"
+        },
+        {
+          "num": 4,
+          "answer": "in",
+          "explain": "in the countryside"
+        },
+        {
+          "num": 5,
+          "answer": "taken",
+          "explain": "take photos; I've taken"
+        },
+        {
+          "num": 6,
+          "answer": "them",
+          "explain": "them = the photos"
+        },
+        {
+          "num": 7,
+          "answer": "going",
+          "explain": "go on a trip"
+        },
+        {
+          "num": 8,
+          "answer": "for",
+          "altAnswers": [
+            "in"
+          ],
+          "explain": "for + how long"
+        },
+        {
+          "num": 9,
+          "answer": "can",
+          "altAnswers": [
+            "could"
+          ],
+          "explain": "I hope we can …"
+        },
+        {
+          "num": 10,
+          "answer": "one",
+          "altAnswers": [
+            "some"
+          ],
+          "explain": "one day = some time in the future"
+        }
+      ]
+    }
+  ]
+}

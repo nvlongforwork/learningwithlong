@@ -1,0 +1,653 @@
+{
+  "type": "vocab-sequence",
+  "title": "Simply - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Would you like to go** with me?",
+            "t": "I'm asking you to join me.",
+            "qnum": "1A",
+            "explain": "Would you like to …? = an invitation."
+          },
+          {
+            "id": 2,
+            "q": "You must **be able to run** 100 metres.",
+            "t": "This is for people who can go that far.",
+            "qnum": "2B",
+            "explain": "be able to = can."
+          },
+          {
+            "id": 3,
+            "q": "Come and **help me with** my homework.",
+            "t": "My school work is too hard for me.",
+            "qnum": "3B",
+            "explain": "He needs help, so he can't do it alone."
+          },
+          {
+            "id": 4,
+            "q": "The room is **only for train passengers**.",
+            "t": "Nobody else can use it.",
+            "qnum": "4A",
+            "explain": "only for = not for other people."
+          },
+          {
+            "id": 5,
+            "q": "School team: **get free tickets** here.",
+            "t": "You might read this in a school gym.",
+            "qnum": "5C",
+            "explain": "The school team uses the gym."
+          },
+          {
+            "id": 6,
+            "q": "The ceilings are **very low**.",
+            "t": "It's easy to hit your head.",
+            "qnum": "6B",
+            "explain": "low is the opposite of high."
+          },
+          {
+            "id": 7,
+            "q": "We can **meet at the bus stop**.",
+            "t": "I'll see you there at eleven.",
+            "qnum": "Text",
+            "explain": "meet sb = see them at a place."
+          },
+          {
+            "id": 8,
+            "q": "**I can't find my map**.",
+            "t": "I don't know where it is.",
+            "qnum": "Text",
+            "explain": "can't find = not know where it is."
+          },
+          {
+            "id": 9,
+            "q": "Please **keep the door closed**.",
+            "t": "Don't leave it open in cold weather.",
+            "qnum": "Text",
+            "explain": "closed is the opposite of open."
+          },
+          {
+            "id": 10,
+            "q": "**Are you free** to come today?",
+            "t": "Have you got any time?",
+            "qnum": "Text",
+            "explain": "Here, free = with nothing to do."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I'll just **have a toothache** for a week.",
+            "t": "I don't need to stay at home and rest.",
+            "qnum": "7B",
+            "explain": "The dentist didn't tell her to rest."
+          },
+          {
+            "id": 12,
+            "q": "I fell **while playing football**.",
+            "t": "I had an accident during a sport.",
+            "qnum": "8A",
+            "explain": "Football is a sport."
+          },
+          {
+            "id": 13,
+            "q": "The teacher **called an ambulance**.",
+            "t": "It took me to hospital.",
+            "qnum": "9A",
+            "explain": "An ambulance takes ill people to hospital."
+          },
+          {
+            "id": 14,
+            "q": "Please **get some medicine** for the pain.",
+            "t": "You should go to the chemist's.",
+            "qnum": "10B",
+            "explain": "You buy medicine at the chemist's."
+          },
+          {
+            "id": 15,
+            "q": "The doctor says I have to **stay here**.",
+            "t": "I'm in hospital at the moment.",
+            "qnum": "11A",
+            "explain": "here = in the hospital."
+          },
+          {
+            "id": 16,
+            "q": "I went to the cinema **with my parents**.",
+            "t": "I was out with Mum and Dad.",
+            "qnum": "12C",
+            "explain": "parents = mum and dad."
+          },
+          {
+            "id": 17,
+            "q": "The doctor **said I was fine**.",
+            "t": "I didn't hurt any part of my body.",
+            "qnum": "13C",
+            "explain": "fine = OK, with nothing wrong."
+          },
+          {
+            "id": 18,
+            "q": "I **started to feel sick**.",
+            "t": "I wasn't well.",
+            "qnum": "Text",
+            "explain": "sick = not well."
+          },
+          {
+            "id": 19,
+            "q": "I **must rest my leg** for two weeks.",
+            "t": "I can't run or play for some time.",
+            "qnum": "Text",
+            "explain": "rest = not use it."
+          },
+          {
+            "id": 20,
+            "q": "We were **running up and down the stairs**.",
+            "t": "We were playing inside the house.",
+            "qnum": "Text",
+            "explain": "Stairs are inside a house."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "It came from **a good friend of his**.",
+            "t": "The guide knew this woman well.",
+            "qnum": "14B",
+            "explain": "a good friend = a person you know well."
+          },
+          {
+            "id": 22,
+            "q": "You stay one night **without having to pay**.",
+            "t": "The winner gets a free room.",
+            "qnum": "15C",
+            "explain": "without having to pay = free."
+          },
+          {
+            "id": 23,
+            "q": "The guest house is **busy all year round**.",
+            "t": "It has many customers every month.",
+            "qnum": "16A",
+            "explain": "all year round = in every month."
+          },
+          {
+            "id": 24,
+            "q": "They've **filled up** an area next door.",
+            "t": "There's no more room in the museum.",
+            "qnum": "17B",
+            "explain": "They need more space, so the museum is full."
+          },
+          {
+            "id": 25,
+            "q": "Write your **name, age and address**.",
+            "t": "You give some information about you.",
+            "qnum": "18C",
+            "explain": "Your name, age and address are information about you."
+          },
+          {
+            "id": 26,
+            "q": "We visited **a very unusual place**.",
+            "t": "There aren't many museums like it.",
+            "qnum": "Text",
+            "explain": "unusual = you don't see it often."
+          },
+          {
+            "id": 27,
+            "q": "He asked for **something to remember her by**.",
+            "t": "He didn't want to forget her.",
+            "qnum": "Text",
+            "explain": "remember is the opposite of forget."
+          },
+          {
+            "id": 28,
+            "q": "The museum **started in 1979**.",
+            "t": "It opened a long time ago.",
+            "qnum": "Text",
+            "explain": "1979 is a long time ago."
+          },
+          {
+            "id": 29,
+            "q": "She **cut off a piece of her hair**.",
+            "t": "It was a bit shorter after that.",
+            "qnum": "Text",
+            "explain": "When you cut your hair, it gets shorter."
+          },
+          {
+            "id": 30,
+            "q": "It holds **about 16,000 pieces** of hair.",
+            "t": "A lot of people have left some.",
+            "qnum": "Text",
+            "explain": "16,000 = a lot."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "Keep the door closed, please.",
+          "b": "Leave the door open, please.",
+          "answer": "D",
+          "explain": "closed is the opposite of open."
+        },
+        {
+          "num": 2,
+          "a": "The ceilings are very high here.",
+          "b": "Tall people may hit their heads here.",
+          "answer": "D",
+          "explain": "high is the opposite of low."
+        },
+        {
+          "num": 3,
+          "a": "The doctor says I have to stay in hospital.",
+          "b": "The doctor says I can go home now.",
+          "answer": "D",
+          "explain": "stay in hospital = not go home."
+        },
+        {
+          "num": 4,
+          "a": "I hurt my arm while playing basketball.",
+          "b": "I hurt my arm during a basketball game.",
+          "answer": "S",
+          "explain": "while playing = during the game."
+        },
+        {
+          "num": 5,
+          "a": "The doctor said I was fine.",
+          "b": "The doctor said there was nothing wrong with me.",
+          "answer": "S",
+          "explain": "fine = OK."
+        },
+        {
+          "num": 6,
+          "a": "The café is busy all year round.",
+          "b": "The café is only busy in summer.",
+          "answer": "D",
+          "explain": "all year round = in every month."
+        },
+        {
+          "num": 7,
+          "a": "This is a very unusual house.",
+          "b": "There are many houses like this one.",
+          "answer": "D",
+          "explain": "unusual = you don't see it often."
+        },
+        {
+          "num": 8,
+          "a": "You can stay here without paying.",
+          "b": "You can stay here for free.",
+          "answer": "S",
+          "explain": "without paying = for free."
+        },
+        {
+          "num": 9,
+          "a": "This room is only for teachers.",
+          "b": "Students can't use this room.",
+          "answer": "S",
+          "explain": "only for teachers = not for other people."
+        },
+        {
+          "num": 10,
+          "a": "There's no more room in the cupboard.",
+          "b": "The cupboard is full.",
+          "answer": "S",
+          "explain": "no more room = full."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Kyra,\n\nI'm going to the swimming pool on Saturday. Would you like to go with me? We can meet at the station at 10 a.m.\n\nLydia",
+          "question": "Lydia wants to",
+          "options": [
+            "meet Kyra in the evening.",
+            "swim on Sunday.",
+            "invite Kyra to join her."
+          ],
+          "answer": 2,
+          "explain": "Would you like to go with me? = an invitation."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "STAFF CAR PARK\n\nThis car park is only for people who work here.\n\nPlease keep the gate closed.",
+          "question": "",
+          "options": [
+            "Visitors can't park here.",
+            "The gate must stay open.",
+            "The staff must walk to work."
+          ],
+          "answer": 0,
+          "explain": "only for people who work here = not for visitors."
+        },
+        {
+          "num": 3,
+          "textType": "Message",
+          "text": "Dad,\n\nAre you free this evening? I can't do my maths homework, and I can't find my book!\n\nEllis",
+          "question": "Ellis",
+          "options": [
+            "has finished his homework.",
+            "needs help with his school work.",
+            "wants his dad to buy a book."
+          ],
+          "answer": 1,
+          "explain": "I can't do my homework = he needs help."
+        },
+        {
+          "num": 4,
+          "textType": "Notice",
+          "text": "MOUNTAIN WALK\n\nSunday 9 a.m.\n\nTo join this walk, you must be able to walk more than 10 kilometres.",
+          "question": "",
+          "options": [
+            "The walk is for people who can walk a long way.",
+            "Everyone can join this walk.",
+            "The walk is shorter than ten kilometres."
+          ],
+          "answer": 0,
+          "explain": "be able to walk more than 10 kilometres = can walk a long way."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A bad day",
+          "textId": "g5",
+          "text": "A Aaron\nI was playing basketball when I fell over and broke my arm. An ambulance took me to hospital, and I had to stay there for one night. I was so sad!\n\nB Sienna\nI was at a restaurant with my parents. It was very hot, and I started to feel sick. Then I fell on the floor! A doctor came, but he said I was fine.\n\nC Gus\nI was running around the garden with my dog when I fell and hit my tooth. My dad drove me to the dentist's. She told me to get some medicine for the pain.",
+          "question": "Who had an accident during a sport?",
+          "options": [
+            "Aaron",
+            "Sienna",
+            "Gus"
+          ],
+          "answer": 0,
+          "explain": "playing basketball = during a sport."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A bad day",
+          "textId": "g5",
+          "text": "A Aaron\nI was playing basketball when I fell over and broke my arm. An ambulance took me to hospital, and I had to stay there for one night. I was so sad!\n\nB Sienna\nI was at a restaurant with my parents. It was very hot, and I started to feel sick. Then I fell on the floor! A doctor came, but he said I was fine.\n\nC Gus\nI was running around the garden with my dog when I fell and hit my tooth. My dad drove me to the dentist's. She told me to get some medicine for the pain.",
+          "question": "Who had to go to the chemist's?",
+          "options": [
+            "Aaron",
+            "Sienna",
+            "Gus"
+          ],
+          "answer": 2,
+          "explain": "get some medicine = go to the chemist's."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A bad day",
+          "textId": "g5",
+          "text": "A Aaron\nI was playing basketball when I fell over and broke my arm. An ambulance took me to hospital, and I had to stay there for one night. I was so sad!\n\nB Sienna\nI was at a restaurant with my parents. It was very hot, and I started to feel sick. Then I fell on the floor! A doctor came, but he said I was fine.\n\nC Gus\nI was running around the garden with my dog when I fell and hit my tooth. My dad drove me to the dentist's. She told me to get some medicine for the pain.",
+          "question": "Who didn't hurt any part of his or her body?",
+          "options": [
+            "Aaron",
+            "Sienna",
+            "Gus"
+          ],
+          "answer": 1,
+          "explain": "he said I was fine = nothing was hurt."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last week we visited a very unusual museum,” says Lottie. “It has more than 5,000 old shoes! It all started when a shopkeeper's friend moved to Australia. He asked her for something to remember her by, and she gave him one red shoe. Soon, other people left their shoes, too. Now the museum is full, so there are shoes in the café next door! Visitors write their name and age on a piece of paper and put it inside the shoe.”",
+          "question": "Who gave the first shoe?",
+          "options": [
+            "a student",
+            "a friend of the shopkeeper",
+            "a visitor to the café"
+          ],
+          "answer": 1,
+          "explain": "a shopkeeper's friend = a friend of the shopkeeper."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last week we visited a very unusual museum,” says Lottie. “It has more than 5,000 old shoes! It all started when a shopkeeper's friend moved to Australia. He asked her for something to remember her by, and she gave him one red shoe. Soon, other people left their shoes, too. Now the museum is full, so there are shoes in the café next door! Visitors write their name and age on a piece of paper and put it inside the shoe.”",
+          "question": "Why are there shoes in the café?",
+          "options": [
+            "There's no more room in the museum.",
+            "The café sells them.",
+            "People forget them there."
+          ],
+          "answer": 0,
+          "explain": "the museum is full = no more room."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last week we visited a very unusual museum,” says Lottie. “It has more than 5,000 old shoes! It all started when a shopkeeper's friend moved to Australia. He asked her for something to remember her by, and she gave him one red shoe. Soon, other people left their shoes, too. Now the museum is full, so there are shoes in the café next door! Visitors write their name and age on a piece of paper and put it inside the shoe.”",
+          "question": "Visitors who leave a shoe should",
+          "options": [
+            "pay some money.",
+            "write about the museum.",
+            "give some information about themselves."
+          ],
+          "answer": 2,
+          "explain": "their name and age = information about themselves."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "The singer has ______ very famous this year.",
+          "options": [
+            "done",
+            "become",
+            "made"
+          ],
+          "answer": 1,
+          "explain": "become – become famous, become popular."
+        },
+        {
+          "num": 2,
+          "question": "This T-shirt is ______ in three colours.",
+          "options": [
+            "favourite",
+            "available",
+            "comfortable"
+          ],
+          "answer": 1,
+          "explain": "available – available = you can buy it."
+        },
+        {
+          "num": 3,
+          "question": "The ______ sent my new shoes in two days.",
+          "options": [
+            "size",
+            "lorry",
+            "company"
+          ],
+          "answer": 2,
+          "explain": "company – A company sells things."
+        },
+        {
+          "num": 4,
+          "question": "I like this jacket. Can I ______ it on, please?",
+          "options": [
+            "try",
+            "turn",
+            "look"
+          ],
+          "answer": 0,
+          "explain": "try – try sth on = put it on to see if it is right for you."
+        },
+        {
+          "num": 5,
+          "question": "What ______ shoes do you wear? – 38.",
+          "options": [
+            "size",
+            "weight",
+            "height"
+          ],
+          "answer": 0,
+          "explain": "size – We use size for clothes and shoes."
+        },
+        {
+          "num": 6,
+          "question": "These jeans are too small, so I'm going to ______ them to the shop.",
+          "options": [
+            "get",
+            "give",
+            "return"
+          ],
+          "answer": 2,
+          "explain": "return – return sth = take it back."
+        },
+        {
+          "num": 7,
+          "question": "My bag is really ______ because it's full of books.",
+          "options": [
+            "strong",
+            "hard",
+            "heavy"
+          ],
+          "answer": 2,
+          "explain": "heavy – heavy = it weighs a lot."
+        },
+        {
+          "num": 8,
+          "question": "He looks very ______ from his photo. I didn't know it was him!",
+          "options": [
+            "different",
+            "difficult",
+            "available"
+          ],
+          "answer": 0,
+          "explain": "different – look different from = not look the same as."
+        },
+        {
+          "num": 9,
+          "question": "Buying clothes online is ______ easier than going into town.",
+          "options": [
+            "very",
+            "much",
+            "many"
+          ],
+          "answer": 1,
+          "explain": "much – much + comparative: much easier."
+        },
+        {
+          "num": 10,
+          "question": "You can buy this game ______ the internet.",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": 2,
+          "explain": "on – on the internet."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "To all students in Class B,",
+        "Would you {{1}} to join us on a trip {{2}} the weekend? We're planning {{3}} travel to the mountains {{4}} bus, and we'll {{5}} at a small hotel {{6}} Friday to Sunday. The hotel is next {{7}} a lake, so you can swim there.",
+        "The trip costs £30. Please come to my office {{8}} you need any {{9}} information. If you want to join us, let {{10}} know by tomorrow.",
+        "Mrs Fox"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "like",
+          "altAnswers": [
+            "love"
+          ],
+          "explain": "Would you like to …?"
+        },
+        {
+          "num": 2,
+          "answer": "at",
+          "explain": "at the weekend"
+        },
+        {
+          "num": 3,
+          "answer": "to",
+          "explain": "plan to do sth"
+        },
+        {
+          "num": 4,
+          "answer": "by",
+          "explain": "by bus, by train, by car"
+        },
+        {
+          "num": 5,
+          "answer": "stay",
+          "explain": "stay at a hotel"
+        },
+        {
+          "num": 6,
+          "answer": "from",
+          "explain": "from Friday to Sunday"
+        },
+        {
+          "num": 7,
+          "answer": "to",
+          "explain": "next to = beside"
+        },
+        {
+          "num": 8,
+          "answer": "if",
+          "altAnswers": [
+            "when"
+          ],
+          "explain": "if you need = maybe you need, maybe not"
+        },
+        {
+          "num": 9,
+          "answer": "more",
+          "altAnswers": [
+            "further",
+            "other"
+          ],
+          "explain": "any more information"
+        },
+        {
+          "num": 10,
+          "answer": "me",
+          "explain": "let me know = tell me"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "type": "vocab-sequence",
+  "title": "Simply - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I **feel very sick** today.",
+            "t": "I'm not well.",
+            "qnum": "1B",
+            "explain": "sick = not well."
+          },
+          {
+            "id": 2,
+            "q": "We're **open every day except Sundays**.",
+            "t": "Sunday is the only day it's closed.",
+            "qnum": "2C",
+            "explain": "except Sundays = not on Sundays."
+          },
+          {
+            "id": 3,
+            "q": "Please **take off your hats** in here.",
+            "t": "You can't wear them inside.",
+            "qnum": "3B",
+            "explain": "take off is the opposite of put on."
+          },
+          {
+            "id": 4,
+            "q": "He's **in the year above us**.",
+            "t": "He isn't in our class.",
+            "qnum": "4B",
+            "explain": "the year above = one year older, so in another class."
+          },
+          {
+            "id": 5,
+            "q": "We have **moved to a new building**.",
+            "t": "You can't find us at the old place.",
+            "qnum": "5C",
+            "explain": "move = go to a new place."
+          },
+          {
+            "id": 6,
+            "q": "All **clothes are half-price**.",
+            "t": "You'll see this in a department store.",
+            "qnum": "6B",
+            "explain": "A department store sells clothes."
+          },
+          {
+            "id": 7,
+            "q": "I'm sorry, **I can't go to the concert**.",
+            "t": "Please find another person to go with.",
+            "qnum": "Text",
+            "explain": "can't go = the other ticket is free now."
+          },
+          {
+            "id": 8,
+            "q": "The café **opens at 5 a.m.**",
+            "t": "You can have a very early breakfast.",
+            "qnum": "Text",
+            "explain": "5 a.m. = very early in the morning."
+          },
+          {
+            "id": 9,
+            "q": "The sale **doesn't include shoes**.",
+            "t": "These cost the same as before.",
+            "qnum": "Text",
+            "explain": "not include = they aren't part of the sale."
+          },
+          {
+            "id": 10,
+            "q": "**Today only**!",
+            "t": "It will be too late tomorrow.",
+            "qnum": "Text",
+            "explain": "only today = not on other days."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "There's **a very long beach**.",
+            "t": "You can go for a swim here.",
+            "qnum": "7C",
+            "explain": "People swim at the beach."
+          },
+          {
+            "id": 12,
+            "q": "The city **doesn't have an airport**.",
+            "t": "You can't fly there.",
+            "qnum": "8B",
+            "explain": "Planes need an airport."
+          },
+          {
+            "id": 13,
+            "q": "Students **don't have to pay** to get in.",
+            "t": "The museum is free for them.",
+            "qnum": "9A",
+            "explain": "not have to pay = free."
+          },
+          {
+            "id": 14,
+            "q": "The university is **not in the city centre**.",
+            "t": "You have to go out of town to study.",
+            "qnum": "10C",
+            "explain": "not in the centre = outside it."
+          },
+          {
+            "id": 15,
+            "q": "There's **a bus every ten minutes**.",
+            "t": "The bus service is very good.",
+            "qnum": "11C",
+            "explain": "You don't have to wait long."
+          },
+          {
+            "id": 16,
+            "q": "There's **only one train every hour**.",
+            "t": "It isn't easy to get to this city.",
+            "qnum": "12B",
+            "explain": "not many trains and no airport = poor transport."
+          },
+          {
+            "id": 17,
+            "q": "The castle is **on top of the hill**.",
+            "t": "You have to climb up to see it.",
+            "qnum": "13A",
+            "explain": "You climb up a hill."
+          },
+          {
+            "id": 18,
+            "q": "It's **a very popular holiday place**.",
+            "t": "Lots of tourists go there.",
+            "qnum": "Text",
+            "explain": "popular = many people like it."
+          },
+          {
+            "id": 19,
+            "q": "There's **a restaurant on floor five**.",
+            "t": "You can eat upstairs in the shop.",
+            "qnum": "Text",
+            "explain": "People eat in a restaurant."
+          },
+          {
+            "id": 20,
+            "q": "The museum has **old cars and buses**.",
+            "t": "You can learn about transport there.",
+            "qnum": "Text",
+            "explain": "Cars and buses are kinds of transport."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "She went around the world **on her own**.",
+            "t": "Nobody went with her.",
+            "qnum": "14B",
+            "explain": "on her own = by herself."
+          },
+          {
+            "id": 22,
+            "q": "She was **the youngest person** to do it.",
+            "t": "This is what was special about her age.",
+            "qnum": "15A",
+            "explain": "the youngest = no one younger has done it."
+          },
+          {
+            "id": 23,
+            "q": "She **earned** the money for her boat.",
+            "t": "She worked before she bought it.",
+            "qnum": "16C",
+            "explain": "earn money = get it for your work."
+          },
+          {
+            "id": 24,
+            "q": "Everybody **thought she was too young**.",
+            "t": "People said she wasn't old enough.",
+            "qnum": "17B",
+            "explain": "too young = not old enough."
+          },
+          {
+            "id": 25,
+            "q": "She **completed her journey** at sixteen!",
+            "t": "She's an amazing teenager.",
+            "qnum": "18A",
+            "explain": "A sixteen-year-old is a teenager."
+          },
+          {
+            "id": 26,
+            "q": "They did **everything they could** to stop it.",
+            "t": "They tried very, very hard.",
+            "qnum": "Text",
+            "explain": "everything you can = as much as possible."
+          },
+          {
+            "id": 27,
+            "q": "That was **her biggest dream**.",
+            "t": "She wanted this more than anything.",
+            "qnum": "Text",
+            "explain": "a dream = something you want very much."
+          },
+          {
+            "id": 28,
+            "q": "**After many difficulties**, she finished it.",
+            "t": "There were lots of problems.",
+            "qnum": "Text",
+            "explain": "difficulty = problem."
+          },
+          {
+            "id": 29,
+            "q": "After the trip, she **kept on sailing**.",
+            "t": "She didn't stop.",
+            "qnum": "Text",
+            "explain": "keep on doing sth = not stop."
+          },
+          {
+            "id": 30,
+            "q": "She **lives on her boat** now.",
+            "t": "Her home is on the water.",
+            "qnum": "Text",
+            "explain": "A boat is on the water."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "He's in the year above me.",
+          "b": "He's in my class.",
+          "answer": "D",
+          "explain": "the year above = another class."
+        },
+        {
+          "num": 2,
+          "a": "She travelled on her own.",
+          "b": "She travelled alone.",
+          "answer": "S",
+          "explain": "on her own = alone."
+        },
+        {
+          "num": 3,
+          "a": "Please take off your shoes inside.",
+          "b": "You must wear your shoes inside.",
+          "answer": "D",
+          "explain": "take off is the opposite of put on."
+        },
+        {
+          "num": 4,
+          "a": "The shop is open every day except Monday.",
+          "b": "The shop is closed only on Monday.",
+          "answer": "S",
+          "explain": "except Monday = not on Monday."
+        },
+        {
+          "num": 5,
+          "a": "He's the youngest player in the team.",
+          "b": "All the other players are older than him.",
+          "answer": "S",
+          "explain": "the youngest = younger than all the others."
+        },
+        {
+          "num": 6,
+          "a": "The sale doesn't include books.",
+          "b": "Books are cheaper in the sale.",
+          "answer": "D",
+          "explain": "not include = they aren't part of the sale."
+        },
+        {
+          "num": 7,
+          "a": "There's a bus every ten minutes.",
+          "b": "You have to wait an hour for a bus.",
+          "answer": "D",
+          "explain": "every ten minutes = you don't wait long."
+        },
+        {
+          "num": 8,
+          "a": "My parents think I'm too young to travel alone.",
+          "b": "My parents say I'm not old enough to travel alone.",
+          "answer": "S",
+          "explain": "too young = not old enough."
+        },
+        {
+          "num": 9,
+          "a": "It rained, but we kept on playing.",
+          "b": "We stopped playing because of the rain.",
+          "answer": "D",
+          "explain": "keep on doing sth = not stop."
+        },
+        {
+          "num": 10,
+          "a": "The office has moved to a new building.",
+          "b": "The office isn't at the same place now.",
+          "answer": "S",
+          "explain": "move = go to a new place."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Warren,\n\nI'm so sorry, but I can't come to the match tonight. I feel really sick. I think it was the fish I ate!\n\nNeil",
+          "question": "Neil",
+          "options": [
+            "isn't feeling well.",
+            "is going to watch the match.",
+            "doesn't like fish."
+          ],
+          "answer": 0,
+          "explain": "I feel really sick = he isn't feeling well."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "GREEN STREET DENTIST\n\nWe have moved because of building work.\n\nPlease go to 40, Station Road.",
+          "question": "The dentist's",
+          "options": [
+            "is closed now.",
+            "has a new name.",
+            "has a new address."
+          ],
+          "answer": 2,
+          "explain": "We have moved = there is a new address."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "TOWN MUSEUM\n\nPlease take off your hats and leave your bags here.\n\nOpen every day except Mondays",
+          "question": "",
+          "options": [
+            "You can take your bag into the museum.",
+            "Monday is the only day that it's closed.",
+            "You can buy hats here."
+          ],
+          "answer": 1,
+          "explain": "every day except Mondays = closed only on Monday."
+        },
+        {
+          "num": 4,
+          "textType": "Sign",
+          "text": "SPRING SALE!\n\nAll coats and dresses half-price\n\nToday only! (Not shoes)",
+          "question": "Where might you see this?",
+          "options": [
+            "at a food market",
+            "at a sports centre",
+            "in a clothes shop"
+          ],
+          "answer": 2,
+          "explain": "Coats and dresses are clothes."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: The city I live in",
+          "textId": "g5",
+          "text": "A Grant\nMy city is near the sea. It's a very popular holiday place, and you can swim every day in summer! There's also an airport, so it's easy to get here.\n\nB Tabitha\nMy city doesn't have an airport, and there's only one train every two hours. But it's quiet, and I like that! Our museum is small, but it's free for students.\n\nC Spencer\nThere's an old castle on top of a hill in my city. It's hard work to get up there, but the view is great! We have a good bus service, too.",
+          "question": "Whose city isn't easy to get to?",
+          "options": [
+            "Grant",
+            "Tabitha",
+            "Spencer"
+          ],
+          "answer": 1,
+          "explain": "no airport and only one train every two hours = not easy to get to."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: The city I live in",
+          "textId": "g5",
+          "text": "A Grant\nMy city is near the sea. It's a very popular holiday place, and you can swim every day in summer! There's also an airport, so it's easy to get here.\n\nB Tabitha\nMy city doesn't have an airport, and there's only one train every two hours. But it's quiet, and I like that! Our museum is small, but it's free for students.\n\nC Spencer\nThere's an old castle on top of a hill in my city. It's hard work to get up there, but the view is great! We have a good bus service, too.",
+          "question": "Whose city has a place that you have to climb up to?",
+          "options": [
+            "Grant",
+            "Tabitha",
+            "Spencer"
+          ],
+          "answer": 2,
+          "explain": "on top of a hill = you have to climb up."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: The city I live in",
+          "textId": "g5",
+          "text": "A Grant\nMy city is near the sea. It's a very popular holiday place, and you can swim every day in summer! There's also an airport, so it's easy to get here.\n\nB Tabitha\nMy city doesn't have an airport, and there's only one train every two hours. But it's quiet, and I like that! Our museum is small, but it's free for students.\n\nC Spencer\nThere's an old castle on top of a hill in my city. It's hard work to get up there, but the view is great! We have a good bus service, too.",
+          "question": "Whose city can you go for a swim in?",
+          "options": [
+            "Grant",
+            "Tabitha",
+            "Spencer"
+          ],
+          "answer": 0,
+          "explain": "near the sea, you can swim every day."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My cousin Robyn is amazing!” says Dominic. “At fifteen, she cycled across Europe on her own. Everybody thought she was too young, and they did everything they could to stop her. But it was her biggest dream. She washed cars and walked dogs to buy her bike. After many difficulties, she completed her journey in ten weeks. She was the youngest person to do it! Next year, she wants to cycle across Canada.”",
+          "question": "How did Robyn travel?",
+          "options": [
+            "with her cousin",
+            "with her parents",
+            "by herself"
+          ],
+          "answer": 2,
+          "explain": "on her own = by herself."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My cousin Robyn is amazing!” says Dominic. “At fifteen, she cycled across Europe on her own. Everybody thought she was too young, and they did everything they could to stop her. But it was her biggest dream. She washed cars and walked dogs to buy her bike. After many difficulties, she completed her journey in ten weeks. She was the youngest person to do it! Next year, she wants to cycle across Canada.”",
+          "question": "How did Robyn get the money for her bike?",
+          "options": [
+            "She worked.",
+            "Her parents gave it to her.",
+            "She won a race."
+          ],
+          "answer": 0,
+          "explain": "washed cars and walked dogs = she worked."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My cousin Robyn is amazing!” says Dominic. “At fifteen, she cycled across Europe on her own. Everybody thought she was too young, and they did everything they could to stop her. But it was her biggest dream. She washed cars and walked dogs to buy her bike. After many difficulties, she completed her journey in ten weeks. She was the youngest person to do it! Next year, she wants to cycle across Canada.”",
+          "question": "What did people say about Robyn's plan?",
+          "options": [
+            "It was too expensive.",
+            "She wasn't old enough.",
+            "It was a good idea."
+          ],
+          "answer": 1,
+          "explain": "too young = not old enough."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "My aunt is a doctor. She ______ a lot of money.",
+          "options": [
+            "lends",
+            "wins",
+            "earns"
+          ],
+          "answer": 2,
+          "explain": "earns – earn money = get it for your work."
+        },
+        {
+          "num": 2,
+          "question": "She trains for three ______ every day.",
+          "options": [
+            "times",
+            "hours",
+            "months"
+          ],
+          "answer": 1,
+          "explain": "hours – for three hours = how long."
+        },
+        {
+          "num": 3,
+          "question": "The weather was bad on Monday, but it was ______ on Tuesday.",
+          "options": [
+            "further",
+            "less",
+            "worse"
+          ],
+          "answer": 2,
+          "explain": "worse – bad – worse – the worst"
+        },
+        {
+          "num": 4,
+          "question": "He's only ten. He's too ______ to drive a car.",
+          "options": [
+            "new",
+            "young",
+            "old"
+          ],
+          "answer": 1,
+          "explain": "young – too young = not old enough."
+        },
+        {
+          "num": 5,
+          "question": "I'm not tall ______ to play basketball.",
+          "options": [
+            "enough",
+            "quite",
+            "too"
+          ],
+          "answer": 0,
+          "explain": "enough – adjective + enough: tall enough."
+        },
+        {
+          "num": 6,
+          "question": "The rain didn't ______ us from going out.",
+          "options": [
+            "end",
+            "stop",
+            "finish"
+          ],
+          "answer": 1,
+          "explain": "stop – stop sb from doing sth."
+        },
+        {
+          "num": 7,
+          "question": "He's my favourite player. I want to be ______ him.",
+          "options": [
+            "as",
+            "same",
+            "like"
+          ],
+          "answer": 2,
+          "explain": "like – be like sb = be the same kind of person."
+        },
+        {
+          "num": 8,
+          "question": "It's difficult to ______ close to friends who live far away.",
+          "options": [
+            "stay",
+            "make",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "stay – stay close to sb = still be good friends."
+        },
+        {
+          "num": 9,
+          "question": "You have to ______ hard before a big race.",
+          "options": [
+            "win",
+            "train",
+            "teach"
+          ],
+          "answer": 1,
+          "explain": "train – train = practise for a sport."
+        },
+        {
+          "num": 10,
+          "question": "Very ______ players become famous.",
+          "options": [
+            "little",
+            "less",
+            "few"
+          ],
+          "answer": 2,
+          "explain": "few – very few + a plural noun = not many."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Martha,",
+        "I've {{1}} moved into a new house, and I'm having a party {{2}} Friday. Would you and Tim like to {{3}}? We'll have a barbecue in the garden {{4}} it doesn't rain. I've {{5}} a great view of the lake from there!",
+        "I have to work almost {{6}} day, so I'll ask my sister to help {{7}} with the food. She loves cooking, so {{8}} won't mind. My house is a ten-minute walk {{9}} the station. Let me know {{10}} you think!",
+        "Judy"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "just",
+          "altAnswers": [
+            "recently"
+          ],
+          "explain": "I've just moved = a short time ago"
+        },
+        {
+          "num": 2,
+          "answer": "on",
+          "altAnswers": [
+            "this",
+            "next"
+          ],
+          "explain": "on + a day; we can also say this Friday"
+        },
+        {
+          "num": 3,
+          "answer": "come",
+          "explain": "Would you like to come?"
+        },
+        {
+          "num": 4,
+          "answer": "if",
+          "explain": "if it doesn't rain = only when the weather is OK"
+        },
+        {
+          "num": 5,
+          "answer": "got",
+          "explain": "I've got = I have"
+        },
+        {
+          "num": 6,
+          "answer": "every",
+          "explain": "almost every day"
+        },
+        {
+          "num": 7,
+          "answer": "me",
+          "explain": "help sb with sth"
+        },
+        {
+          "num": 8,
+          "answer": "she",
+          "explain": "she = my sister"
+        },
+        {
+          "num": 9,
+          "answer": "from",
+          "explain": "a ten-minute walk from the station"
+        },
+        {
+          "num": 10,
+          "answer": "what",
+          "explain": "let me know what you think"
+        }
+      ]
+    }
+  ]
+}
