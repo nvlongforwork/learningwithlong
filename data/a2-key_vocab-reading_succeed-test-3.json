@@ -1,0 +1,653 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 3",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "It's £10, and **£2 extra** on Monday.",
+            "t": "You pay a total of £12 that day.",
+            "qnum": "1C",
+            "explain": "extra = more. £10 + £2 = £12."
+          },
+          {
+            "id": 2,
+            "q": "**We are visiting the factory** at 10 a.m.",
+            "t": "You and I will go there together.",
+            "qnum": "2A",
+            "explain": "we = Bob and Simon."
+          },
+          {
+            "id": 3,
+            "q": "The best concert is **next Friday**.",
+            "t": "There's a music event soon.",
+            "qnum": "3B",
+            "explain": "A concert is a music event; next Friday is next week."
+          },
+          {
+            "id": 4,
+            "q": "There's **a film on TV** I want to see.",
+            "t": "I'll stay at home tonight.",
+            "qnum": "4C",
+            "explain": "She will watch TV, so she won't go out."
+          },
+          {
+            "id": 5,
+            "q": "Only swim **between the green signs**.",
+            "t": "The water is safe there.",
+            "qnum": "5B",
+            "explain": "You can swim there, so it is the safe area."
+          },
+          {
+            "id": 6,
+            "q": "**6 p.m. buy pizzas**, 7 p.m. guests arrive.",
+            "t": "Friends will come after I get the food.",
+            "qnum": "6C",
+            "explain": "7 p.m. is after 6 p.m."
+          },
+          {
+            "id": 7,
+            "q": "**Children: free**.",
+            "t": "They don't have to pay.",
+            "qnum": "Text",
+            "explain": "free = you don't pay."
+          },
+          {
+            "id": 8,
+            "q": "If you see someone **in trouble**, call 999.",
+            "t": "Phone if a person needs help.",
+            "qnum": "Text",
+            "explain": "in trouble = in danger, needing help."
+          },
+          {
+            "id": 9,
+            "q": "The film **isn't on** at the cinema.",
+            "t": "You can't see it there this week.",
+            "qnum": "Text",
+            "explain": "be on = you can watch it."
+          },
+          {
+            "id": 10,
+            "q": "**Can you play a musical instrument**?",
+            "t": "Are you good at the guitar or piano?",
+            "qnum": "Text",
+            "explain": "The guitar and the piano are musical instruments."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "You **hear everything** the others say.",
+            "t": "You can listen to other players.",
+            "qnum": "7B",
+            "explain": "hear = listen to."
+          },
+          {
+            "id": 12,
+            "q": "You have **a pet dinosaur** in this game.",
+            "t": "Your friend is a bit strange.",
+            "qnum": "8C",
+            "explain": "A dinosaur isn't a usual friend."
+          },
+          {
+            "id": 13,
+            "q": "You win by **driving into other cars**.",
+            "t": "This game tells you to do bad things.",
+            "qnum": "9B",
+            "explain": "Driving into another car is a bad thing to do."
+          },
+          {
+            "id": 14,
+            "q": "You have to **look after a city**.",
+            "t": "People there need your help.",
+            "qnum": "10A",
+            "explain": "look after = help and keep safe."
+          },
+          {
+            "id": 15,
+            "q": "It can help you **in the real world**.",
+            "t": "You can use this in your own life.",
+            "qnum": "11A",
+            "explain": "the real world = your life, not a game."
+          },
+          {
+            "id": 16,
+            "q": "It might be **a bit boring**.",
+            "t": "It isn't very exciting sometimes.",
+            "qnum": "12C",
+            "explain": "boring is the opposite of exciting."
+          },
+          {
+            "id": 17,
+            "q": "You must be **over eighteen years old**.",
+            "t": "This isn't for children.",
+            "qnum": "13A",
+            "explain": "over eighteen = adults."
+          },
+          {
+            "id": 18,
+            "q": "It makes you **think carefully**.",
+            "t": "You have to use your head.",
+            "qnum": "Text",
+            "explain": "think carefully = use your head before you decide."
+          },
+          {
+            "id": 19,
+            "q": "You have to **repeat some actions**.",
+            "t": "You do the same things again and again.",
+            "qnum": "Text",
+            "explain": "repeat = do again."
+          },
+          {
+            "id": 20,
+            "q": "It's **perfect for children** aged 10 to 14.",
+            "t": "A twelve-year-old will love this.",
+            "qnum": "Text",
+            "explain": "12 is between 10 and 14."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I did it to **get money for** the hospital.",
+            "t": "I wanted to help sick people in town.",
+            "qnum": "14B",
+            "explain": "A hospital helps sick people."
+          },
+          {
+            "id": 22,
+            "q": "It **wasn't as bad as I thought**.",
+            "t": "It wasn't such a big problem.",
+            "qnum": "15A",
+            "explain": "not as bad = less of a problem."
+          },
+          {
+            "id": 23,
+            "q": "I was afraid, but **no one was hurt**.",
+            "t": "Everything was OK in the end.",
+            "qnum": "16C",
+            "explain": "no one was hurt = everyone was OK."
+          },
+          {
+            "id": 24,
+            "q": "It is all about **the clothes you wear**.",
+            "t": "You need the right boots and jacket.",
+            "qnum": "17B",
+            "explain": "Boots and a jacket are things you wear."
+          },
+          {
+            "id": 25,
+            "q": "I **loved looking all around me**.",
+            "t": "I enjoyed the countryside most.",
+            "qnum": "18A",
+            "explain": "He was looking at the mountains."
+          },
+          {
+            "id": 26,
+            "q": "A guide **shows you where to walk**.",
+            "t": "You won't get lost with this person.",
+            "qnum": "Text",
+            "explain": "A guide knows the way."
+          },
+          {
+            "id": 27,
+            "q": "It **can be quite dangerous**.",
+            "t": "You have to be careful there.",
+            "qnum": "Text",
+            "explain": "dangerous is the opposite of safe."
+          },
+          {
+            "id": 28,
+            "q": "**It doesn't matter** what they look like.",
+            "t": "Your clothes don't have to be nice.",
+            "qnum": "Text",
+            "explain": "it doesn't matter = it isn't important."
+          },
+          {
+            "id": 29,
+            "q": "A storm **suddenly came**.",
+            "t": "The weather changed very quickly.",
+            "qnum": "Text",
+            "explain": "suddenly = quickly, when you don't know it's coming."
+          },
+          {
+            "id": 30,
+            "q": "The **sun was shining**.",
+            "t": "It was a lovely bright day.",
+            "qnum": "Text",
+            "explain": "The day is bright when the sun shines."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "Only swim between the red flags.",
+          "b": "You can swim anywhere on the beach.",
+          "answer": "D",
+          "explain": "only between = not in other places."
+        },
+        {
+          "num": 2,
+          "a": "Children can enter for free.",
+          "b": "Children don't have to pay.",
+          "answer": "S",
+          "explain": "for free = without paying."
+        },
+        {
+          "num": 3,
+          "a": "There's a good programme on TV, so I'm staying in.",
+          "b": "I'm not going out tonight.",
+          "answer": "S",
+          "explain": "stay in = not go out."
+        },
+        {
+          "num": 4,
+          "a": "The game is a bit boring.",
+          "b": "The game is very exciting.",
+          "answer": "D",
+          "explain": "boring is the opposite of exciting."
+        },
+        {
+          "num": 5,
+          "a": "I did the walk to get money for my school.",
+          "b": "I walked to help my school.",
+          "answer": "S",
+          "explain": "get money for sth = help it."
+        },
+        {
+          "num": 6,
+          "a": "It doesn't matter what you wear.",
+          "b": "You must wear nice clothes.",
+          "answer": "D",
+          "explain": "it doesn't matter = it isn't important."
+        },
+        {
+          "num": 7,
+          "a": "The first hill wasn't as bad as I thought.",
+          "b": "The first hill was harder than I thought.",
+          "answer": "D",
+          "explain": "not as bad = easier."
+        },
+        {
+          "num": 8,
+          "a": "After the visit, we'll go back to school for lunch.",
+          "b": "We'll have lunch before the visit.",
+          "answer": "D",
+          "explain": "after is the opposite of before."
+        },
+        {
+          "num": 9,
+          "a": "You must be over sixteen to play this game.",
+          "b": "This game isn't for young children.",
+          "answer": "S",
+          "explain": "over sixteen = older than children."
+        },
+        {
+          "num": 10,
+          "a": "There was an accident, but no one was hurt.",
+          "b": "Everyone was OK after the accident.",
+          "answer": "S",
+          "explain": "no one was hurt = everyone was OK."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "CITY ZOO\n\nAdults £12, children £6\n\nMonday only: see the baby lions! £3 extra for adults",
+          "question": "",
+          "options": [
+            "Children don't pay on Monday.",
+            "You can see the baby lions all week.",
+            "Adults pay £15 in total to see the baby lions."
+          ],
+          "answer": 2,
+          "explain": "£12 and £3 extra = £15 in total. Monday only = not all week."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Archie,\n\nThe match isn't on at the sports centre tonight, but it's on TV. I'm going to watch it on the sofa with a pizza! Do you want to join me?\n\nNed",
+          "question": "Ned is going to",
+          "options": [
+            "go to the sports centre.",
+            "stay at home tonight.",
+            "play in a match."
+          ],
+          "answer": 1,
+          "explain": "on TV, on the sofa = at home."
+        },
+        {
+          "num": 3,
+          "textType": "Sign",
+          "text": "LAKE WARNING\n\nOnly swim between the yellow signs.\n\nBoats use the other side of the lake.\n\nIn trouble? Call 999.",
+          "question": "",
+          "options": [
+            "The yellow signs show where it is safe.",
+            "You can't swim in the lake.",
+            "You can rent a boat here."
+          ],
+          "answer": 0,
+          "explain": "Only swim between the signs = it's safe there."
+        },
+        {
+          "num": 4,
+          "textType": "Notes",
+          "text": "JESS'S PARTY\n\n5 p.m. collect the cake\n\n6 p.m. cook the burgers\n\n7 p.m. guests arrive",
+          "question": "",
+          "options": [
+            "There won't be any hot food.",
+            "Jess's friends will bring a cake.",
+            "Guests will come after the burgers are ready."
+          ],
+          "answer": 2,
+          "explain": "7 p.m. is after 6 p.m."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My favourite computer game",
+          "textId": "g5",
+          "text": "A Zach\nIn my game, you look after a hospital. You help people who are ill, and you have to think carefully. I want to be a doctor, so I think it's useful for me.\n\nB Imogen\nMy game is about a girl and her best friend. He's a small blue dragon who is afraid of fire! You do the same things a lot, so it's sometimes a bit boring.\n\nC Kit\nI play a racing game with people from other countries. You can hear everything they say! My mum doesn't like it, because you win by driving into other cars.",
+          "question": "Whose game tells players to do bad things?",
+          "options": [
+            "Zach",
+            "Imogen",
+            "Kit"
+          ],
+          "answer": 2,
+          "explain": "win by driving into other cars = do bad things."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My favourite computer game",
+          "textId": "g5",
+          "text": "A Zach\nIn my game, you look after a hospital. You help people who are ill, and you have to think carefully. I want to be a doctor, so I think it's useful for me.\n\nB Imogen\nMy game is about a girl and her best friend. He's a small blue dragon who is afraid of fire! You do the same things a lot, so it's sometimes a bit boring.\n\nC Kit\nI play a racing game with people from other countries. You can hear everything they say! My mum doesn't like it, because you win by driving into other cars.",
+          "question": "Whose game is about a strange friend?",
+          "options": [
+            "Zach",
+            "Imogen",
+            "Kit"
+          ],
+          "answer": 1,
+          "explain": "a small blue dragon = a strange friend."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My favourite computer game",
+          "textId": "g5",
+          "text": "A Zach\nIn my game, you look after a hospital. You help people who are ill, and you have to think carefully. I want to be a doctor, so I think it's useful for me.\n\nB Imogen\nMy game is about a girl and her best friend. He's a small blue dragon who is afraid of fire! You do the same things a lot, so it's sometimes a bit boring.\n\nC Kit\nI play a racing game with people from other countries. You can hear everything they say! My mum doesn't like it, because you win by driving into other cars.",
+          "question": "Whose game can be useful in real life?",
+          "options": [
+            "Zach",
+            "Imogen",
+            "Kit"
+          ],
+          "answer": 0,
+          "explain": "I want to be a doctor, so it's useful = useful in real life."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, I cycled 100 kilometres to get money for our local animal hospital,” says Connie. “The first hill wasn't as bad as I thought. But then the weather changed, and there was a big storm. I was very afraid, but no one was hurt. If you want to do this, wear good shoes and a warm jacket. I had a brilliant time, because the countryside was so beautiful. I loved looking all around me!”",
+          "question": "Why did Connie go on this ride?",
+          "options": [
+            "to help an animal hospital",
+            "to visit a sick friend",
+            "to get fit"
+          ],
+          "answer": 0,
+          "explain": "get money for the hospital = help the hospital."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, I cycled 100 kilometres to get money for our local animal hospital,” says Connie. “The first hill wasn't as bad as I thought. But then the weather changed, and there was a big storm. I was very afraid, but no one was hurt. If you want to do this, wear good shoes and a warm jacket. I had a brilliant time, because the countryside was so beautiful. I loved looking all around me!”",
+          "question": "How did Connie feel in the storm?",
+          "options": [
+            "bored",
+            "excited",
+            "worried"
+          ],
+          "answer": 2,
+          "explain": "very afraid = worried."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“Last summer, I cycled 100 kilometres to get money for our local animal hospital,” says Connie. “The first hill wasn't as bad as I thought. But then the weather changed, and there was a big storm. I was very afraid, but no one was hurt. If you want to do this, wear good shoes and a warm jacket. I had a brilliant time, because the countryside was so beautiful. I loved looking all around me!”",
+          "question": "What did Connie enjoy most?",
+          "options": [
+            "the weather",
+            "the places she saw",
+            "the people she met"
+          ],
+          "answer": 1,
+          "explain": "the countryside, looking all around me = the places she saw."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "There are many different ______ of music.",
+          "options": [
+            "sides",
+            "kinds",
+            "parts"
+          ],
+          "answer": 1,
+          "explain": "kinds – different kinds of = different types of."
+        },
+        {
+          "num": 2,
+          "question": "Hockey players need a lot of ______.",
+          "options": [
+            "occupation",
+            "furniture",
+            "equipment"
+          ],
+          "answer": 2,
+          "explain": "equipment – equipment = the things you need for a sport or a job."
+        },
+        {
+          "num": 3,
+          "question": "Very ______ people live on this island – only twelve!",
+          "options": [
+            "less",
+            "few",
+            "many"
+          ],
+          "answer": 1,
+          "explain": "few – very few + a plural noun = not many."
+        },
+        {
+          "num": 4,
+          "question": "The match is at the new football ______.",
+          "options": [
+            "stadium",
+            "stage",
+            "station"
+          ],
+          "answer": 0,
+          "explain": "stadium – People watch big matches in a stadium."
+        },
+        {
+          "num": 5,
+          "question": "There is a sports club in ______ town.",
+          "options": [
+            "all",
+            "whole",
+            "each"
+          ],
+          "answer": 2,
+          "explain": "each – each + a singular noun: each town."
+        },
+        {
+          "num": 6,
+          "question": "Football is more ______ than hockey in my school.",
+          "options": [
+            "classical",
+            "popular",
+            "helpful"
+          ],
+          "answer": 1,
+          "explain": "popular – more popular = more people like it."
+        },
+        {
+          "num": 7,
+          "question": "Do you ______ sport, or do you just watch it?",
+          "options": [
+            "do",
+            "go",
+            "make"
+          ],
+          "answer": 0,
+          "explain": "do – do sport."
+        },
+        {
+          "num": 8,
+          "question": "My brother prefers ______ play tennis.",
+          "options": [
+            "for",
+            "at",
+            "to"
+          ],
+          "answer": 2,
+          "explain": "to – prefer to do sth."
+        },
+        {
+          "num": 9,
+          "question": "I like watching sport ______ TV.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "on – on TV, on the internet."
+        },
+        {
+          "num": 10,
+          "question": "One ______ is for sure: everyone likes a party.",
+          "options": [
+            "way",
+            "thing",
+            "job"
+          ],
+          "answer": 1,
+          "explain": "thing – one thing is for sure = this is certainly true."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Lucy,",
+        "Thank you {{1}} your letter. Your new school looks great! I can't wait {{2}} come and see it.",
+        "My family is going {{3}} holiday for two weeks {{4}} August. We're going to rent a house near {{5}} beach. My mum and I will do a lot {{6}} swimming. My brothers don't like swimming, but {{7}} will go fishing with Dad!",
+        "Would you {{8}} to come with us? {{9}} could go to the beach every day. Please write soon {{10}} tell me!",
+        "Jessica"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "for",
+          "explain": "thank you for sth"
+        },
+        {
+          "num": 2,
+          "answer": "to",
+          "explain": "can't wait to do sth"
+        },
+        {
+          "num": 3,
+          "answer": "on",
+          "explain": "go on holiday"
+        },
+        {
+          "num": 4,
+          "answer": "in",
+          "explain": "in + a month"
+        },
+        {
+          "num": 5,
+          "answer": "a",
+          "altAnswers": [
+            "the"
+          ],
+          "explain": "a beach: singular nouns need a or the"
+        },
+        {
+          "num": 6,
+          "answer": "of",
+          "explain": "a lot of"
+        },
+        {
+          "num": 7,
+          "answer": "they",
+          "explain": "they = my brothers"
+        },
+        {
+          "num": 8,
+          "answer": "like",
+          "altAnswers": [
+            "love"
+          ],
+          "explain": "Would you like to …?"
+        },
+        {
+          "num": 9,
+          "answer": "We",
+          "explain": "we = you and I. Capital W: it starts the sentence."
+        },
+        {
+          "num": 10,
+          "answer": "and",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "write and tell me"
+        }
+      ]
+    }
+  ]
+}

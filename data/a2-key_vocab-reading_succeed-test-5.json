@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 5",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**From 29th May to 6th June**.",
+            "t": "This offer is only for a few days.",
+            "qnum": "1B",
+            "explain": "29th May to 6th June = nine days."
+          },
+          {
+            "id": 2,
+            "q": "It's open **from 7 a.m.** every day.",
+            "t": "It always opens at the same time.",
+            "qnum": "2B",
+            "explain": "The closing time is different, but the opening time isn't."
+          },
+          {
+            "id": 3,
+            "q": "**Buy one and get one free**!",
+            "t": "You can get two for the price of one.",
+            "qnum": "3A",
+            "explain": "You pay for one, and the other is free."
+          },
+          {
+            "id": 4,
+            "q": "**Tell your brother to come** with you.",
+            "t": "He's invited to my party too.",
+            "qnum": "4A",
+            "explain": "tell him to come = invite him."
+          },
+          {
+            "id": 5,
+            "q": "**Information: Mr Black**.",
+            "t": "Ask this man for more details.",
+            "qnum": "5C",
+            "explain": "information = details."
+          },
+          {
+            "id": 6,
+            "q": "**Do you know where I can work**?",
+            "t": "I'd like a summer job. Can you help?",
+            "qnum": "6B",
+            "explain": "find work = find a job."
+          },
+          {
+            "id": 7,
+            "q": "**50% discount** on all swimsuits.",
+            "t": "They're half price.",
+            "qnum": "Text",
+            "explain": "50% = half."
+          },
+          {
+            "id": 8,
+            "q": "**Don't forget** my birthday party.",
+            "t": "Please remember to come today.",
+            "qnum": "Text",
+            "explain": "don't forget = remember."
+          },
+          {
+            "id": 9,
+            "q": "**How are you getting** to my home?",
+            "t": "Will you come by car or by bus?",
+            "qnum": "Text",
+            "explain": "Here, get to = travel to."
+          },
+          {
+            "id": 10,
+            "q": "I'm **looking forward to your reply**.",
+            "t": "I hope you'll write back soon.",
+            "qnum": "Text",
+            "explain": "reply = answer; look forward to = want it to happen."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It's **half price for students**.",
+            "t": "I get a 50% discount.",
+            "qnum": "7B",
+            "explain": "half price = 50% discount."
+          },
+          {
+            "id": 12,
+            "q": "I usually go **on a Saturday**.",
+            "t": "I watch films at the weekend.",
+            "qnum": "8A",
+            "explain": "Saturday is at the weekend."
+          },
+          {
+            "id": 13,
+            "q": "They **ask us to leave** in the middle.",
+            "t": "I don't always see the end of the film.",
+            "qnum": "9B",
+            "explain": "leave = go; in the middle = before it finishes."
+          },
+          {
+            "id": 14,
+            "q": "Watching films **helps me with** homework.",
+            "t": "My school work is easier after that.",
+            "qnum": "10C",
+            "explain": "help = make it easier."
+          },
+          {
+            "id": 15,
+            "q": "I like films with **faster cars**.",
+            "t": "I enjoy watching a lot of action.",
+            "qnum": "11A",
+            "explain": "Fast cars are part of an action film."
+          },
+          {
+            "id": 16,
+            "q": "**My brother takes me** to see them.",
+            "t": "I go with someone in my family.",
+            "qnum": "12B",
+            "explain": "Your brother is a member of your family."
+          },
+          {
+            "id": 17,
+            "q": "I look at the places **on Google maps**.",
+            "t": "I go online after the film.",
+            "qnum": "13C",
+            "explain": "Google Maps is on the internet."
+          },
+          {
+            "id": 18,
+            "q": "I **love to laugh** a lot.",
+            "t": "Funny films are my favourite.",
+            "qnum": "Text",
+            "explain": "Funny things make you laugh."
+          },
+          {
+            "id": 19,
+            "q": "I like films about **true stories**.",
+            "t": "These things really happened.",
+            "qnum": "Text",
+            "explain": "true = it really happened."
+          },
+          {
+            "id": 20,
+            "q": "I go **about once a month**.",
+            "t": "I go twelve times a year, more or less.",
+            "qnum": "Text",
+            "explain": "A year has twelve months."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "She **doesn't look strong**, but she is.",
+            "t": "This is unusual for a child of eight.",
+            "qnum": "14B",
+            "explain": "unusual = you don't see it often."
+          },
+          {
+            "id": 22,
+            "q": "Swimming is **already her life**.",
+            "t": "It's the most important thing for her.",
+            "qnum": "15A",
+            "explain": "it's her life = nothing is more important."
+          },
+          {
+            "id": 23,
+            "q": "She **had to practise a lot** to win.",
+            "t": "She does well because she works hard.",
+            "qnum": "16C",
+            "explain": "practise a lot = work hard."
+          },
+          {
+            "id": 24,
+            "q": "She **improved her time** by 4 seconds.",
+            "t": "She swam faster than before.",
+            "qnum": "17A",
+            "explain": "improve your time = do it faster."
+          },
+          {
+            "id": 25,
+            "q": "**Both of my parents were athletes**.",
+            "t": "I'm doing the same as my family.",
+            "qnum": "18C",
+            "explain": "An athlete does sport, and she does sport too."
+          },
+          {
+            "id": 26,
+            "q": "She's been swimming **for only 18 months**.",
+            "t": "She started less than two years ago.",
+            "qnum": "Text",
+            "explain": "18 months = one and a half years."
+          },
+          {
+            "id": 27,
+            "q": "She started swimming **as a hobby**.",
+            "t": "At first, she just did it for fun.",
+            "qnum": "Text",
+            "explain": "A hobby is something you do for fun."
+          },
+          {
+            "id": 28,
+            "q": "She **took part in the Junior Olympics**.",
+            "t": "She was in a big competition.",
+            "qnum": "Text",
+            "explain": "take part in = be in."
+          },
+          {
+            "id": 29,
+            "q": "I'm **pleased with everything** I've done.",
+            "t": "I feel happy about my races.",
+            "qnum": "Text",
+            "explain": "pleased = happy."
+          },
+          {
+            "id": 30,
+            "q": "I want to win **in the next Olympics**.",
+            "t": "This is my plan for the future.",
+            "qnum": "Text",
+            "explain": "the next = it is in the future."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "They asked us to leave in the middle of the film.",
+          "b": "We saw the end of the film.",
+          "answer": "D",
+          "explain": "in the middle = before the end."
+        },
+        {
+          "num": 2,
+          "a": "She improved her time by two seconds.",
+          "b": "She was faster than before.",
+          "answer": "S",
+          "explain": "improve your time = be faster."
+        },
+        {
+          "num": 3,
+          "a": "The sale is from 3rd to 8th June.",
+          "b": "The sale is only for a few days.",
+          "answer": "S",
+          "explain": "3rd to 8th June = six days."
+        },
+        {
+          "num": 4,
+          "a": "She's been playing tennis for only six months.",
+          "b": "She started playing tennis five years ago.",
+          "answer": "D",
+          "explain": "for six months = she started six months ago."
+        },
+        {
+          "num": 5,
+          "a": "I'm looking forward to the trip.",
+          "b": "I don't want to go on the trip.",
+          "answer": "D",
+          "explain": "look forward to = be happy because it's coming."
+        },
+        {
+          "num": 6,
+          "a": "Buy one and get one free!",
+          "b": "You can get two for the price of one.",
+          "answer": "S",
+          "explain": "You only pay for one."
+        },
+        {
+          "num": 7,
+          "a": "Don't forget your sister's birthday.",
+          "b": "Remember your sister's birthday.",
+          "answer": "S",
+          "explain": "don't forget = remember."
+        },
+        {
+          "num": 8,
+          "a": "Both of my parents are doctors.",
+          "b": "My mother and my father are doctors.",
+          "answer": "S",
+          "explain": "both = the two of them."
+        },
+        {
+          "num": 9,
+          "a": "I go swimming about once a month.",
+          "b": "I go swimming every day.",
+          "answer": "D",
+          "explain": "once a month = one time in a month."
+        },
+        {
+          "num": 10,
+          "a": "The café closes at 2 p.m. on weekdays and 4 p.m. at weekends.",
+          "b": "The café closes earlier at weekends.",
+          "answer": "D",
+          "explain": "4 p.m. is later than 2 p.m."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "RIVERSIDE SWIMMING POOL\n\nMonday – Friday: 8 a.m. to 6 p.m.\n\nSaturday & Sunday: 8 a.m. to 8 p.m.",
+          "question": "",
+          "options": [
+            "The pool opens at the same time every day.",
+            "The pool closes earlier at the weekend.",
+            "The pool is closed on Sunday."
+          ],
+          "answer": 0,
+          "explain": "8 a.m. on all the days = the same time. It closes LATER at the weekend, so B is wrong."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Millie,\n\nMy party starts at 4 tomorrow. How are you getting here? Can your mum drive you? Please tell your sister to come too!\n\nTess",
+          "question": "Tess wants",
+          "options": [
+            "to go to Millie's party.",
+            "Millie's sister to drive.",
+            "Millie and her sister to come."
+          ],
+          "answer": 2,
+          "explain": "tell your sister to come too = both of them are invited."
+        },
+        {
+          "num": 3,
+          "textType": "Email",
+          "text": "Dear Mr Lane,\n\nMy exams finish in June, and I'd like to work with animals this summer. Do you know where I can find a job like this?\n\nCaleb",
+          "question": "Why did Caleb write this email?",
+          "options": [
+            "to tell Mr Lane about his exams",
+            "to ask Mr Lane for help",
+            "to offer Mr Lane a job"
+          ],
+          "answer": 1,
+          "explain": "Do you know where I can …? = asking for help."
+        },
+        {
+          "num": 4,
+          "textType": "Advert",
+          "text": "SCHOOL CAFÉ\n\nBuy one sandwich and get one free!\n\nOnly for teachers, this Friday",
+          "question": "",
+          "options": [
+            "Students can get a free sandwich.",
+            "Teachers can get two sandwiches for the price of one.",
+            "There is a special offer every Friday."
+          ],
+          "answer": 1,
+          "explain": "buy one, get one free = two for the price of one. Only for teachers, so A is wrong."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: Films and me",
+          "textId": "g5",
+          "text": "A Elliot\nI go to the cinema with my uncle every month. We both love to laugh, so we choose funny films. We always go on Wednesdays because it isn't so busy.\n\nB Layla\nI love films about true stories. They help me with my history homework! After a film, I like to read a book about the people in it.\n\nC Jonah\nI go to the cinema on Thursdays, when tickets are half price for students. My bus home is at nine, so I sometimes have to leave before the end.",
+          "question": "Who gets a 50% discount?",
+          "options": [
+            "Elliot",
+            "Layla",
+            "Jonah"
+          ],
+          "answer": 2,
+          "explain": "half price = 50% discount."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: Films and me",
+          "textId": "g5",
+          "text": "A Elliot\nI go to the cinema with my uncle every month. We both love to laugh, so we choose funny films. We always go on Wednesdays because it isn't so busy.\n\nB Layla\nI love films about true stories. They help me with my history homework! After a film, I like to read a book about the people in it.\n\nC Jonah\nI go to the cinema on Thursdays, when tickets are half price for students. My bus home is at nine, so I sometimes have to leave before the end.",
+          "question": "Who goes with someone in the family?",
+          "options": [
+            "Elliot",
+            "Layla",
+            "Jonah"
+          ],
+          "answer": 0,
+          "explain": "my uncle = someone in the family."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: Films and me",
+          "textId": "g5",
+          "text": "A Elliot\nI go to the cinema with my uncle every month. We both love to laugh, so we choose funny films. We always go on Wednesdays because it isn't so busy.\n\nB Layla\nI love films about true stories. They help me with my history homework! After a film, I like to read a book about the people in it.\n\nC Jonah\nI go to the cinema on Thursdays, when tickets are half price for students. My bus home is at nine, so I sometimes have to leave before the end.",
+          "question": "Who says that films make school work easier?",
+          "options": [
+            "Elliot",
+            "Layla",
+            "Jonah"
+          ],
+          "answer": 1,
+          "explain": "help me with my homework = make school work easier."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Ten-year-old Jamie Cole isn't tall, but he's very fast! He started running as a hobby with his friends two years ago. “Now it's my life,” he says. “I run every day before school.” Last month, he took part in a big race and improved his time by six seconds. “Both of my parents were runners, so I'm doing what they did,” he says. “Next year, I want to win!”",
+          "question": "What does Jamie say about running?",
+          "options": [
+            "It's the most important thing for him.",
+            "It's only a hobby.",
+            "It's too hard for him."
+          ],
+          "answer": 0,
+          "explain": "it's my life = the most important thing. It was a hobby two years ago, but not now."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Ten-year-old Jamie Cole isn't tall, but he's very fast! He started running as a hobby with his friends two years ago. “Now it's my life,” he says. “I run every day before school.” Last month, he took part in a big race and improved his time by six seconds. “Both of my parents were runners, so I'm doing what they did,” he says. “Next year, I want to win!”",
+          "question": "What happened in the race last month?",
+          "options": [
+            "Jamie came last.",
+            "Jamie ran faster than before.",
+            "Jamie hurt his leg."
+          ],
+          "answer": 1,
+          "explain": "improved his time by six seconds = ran faster."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "Ten-year-old Jamie Cole isn't tall, but he's very fast! He started running as a hobby with his friends two years ago. “Now it's my life,” he says. “I run every day before school.” Last month, he took part in a big race and improved his time by six seconds. “Both of my parents were runners, so I'm doing what they did,” he says. “Next year, I want to win!”",
+          "question": "What do we learn about Jamie's parents?",
+          "options": [
+            "They want him to stop.",
+            "They run with him every day.",
+            "They did the same sport."
+          ],
+          "answer": 2,
+          "explain": "Both of my parents were runners = they did the same sport."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "London is a very ______ place with tourists.",
+          "options": [
+            "useful",
+            "popular",
+            "helpful"
+          ],
+          "answer": 1,
+          "explain": "popular – popular with sb = they like it."
+        },
+        {
+          "num": 2,
+          "question": "These plants come from all ______ the world.",
+          "options": [
+            "over",
+            "in",
+            "above"
+          ],
+          "answer": 0,
+          "explain": "over – all over the world = in all countries."
+        },
+        {
+          "num": 3,
+          "question": "Those clouds ______ like big white sheep.",
+          "options": [
+            "see",
+            "look",
+            "show"
+          ],
+          "answer": 1,
+          "explain": "look – look like sth = be the same to look at."
+        },
+        {
+          "num": 4,
+          "question": "We walked across the river on an old ______.",
+          "options": [
+            "bridge",
+            "ruler",
+            "room"
+          ],
+          "answer": 0,
+          "explain": "bridge – A bridge goes over a river or a road."
+        },
+        {
+          "num": 5,
+          "question": "This is a park ______ is home to many birds.",
+          "options": [
+            "who",
+            "what",
+            "which"
+          ],
+          "answer": 2,
+          "explain": "which – which for things; who for people."
+        },
+        {
+          "num": 6,
+          "question": "Thousands of people ______ the castle every year.",
+          "options": [
+            "arrive",
+            "travel",
+            "visit"
+          ],
+          "answer": 2,
+          "explain": "visit – visit + a place. Arrive needs at; travel needs to."
+        },
+        {
+          "num": 7,
+          "question": "It started to rain, so we went ______ the café.",
+          "options": [
+            "inside",
+            "between",
+            "over"
+          ],
+          "answer": 0,
+          "explain": "inside – inside a building is the opposite of outside."
+        },
+        {
+          "num": 8,
+          "question": "From here, you can see the ______ of the trees.",
+          "options": [
+            "heads",
+            "tops",
+            "caps"
+          ],
+          "answer": 1,
+          "explain": "tops – the top of a tree = the highest part."
+        },
+        {
+          "num": 9,
+          "question": "The butterfly had ______ colours – red, blue and gold.",
+          "options": [
+            "amazing",
+            "tired",
+            "hungry"
+          ],
+          "answer": 0,
+          "explain": "amazing – amazing = very beautiful and surprising."
+        },
+        {
+          "num": 10,
+          "question": "Cornwall is a good tourist ______.",
+          "options": [
+            "direction",
+            "station",
+            "destination"
+          ],
+          "answer": 2,
+          "explain": "destination – a tourist destination = a place people travel to."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Alex,",
+        "How {{1}} going to the cinema this weekend? The new space film is on {{2}} 6 p.m. on Saturday. Tickets {{3}} £6 each. I'd like {{4}} invite Ben, the new boy in our class. It must {{5}} hard to make new friends. {{6}} the way, my mum can drive us there. Josh",
+        "Hi Josh,",
+        "Great idea! And {{7}} not invite his sister, too? If your mum can {{8}} us a lift, then let {{9}} pay for the tickets. See you {{10}} Saturday! Alex"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "about",
+          "explain": "How about + -ing …? = here's an idea"
+        },
+        {
+          "num": 2,
+          "answer": "at",
+          "explain": "at + a time"
+        },
+        {
+          "num": 3,
+          "answer": "cost",
+          "altAnswers": [
+            "are"
+          ],
+          "explain": "cost = you pay this for it"
+        },
+        {
+          "num": 4,
+          "answer": "to",
+          "explain": "would like to do sth"
+        },
+        {
+          "num": 5,
+          "answer": "be",
+          "explain": "must + be: it must be hard = I'm sure it's hard"
+        },
+        {
+          "num": 6,
+          "answer": "By",
+          "explain": "by the way = here's something new to say"
+        },
+        {
+          "num": 7,
+          "answer": "why",
+          "explain": "why not …? = a good idea"
+        },
+        {
+          "num": 8,
+          "answer": "give",
+          "explain": "give sb a lift = take them in your car"
+        },
+        {
+          "num": 9,
+          "answer": "me",
+          "explain": "let me do sth"
+        },
+        {
+          "num": 10,
+          "answer": "on",
+          "explain": "on + a day"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 1",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "It's for **students aged between 10 and 17**.",
+            "t": "Adults can't take part.",
+            "qnum": "1C",
+            "explain": "aged between 10 and 17 = adults are too old."
+          },
+          {
+            "id": 2,
+            "q": "I know you **finish work at 8**.",
+            "t": "You can't go out before then.",
+            "qnum": "2A",
+            "explain": "finish work at 8 = not free before 8."
+          },
+          {
+            "id": 3,
+            "q": "**No buses** on Saturday and Sunday.",
+            "t": "This service stops at the weekend.",
+            "qnum": "3C",
+            "explain": "Saturday and Sunday = the weekend."
+          },
+          {
+            "id": 4,
+            "q": "Please **tell the teacher I'll be late**.",
+            "t": "Can you explain my delay?",
+            "qnum": "4B",
+            "explain": "delay = being late."
+          },
+          {
+            "id": 5,
+            "q": "All chocolate: **50% off**.",
+            "t": "It's half the usual price.",
+            "qnum": "5C",
+            "explain": "50% off = half price."
+          },
+          {
+            "id": 6,
+            "q": "I **lost my school bag** yesterday.",
+            "t": "I want to tell you what happened to me.",
+            "qnum": "6B",
+            "explain": "Marina is telling Susan some news about her day."
+          },
+          {
+            "id": 7,
+            "q": "**Two meals for the price of one**!",
+            "t": "The second dinner is free.",
+            "qnum": "Text",
+            "explain": "You get two, but you only pay for one."
+          },
+          {
+            "id": 8,
+            "q": "I'll wait for **the next one**.",
+            "t": "Another bus will come soon.",
+            "qnum": "Text",
+            "explain": "the next one = the bus after this one."
+          },
+          {
+            "id": 9,
+            "q": "There'll be **two trains an hour**.",
+            "t": "One leaves every thirty minutes.",
+            "qnum": "Text",
+            "explain": "two in one hour = one every thirty minutes."
+          },
+          {
+            "id": 10,
+            "q": "Offer: **Monday to Wednesday only**.",
+            "t": "You can't get this price on Friday.",
+            "qnum": "Text",
+            "explain": "only = not on the other days."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I **sell some of it** to our neighbours.",
+            "t": "My hobby makes me some money.",
+            "qnum": "7B",
+            "explain": "When you sell something, you get money."
+          },
+          {
+            "id": 12,
+            "q": "I'm going to **find a new hobby** soon.",
+            "t": "I'll stop doing this one.",
+            "qnum": "8C",
+            "explain": "a new hobby = not this one any more."
+          },
+          {
+            "id": 13,
+            "q": "I **only started** a few months ago.",
+            "t": "I've just begun.",
+            "qnum": "9B",
+            "explain": "only started = a short time ago."
+          },
+          {
+            "id": 14,
+            "q": "My **grandfather** helps me with it.",
+            "t": "I do this with someone in my family.",
+            "qnum": "10A",
+            "explain": "Your grandfather is a member of your family."
+          },
+          {
+            "id": 15,
+            "q": "I have to travel, and it's **very expensive**.",
+            "t": "I pay a lot of money for this.",
+            "qnum": "11C",
+            "explain": "expensive = it costs a lot."
+          },
+          {
+            "id": 16,
+            "q": "I **don't need to go to the gym**.",
+            "t": "This keeps me fit and healthy.",
+            "qnum": "12B",
+            "explain": "People go to the gym to get fit."
+          },
+          {
+            "id": 17,
+            "q": "I'm **top of my geography class**.",
+            "t": "It helps me with my school work.",
+            "qnum": "13A",
+            "explain": "top of the class = the best student."
+          },
+          {
+            "id": 18,
+            "q": "My hobby is **quite unusual** these days.",
+            "t": "Not many people do this.",
+            "qnum": "Text",
+            "explain": "unusual = you don't see it often."
+          },
+          {
+            "id": 19,
+            "q": "We have **too much food**.",
+            "t": "We can't eat it all.",
+            "qnum": "Text",
+            "explain": "too much = more than you need."
+          },
+          {
+            "id": 20,
+            "q": "I **tried snowboarding instead** of skiing.",
+            "t": "I chose a different sport.",
+            "qnum": "Text",
+            "explain": "instead of = in place of."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "They wanted a job that **pays lots of money**.",
+            "t": "They hoped I would be rich.",
+            "qnum": "14C",
+            "explain": "lots of money = rich."
+          },
+          {
+            "id": 22,
+            "q": "They **let me do the lessons** with her.",
+            "t": "I learned to act with a friend.",
+            "qnum": "15B",
+            "explain": "her = Tanya's friend."
+          },
+          {
+            "id": 23,
+            "q": "She said **you could be famous one day**.",
+            "t": "She told me to believe in myself.",
+            "qnum": "16A",
+            "explain": "The teacher made Tanya feel that she could do it."
+          },
+          {
+            "id": 24,
+            "q": "His words **made me feel very sad**.",
+            "t": "My father made me feel bad.",
+            "qnum": "17A",
+            "explain": "sad = bad about something."
+          },
+          {
+            "id": 25,
+            "q": "They agree I **made all the right decisions**.",
+            "t": "They're pleased that I did this.",
+            "qnum": "18C",
+            "explain": "the right decision = a good choice, so they are happy."
+          },
+          {
+            "id": 26,
+            "q": "**Neither of my parents** wanted me to act.",
+            "t": "My mother and father both said no.",
+            "qnum": "Text",
+            "explain": "neither = not one and not the other."
+          },
+          {
+            "id": 27,
+            "q": "My mother **didn't have time** to teach me.",
+            "t": "She was too busy.",
+            "qnum": "Text",
+            "explain": "not have time = be busy."
+          },
+          {
+            "id": 28,
+            "q": "I **almost changed my mind**.",
+            "t": "I nearly decided to do something else.",
+            "qnum": "Text",
+            "explain": "almost = nearly; change your mind = decide something different."
+          },
+          {
+            "id": 29,
+            "q": "I have **worked hard**.",
+            "t": "I put a lot of time into this.",
+            "qnum": "Text",
+            "explain": "work hard = do a lot of work."
+          },
+          {
+            "id": 30,
+            "q": "I have also **been lucky**.",
+            "t": "Good things have happened to me.",
+            "qnum": "Text",
+            "explain": "lucky = good things happen to you."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I do so much gardening that I don't need the gym.",
+          "b": "Gardening keeps me fit.",
+          "answer": "S",
+          "explain": "not need the gym = already fit."
+        },
+        {
+          "num": 2,
+          "a": "This competition is for students aged between 8 and 12.",
+          "b": "Adults can take part in this competition.",
+          "answer": "D",
+          "explain": "aged between 8 and 12 = only children of that age."
+        },
+        {
+          "num": 3,
+          "a": "There are no trains on Sunday.",
+          "b": "You can travel by train on Sunday.",
+          "answer": "D",
+          "explain": "no trains = you can't go by train."
+        },
+        {
+          "num": 4,
+          "a": "All the games are 50% off this week.",
+          "b": "You pay half the usual price for the games this week.",
+          "answer": "S",
+          "explain": "50% off = half price."
+        },
+        {
+          "num": 5,
+          "a": "I'm top of my English class.",
+          "b": "I'm the best student in my English class.",
+          "answer": "S",
+          "explain": "top of the class = the best student."
+        },
+        {
+          "num": 6,
+          "a": "My parents let me have drama lessons.",
+          "b": "My parents said I couldn't have drama lessons.",
+          "answer": "D",
+          "explain": "let me = said yes."
+        },
+        {
+          "num": 7,
+          "a": "I only started playing the guitar last month.",
+          "b": "I've just begun to play the guitar.",
+          "answer": "S",
+          "explain": "only started = have just begun."
+        },
+        {
+          "num": 8,
+          "a": "Skiing is very expensive.",
+          "b": "Skiing doesn't cost much.",
+          "answer": "D",
+          "explain": "expensive = it costs a lot."
+        },
+        {
+          "num": 9,
+          "a": "Neither of my parents can swim.",
+          "b": "My mother can swim, but my father can't.",
+          "answer": "D",
+          "explain": "neither = not my mother and not my father."
+        },
+        {
+          "num": 10,
+          "a": "I almost changed my mind about the trip.",
+          "b": "In the end, I didn't change my plans for the trip.",
+          "answer": "S",
+          "explain": "almost = nearly, but it didn't happen."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Hi Lewis,\n\nCan you tell Mr Grant I'll be late for football practice? I missed the bus, so I'm waiting for the next one.\n\nToby",
+          "question": "Toby wants Lewis to",
+          "options": [
+            "wait for him at the bus stop.",
+            "tell Mr Grant about his delay.",
+            "walk to football practice."
+          ],
+          "answer": 1,
+          "explain": "I'll be late = his delay."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "PARKSIDE CINEMA\n\nTwo tickets for the price of one!\n\nTuesdays and Thursdays only",
+          "question": "",
+          "options": [
+            "You can see two films for free on Tuesday.",
+            "This offer is available all week.",
+            "Two people can go for the price of one on Thursday."
+          ],
+          "answer": 2,
+          "explain": "two tickets for the price of one = two people can go, but only one pays."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "TOWN SPORTS DAY\n\nStarts at 10 a.m., finishes at 2 p.m.\n\nFor children aged between 7 and 12",
+          "question": "",
+          "options": [
+            "Parents can't take part in the sports day.",
+            "The sports day is six hours long.",
+            "Children of all ages can take part."
+          ],
+          "answer": 0,
+          "explain": "aged between 7 and 12 = parents are too old. From 10 a.m. to 2 p.m. is four hours."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Ella,\n\nI left my phone on the bus yesterday! The driver found it and brought it to my school. I was so happy!\n\nGrace",
+          "question": "Why did Grace write this message?",
+          "options": [
+            "to ask Ella to look for her phone",
+            "to tell Ella what happened to her",
+            "to say that her phone is still on the bus"
+          ],
+          "answer": 1,
+          "explain": "She is telling her news. She has her phone now."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My hobby",
+          "textId": "g5",
+          "text": "A Finley\nI started baking three weeks ago, so I'm still learning. My cakes don't look beautiful, but my friends love eating them! I find all my ideas online.\n\nB Martha\nI make bags from old clothes. My aunt taught me, and we always do it together on Sundays. It's quite unusual, and people at school often ask me about it.\n\nC Rory\nI've loved horse riding since I was six. But the lessons are really expensive, and the farm is far away. I think I'm going to find a new hobby soon.",
+          "question": "Who does this hobby with someone in the family?",
+          "options": [
+            "Finley",
+            "Martha",
+            "Rory"
+          ],
+          "answer": 1,
+          "explain": "my aunt … together = with someone in the family."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My hobby",
+          "textId": "g5",
+          "text": "A Finley\nI started baking three weeks ago, so I'm still learning. My cakes don't look beautiful, but my friends love eating them! I find all my ideas online.\n\nB Martha\nI make bags from old clothes. My aunt taught me, and we always do it together on Sundays. It's quite unusual, and people at school often ask me about it.\n\nC Rory\nI've loved horse riding since I was six. But the lessons are really expensive, and the farm is far away. I think I'm going to find a new hobby soon.",
+          "question": "Who plans to stop the hobby soon?",
+          "options": [
+            "Finley",
+            "Martha",
+            "Rory"
+          ],
+          "answer": 2,
+          "explain": "find a new hobby soon = stop this one."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My hobby",
+          "textId": "g5",
+          "text": "A Finley\nI started baking three weeks ago, so I'm still learning. My cakes don't look beautiful, but my friends love eating them! I find all my ideas online.\n\nB Martha\nI make bags from old clothes. My aunt taught me, and we always do it together on Sundays. It's quite unusual, and people at school often ask me about it.\n\nC Rory\nI've loved horse riding since I was six. But the lessons are really expensive, and the farm is far away. I think I'm going to find a new hobby soon.",
+          "question": "Who has just started the hobby?",
+          "options": [
+            "Finley",
+            "Martha",
+            "Rory"
+          ],
+          "answer": 0,
+          "explain": "three weeks ago = has just started."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents wanted me to get a job that pays lots of money, but I always wanted to be a dancer,” says Daisy. “My school didn't teach dance, so I had my first lessons at a friend's house. When I was twelve, a teacher told me, ‘You could be famous one day.' Nobody had said that to me before! Now I dance all over the world, and my parents are very happy for me.”",
+          "question": "Daisy's parents hoped that she would",
+          "options": [
+            "become a dance teacher.",
+            "have a job that made her rich.",
+            "stay at home."
+          ],
+          "answer": 1,
+          "explain": "pays lots of money = made her rich."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents wanted me to get a job that pays lots of money, but I always wanted to be a dancer,” says Daisy. “My school didn't teach dance, so I had my first lessons at a friend's house. When I was twelve, a teacher told me, ‘You could be famous one day.' Nobody had said that to me before! Now I dance all over the world, and my parents are very happy for me.”",
+          "question": "Where did Daisy have her first dance lessons?",
+          "options": [
+            "at her friend's house",
+            "at her school",
+            "at a dance club"
+          ],
+          "answer": 0,
+          "explain": "My school didn't teach dance, so B is wrong."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents wanted me to get a job that pays lots of money, but I always wanted to be a dancer,” says Daisy. “My school didn't teach dance, so I had my first lessons at a friend's house. When I was twelve, a teacher told me, ‘You could be famous one day.' Nobody had said that to me before! Now I dance all over the world, and my parents are very happy for me.”",
+          "question": "How do Daisy's parents feel about her job now?",
+          "options": [
+            "They're worried.",
+            "They're sorry.",
+            "They're pleased."
+          ],
+          "answer": 2,
+          "explain": "very happy for me = pleased."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "More than 500 runners ______ part in the race every year.",
+          "options": [
+            "try",
+            "take",
+            "turn"
+          ],
+          "answer": 1,
+          "explain": "take – take part in sth = join in."
+        },
+        {
+          "num": 2,
+          "question": "We ______ the football match on television last night.",
+          "options": [
+            "watched",
+            "visited",
+            "looked"
+          ],
+          "answer": 0,
+          "explain": "watched – watch television. Look needs at."
+        },
+        {
+          "num": 3,
+          "question": "Our school opened fifty years ______.",
+          "options": [
+            "since",
+            "ago",
+            "past"
+          ],
+          "answer": 1,
+          "explain": "ago – fifty years ago = fifty years before now."
+        },
+        {
+          "num": 4,
+          "question": "The number of students ______ from year to year.",
+          "options": [
+            "becomes",
+            "improves",
+            "changes"
+          ],
+          "answer": 2,
+          "explain": "changes – change from … to … = be different."
+        },
+        {
+          "num": 5,
+          "question": "In winter, we go ______ in the mountains.",
+          "options": [
+            "windsurfing",
+            "snowboarding",
+            "sailing"
+          ],
+          "answer": 1,
+          "explain": "snowboarding – Snowboarding is a winter sport. The other two are on water."
+        },
+        {
+          "num": 6,
+          "question": "Everybody bought her new book. It was a big ______.",
+          "options": [
+            "business",
+            "rest",
+            "success"
+          ],
+          "answer": 2,
+          "explain": "success – a big success = it did very well."
+        },
+        {
+          "num": 7,
+          "question": "The first modern Olympic Games ______ place in 1896.",
+          "options": [
+            "took",
+            "had",
+            "made"
+          ],
+          "answer": 0,
+          "explain": "took – take place = happen."
+        },
+        {
+          "num": 8,
+          "question": "People from all ______ the world watch the Games.",
+          "options": [
+            "about",
+            "along",
+            "around"
+          ],
+          "answer": 2,
+          "explain": "around – all around the world = in all countries."
+        },
+        {
+          "num": 9,
+          "question": "The winner got £500 in prize ______.",
+          "options": [
+            "price",
+            "money",
+            "bank"
+          ],
+          "answer": 1,
+          "explain": "money – prize money = what the winner gets."
+        },
+        {
+          "num": 10,
+          "question": "Personal success is the most important ______ of the Games.",
+          "options": [
+            "side",
+            "piece",
+            "part"
+          ],
+          "answer": 2,
+          "explain": "part – an important part of sth."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Megan,",
+        "I'm {{1}} holiday with my cousins in Greece. The weather is great! I'm {{2}} to try windsurfing later. Our hotel {{3}} got two swimming pools, and the beach is very near {{4}}.",
+        "I've taken {{5}} of photos, so I'll show {{6}} to you when I get home. It's {{7}} a shame that you couldn't come {{8}} us. I think you'd like this place {{9}} well. I wish you were {{10}}!",
+        "Love, Ruby"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "on",
+          "explain": "on holiday"
+        },
+        {
+          "num": 2,
+          "answer": "going",
+          "altAnswers": [
+            "hoping",
+            "planning"
+          ],
+          "explain": "be going to do sth = plan to do it"
+        },
+        {
+          "num": 3,
+          "answer": "has",
+          "explain": "the hotel has got = the hotel has"
+        },
+        {
+          "num": 4,
+          "answer": "it",
+          "altAnswers": [
+            "us",
+            "here"
+          ],
+          "explain": "it = the hotel"
+        },
+        {
+          "num": 5,
+          "answer": "lots",
+          "altAnswers": [
+            "loads"
+          ],
+          "explain": "lots of = many"
+        },
+        {
+          "num": 6,
+          "answer": "them",
+          "explain": "them = the photos"
+        },
+        {
+          "num": 7,
+          "answer": "such",
+          "altAnswers": [
+            "really"
+          ],
+          "explain": "such a shame = a great pity"
+        },
+        {
+          "num": 8,
+          "answer": "with",
+          "explain": "come with sb"
+        },
+        {
+          "num": 9,
+          "answer": "as",
+          "explain": "as well = too"
+        },
+        {
+          "num": 10,
+          "answer": "here",
+          "explain": "I wish you were here = I'd like you to be in this place."
+        }
+      ]
+    }
+  ]
+}

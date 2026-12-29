@@ -1,0 +1,647 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 2",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "There's a 10% **discount for students**.",
+            "t": "People who study pay less.",
+            "qnum": "1B",
+            "explain": "discount = you pay less."
+          },
+          {
+            "id": 2,
+            "q": "**Do you want to come with me**?",
+            "t": "I'm asking you to join me.",
+            "qnum": "2C",
+            "explain": "come with me = join me."
+          },
+          {
+            "id": 3,
+            "q": "The restaurant is **next door**.",
+            "t": "It isn't far away.",
+            "qnum": "3A",
+            "explain": "next door = in the next building."
+          },
+          {
+            "id": 4,
+            "q": "I **have never flown before**.",
+            "t": "This will be my first time on a plane.",
+            "qnum": "4A",
+            "explain": "never before = the first time."
+          },
+          {
+            "id": 5,
+            "q": "From July, **we will open at 6**, not 7.",
+            "t": "You can go there an hour earlier.",
+            "qnum": "5B",
+            "explain": "6 is one hour before 7."
+          },
+          {
+            "id": 6,
+            "q": "It's £50, or £40 if you **pay in cash**.",
+            "t": "Some people can get a cheaper trip.",
+            "qnum": "6C",
+            "explain": "£40 is less than £50."
+          },
+          {
+            "id": 7,
+            "q": "Please arrive **no earlier than 11 a.m.**",
+            "t": "Don't come before that time.",
+            "qnum": "Text",
+            "explain": "no earlier than = not before."
+          },
+          {
+            "id": 8,
+            "q": "It's only **a one-hour flight**.",
+            "t": "We won't be on the plane for long.",
+            "qnum": "Text",
+            "explain": "one hour = a short time."
+          },
+          {
+            "id": 9,
+            "q": "**Sorry, no frozen food**.",
+            "t": "You can't buy ice cream here.",
+            "qnum": "Text",
+            "explain": "Ice cream is a kind of frozen food."
+          },
+          {
+            "id": 10,
+            "q": "You get **a free phone case**.",
+            "t": "There's a small present for you.",
+            "qnum": "Text",
+            "explain": "free = you don't pay for it."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It was **the first time** she'd cooked.",
+            "t": "She was a beginner.",
+            "qnum": "7B",
+            "explain": "the first time = never done before."
+          },
+          {
+            "id": 12,
+            "q": "He's sure he'll be a **famous writer**.",
+            "t": "He knows what job he wants.",
+            "qnum": "8C",
+            "explain": "A writer is a job."
+          },
+          {
+            "id": 13,
+            "q": "He **surprised everyone** with his idea.",
+            "t": "He did something different.",
+            "qnum": "9A",
+            "explain": "Other students painted buildings, but he painted a dinner."
+          },
+          {
+            "id": 14,
+            "q": "She **found out on the internet** what to do.",
+            "t": "She used a computer to help her.",
+            "qnum": "10B",
+            "explain": "on the internet = with a computer."
+          },
+          {
+            "id": 15,
+            "q": "He **hates the internet**.",
+            "t": "He doesn't like going online.",
+            "qnum": "11C",
+            "explain": "hate = not like at all."
+          },
+          {
+            "id": 16,
+            "q": "Students **all over the United Kingdom** lost.",
+            "t": "He was the best in the country.",
+            "qnum": "12A",
+            "explain": "He won, so he was better than all of them."
+          },
+          {
+            "id": 17,
+            "q": "She **can't wait to meet** the TV chef.",
+            "t": "She's going to see someone famous.",
+            "qnum": "13B",
+            "explain": "A chef on TV is famous."
+          },
+          {
+            "id": 18,
+            "q": "She did it **all by herself**.",
+            "t": "Nobody helped her.",
+            "qnum": "Text",
+            "explain": "by herself = alone."
+          },
+          {
+            "id": 19,
+            "q": "He **never throws** his books away.",
+            "t": "He keeps everything he reads.",
+            "qnum": "Text",
+            "explain": "throw away = put in the bin."
+          },
+          {
+            "id": 20,
+            "q": "It was **really important to him**.",
+            "t": "He cared about it a lot.",
+            "qnum": "Text",
+            "explain": "important to sb = he cares about it."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "She comes from quite **a poor family**.",
+            "t": "They didn't have much money.",
+            "qnum": "14A",
+            "explain": "poor = without much money."
+          },
+          {
+            "id": 22,
+            "q": "It **started as a hobby**.",
+            "t": "At first, she did it just for fun.",
+            "qnum": "15C",
+            "explain": "A hobby is something you do for fun."
+          },
+          {
+            "id": 23,
+            "q": "There's **enough time** to have fun later.",
+            "t": "I'll still enjoy life when I'm older.",
+            "qnum": "16C",
+            "explain": "later = when I'm older; have fun = enjoy life."
+          },
+          {
+            "id": 24,
+            "q": "**None of her friends** had done this.",
+            "t": "She felt very special.",
+            "qnum": "17B",
+            "explain": "She was the only one, so she felt special."
+          },
+          {
+            "id": 25,
+            "q": "She wants **people to work for her**.",
+            "t": "She's looking for staff.",
+            "qnum": "18B",
+            "explain": "staff = people who work for you."
+          },
+          {
+            "id": 26,
+            "q": "She **couldn't believe it**.",
+            "t": "It was a big surprise.",
+            "qnum": "Text",
+            "explain": "couldn't believe it = was very surprised."
+          },
+          {
+            "id": 27,
+            "q": "She soon **changed her plans**.",
+            "t": "She decided not to go to university.",
+            "qnum": "Text",
+            "explain": "change your plans = decide to do something different."
+          },
+          {
+            "id": 28,
+            "q": "She bought **second-hand things**.",
+            "t": "They weren't new.",
+            "qnum": "Text",
+            "explain": "second-hand = another person used it before."
+          },
+          {
+            "id": 29,
+            "q": "There's **too much for her to do**.",
+            "t": "She can't finish all the work alone.",
+            "qnum": "Text",
+            "explain": "too much = more than she can do."
+          },
+          {
+            "id": 30,
+            "q": "It's good to **have some company**.",
+            "t": "It's nice to be with other people.",
+            "qnum": "Text",
+            "explain": "Here, company = people to be with."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "I've got enough time to do my homework.",
+          "b": "I don't have time to do my homework.",
+          "answer": "D",
+          "explain": "enough = as much as I need."
+        },
+        {
+          "num": 2,
+          "a": "There's too much for me to do today.",
+          "b": "I'm not busy today.",
+          "answer": "D",
+          "explain": "too much to do = very busy."
+        },
+        {
+          "num": 3,
+          "a": "She never throws her old clothes away.",
+          "b": "She keeps her old clothes.",
+          "answer": "S",
+          "explain": "never throw away = keep."
+        },
+        {
+          "num": 4,
+          "a": "There's a 20% discount for teachers.",
+          "b": "Teachers pay less.",
+          "answer": "S",
+          "explain": "discount = you pay less."
+        },
+        {
+          "num": 5,
+          "a": "He made the cake all by himself.",
+          "b": "Nobody helped him with the cake.",
+          "answer": "S",
+          "explain": "all by himself = alone."
+        },
+        {
+          "num": 6,
+          "a": "I've never flown before.",
+          "b": "I've been on a plane many times.",
+          "answer": "D",
+          "explain": "never before = not one time."
+        },
+        {
+          "num": 7,
+          "a": "The restaurant is next door to the church.",
+          "b": "The restaurant is a long way from the church.",
+          "answer": "D",
+          "explain": "next door = very near."
+        },
+        {
+          "num": 8,
+          "a": "Drawing started as a hobby.",
+          "b": "At first, I only drew for fun.",
+          "answer": "S",
+          "explain": "a hobby = something you do for fun."
+        },
+        {
+          "num": 9,
+          "a": "I can't wait to meet my new teacher.",
+          "b": "I'm excited about meeting my new teacher.",
+          "answer": "S",
+          "explain": "can't wait = be excited about sth."
+        },
+        {
+          "num": 10,
+          "a": "Please arrive no earlier than 9 a.m.",
+          "b": "You can arrive at 8.30 a.m.",
+          "answer": "D",
+          "explain": "no earlier than 9 = at 9 or later."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Email",
+          "text": "Hi Edward,\n\nI'm going to the new science museum on Saturday. My mum can drive us there. Do you want to come with me?\n\nMax",
+          "question": "Why did Max send this email?",
+          "options": [
+            "to ask Edward to join him",
+            "to ask Edward for a lift",
+            "to tell Edward about his visit last week"
+          ],
+          "answer": 0,
+          "explain": "Do you want to come with me? = asking him to join."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "MILL ROAD BAKERY\n\nOpen 7 a.m. to 4 p.m.\n\nFrom 1st June, we will open at 6 a.m.!\n\nSorry, no hot drinks",
+          "question": "",
+          "options": [
+            "You can buy hot tea here.",
+            "The bakery will close earlier in June.",
+            "The bakery will open an hour earlier in June."
+          ],
+          "answer": 2,
+          "explain": "6 a.m. is one hour earlier than 7 a.m."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SCHOOL THEATRE TRIP\n\n£20 online, or £15 if you pay in cash\n\nAsk about the trip any day except Friday",
+          "question": "",
+          "options": [
+            "All students must pay online.",
+            "Some students can pay less for the trip.",
+            "You can ask about the trip on Friday."
+          ],
+          "answer": 1,
+          "explain": "£15 in cash = less than £20. Any day except Friday = not on Friday."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Sophie,\n\nWe're going to Ireland by boat! I've never been on a boat before, so I'm really excited. It's only two hours.\n\nAmy",
+          "question": "Amy is excited because",
+          "options": [
+            "it's her first time on a boat.",
+            "the trip is very long.",
+            "she has never been on a plane."
+          ],
+          "answer": 0,
+          "explain": "never … before = the first time."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: A competition I won",
+          "textId": "g5",
+          "text": "A Stella\nI won a prize for my photo of a bus! Most people sent pictures of flowers or animals, so everyone was surprised. I took the photo on my way to school.\n\nB Hugh\nI came first in a cooking competition with my tomato soup. It was the first time I'd ever cooked! I found out what to do on the internet.\n\nC Ivan\nI won a story competition last month. I write every day, and I'm sure I'll be a writer one day. My prize was twenty books. I'll never throw them away!",
+          "question": "Who was a beginner?",
+          "options": [
+            "Stella",
+            "Hugh",
+            "Ivan"
+          ],
+          "answer": 1,
+          "explain": "the first time I'd ever cooked = a beginner."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: A competition I won",
+          "textId": "g5",
+          "text": "A Stella\nI won a prize for my photo of a bus! Most people sent pictures of flowers or animals, so everyone was surprised. I took the photo on my way to school.\n\nB Hugh\nI came first in a cooking competition with my tomato soup. It was the first time I'd ever cooked! I found out what to do on the internet.\n\nC Ivan\nI won a story competition last month. I write every day, and I'm sure I'll be a writer one day. My prize was twenty books. I'll never throw them away!",
+          "question": "Who did something different from the others?",
+          "options": [
+            "Stella",
+            "Hugh",
+            "Ivan"
+          ],
+          "answer": 0,
+          "explain": "Most people sent flowers or animals, but she sent a bus."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: A competition I won",
+          "textId": "g5",
+          "text": "A Stella\nI won a prize for my photo of a bus! Most people sent pictures of flowers or animals, so everyone was surprised. I took the photo on my way to school.\n\nB Hugh\nI came first in a cooking competition with my tomato soup. It was the first time I'd ever cooked! I found out what to do on the internet.\n\nC Ivan\nI won a story competition last month. I write every day, and I'm sure I'll be a writer one day. My prize was twenty books. I'll never throw them away!",
+          "question": "Who knows what job he or she wants?",
+          "options": [
+            "Stella",
+            "Hugh",
+            "Ivan"
+          ],
+          "answer": 2,
+          "explain": "I'm sure I'll be a writer = he knows what job he wants."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“When I was a child, my parents didn't have much money,” says Alice. “I wanted nice clothes, so I bought second-hand ones and changed them. It started as a hobby, but soon my friends wanted to buy them. Last week I won a prize for my business. None of my friends had ever won a prize like that! Now there's too much for me to do on my own, so I'm looking for someone to help me.”",
+          "question": "What problem did Alice have as a child?",
+          "options": [
+            "She couldn't find any shops.",
+            "Her friends laughed at her.",
+            "Her family was poor."
+          ],
+          "answer": 2,
+          "explain": "didn't have much money = poor."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“When I was a child, my parents didn't have much money,” says Alice. “I wanted nice clothes, so I bought second-hand ones and changed them. It started as a hobby, but soon my friends wanted to buy them. Last week I won a prize for my business. None of my friends had ever won a prize like that! Now there's too much for me to do on my own, so I'm looking for someone to help me.”",
+          "question": "How did Alice feel when she won the prize?",
+          "options": [
+            "special",
+            "worried",
+            "bored"
+          ],
+          "answer": 0,
+          "explain": "None of my friends had ever won a prize like that = she felt special."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“When I was a child, my parents didn't have much money,” says Alice. “I wanted nice clothes, so I bought second-hand ones and changed them. It started as a hobby, but soon my friends wanted to buy them. Last week I won a prize for my business. None of my friends had ever won a prize like that! Now there's too much for me to do on my own, so I'm looking for someone to help me.”",
+          "question": "What does Alice want to do next?",
+          "options": [
+            "buy new clothes",
+            "find someone to work with her",
+            "move to a new shop"
+          ],
+          "answer": 1,
+          "explain": "looking for someone to help me = find someone to work with her."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "Reading is a great ______ to spend an evening.",
+          "options": [
+            "plan",
+            "path",
+            "way"
+          ],
+          "answer": 2,
+          "explain": "way – a great way to do sth."
+        },
+        {
+          "num": 2,
+          "question": "You look tired. Sit down and have a ______.",
+          "options": [
+            "stuff",
+            "rest",
+            "tour"
+          ],
+          "answer": 1,
+          "explain": "rest – have a rest = stop and relax."
+        },
+        {
+          "num": 3,
+          "question": "I always ______ my lunch in a small backpack.",
+          "options": [
+            "carry",
+            "travel",
+            "move"
+          ],
+          "answer": 0,
+          "explain": "carry – carry = have it with you when you go somewhere."
+        },
+        {
+          "num": 4,
+          "question": "We got lost because we didn't have a ______.",
+          "options": [
+            "menu",
+            "kit",
+            "map"
+          ],
+          "answer": 2,
+          "explain": "map – A map shows you where places are."
+        },
+        {
+          "num": 5,
+          "question": "Make ______ that you lock the door.",
+          "options": [
+            "safe",
+            "sure",
+            "right"
+          ],
+          "answer": 1,
+          "explain": "sure – make sure = check."
+        },
+        {
+          "num": 6,
+          "question": "Please ______ your rubbish in the bin.",
+          "options": [
+            "let",
+            "throw",
+            "fall"
+          ],
+          "answer": 1,
+          "explain": "throw – throw sth in the bin."
+        },
+        {
+          "num": 7,
+          "question": "We slept in a ______ near the lake.",
+          "options": [
+            "tent",
+            "backpack",
+            "campfire"
+          ],
+          "answer": 0,
+          "explain": "tent – You sleep in a tent when you go camping."
+        },
+        {
+          "num": 8,
+          "question": "It's easy to ______ lost in a big forest.",
+          "options": [
+            "go",
+            "make",
+            "get"
+          ],
+          "answer": 2,
+          "explain": "get – get lost = not know where you are."
+        },
+        {
+          "num": 9,
+          "question": "It's ______ to have a map when you travel.",
+          "options": [
+            "useful",
+            "careful",
+            "tidy"
+          ],
+          "answer": 0,
+          "explain": "useful – useful = it helps you."
+        },
+        {
+          "num": 10,
+          "question": "Don't leave your rubbish ______ when you go home.",
+          "options": [
+            "below",
+            "behind",
+            "next"
+          ],
+          "answer": 1,
+          "explain": "behind – leave sth behind = not take it with you."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Oscar,",
+        "It's my birthday {{1}} Saturday, and I'm having a party at home. I've invited a {{2}} of my friends. Would you like {{3}} come, too? It starts {{4}} 5 p.m.",
+        "My address is 8 Hill Road. Call {{5}} if you can't find the house. Could you bring some music {{6}} you? I know that you love {{7}} to music, so you must have a {{8}}. And please do {{9}} forget your guitar! I {{10}} you can come.",
+        "Adam"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "on",
+          "explain": "on + a day"
+        },
+        {
+          "num": 2,
+          "answer": "few",
+          "altAnswers": [
+            "lot",
+            "number"
+          ],
+          "explain": "a few of my friends = some of them"
+        },
+        {
+          "num": 3,
+          "answer": "to",
+          "explain": "would like to do sth"
+        },
+        {
+          "num": 4,
+          "answer": "at",
+          "explain": "at + a time"
+        },
+        {
+          "num": 5,
+          "answer": "me",
+          "explain": "call me = phone me"
+        },
+        {
+          "num": 6,
+          "answer": "with",
+          "explain": "bring sth with you"
+        },
+        {
+          "num": 7,
+          "answer": "listening",
+          "explain": "love + -ing; listen to music"
+        },
+        {
+          "num": 8,
+          "answer": "lot",
+          "explain": "have a lot = have many"
+        },
+        {
+          "num": 9,
+          "answer": "not",
+          "explain": "do not forget = please remember"
+        },
+        {
+          "num": 10,
+          "answer": "hope",
+          "explain": "I hope you can come = I want this to happen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 8",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "On **every Monday, Wednesday and Friday**.",
+            "t": "You can't watch it at the weekend.",
+            "qnum": "1B",
+            "explain": "Saturday and Sunday aren't in the list."
+          },
+          {
+            "id": 2,
+            "q": "I'll **try the food** from Japan and Korea.",
+            "t": "I'd like to eat different things.",
+            "qnum": "2C",
+            "explain": "Japan and Korea = two different kinds of food."
+          },
+          {
+            "id": 3,
+            "q": "Times: 10 a.m., 11 a.m. **and 3 p.m.**",
+            "t": "The last tour is in the afternoon.",
+            "qnum": "3A",
+            "explain": "3 p.m. = 3 in the afternoon."
+          },
+          {
+            "id": 4,
+            "q": "Book it **more than seven days before**.",
+            "t": "Do this at least a week earlier.",
+            "qnum": "4B",
+            "explain": "seven days = a week."
+          },
+          {
+            "id": 5,
+            "q": "**Can I come to your house** and practise?",
+            "t": "Please let me use your piano.",
+            "qnum": "5C",
+            "explain": "Can I …? = please let me."
+          },
+          {
+            "id": 6,
+            "q": "**Television: before £300**, now £150.",
+            "t": "This has the biggest discount.",
+            "qnum": "6A",
+            "explain": "£150 less. The washing machine is only £100 less."
+          },
+          {
+            "id": 7,
+            "q": "**Special prices end on Saturday**.",
+            "t": "After that, you'll pay more.",
+            "qnum": "Text",
+            "explain": "special prices = lower prices."
+          },
+          {
+            "id": 8,
+            "q": "We take it to your house **for free**.",
+            "t": "You don't pay extra for this.",
+            "qnum": "Text",
+            "explain": "for free = you don't pay."
+          },
+          {
+            "id": 9,
+            "q": "Her office is **on the top floor**.",
+            "t": "You have to go upstairs to see her.",
+            "qnum": "Text",
+            "explain": "the top floor = the highest part of the building."
+          },
+          {
+            "id": 10,
+            "q": "It's **opposite the coffee shop**.",
+            "t": "You can see it from the café door.",
+            "qnum": "Text",
+            "explain": "opposite = on the other side, facing it."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "It has over **eight hundred students**.",
+            "t": "He works at the biggest school.",
+            "qnum": "7B",
+            "explain": "The other schools have sixty and about five hundred pupils."
+          },
+          {
+            "id": 12,
+            "q": "He **lives with two other teachers**.",
+            "t": "He shares a house with people.",
+            "qnum": "8A",
+            "explain": "share a house = live in the same house."
+          },
+          {
+            "id": 13,
+            "q": "They have **different nationalities**.",
+            "t": "He works with people from other places.",
+            "qnum": "9B",
+            "explain": "nationality = the country you come from."
+          },
+          {
+            "id": 14,
+            "q": "There are **three football fields**.",
+            "t": "Students can play sports outside.",
+            "qnum": "10C",
+            "explain": "A football field is outdoors."
+          },
+          {
+            "id": 15,
+            "q": "It's only **a five-minute walk** to school.",
+            "t": "He goes there on foot.",
+            "qnum": "11A",
+            "explain": "walk = go on foot."
+          },
+          {
+            "id": 16,
+            "q": "He **lives at the school** during the term.",
+            "t": "He stays there day and night.",
+            "qnum": "12C",
+            "explain": "day and night = 24 hours a day."
+          },
+          {
+            "id": 17,
+            "q": "Parents have to **pay a lot of money**.",
+            "t": "It's an expensive school.",
+            "qnum": "13C",
+            "explain": "expensive = it costs a lot."
+          },
+          {
+            "id": 18,
+            "q": "It's **far away from any village**.",
+            "t": "There are no houses or shops near it.",
+            "qnum": "Text",
+            "explain": "far away is the opposite of near."
+          },
+          {
+            "id": 19,
+            "q": "He **rents a house**.",
+            "t": "It isn't his own home.",
+            "qnum": "Text",
+            "explain": "rent = pay to live in another person's house."
+          },
+          {
+            "id": 20,
+            "q": "There **isn't enough room** to play.",
+            "t": "The space is too small.",
+            "qnum": "Text",
+            "explain": "Here, room = space."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "She **spends her days selling** pet food.",
+            "t": "She works in a shop.",
+            "qnum": "14C",
+            "explain": "A shop assistant sells things."
+          },
+          {
+            "id": 22,
+            "q": "They all agreed that **a rabbit** was best.",
+            "t": "This was her first pet.",
+            "qnum": "15B",
+            "explain": "She wanted a cat, but she got a rabbit."
+          },
+          {
+            "id": 23,
+            "q": "We try to **find them new homes**.",
+            "t": "We give some animals to other people.",
+            "qnum": "16C",
+            "explain": "a new home = a home with other people."
+          },
+          {
+            "id": 24,
+            "q": "Someone left it **on the street**.",
+            "t": "She's sad when people are unkind.",
+            "qnum": "17C",
+            "explain": "It is unkind to leave an animal on the street."
+          },
+          {
+            "id": 25,
+            "q": "She helps **collect eggs from the chickens**.",
+            "t": "She goes to a farm every Saturday.",
+            "qnum": "18A",
+            "explain": "Chickens and cows live on a farm."
+          },
+          {
+            "id": 26,
+            "q": "She has **stopped working as a doctor**.",
+            "t": "She doesn't help sick people now.",
+            "qnum": "Text",
+            "explain": "Doctors help sick people."
+          },
+          {
+            "id": 27,
+            "q": "We **never say no** to an animal.",
+            "t": "We always help when one needs us.",
+            "qnum": "Text",
+            "explain": "never say no = always say yes."
+          },
+          {
+            "id": 28,
+            "q": "She walks her dog **in her free time**.",
+            "t": "She does this when she isn't working.",
+            "qnum": "Text",
+            "explain": "free time = when you aren't working."
+          },
+          {
+            "id": 29,
+            "q": "She **still finds it difficult**.",
+            "t": "It hasn't become easy for her.",
+            "qnum": "Text",
+            "explain": "still = now, as before."
+          },
+          {
+            "id": 30,
+            "q": "I **love working outside**.",
+            "t": "I don't want a job in an office.",
+            "qnum": "Text",
+            "explain": "An office is inside a building."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "The school is a five-minute walk from my house.",
+          "b": "I can get to school on foot.",
+          "answer": "S",
+          "explain": "walk = go on foot."
+        },
+        {
+          "num": 2,
+          "a": "My uncle has stopped working as a driver.",
+          "b": "My uncle isn't a driver now.",
+          "answer": "S",
+          "explain": "stop working as = not do this job now."
+        },
+        {
+          "num": 3,
+          "a": "My teammates have different nationalities.",
+          "b": "My teammates all come from the same country.",
+          "answer": "D",
+          "explain": "different nationalities = from different countries."
+        },
+        {
+          "num": 4,
+          "a": "My classroom is on the top floor.",
+          "b": "My classroom is downstairs.",
+          "answer": "D",
+          "explain": "the top floor = the highest, so it's upstairs."
+        },
+        {
+          "num": 5,
+          "a": "I still find maths difficult.",
+          "b": "Maths is easy for me now.",
+          "answer": "D",
+          "explain": "still difficult = not easy yet."
+        },
+        {
+          "num": 6,
+          "a": "Book your place more than seven days before.",
+          "b": "You must book at least a week earlier.",
+          "answer": "S",
+          "explain": "seven days = a week."
+        },
+        {
+          "num": 7,
+          "a": "There isn't enough room to play football here.",
+          "b": "The space is too small for football.",
+          "answer": "S",
+          "explain": "not enough room = too small."
+        },
+        {
+          "num": 8,
+          "a": "The programme is on every Tuesday and Thursday.",
+          "b": "You can watch it at the weekend.",
+          "answer": "D",
+          "explain": "Tuesday and Thursday are weekdays."
+        },
+        {
+          "num": 9,
+          "a": "Special prices end on Friday.",
+          "b": "Things will be cheaper after Friday.",
+          "answer": "D",
+          "explain": "special prices end = you pay more after that."
+        },
+        {
+          "num": 10,
+          "a": "We never say no if an animal needs our help.",
+          "b": "We always help animals.",
+          "answer": "S",
+          "explain": "never say no = always say yes."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Notice",
+          "text": "TOWER TOURS\n\nAdults £8, children £5\n\nTimes: 9 a.m., 12 p.m. and 4 p.m.",
+          "question": "",
+          "options": [
+            "There is a tour every hour.",
+            "Children pay half price.",
+            "The last tour is in the afternoon."
+          ],
+          "answer": 2,
+          "explain": "4 p.m. = in the afternoon. Half of £8 is £4, so B is wrong."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Isla,\n\nMy computer's broken, and I have to finish my project tonight. Can I come to your house after school and use yours?\n\nKieran",
+          "question": "Kieran wants Isla to",
+          "options": [
+            "let him use her computer.",
+            "help him repair his computer.",
+            "come to his house after school."
+          ],
+          "answer": 0,
+          "explain": "Can I … use yours? = please let me use your computer."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SPORTS SHOP SALE\n\nSkateboard: before £60, now £30\n\nFootball: before £20, now £15\n\nSpecial prices end on Sunday",
+          "question": "",
+          "options": [
+            "Everything in the shop is half price.",
+            "The skateboard has the biggest discount.",
+            "The sale starts on Sunday."
+          ],
+          "answer": 1,
+          "explain": "The skateboard is £30 less. The football is only £5 less."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Zoe,\n\nAre you going to the food market on Sunday? I've never tried Mexican or Indian food, and I want to eat both! Do you want to come?\n\nLara",
+          "question": "Lara wants to",
+          "options": [
+            "cook some Mexican food.",
+            "sell food at the market.",
+            "eat different kinds of food."
+          ],
+          "answer": 2,
+          "explain": "Mexican and Indian food = different kinds of food."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My school",
+          "textId": "g5",
+          "text": "A Eliza\nMy school is very small, with only fifty students. It's a five-minute walk from my house, so I never take the bus. We don't have a library, but I love it.\n\nB Rowan\nMy classmates come from Spain, India, Brazil and Japan! It's a big school in the middle of the city. There's no space outside, so we do sports in the gym.\n\nC Greta\nI live at my school and go home for the holidays. It's in the countryside, far away from any town. We have two football fields and an outdoor swimming pool.",
+          "question": "Who goes to school on foot?",
+          "options": [
+            "Eliza",
+            "Rowan",
+            "Greta"
+          ],
+          "answer": 0,
+          "explain": "a five-minute walk = on foot."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My school",
+          "textId": "g5",
+          "text": "A Eliza\nMy school is very small, with only fifty students. It's a five-minute walk from my house, so I never take the bus. We don't have a library, but I love it.\n\nB Rowan\nMy classmates come from Spain, India, Brazil and Japan! It's a big school in the middle of the city. There's no space outside, so we do sports in the gym.\n\nC Greta\nI live at my school and go home for the holidays. It's in the countryside, far away from any town. We have two football fields and an outdoor swimming pool.",
+          "question": "Whose school has outdoor sports?",
+          "options": [
+            "Eliza",
+            "Rowan",
+            "Greta"
+          ],
+          "answer": 2,
+          "explain": "football fields and an outdoor pool = outdoor sports."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My school",
+          "textId": "g5",
+          "text": "A Eliza\nMy school is very small, with only fifty students. It's a five-minute walk from my house, so I never take the bus. We don't have a library, but I love it.\n\nB Rowan\nMy classmates come from Spain, India, Brazil and Japan! It's a big school in the middle of the city. There's no space outside, so we do sports in the gym.\n\nC Greta\nI live at my school and go home for the holidays. It's in the countryside, far away from any town. We have two football fields and an outdoor swimming pool.",
+          "question": "Whose classmates have different nationalities?",
+          "options": [
+            "Eliza",
+            "Rowan",
+            "Greta"
+          ],
+          "answer": 1,
+          "explain": "come from Spain, India, Brazil and Japan = different nationalities."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My mum has a place where animals can stay when they have no home,” says Tilda. “We never say no if an animal needs our help, and we try to find all of them new homes. My first pet was a rabbit from there! I feel sad when people are unkind to animals. Every Saturday, I help on a farm. I collect the eggs and give water to the cows. I love working outside!”",
+          "question": "What was Tilda's first pet?",
+          "options": [
+            "a cow",
+            "a chicken",
+            "a rabbit"
+          ],
+          "answer": 2,
+          "explain": "My first pet was a rabbit. The cows and the chickens are on the farm."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My mum has a place where animals can stay when they have no home,” says Tilda. “We never say no if an animal needs our help, and we try to find all of them new homes. My first pet was a rabbit from there! I feel sad when people are unkind to animals. Every Saturday, I help on a farm. I collect the eggs and give water to the cows. I love working outside!”",
+          "question": "What does Tilda's family do with the animals?",
+          "options": [
+            "They sell them to a farm.",
+            "They give them to other people.",
+            "They keep all of them."
+          ],
+          "answer": 1,
+          "explain": "find them new homes = give them to other people."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My mum has a place where animals can stay when they have no home,” says Tilda. “We never say no if an animal needs our help, and we try to find all of them new homes. My first pet was a rabbit from there! I feel sad when people are unkind to animals. Every Saturday, I help on a farm. I collect the eggs and give water to the cows. I love working outside!”",
+          "question": "What makes Tilda feel sad?",
+          "options": [
+            "when people aren't kind to animals",
+            "when the animals leave",
+            "when she works on Saturday"
+          ],
+          "answer": 0,
+          "explain": "unkind = not kind."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "Cats are the ______ popular pets in my street.",
+          "options": [
+            "best",
+            "biggest",
+            "most"
+          ],
+          "answer": 2,
+          "explain": "most – the most popular = more popular than all the others."
+        },
+        {
+          "num": 2,
+          "question": "My brother and I look ______ our two rabbits.",
+          "options": [
+            "for",
+            "after",
+            "out"
+          ],
+          "answer": 1,
+          "explain": "after – look after = give food, water and love."
+        },
+        {
+          "num": 3,
+          "question": "Our dog is ______ of the family.",
+          "options": [
+            "part",
+            "type",
+            "piece"
+          ],
+          "answer": 0,
+          "explain": "part – part of the family = like a family member."
+        },
+        {
+          "num": 4,
+          "question": "This app is easy to use. ______ my grandmother can use it!",
+          "options": [
+            "Still",
+            "Even",
+            "Instead"
+          ],
+          "answer": 1,
+          "explain": "Even – even = this is a surprise."
+        },
+        {
+          "num": 5,
+          "question": "I often ______ with my friends after school.",
+          "options": [
+            "tell",
+            "say",
+            "chat"
+          ],
+          "answer": 2,
+          "explain": "chat – chat with sb = talk in a friendly way."
+        },
+        {
+          "num": 6,
+          "question": "My mum has a lot of ______ to do today.",
+          "options": [
+            "career",
+            "work",
+            "job"
+          ],
+          "answer": 1,
+          "explain": "work – a lot of work. We say “a job” and “a lot of jobs”."
+        },
+        {
+          "num": 7,
+          "question": "Our cat is very easy to live ______.",
+          "options": [
+            "with",
+            "by",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "with – live with sb."
+        },
+        {
+          "num": 8,
+          "question": "Funny films make me ______.",
+          "options": [
+            "laughing",
+            "laugh",
+            "to laugh"
+          ],
+          "answer": 1,
+          "explain": "laugh – make sb do sth, with no “to”."
+        },
+        {
+          "num": 9,
+          "question": "I can't find my keys. Can you help me look ______ them?",
+          "options": [
+            "at",
+            "for",
+            "after"
+          ],
+          "answer": 1,
+          "explain": "for – look for = try to find."
+        },
+        {
+          "num": 10,
+          "question": "My dog helps me to ______ new friends.",
+          "options": [
+            "do",
+            "take",
+            "make"
+          ],
+          "answer": 2,
+          "explain": "make – make friends."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Leon,",
+        "I'm having {{1}} great time on my holiday! We arrived in Italy {{2}} Monday. It's the first time I've {{3}} been to another country. First, my mum rented {{4}} car, and we drove to the beach. A {{5}} of people were there. I met some girls {{6}} age, and we became friends. In the evening, I had to {{7}} goodbye to them.",
+        "I'll tell you more {{8}} my holiday tomorrow. {{9}} you have any news, send me an email. I can't wait to hear {{10}} you!",
+        "Love, Clara"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "a",
+          "explain": "have a great time"
+        },
+        {
+          "num": 2,
+          "answer": "on",
+          "explain": "on + a day"
+        },
+        {
+          "num": 3,
+          "answer": "ever",
+          "explain": "the first time I've ever … = never before"
+        },
+        {
+          "num": 4,
+          "answer": "a",
+          "explain": "a car: singular nouns need a or the"
+        },
+        {
+          "num": 5,
+          "answer": "lot",
+          "explain": "a lot of people"
+        },
+        {
+          "num": 6,
+          "answer": "my",
+          "explain": "my age = as old as me"
+        },
+        {
+          "num": 7,
+          "answer": "say",
+          "explain": "say goodbye to sb"
+        },
+        {
+          "num": 8,
+          "answer": "about",
+          "explain": "tell sb about sth"
+        },
+        {
+          "num": 9,
+          "answer": "If",
+          "altAnswers": [
+            "When"
+          ],
+          "explain": "If you have news … Capital letter: it starts the sentence."
+        },
+        {
+          "num": 10,
+          "answer": "from",
+          "explain": "hear from sb = get a message"
+        }
+      ]
+    }
+  ]
+}

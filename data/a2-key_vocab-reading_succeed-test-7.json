@@ -1,0 +1,649 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 7",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "Place all your rubbish **in the rubbish bins**.",
+            "t": "Clean up before you leave.",
+            "qnum": "1B",
+            "explain": "No rubbish on the beach = it is clean."
+          },
+          {
+            "id": 2,
+            "q": "**Free entrance for schoolchildren**.",
+            "t": "Students don't need to pay.",
+            "qnum": "2B",
+            "explain": "free = you don't pay."
+          },
+          {
+            "id": 3,
+            "q": "Tell me **if you like your new school**.",
+            "t": "How are your classes and teachers?",
+            "qnum": "3C",
+            "explain": "She wants to know about his school."
+          },
+          {
+            "id": 4,
+            "q": "**Only on weekdays** after 5 p.m.",
+            "t": "You can't have a lesson on Sunday.",
+            "qnum": "4C",
+            "explain": "weekdays = Monday to Friday."
+          },
+          {
+            "id": 5,
+            "q": "**Shall we go** to the pool party?",
+            "t": "I want to do this with you.",
+            "qnum": "5A",
+            "explain": "Shall we …? = let's do it together."
+          },
+          {
+            "id": 6,
+            "q": "Included in entrance: **food and drinks**.",
+            "t": "You don't pay extra to eat.",
+            "qnum": "6B",
+            "explain": "included = it is in the price."
+          },
+          {
+            "id": 7,
+            "q": "**£15.00 per hour**.",
+            "t": "Two hours cost £30.",
+            "qnum": "Text",
+            "explain": "per hour = for every hour."
+          },
+          {
+            "id": 8,
+            "q": "**Write back soon** to let me know.",
+            "t": "Send me an answer, please.",
+            "qnum": "Text",
+            "explain": "write back = answer."
+          },
+          {
+            "id": 9,
+            "q": "It's **the greatest music event** in town.",
+            "t": "No other concert here is as good.",
+            "qnum": "Text",
+            "explain": "the greatest = better than all the others."
+          },
+          {
+            "id": 10,
+            "q": "We'll need to **come back by train**.",
+            "t": "Nobody can drive us home.",
+            "qnum": "Text",
+            "explain": "by train = not by car."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "She likes places with **old buildings**.",
+            "t": "She's interested in history.",
+            "qnum": "7B",
+            "explain": "Old buildings are part of history."
+          },
+          {
+            "id": 12,
+            "q": "She's a great fan of **dangerous sports**.",
+            "t": "She likes things that aren't very safe.",
+            "qnum": "8C",
+            "explain": "dangerous is the opposite of safe."
+          },
+          {
+            "id": 13,
+            "q": "She **only has a sandwich** at lunchtime.",
+            "t": "She doesn't eat much at midday.",
+            "qnum": "9A",
+            "explain": "only a sandwich = a little food; midday = lunchtime."
+          },
+          {
+            "id": 14,
+            "q": "She **hates eating burgers**.",
+            "t": "She doesn't like fast food.",
+            "qnum": "10B",
+            "explain": "A burger is a kind of fast food."
+          },
+          {
+            "id": 15,
+            "q": "She **travels with her friends**.",
+            "t": "She doesn't go on holiday alone.",
+            "qnum": "11A",
+            "explain": "with friends = not alone."
+          },
+          {
+            "id": 16,
+            "q": "Once, she ended her holiday **in hospital**.",
+            "t": "She had a big problem on her trip.",
+            "qnum": "12C",
+            "explain": "You go to hospital when you are ill or hurt."
+          },
+          {
+            "id": 17,
+            "q": "She likes to **wake up late**.",
+            "t": "She sleeps a lot.",
+            "qnum": "13A",
+            "explain": "get up late = stay in bed for a long time."
+          },
+          {
+            "id": 18,
+            "q": "She likes to **buy a guidebook**.",
+            "t": "She reads about places before she goes.",
+            "qnum": "Text",
+            "explain": "A guidebook tells you about a place."
+          },
+          {
+            "id": 19,
+            "q": "She can **rest all day** by the sea.",
+            "t": "She doesn't do any sports there.",
+            "qnum": "Text",
+            "explain": "rest = do nothing and relax."
+          },
+          {
+            "id": 20,
+            "q": "She does **a different** activity every day.",
+            "t": "She never does the same thing twice.",
+            "qnum": "Text",
+            "explain": "different is the opposite of the same."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "They **didn't let me have a computer**.",
+            "t": "My parents hadn't bought me one.",
+            "qnum": "14B",
+            "explain": "not let sb have sth = say no."
+          },
+          {
+            "id": 22,
+            "q": "I was **much better than** his friends.",
+            "t": "He told me that I was very clever.",
+            "qnum": "15A",
+            "explain": "good at difficult games = clever."
+          },
+          {
+            "id": 23,
+            "q": "It was **all I would ever want to do**.",
+            "t": "Now I knew what job I wanted.",
+            "qnum": "16C",
+            "explain": "He wanted to do it for all his life."
+          },
+          {
+            "id": 24,
+            "q": "My teacher **told them** I was brilliant.",
+            "t": "This is how my parents found out.",
+            "qnum": "17A",
+            "explain": "find out = get to know something."
+          },
+          {
+            "id": 25,
+            "q": "I'm 20, and I **enjoy student life**.",
+            "t": "I'm studying at university.",
+            "qnum": "18C",
+            "explain": "A student studies."
+          },
+          {
+            "id": 26,
+            "q": "They **would have been very angry**.",
+            "t": "My parents wouldn't have liked it.",
+            "qnum": "Text",
+            "explain": "be angry about sth = not like it."
+          },
+          {
+            "id": 27,
+            "q": "I **didn't say anything** for a long time.",
+            "t": "I kept this a secret.",
+            "qnum": "Text",
+            "explain": "a secret = something you don't tell people."
+          },
+          {
+            "id": 28,
+            "q": "I have **a lot of exams soon**.",
+            "t": "I need to study hard now.",
+            "qnum": "Text",
+            "explain": "You study before an exam."
+          },
+          {
+            "id": 29,
+            "q": "They **want me on their team**.",
+            "t": "They'd like me to work for them.",
+            "qnum": "Text",
+            "explain": "on the team = one of the workers."
+          },
+          {
+            "id": 30,
+            "q": "You have **a brilliant future**.",
+            "t": "You're going to do very well in life.",
+            "qnum": "Text",
+            "explain": "brilliant = very, very good."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "She's a great fan of football.",
+          "b": "She likes football very much.",
+          "answer": "S",
+          "explain": "a fan of sth = a person who loves it."
+        },
+        {
+          "num": 2,
+          "a": "My parents didn't let me have a phone.",
+          "b": "My parents gave me a phone.",
+          "answer": "D",
+          "explain": "didn't let me = said no."
+        },
+        {
+          "num": 3,
+          "a": "Entrance is free for children.",
+          "b": "Children don't have to pay to go in.",
+          "answer": "S",
+          "explain": "free = you don't pay."
+        },
+        {
+          "num": 4,
+          "a": "They want me on their team.",
+          "b": "They'd like me to join them.",
+          "answer": "S",
+          "explain": "be on the team = join them."
+        },
+        {
+          "num": 5,
+          "a": "She only has some fruit at lunchtime.",
+          "b": "She has a big lunch.",
+          "answer": "D",
+          "explain": "only some fruit = a small lunch."
+        },
+        {
+          "num": 6,
+          "a": "We'll come back by train.",
+          "b": "We're going home by train.",
+          "answer": "S",
+          "explain": "come back = go home again."
+        },
+        {
+          "num": 7,
+          "a": "I didn't say anything about the party.",
+          "b": "I told everyone about the party.",
+          "answer": "D",
+          "explain": "not say anything = keep it a secret."
+        },
+        {
+          "num": 8,
+          "a": "Breakfast is included in the price.",
+          "b": "You have to pay extra for breakfast.",
+          "answer": "D",
+          "explain": "included = it is in the price."
+        },
+        {
+          "num": 9,
+          "a": "My teacher says I have a brilliant future.",
+          "b": "My teacher thinks I'll do very well.",
+          "answer": "S",
+          "explain": "a brilliant future = you'll do very well."
+        },
+        {
+          "num": 10,
+          "a": "He only teaches on weekdays.",
+          "b": "He gives lessons on Saturdays.",
+          "answer": "D",
+          "explain": "weekdays = Monday to Friday."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Sign",
+          "text": "WELCOME TO GREEN PARK\n\nPlease do not leave paper or food on the grass.\n\nPut all your rubbish in the bins when you go.",
+          "question": "",
+          "options": [
+            "You can't eat in the park.",
+            "The park is closed for cleaning.",
+            "You must leave the park clean."
+          ],
+          "answer": 2,
+          "explain": "Put your rubbish in the bins = leave the park clean. You can eat there."
+        },
+        {
+          "num": 2,
+          "textType": "Email",
+          "text": "Hi Maisie,\n\nHow's life in Bristol? Please tell me if you like your new house. Have you met your neighbours? Write back soon!\n\nRobyn",
+          "question": "Why did Robyn send this email?",
+          "options": [
+            "to ask about Maisie's new home",
+            "to invite Maisie to her house",
+            "to give Maisie her new address"
+          ],
+          "answer": 0,
+          "explain": "Tell me if you like your new house = asking about it."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SCHOOL DANCE NIGHT\n\nFriday 7 p.m., tickets £4\n\nIncluded: pizza and a drink\n\nGive your name to Mrs Page by Thursday.",
+          "question": "",
+          "options": [
+            "The dance is in the afternoon.",
+            "Pizza is part of the ticket price.",
+            "You can give your name on Friday."
+          ],
+          "answer": 1,
+          "explain": "included = part of the price. By Thursday = not on Friday."
+        },
+        {
+          "num": 4,
+          "textType": "Advert",
+          "text": "GUITAR LESSONS IN YOUR HOME\n\nMonday to Friday, after 4 p.m.\n\n£10 per hour\n\nBeginners welcome!",
+          "question": "",
+          "options": [
+            "You can't have a lesson on Saturday.",
+            "You must already play the guitar.",
+            "A two-hour lesson costs £10."
+          ],
+          "answer": 0,
+          "explain": "Monday to Friday = not on Saturday. Two hours cost £20."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My perfect holiday",
+          "textId": "g5",
+          "text": "A Bethany\nI love places with old buildings. I always buy a guidebook and visit castles and museums. In the evening, I try the local food. I never eat burgers on holiday!\n\nB Cody\nI like climbing mountains and going down fast rivers in a small boat. My mum worries a lot! Last year, I broke my arm on holiday and had to go home early.\n\nC Miriam\nI go to the beach with my friends. We rest all day and talk. I go to bed early and wake up late. At lunchtime, I only have a sandwich.",
+          "question": "Who had a problem on holiday?",
+          "options": [
+            "Bethany",
+            "Cody",
+            "Miriam"
+          ],
+          "answer": 1,
+          "explain": "broke my arm = had a problem."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My perfect holiday",
+          "textId": "g5",
+          "text": "A Bethany\nI love places with old buildings. I always buy a guidebook and visit castles and museums. In the evening, I try the local food. I never eat burgers on holiday!\n\nB Cody\nI like climbing mountains and going down fast rivers in a small boat. My mum worries a lot! Last year, I broke my arm on holiday and had to go home early.\n\nC Miriam\nI go to the beach with my friends. We rest all day and talk. I go to bed early and wake up late. At lunchtime, I only have a sandwich.",
+          "question": "Who sleeps a lot on holiday?",
+          "options": [
+            "Bethany",
+            "Cody",
+            "Miriam"
+          ],
+          "answer": 2,
+          "explain": "go to bed early and wake up late = sleep a lot."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My perfect holiday",
+          "textId": "g5",
+          "text": "A Bethany\nI love places with old buildings. I always buy a guidebook and visit castles and museums. In the evening, I try the local food. I never eat burgers on holiday!\n\nB Cody\nI like climbing mountains and going down fast rivers in a small boat. My mum worries a lot! Last year, I broke my arm on holiday and had to go home early.\n\nC Miriam\nI go to the beach with my friends. We rest all day and talk. I go to bed early and wake up late. At lunchtime, I only have a sandwich.",
+          "question": "Who likes places with a lot of history?",
+          "options": [
+            "Bethany",
+            "Cody",
+            "Miriam"
+          ],
+          "answer": 0,
+          "explain": "old buildings, castles and museums = history."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents didn't let me have a camera when I was little, so I used my cousin's,” says Dylan. “He said my photos were much better than his! At school, I joined a photo club, and then I knew what I wanted to do. I didn't say anything to my parents, but one day my art teacher told them that I had a brilliant future. Now I'm 19 and I enjoy student life. I've already sold some photos to a magazine.”",
+          "question": "Why did Dylan use his cousin's camera?",
+          "options": [
+            "His camera was old.",
+            "He didn't have one.",
+            "His cousin asked him to."
+          ],
+          "answer": 1,
+          "explain": "didn't let me have a camera = he didn't have one."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents didn't let me have a camera when I was little, so I used my cousin's,” says Dylan. “He said my photos were much better than his! At school, I joined a photo club, and then I knew what I wanted to do. I didn't say anything to my parents, but one day my art teacher told them that I had a brilliant future. Now I'm 19 and I enjoy student life. I've already sold some photos to a magazine.”",
+          "question": "Who told Dylan's parents about his photos?",
+          "options": [
+            "his cousin",
+            "a magazine",
+            "his teacher"
+          ],
+          "answer": 2,
+          "explain": "my art teacher told them."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“My parents didn't let me have a camera when I was little, so I used my cousin's,” says Dylan. “He said my photos were much better than his! At school, I joined a photo club, and then I knew what I wanted to do. I didn't say anything to my parents, but one day my art teacher told them that I had a brilliant future. Now I'm 19 and I enjoy student life. I've already sold some photos to a magazine.”",
+          "question": "What does Dylan do now?",
+          "options": [
+            "He's studying.",
+            "He works for a magazine.",
+            "He teaches art."
+          ],
+          "answer": 0,
+          "explain": "student life = he's studying. He sold some photos, but he doesn't work there."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "York is ______ of the north of England.",
+          "options": [
+            "part",
+            "field",
+            "flat"
+          ],
+          "answer": 0,
+          "explain": "part – be part of sth = belong to it."
+        },
+        {
+          "num": 2,
+          "question": "The book ______ the story of a brave girl.",
+          "options": [
+            "says",
+            "discusses",
+            "tells"
+          ],
+          "answer": 2,
+          "explain": "tells – tell the story of sth."
+        },
+        {
+          "num": 3,
+          "question": "The ticket ______ a guided tour and a drink.",
+          "options": [
+            "saves",
+            "owns",
+            "includes"
+          ],
+          "answer": 2,
+          "explain": "includes – include = have it as part of the price."
+        },
+        {
+          "num": 4,
+          "question": "There's a ______ for children to play here.",
+          "options": [
+            "box",
+            "space",
+            "circus"
+          ],
+          "answer": 1,
+          "explain": "space – a space for sb = a place where they can do something."
+        },
+        {
+          "num": 5,
+          "question": "Small children learn about the world ______ play.",
+          "options": [
+            "through",
+            "against",
+            "to"
+          ],
+          "answer": 0,
+          "explain": "through – learn through play = learn by playing."
+        },
+        {
+          "num": 6,
+          "question": "Many tourists ______ our city in summer.",
+          "options": [
+            "go",
+            "arrive",
+            "visit"
+          ],
+          "answer": 2,
+          "explain": "visit – visit + a place. Go needs to; arrive needs in."
+        },
+        {
+          "num": 7,
+          "question": "The museum has a wonderful ______ of old trains.",
+          "options": [
+            "collection",
+            "competition",
+            "condition"
+          ],
+          "answer": 0,
+          "explain": "collection – a collection = many things of the same kind."
+        },
+        {
+          "num": 8,
+          "question": "It's the ______ museum of its type in the country.",
+          "options": [
+            "large",
+            "larger",
+            "largest"
+          ],
+          "answer": 2,
+          "explain": "largest – the largest = bigger than all the others."
+        },
+        {
+          "num": 9,
+          "question": "The shop is open ______ from 10 a.m. to 5 p.m.",
+          "options": [
+            "days",
+            "daily",
+            "day"
+          ],
+          "answer": 1,
+          "explain": "daily – daily = every day."
+        },
+        {
+          "num": 10,
+          "question": "______ to the museum is free.",
+          "options": [
+            "Entrance",
+            "Door",
+            "Visitor"
+          ],
+          "answer": 0,
+          "explain": "Entrance – entrance to a place = going in."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Rachel,",
+        "I've {{1}} some great news! Do you remember the exam {{2}} I was studying for? Well, I passed! My teacher told {{3}} this morning. Now I can go to London {{4}} study art. That college has {{5}} best course in the country. How did {{6}} exams go? Write back {{7}} tell me all your news. Violet",
+        "Hi Violet,",
+        "Well done! I'm really happy {{8}} you. You'll never guess {{9}} happened. I got an A in science! I want to work {{10}} a vet, just like my mum. Rachel"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "got",
+          "explain": "I've got = I have"
+        },
+        {
+          "num": 2,
+          "answer": "that",
+          "altAnswers": [
+            "which"
+          ],
+          "explain": "the exam that I was studying for"
+        },
+        {
+          "num": 3,
+          "answer": "me",
+          "explain": "tell sb sth"
+        },
+        {
+          "num": 4,
+          "answer": "to",
+          "explain": "go there to do sth"
+        },
+        {
+          "num": 5,
+          "answer": "the",
+          "explain": "the best"
+        },
+        {
+          "num": 6,
+          "answer": "your",
+          "explain": "your exams = the exams that you did"
+        },
+        {
+          "num": 7,
+          "answer": "and",
+          "altAnswers": [
+            "to"
+          ],
+          "explain": "write back and tell me"
+        },
+        {
+          "num": 8,
+          "answer": "for",
+          "explain": "happy for sb"
+        },
+        {
+          "num": 9,
+          "answer": "what",
+          "explain": "guess what happened"
+        },
+        {
+          "num": 10,
+          "answer": "as",
+          "explain": "work as + a job"
+        }
+      ]
+    }
+  ]
+}

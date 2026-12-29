@@ -1,0 +1,646 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 4",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "I **was very ill** last night.",
+            "t": "I'm too sick to go to work.",
+            "qnum": "1B",
+            "explain": "ill = sick."
+          },
+          {
+            "id": 2,
+            "q": "We will have **some more on Friday**.",
+            "t": "Come back at the end of the week.",
+            "qnum": "2C",
+            "explain": "Friday is at the end of the week."
+          },
+          {
+            "id": 3,
+            "q": "It's **a 3-day event** starting on Friday.",
+            "t": "It finishes on Sunday.",
+            "qnum": "3B",
+            "explain": "Friday, Saturday, Sunday = three days."
+          },
+          {
+            "id": 4,
+            "q": "Please **do not swim** in the lake.",
+            "t": "You can't go into the water.",
+            "qnum": "4C",
+            "explain": "do not = you can't do it here."
+          },
+          {
+            "id": 5,
+            "q": "I'm **very excited** about my uncle's visit.",
+            "t": "I'm happy that he's coming.",
+            "qnum": "5B",
+            "explain": "excited = very happy about something new."
+          },
+          {
+            "id": 6,
+            "q": "It's **5 minutes' walk** to the train.",
+            "t": "The station is close to the house.",
+            "qnum": "6C",
+            "explain": "5 minutes' walk = near."
+          },
+          {
+            "id": 7,
+            "q": "**Everyone is welcome**!",
+            "t": "All people can come.",
+            "qnum": "Text",
+            "explain": "welcome = we are happy if you come."
+          },
+          {
+            "id": 8,
+            "q": "We're sorry, but **we sold all** of them.",
+            "t": "There aren't any left today.",
+            "qnum": "Text",
+            "explain": "sold all = there are no more."
+          },
+          {
+            "id": 9,
+            "q": "I **had a high temperature**.",
+            "t": "My body was very hot.",
+            "qnum": "Text",
+            "explain": "People often have a high temperature when they are ill."
+          },
+          {
+            "id": 10,
+            "q": "I **haven't seen him since** Christmas.",
+            "t": "We last met in December.",
+            "qnum": "Text",
+            "explain": "Christmas is in December."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "I can sit here and **do all my work**.",
+            "t": "My job in the office is easier now.",
+            "qnum": "7C",
+            "explain": "The internet makes office work easier."
+          },
+          {
+            "id": 12,
+            "q": "My best friend **lives in Germany** now.",
+            "t": "She's in a different country.",
+            "qnum": "8A",
+            "explain": "Germany is another country."
+          },
+          {
+            "id": 13,
+            "q": "They think **I should stop playing**.",
+            "t": "The people I work with worry about me.",
+            "qnum": "9B",
+            "explain": "friends at work = colleagues."
+          },
+          {
+            "id": 14,
+            "q": "**Most of my friends** like games. I don't.",
+            "t": "I'm different from them.",
+            "qnum": "10C",
+            "explain": "They like games, but she doesn't."
+          },
+          {
+            "id": 15,
+            "q": "I'm **learning German** on the internet.",
+            "t": "I'm studying a new language.",
+            "qnum": "11C",
+            "explain": "German is a language."
+          },
+          {
+            "id": 16,
+            "q": "I play with people I **have not met**.",
+            "t": "I've made new friends online.",
+            "qnum": "12B",
+            "explain": "not met in real life = only know them online."
+          },
+          {
+            "id": 17,
+            "q": "It **doesn't cost us anything** to talk.",
+            "t": "We save money this way.",
+            "qnum": "13A",
+            "explain": "not cost anything = free, so you save money."
+          },
+          {
+            "id": 18,
+            "q": "I **really miss** my cousins.",
+            "t": "I'm sad that they aren't here.",
+            "qnum": "Text",
+            "explain": "miss sb = be sad because they aren't with you."
+          },
+          {
+            "id": 19,
+            "q": "We talk **once a week**.",
+            "t": "We do this every seven days.",
+            "qnum": "Text",
+            "explain": "A week has seven days."
+          },
+          {
+            "id": 20,
+            "q": "It's better than **my boring French classes**.",
+            "t": "I didn't enjoy learning at school.",
+            "qnum": "Text",
+            "explain": "boring = not interesting."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "She was **watching a cooking programme**.",
+            "t": "She got her idea from the TV.",
+            "qnum": "14A",
+            "explain": "You watch a programme on TV."
+          },
+          {
+            "id": 22,
+            "q": "They eat her soup at a **local soup cafe**.",
+            "t": "This is where she gives them food.",
+            "qnum": "15C",
+            "explain": "People who are hungry go to the cafe."
+          },
+          {
+            "id": 23,
+            "q": "It **doesn't have to be difficult** to help.",
+            "t": "You can easily make a life better.",
+            "qnum": "16C",
+            "explain": "not difficult = easily."
+          },
+          {
+            "id": 24,
+            "q": "Everyone working here **takes food for free**.",
+            "t": "The workers get paid with food.",
+            "qnum": "17B",
+            "explain": "They don't get money, but they get food."
+          },
+          {
+            "id": 25,
+            "q": "She'll **ask people to open** more gardens.",
+            "t": "She wants others to do the same.",
+            "qnum": "18A",
+            "explain": "more gardens = other people doing what she does."
+          },
+          {
+            "id": 26,
+            "q": "She **thought of a way** to help.",
+            "t": "She had a good plan.",
+            "qnum": "Text",
+            "explain": "think of a way = have an idea or a plan."
+          },
+          {
+            "id": 27,
+            "q": "It was **big enough** for 275 people.",
+            "t": "A lot of people could eat it.",
+            "qnum": "Text",
+            "explain": "big enough = not too small."
+          },
+          {
+            "id": 28,
+            "q": "They make lots of food **cheaply**.",
+            "t": "It doesn't cost much to cook this.",
+            "qnum": "Text",
+            "explain": "cheap = it doesn't cost much."
+          },
+          {
+            "id": 29,
+            "q": "**We don't make any money**.",
+            "t": "This business won't make us rich.",
+            "qnum": "Text",
+            "explain": "make money = earn money."
+          },
+          {
+            "id": 30,
+            "q": "Young people will **look after** the gardens.",
+            "t": "Teenagers will care for the plants.",
+            "qnum": "Text",
+            "explain": "look after = care for."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "Helping people doesn't have to be expensive.",
+          "b": "You can help people with only a little money.",
+          "answer": "S",
+          "explain": "not expensive = it doesn't cost a lot."
+        },
+        {
+          "num": 2,
+          "a": "We sold all the tickets.",
+          "b": "There are no tickets left.",
+          "answer": "S",
+          "explain": "sold all = no more to sell."
+        },
+        {
+          "num": 3,
+          "a": "It's a two-day event starting on Saturday.",
+          "b": "The event finishes on Sunday.",
+          "answer": "S",
+          "explain": "Saturday and Sunday = two days."
+        },
+        {
+          "num": 4,
+          "a": "We talk once a week.",
+          "b": "We talk every day.",
+          "answer": "D",
+          "explain": "once a week = one time in seven days."
+        },
+        {
+          "num": 5,
+          "a": "I really miss my old school.",
+          "b": "I'm happy that I left my old school.",
+          "answer": "D",
+          "explain": "miss = be sad because you aren't there."
+        },
+        {
+          "num": 6,
+          "a": "My colleagues think I should stop working so late.",
+          "b": "The people I work with worry about me.",
+          "answer": "S",
+          "explain": "colleagues = people you work with."
+        },
+        {
+          "num": 7,
+          "a": "The house is five minutes' walk from the station.",
+          "b": "The house is close to the station.",
+          "answer": "S",
+          "explain": "five minutes' walk = near."
+        },
+        {
+          "num": 8,
+          "a": "I haven't seen my aunt since last summer.",
+          "b": "I saw my aunt last week.",
+          "answer": "D",
+          "explain": "not since last summer = not last week."
+        },
+        {
+          "num": 9,
+          "a": "This app doesn't cost us anything.",
+          "b": "We have to pay to use this app.",
+          "answer": "D",
+          "explain": "not cost anything = free."
+        },
+        {
+          "num": 10,
+          "a": "The bag is big enough for all my books.",
+          "b": "I can't put all my books in the bag.",
+          "answer": "D",
+          "explain": "big enough = everything can go in."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Message",
+          "text": "Dear Mrs Ford,\n\nNoah can't come to school today. He had a high temperature last night, and we're going to the doctor this morning.\n\nMrs Bell",
+          "question": "Mrs Bell says that Noah",
+          "options": [
+            "will come to school later today.",
+            "is too ill to go to school.",
+            "has already seen the doctor."
+          ],
+          "answer": 1,
+          "explain": "a high temperature, the doctor = ill."
+        },
+        {
+          "num": 2,
+          "textType": "Notice",
+          "text": "BIKE WORLD\n\nSorry, we sold all our red bikes!\n\nWe will have some more on Thursday.\n\nAsk in the shop or look at our website.",
+          "question": "",
+          "options": [
+            "You can buy a red bike on Thursday.",
+            "You can only get information online.",
+            "The shop is closed until Thursday."
+          ],
+          "answer": 0,
+          "explain": "some more on Thursday = more red bikes to buy. You can ask in the shop too, so B is wrong."
+        },
+        {
+          "num": 3,
+          "textType": "Advert",
+          "text": "FLAT FOR RENT\n\nTwo bedrooms, one bathroom\n\nSmall garden at the back\n\nFive minutes' walk to the bus station",
+          "question": "",
+          "options": [
+            "There are more bathrooms than bedrooms.",
+            "The garden is by the front door.",
+            "The flat is near the bus station."
+          ],
+          "answer": 2,
+          "explain": "five minutes' walk = near."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Rosie,\n\nMy grandparents are coming to stay with us tomorrow! I haven't seen them since last year. I can't stop smiling!\n\nEve",
+          "question": "Why did Eve write this message?",
+          "options": [
+            "to say that she's happy about a visit",
+            "to invite Rosie to stay",
+            "to say that she's going on holiday"
+          ],
+          "answer": 0,
+          "explain": "I can't stop smiling = I'm happy."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: The internet and me",
+          "textId": "g5",
+          "text": "A Mabel\nMy sister works in Spain, and I really miss her. We talk online every evening, and it doesn't cost us anything. We can see each other's faces, too!\n\nB Dexter\nI play online games every weekend. I've made friends with people I've never met. My parents think I should stop playing, but I always do my homework first.\n\nC Jasper\nMost of my friends love online games, but I don't. I use the internet to learn Italian. I listen to songs and write down the new words. It's great fun!",
+          "question": "Who is learning a language?",
+          "options": [
+            "Mabel",
+            "Dexter",
+            "Jasper"
+          ],
+          "answer": 2,
+          "explain": "learn Italian = learning a language."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: The internet and me",
+          "textId": "g5",
+          "text": "A Mabel\nMy sister works in Spain, and I really miss her. We talk online every evening, and it doesn't cost us anything. We can see each other's faces, too!\n\nB Dexter\nI play online games every weekend. I've made friends with people I've never met. My parents think I should stop playing, but I always do my homework first.\n\nC Jasper\nMost of my friends love online games, but I don't. I use the internet to learn Italian. I listen to songs and write down the new words. It's great fun!",
+          "question": "Who has made new friends online?",
+          "options": [
+            "Mabel",
+            "Dexter",
+            "Jasper"
+          ],
+          "answer": 1,
+          "explain": "friends with people I've never met = online friends."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: The internet and me",
+          "textId": "g5",
+          "text": "A Mabel\nMy sister works in Spain, and I really miss her. We talk online every evening, and it doesn't cost us anything. We can see each other's faces, too!\n\nB Dexter\nI play online games every weekend. I've made friends with people I've never met. My parents think I should stop playing, but I always do my homework first.\n\nC Jasper\nMost of my friends love online games, but I don't. I use the internet to learn Italian. I listen to songs and write down the new words. It's great fun!",
+          "question": "Who says that the internet saves money?",
+          "options": [
+            "Mabel",
+            "Dexter",
+            "Jasper"
+          ],
+          "answer": 0,
+          "explain": "it doesn't cost us anything = saves money."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I was watching television when I had an idea,” says Nora. “There was a programme about old clothes. I asked my neighbours for clothes that they didn't need, and I gave them to a local shop for poor people. It doesn't have to be difficult or expensive to help! We don't make any money, but everyone who works with us gets a free lunch. Now I want other teenagers to do this in their towns.”",
+          "question": "Where did Nora get her idea?",
+          "options": [
+            "from her neighbours",
+            "from a TV programme",
+            "from a shop"
+          ],
+          "answer": 1,
+          "explain": "watching television, a programme = a TV programme."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I was watching television when I had an idea,” says Nora. “There was a programme about old clothes. I asked my neighbours for clothes that they didn't need, and I gave them to a local shop for poor people. It doesn't have to be difficult or expensive to help! We don't make any money, but everyone who works with us gets a free lunch. Now I want other teenagers to do this in their towns.”",
+          "question": "What do people get when they work with Nora?",
+          "options": [
+            "some money",
+            "new clothes",
+            "something to eat"
+          ],
+          "answer": 2,
+          "explain": "a free lunch = something to eat."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I was watching television when I had an idea,” says Nora. “There was a programme about old clothes. I asked my neighbours for clothes that they didn't need, and I gave them to a local shop for poor people. It doesn't have to be difficult or expensive to help! We don't make any money, but everyone who works with us gets a free lunch. Now I want other teenagers to do this in their towns.”",
+          "question": "What does Nora want to happen next?",
+          "options": [
+            "She wants others to do the same.",
+            "She wants to open a restaurant.",
+            "She wants to sell her clothes."
+          ],
+          "answer": 0,
+          "explain": "other teenagers to do this = others to do the same."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "My sister went to university to ______ medicine.",
+          "options": [
+            "prepare",
+            "study",
+            "know"
+          ],
+          "answer": 1,
+          "explain": "study – study a subject at university."
+        },
+        {
+          "num": 2,
+          "question": "I'm very ______ in health and sport.",
+          "options": [
+            "interested",
+            "sad",
+            "worried"
+          ],
+          "answer": 0,
+          "explain": "interested – interested in sth. We say sad about and worried about."
+        },
+        {
+          "num": 3,
+          "question": "Nobody wanted to ______ to her ideas.",
+          "options": [
+            "hear",
+            "believe",
+            "listen"
+          ],
+          "answer": 2,
+          "explain": "listen – listen to sb. Hear has no to."
+        },
+        {
+          "num": 4,
+          "question": "She ______ famous for her work with children.",
+          "options": [
+            "began",
+            "became",
+            "arrived"
+          ],
+          "answer": 1,
+          "explain": "became – become famous for sth."
+        },
+        {
+          "num": 5,
+          "question": "Wash your hands, or you may get ______.",
+          "options": [
+            "sick",
+            "broken",
+            "terrible"
+          ],
+          "answer": 0,
+          "explain": "sick – get sick = become ill."
+        },
+        {
+          "num": 6,
+          "question": "He found a ______ to help his neighbours.",
+          "options": [
+            "road",
+            "path",
+            "way"
+          ],
+          "answer": 2,
+          "explain": "way – find a way to do sth."
+        },
+        {
+          "num": 7,
+          "question": "She was the first woman from her town ______ go to university.",
+          "options": [
+            "for",
+            "to",
+            "at"
+          ],
+          "answer": 1,
+          "explain": "to – the first person to do sth."
+        },
+        {
+          "num": 8,
+          "question": "The doctor ______ them what to do.",
+          "options": [
+            "said",
+            "spoke",
+            "told"
+          ],
+          "answer": 2,
+          "explain": "told – tell sb what to do. Say and speak can't go here."
+        },
+        {
+          "num": 9,
+          "question": "Too much sugar can give you health ______.",
+          "options": [
+            "problems",
+            "questions",
+            "answers"
+          ],
+          "answer": 0,
+          "explain": "problems – health problems = when your body isn't well."
+        },
+        {
+          "num": 10,
+          "question": "He ______ in a hospital in Africa for ten years.",
+          "options": [
+            "did",
+            "worked",
+            "made"
+          ],
+          "answer": 1,
+          "explain": "worked – work in a place."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Sally,",
+        "I'm {{1}} a wonderful time in Cornwall! My room has a great view {{2}} the sea. Every morning, I {{3}} swimming. Then I have lunch {{4}} the hotel café. I always have a piece of cake, {{5}}!",
+        "Yesterday we {{6}} shopping. I bought a blue dress, and I {{7}} found a present for my brother. It's a book about boats. I'm sure he'll love {{8}}. Tomorrow we're going to visit a castle, and I'll {{9}} lots of photos. I hope you and your family {{10}} well.",
+        "Love, Beth"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "having",
+          "explain": "have a wonderful time"
+        },
+        {
+          "num": 2,
+          "answer": "of",
+          "explain": "a view of the sea"
+        },
+        {
+          "num": 3,
+          "answer": "go",
+          "explain": "go swimming"
+        },
+        {
+          "num": 4,
+          "answer": "at",
+          "altAnswers": [
+            "in"
+          ],
+          "explain": "have lunch at a café"
+        },
+        {
+          "num": 5,
+          "answer": "too",
+          "explain": "too = also; it goes at the end"
+        },
+        {
+          "num": 6,
+          "answer": "went",
+          "explain": "go shopping; yesterday = past"
+        },
+        {
+          "num": 7,
+          "answer": "also",
+          "explain": "also = too; it goes before the verb"
+        },
+        {
+          "num": 8,
+          "answer": "it",
+          "explain": "it = the book"
+        },
+        {
+          "num": 9,
+          "answer": "take",
+          "explain": "take photos"
+        },
+        {
+          "num": 10,
+          "answer": "are",
+          "explain": "you and your family = more than one person"
+        }
+      ]
+    }
+  ]
+}

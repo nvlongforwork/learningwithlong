@@ -1,0 +1,643 @@
+{
+  "type": "vocab-sequence",
+  "title": "Succeed - Test 6",
+  "passMark": 90,
+  "reviewMark": 80,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "vs-match",
+      "title": "Bài 1 – Match the sentences that mean the same",
+      "instructions": "Each sentence on the left has the same meaning as one on the right. The words in bold will help you. (Nối đúng thì cặp câu biến mất; nối sai báo đỏ và vẫn tính, cứ 3 lần sai = 1 câu sai.)",
+      "leftLabel": "In the text",
+      "rightLabel": "Same meaning",
+      "groupTitles": [
+        "Notices and messages",
+        "People and their opinions",
+        "A longer article"
+      ],
+      "groups": [
+        [
+          {
+            "id": 1,
+            "q": "**Monday to Saturday**, 8 a.m. to 6 p.m.",
+            "t": "You have to work six days a week.",
+            "qnum": "1C",
+            "explain": "Monday to Saturday = six days."
+          },
+          {
+            "id": 2,
+            "q": "**Why don't you come** to my home tonight?",
+            "t": "I'd like to invite you.",
+            "qnum": "2B",
+            "explain": "Why don't you …? = here's an idea."
+          },
+          {
+            "id": 3,
+            "q": "**Ages: 12–16**.",
+            "t": "You can't come if you're seventeen.",
+            "qnum": "3A",
+            "explain": "12–16 = not older than 16."
+          },
+          {
+            "id": 4,
+            "q": "**Entrance: £2.00**.",
+            "t": "Everyone pays to take part.",
+            "qnum": "4B",
+            "explain": "entrance = what you pay to go in or take part."
+          },
+          {
+            "id": 5,
+            "q": "**Can you please buy it** for her?",
+            "t": "Help me with my sister's present.",
+            "qnum": "5A",
+            "explain": "Can you please …? = asking for help."
+          },
+          {
+            "id": 6,
+            "q": "**24 hours / 7 days** a week",
+            "t": "You can call at any time.",
+            "qnum": "6C",
+            "explain": "24 hours = all day and all night."
+          },
+          {
+            "id": 7,
+            "q": "You can **stay for the night**.",
+            "t": "There's a bed for you here.",
+            "qnum": "Text",
+            "explain": "stay for the night = sleep at sb's house."
+          },
+          {
+            "id": 8,
+            "q": "I'm **too busy at work** this week.",
+            "t": "I don't have time to do it.",
+            "qnum": "Text",
+            "explain": "too busy = have no time."
+          },
+          {
+            "id": 9,
+            "q": "**More details** on our website.",
+            "t": "Go online to find out more.",
+            "qnum": "Text",
+            "explain": "details = more information."
+          },
+          {
+            "id": 10,
+            "q": "You will **take orders and make sandwiches**.",
+            "t": "This is what you do in the job.",
+            "qnum": "Text",
+            "explain": "take orders = ask people what they want to eat."
+          }
+        ],
+        [
+          {
+            "id": 11,
+            "q": "He plays **every Tuesday and Thursday**.",
+            "t": "He does his sport twice a week.",
+            "qnum": "7C",
+            "explain": "Tuesday and Thursday = two times a week."
+          },
+          {
+            "id": 12,
+            "q": "He **went to India** to watch cricket.",
+            "t": "He visited another country for a game.",
+            "qnum": "8B",
+            "explain": "India is a country."
+          },
+          {
+            "id": 13,
+            "q": "He **never goes** outside his city.",
+            "t": "He doesn't travel to see a match.",
+            "qnum": "9C",
+            "explain": "never = not at any time."
+          },
+          {
+            "id": 14,
+            "q": "His **brother goes with him**.",
+            "t": "He watches with someone in his family.",
+            "qnum": "10A",
+            "explain": "A brother is a member of the family."
+          },
+          {
+            "id": 15,
+            "q": "He plays cricket **on the computer**.",
+            "t": "He enjoys his sport on a screen.",
+            "qnum": "11B",
+            "explain": "A computer has a screen."
+          },
+          {
+            "id": 16,
+            "q": "There are **thousands of people** there.",
+            "t": "The place is always full.",
+            "qnum": "12A",
+            "explain": "thousands = very, very many."
+          },
+          {
+            "id": 17,
+            "q": "He'll **start having classes** next week.",
+            "t": "A coach is going to teach him.",
+            "qnum": "13C",
+            "explain": "have classes = have lessons."
+          },
+          {
+            "id": 18,
+            "q": "It can **get very noisy**.",
+            "t": "People shout and sing a lot.",
+            "qnum": "Text",
+            "explain": "noisy is the opposite of quiet."
+          },
+          {
+            "id": 19,
+            "q": "He **wants to be a football player**.",
+            "t": "He knows what job he'd like.",
+            "qnum": "Text",
+            "explain": "A football player is a job."
+          },
+          {
+            "id": 20,
+            "q": "It's **a nice slow game**.",
+            "t": "Nothing happens very quickly.",
+            "qnum": "Text",
+            "explain": "slow is the opposite of quick."
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "q": "I **started singing** in church at eight.",
+            "t": "This is where people first heard me.",
+            "qnum": "14C",
+            "explain": "start = do it for the first time."
+          },
+          {
+            "id": 22,
+            "q": "Her dream was to **be a famous singer**.",
+            "t": "She'd always wanted to sing alone.",
+            "qnum": "15A",
+            "explain": "She wanted to be like Lady Gaga, not to be in a group."
+          },
+          {
+            "id": 23,
+            "q": "**No one would know her** as a singer.",
+            "t": "People would only know the group.",
+            "qnum": "16B",
+            "explain": "She was afraid that she wouldn't be known on her own."
+          },
+          {
+            "id": 24,
+            "q": "She could **have lots of fun with them**.",
+            "t": "She liked being with the other girls.",
+            "qnum": "17B",
+            "explain": "have fun with sb = like being with them."
+          },
+          {
+            "id": 25,
+            "q": "We've been to **so many wonderful places**.",
+            "t": "I love travelling.",
+            "qnum": "18A",
+            "explain": "go to many places = travel."
+          },
+          {
+            "id": 26,
+            "q": "Carol **got a big surprise**.",
+            "t": "She didn't know this would happen.",
+            "qnum": "Text",
+            "explain": "a surprise = something you didn't know about before."
+          },
+          {
+            "id": 27,
+            "q": "They **just wanted her to be happy**.",
+            "t": "Her parents cared about how she felt.",
+            "qnum": "Text",
+            "explain": "just = only. Nothing else was important to them."
+          },
+          {
+            "id": 28,
+            "q": "The girls **are like my new family**.",
+            "t": "They help me when I miss home.",
+            "qnum": "Text",
+            "explain": "like a family = very close to me."
+          },
+          {
+            "id": 29,
+            "q": "It was **the most important decision** ever.",
+            "t": "This choice changed her life.",
+            "qnum": "Text",
+            "explain": "decision = choice."
+          },
+          {
+            "id": 30,
+            "q": "The girls are **making a lot of money**.",
+            "t": "They earn a lot now.",
+            "qnum": "Text",
+            "explain": "make money = earn money."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "vs-samediff",
+      "title": "Bài 2 – Same or different?",
+      "instructions": "Do the two sentences have the same meaning? Choose SAME or DIFFERENT.",
+      "items": [
+        {
+          "num": 1,
+          "a": "My friends are like a second family.",
+          "b": "I feel very close to my friends.",
+          "answer": "S",
+          "explain": "like a family = very close."
+        },
+        {
+          "num": 2,
+          "a": "The news was a big surprise for me.",
+          "b": "I didn't know about this before.",
+          "answer": "S",
+          "explain": "a surprise = something you didn't know about."
+        },
+        {
+          "num": 3,
+          "a": "The camp is for teenagers aged 13 to 16.",
+          "b": "Adults can go to the camp.",
+          "answer": "D",
+          "explain": "aged 13 to 16 = adults are too old."
+        },
+        {
+          "num": 4,
+          "a": "You can call the helpline 24 hours a day.",
+          "b": "You can't call the helpline at night.",
+          "answer": "D",
+          "explain": "24 hours a day = all day and all night."
+        },
+        {
+          "num": 5,
+          "a": "Why don't you come to my house tonight?",
+          "b": "I'm inviting you to my house tonight.",
+          "answer": "S",
+          "explain": "Why don't you come …? = an invitation."
+        },
+        {
+          "num": 6,
+          "a": "He plays tennis every Monday and Friday.",
+          "b": "He plays tennis twice a week.",
+          "answer": "S",
+          "explain": "twice = two times."
+        },
+        {
+          "num": 7,
+          "a": "I'm too busy to go shopping.",
+          "b": "I have a lot of time to go shopping.",
+          "answer": "D",
+          "explain": "too busy = have no time."
+        },
+        {
+          "num": 8,
+          "a": "The stadium can get very noisy.",
+          "b": "The stadium is always quiet.",
+          "answer": "D",
+          "explain": "noisy is the opposite of quiet."
+        },
+        {
+          "num": 9,
+          "a": "You have to work from Monday to Friday.",
+          "b": "You have to work five days a week.",
+          "answer": "S",
+          "explain": "Monday to Friday = five days."
+        },
+        {
+          "num": 10,
+          "a": "My sister never watches sport on TV.",
+          "b": "My sister often watches sport on TV.",
+          "answer": "D",
+          "explain": "never is the opposite of always."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "vs-mc",
+      "title": "Bài 3 – New texts, same skill",
+      "instructions": "These texts are new, but they use the phrases you have just learned. Choose A, B or C.",
+      "items": [
+        {
+          "num": 1,
+          "textType": "Advert",
+          "text": "HELP WANTED AT THE BEACH CAFÉ\n\nJuly and August, Tuesday to Sunday\n\nYou will take orders and wash dishes.",
+          "question": "",
+          "options": [
+            "The job is only at weekends.",
+            "You have to work six days a week.",
+            "You will cook the food."
+          ],
+          "answer": 1,
+          "explain": "Tuesday to Sunday = six days."
+        },
+        {
+          "num": 2,
+          "textType": "Message",
+          "text": "Hi Leah,\n\nIt's Mum's birthday tomorrow, but I'm too busy at work to go to the shops. Can you please get her some flowers? I'll give you the money.\n\nTheo",
+          "question": "Theo wants Leah to",
+          "options": [
+            "give him some money.",
+            "come to his mum's party.",
+            "help him with a present."
+          ],
+          "answer": 2,
+          "explain": "Can you please get her some flowers? = help me with a present."
+        },
+        {
+          "num": 3,
+          "textType": "Notice",
+          "text": "SWIM FOR THE HOSPITAL!\n\nSaturday 10th June, City Pool\n\nEntrance: £3\n\nAll the money will go to the children's hospital.",
+          "question": "",
+          "options": [
+            "You have to pay to take part.",
+            "The swim is for children only.",
+            "The winner gets £3."
+          ],
+          "answer": 0,
+          "explain": "Entrance: £3 = you pay £3 to take part."
+        },
+        {
+          "num": 4,
+          "textType": "Message",
+          "text": "Hi Dean,\n\nWhy don't you come to my house and play video games tonight? Mum's making pasta. You can stay for the night if you want.\n\nRhys",
+          "question": "Why did Rhys write this message?",
+          "options": [
+            "to ask Dean to cook dinner",
+            "to borrow a video game",
+            "to invite Dean to his house"
+          ],
+          "answer": 2,
+          "explain": "Why don't you come …? = inviting him."
+        },
+        {
+          "num": 5,
+          "textType": "Three teenagers: My favourite sport",
+          "textId": "g5",
+          "text": "A Josie\nI play basketball every Monday, Wednesday and Friday. My school has a good team, and we often win. I watch big games on TV, but I never travel to see one.\n\nB Brett\nI love tennis. Last summer, I went to Paris with my friends to watch a big competition. In winter I can't play outside, so I play tennis on the computer.\n\nC Marlon\nI go to see our football team every Saturday with my sister. The stadium is full of people and very noisy! Next month, I'm going to start having lessons.",
+          "question": "Who went to another country to watch a sport?",
+          "options": [
+            "Josie",
+            "Brett",
+            "Marlon"
+          ],
+          "answer": 1,
+          "explain": "went to Paris = went to another country."
+        },
+        {
+          "num": 6,
+          "textType": "Three teenagers: My favourite sport",
+          "textId": "g5",
+          "text": "A Josie\nI play basketball every Monday, Wednesday and Friday. My school has a good team, and we often win. I watch big games on TV, but I never travel to see one.\n\nB Brett\nI love tennis. Last summer, I went to Paris with my friends to watch a big competition. In winter I can't play outside, so I play tennis on the computer.\n\nC Marlon\nI go to see our football team every Saturday with my sister. The stadium is full of people and very noisy! Next month, I'm going to start having lessons.",
+          "question": "Who goes to matches with someone in the family?",
+          "options": [
+            "Josie",
+            "Brett",
+            "Marlon"
+          ],
+          "answer": 2,
+          "explain": "with my sister = with someone in the family."
+        },
+        {
+          "num": 7,
+          "textType": "Three teenagers: My favourite sport",
+          "textId": "g5",
+          "text": "A Josie\nI play basketball every Monday, Wednesday and Friday. My school has a good team, and we often win. I watch big games on TV, but I never travel to see one.\n\nB Brett\nI love tennis. Last summer, I went to Paris with my friends to watch a big competition. In winter I can't play outside, so I play tennis on the computer.\n\nC Marlon\nI go to see our football team every Saturday with my sister. The stadium is full of people and very noisy! Next month, I'm going to start having lessons.",
+          "question": "Who plays a sport more than once a week?",
+          "options": [
+            "Josie",
+            "Brett",
+            "Marlon"
+          ],
+          "answer": 0,
+          "explain": "every Monday, Wednesday and Friday = three times a week."
+        },
+        {
+          "num": 8,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I first sang in front of other people at my aunt's wedding,” says Kayla. “I wanted to be a singer on my own. But at a competition, a teacher put me in a group with three boys. I wasn't happy, because no one would know my name! But we had lots of fun together, so I decided to stay. Now we sing all over the country. I love visiting new places, and the boys are like brothers to me.”",
+          "question": "Where did Kayla first sing for other people?",
+          "options": [
+            "at a wedding",
+            "at school",
+            "at a competition"
+          ],
+          "answer": 0,
+          "explain": "I first sang … at my aunt's wedding."
+        },
+        {
+          "num": 9,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I first sang in front of other people at my aunt's wedding,” says Kayla. “I wanted to be a singer on my own. But at a competition, a teacher put me in a group with three boys. I wasn't happy, because no one would know my name! But we had lots of fun together, so I decided to stay. Now we sing all over the country. I love visiting new places, and the boys are like brothers to me.”",
+          "question": "Why did Kayla stay in the group?",
+          "options": [
+            "She wanted to be rich.",
+            "Her teacher told her to.",
+            "She enjoyed being with the others."
+          ],
+          "answer": 2,
+          "explain": "we had lots of fun together = she enjoyed being with them."
+        },
+        {
+          "num": 10,
+          "textType": "Short article",
+          "textId": "g8",
+          "text": "“I first sang in front of other people at my aunt's wedding,” says Kayla. “I wanted to be a singer on my own. But at a competition, a teacher put me in a group with three boys. I wasn't happy, because no one would know my name! But we had lots of fun together, so I decided to stay. Now we sing all over the country. I love visiting new places, and the boys are like brothers to me.”",
+          "question": "What does Kayla like about her life now?",
+          "options": [
+            "the money",
+            "the travelling",
+            "the clothes"
+          ],
+          "answer": 1,
+          "explain": "visiting new places = travelling."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "vs-mc",
+      "title": "Bài 4 – Words that go together",
+      "instructions": "The three words are similar, but only one is right in the sentence. Choose the correct word.",
+      "items": [
+        {
+          "num": 1,
+          "question": "This is the shop ______ my mother works.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "answer": 2,
+          "explain": "where – where for places."
+        },
+        {
+          "num": 2,
+          "question": "He wanted to work for himself, so he ______ his own shop.",
+          "options": [
+            "closed",
+            "opened",
+            "sold"
+          ],
+          "answer": 1,
+          "explain": "opened – open a shop = start it."
+        },
+        {
+          "num": 3,
+          "question": "The shop was full of ______ buying presents.",
+          "options": [
+            "customers",
+            "managers",
+            "workers"
+          ],
+          "answer": 0,
+          "explain": "customers – customers = people who buy things."
+        },
+        {
+          "num": 4,
+          "question": "I read an interesting ______ in the newspaper.",
+          "options": [
+            "menu",
+            "article",
+            "film"
+          ],
+          "answer": 1,
+          "explain": "article – You read an article in a newspaper or a magazine."
+        },
+        {
+          "num": 5,
+          "question": "Our teacher is always ______ to us. She smiles a lot.",
+          "options": [
+            "angry",
+            "afraid",
+            "pleasant"
+          ],
+          "answer": 2,
+          "explain": "pleasant – pleasant to sb = nice to them."
+        },
+        {
+          "num": 6,
+          "question": "He died when he was 80 years ______.",
+          "options": [
+            "aged",
+            "old",
+            "young"
+          ],
+          "answer": 1,
+          "explain": "old – 80 years old."
+        },
+        {
+          "num": 7,
+          "question": "She's famous ______ her beautiful dresses.",
+          "options": [
+            "for",
+            "from",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "for – famous for sth."
+        },
+        {
+          "num": 8,
+          "question": "I don't have a boss. I work ______ my own.",
+          "options": [
+            "by",
+            "with",
+            "on"
+          ],
+          "answer": 2,
+          "explain": "on – on my own = alone. We say “by myself”."
+        },
+        {
+          "num": 9,
+          "question": "He never ______ what people say about him.",
+          "options": [
+            "cares",
+            "worries",
+            "thinks"
+          ],
+          "answer": 0,
+          "explain": "cares – not care what sb says = it isn't important to you."
+        },
+        {
+          "num": 10,
+          "question": "Many young people want to ______ designers.",
+          "options": [
+            "begin",
+            "become",
+            "start"
+          ],
+          "answer": 1,
+          "explain": "become – become + a job."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "vs-fill",
+      "title": "Bài 5 – Little words",
+      "instructions": "Write ONE word in each gap. Look at the words before and after the gap.",
+      "paragraphs": [
+        "Hi Nicole,",
+        "I missed school today because I {{1}} to go to the dentist. {{2}} was the maths lesson? Please can you send {{3}} your notes? I need {{4}} because we have {{5}} exam the day {{6}} tomorrow. I want to make sure {{7}} I pass.",
+        "By the way, did you hear {{8}} our art teacher? I saw online that she's {{9}} married this weekend! Please write back as soon {{10}} possible!",
+        "Paige"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "answer": "had",
+          "explain": "have to do sth; today was in the past"
+        },
+        {
+          "num": 2,
+          "answer": "How",
+          "explain": "How was …? = Was it good or bad?"
+        },
+        {
+          "num": 3,
+          "answer": "me",
+          "explain": "send sb sth"
+        },
+        {
+          "num": 4,
+          "answer": "them",
+          "explain": "them = the notes"
+        },
+        {
+          "num": 5,
+          "answer": "an",
+          "explain": "an + a, e, i, o, u: an exam"
+        },
+        {
+          "num": 6,
+          "answer": "after",
+          "explain": "the day after tomorrow = in two days"
+        },
+        {
+          "num": 7,
+          "answer": "that",
+          "explain": "make sure that …"
+        },
+        {
+          "num": 8,
+          "answer": "about",
+          "explain": "hear about sb = get news of them"
+        },
+        {
+          "num": 9,
+          "answer": "getting",
+          "explain": "get married"
+        },
+        {
+          "num": 10,
+          "answer": "as",
+          "explain": "as soon as possible = very soon"
+        }
+      ]
+    }
+  ]
+}
