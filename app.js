@@ -134,6 +134,16 @@ const materialsData = [
             { id: 'simply-test-4', name: 'Simply - Test 4' },
             { id: 'simply-test-5', name: 'Simply - Test 5' }
         ]},
+        { id: 'vocab-listening', name: 'Vocabulary for Listening', subfolders: [
+            { id: 'succeed-test-1', name: 'A2 Succeed Test 1' },
+            { id: 'succeed-test-2', name: 'A2 Succeed Test 2' },
+            { id: 'succeed-test-3', name: 'A2 Succeed Test 3' },
+            { id: 'succeed-test-4', name: 'A2 Succeed Test 4' },
+            { id: 'succeed-test-5', name: 'A2 Succeed Test 5' },
+            { id: 'succeed-test-6', name: 'A2 Succeed Test 6' },
+            { id: 'succeed-test-7', name: 'A2 Succeed Test 7' },
+            { id: 'succeed-test-8', name: 'A2 Succeed Test 8' }
+        ]},
         { id: 'gap-filling', name: 'Listening Dictation', subfolders: [
             { id: 'test-1', name: 'KFS - Test 1' },
             { id: 'test-2', name: 'KFS - Test 2' },

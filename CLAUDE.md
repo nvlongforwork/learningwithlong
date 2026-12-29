@@ -171,6 +171,13 @@
 - Types: `vs-match` (groups of at most 10 pairs, split evenly; right pair disappears, wrong flashes red; every 3 wrong attempts = 1 wrong question), `vs-samediff`, `vs-mc` (shared text via `textId`), `vs-fill` (`{{n}}` gaps, `altAnswers`)
 - Tests: KFS - Test 1-4 (ids kfs-test-1..4), KFS2/KFS3 - Test 1-4 (ids kfs2-test-N / kfs3-test-N), Key 1/Key 2 - Test 1-4 (ids key1-test-N / key2-test-N), Succeed - Test 1-8 (ids succeed-test-N, from "Succeed in A2"), Simply - Test 1-5 (ids simply-test-N, from "A2 Simply"). Source: teacher docx (Step 1 = 3 parts × 10 pairs with Key/Test/Why; Steps 2-5) + student docx for the **bold** key words in Step 1 (rendered bold). "Now write about you" and the 5-minute quiz are left out
 
+## Vocabulary for Listening (A2 Key → folder `vocab-listening`)
+- Same frame as Vocabulary for Reading (`vocab-reading.js`, `"type": "vocab-sequence"`); the data file sets `moduleName` "Vocabulary for Listening", `category` `VOCAB_LISTENING` and `partCols`
+- Data: `data/a2-key_vocab-listening_succeed-test-N.json`, subfolders "A2 Succeed Test 1-8" (ids succeed-test-N); built from the "Succeed in A2 - TEST N - Listening" teacher + student docx
+- 6 exercises (114 questions): Bài 1 match (5 parts × 10, bold words from the student file), Bài 2 real answer (A/B/C after a conversation), Bài 3 what do you hear next (A/B), Bài 4 numbers/times/places (`vs-fill`, sentence shown as text — no audio; time answers also accept 8:45 / 08.45 / 24-hour forms), Bài 5 little words (`vs-fill`), Bài 6 = Step 6 "My 24 phrases" turned into a match (phrase ↔ meaning, 3 × 8; the "Say it" sentence is the explanation)
+- Left out: "Now talk about you", "For the listening lesson: clues and traps", phrase dictation
+- Results go to Sheet 5 "KET-VOCAB FOR LISTENING" of the online-exercises Apps Script (Bài 1 … Bài 6 columns, wrong matches of Bài 1 + Bài 6, cheat columns) — needs the script redeployed
+
 ## Vocabulary module (I Dictionary, `i-dictionary.js`) — KET look
 - Same chrome as the KET test screens: sticky white top bar `ketBar()` (✕ / ←, "Topic · Activity", student name | class, timer chip, ✓/✗ chip), content in white cards (`.dict-quiz-layout`, `.tf-layout`, `#match-area`), quiz options with A–D letter badges
 - Topic / activity lists: `ketBar` + white `.ket-panel` with title + "Chọn chủ đề / Chọn dạng bài", tiles `.ket-tile` in the material colour

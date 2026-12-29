@@ -1,4 +1,5 @@
-// Vocabulary for Reading (A2 Key): 5 exercises done in order and submitted once, at the last exercise.
+// Vocabulary for Reading / Vocabulary for Listening (A2 Key): exercises done in order and submitted once, at the last exercise.
+// The data file can set moduleName, category (Sheet category) and partCols (Sheet column names).
 // Data: data/a2-key_vocab-reading_<test>.json with "type": "vocab-sequence".
 // - Students move on only after answering every question of the current exercise ("Bài tiếp").
 // - One "Nộp bài" button, on the last exercise. Any blank question anywhere -> jump to that exercise and question.
@@ -21,6 +22,7 @@
     const passMark = () => data.passMark || 90;
     const reviewMark = () => data.reviewMark || 80;
     const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+    const moduleName = () => (data && data.moduleName) || 'Vocabulary for Reading';
     const norm = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]+$/g, '').replace(/\s+/g, ' ').trim();
     const cur = () => data.exercises[state.cur];
     const es = () => state.ex[state.cur];
@@ -113,7 +115,7 @@
         const best = p.best;
         const html = '<div style="position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e2e8f0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">'
             + '<button id="vs-back" style="width:48px;height:48px;border-radius:50%;border:2px solid #e2e8f0;background:white;cursor:pointer;font-size:22px;color:#475569" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>'
-            + '<div style="flex:1;min-width:180px"><div style="font-weight:800;color:#1e293b;font-size:22px">' + esc(data.title) + '</div><div style="color:#64748b;font-size:20px">Vocabulary for Reading</div></div>'
+            + '<div style="flex:1;min-width:180px"><div style="font-weight:800;color:#1e293b;font-size:22px">' + esc(data.title) + '</div><div style="color:#64748b;font-size:20px">' + esc(moduleName()) + '</div></div>'
             + studentChip() + '</div>'
             + '<div style="max-width:900px;margin:0 auto;padding:24px 16px">'
             + '<div style="background:white;border-radius:20px;border:2px solid #e2e8f0;padding:20px 22px;margin-bottom:18px;color:#334155;line-height:1.6">'
@@ -461,7 +463,7 @@
                 + '<td style="padding:6px 10px;border-bottom:1px solid #f1f5f9;font-weight:700;white-space:nowrap;color:' + (pp >= passMark() ? '#15803d' : pp >= 50 ? '#c2410c' : '#b91c1c') + '">' + pp + '%</td></tr>';
         }).join('');
         const html = '<div style="text-align:center;font-size:20px">'
-            + '<div style="color:#64748b;margin-bottom:6px">' + esc(data.title) + ' · Vocabulary for Reading</div>'
+            + '<div style="color:#64748b;margin-bottom:6px">' + esc(data.title) + ' · ' + esc(moduleName()) + '</div>'
             + '<div class="vs-rpct" style="font-size:64px;font-weight:800;line-height:1.1;color:' + barColor + '">' + pct + '%</div>'
             + '<div style="color:#475569;margin:4px 0 12px">Đúng <b>' + correct + ' / ' + total + '</b> câu · ' + tStr + '</div>'
             + '<div style="display:inline-flex;align-items:center;gap:10px;padding:10px 28px;border-radius:999px;font-size:30px;font-weight:800;' + (passed ? 'background:#dcfce7;color:#15803d;border:3px solid #86efac' : 'background:#ffedd5;color:#c2410c;border:3px solid #fdba74') + '">'
@@ -493,20 +495,21 @@
         const url = typeof GAP_FILLING_WEB_APP_URL !== 'undefined' ? GAP_FILLING_WEB_APP_URL : '';
         const s = student();
         if (!url || teacher() || !s.name) return;
-        const m = parts.find(p => p.mistakes != null);
+        const m = { mistakes: parts.reduce((t, p) => t + (p.mistakes || 0), 0) };   // all matching exercises together
+        const cols = Array.isArray(data.partCols) ? data.partCols : PART_COLS;
         fetch(url, {
             method: 'POST', mode: 'no-cors', keepalive: true,
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify({
-                category: 'VOCAB_READING', examName: 'KET',
+                category: data.category || 'VOCAB_READING', examName: 'KET',
                 name: s.name, englishName: s.englishName || '', className: s.class || '', studentCode: s.code || '',
                 testTitle: data.title, score: correct, total, passed,
                 mistakes: m ? m.mistakes : 0, spamLocks: state.spamLocks || 0,
-                parts: parts.map((p, k) => ({ title: PART_COLS[k] || p.title, correct: p.correct, total: p.total })),
+                parts: parts.map((p, k) => ({ title: cols[k] || p.title, correct: p.correct, total: p.total })),
                 durationSeconds: secs, eventType: 'result',
                 violationCount: state.violations || 0, autoSubmitted: !!state.auto, cheat: state.cheat || null
             })
-        }).catch(e => console.error('Không gửi được kết quả Vocabulary for Reading:', e));
+        }).catch(e => console.error('Không gửi được kết quả ' + moduleName() + ':', e));
     }
 
     // ---------- entry ----------

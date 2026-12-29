@@ -6,6 +6,7 @@
 //   Sheet 3 (tab thứ ba)           : kết quả KET – Vocabulary for Reading
 //   Sheet 4 (tab thứ tư)           : kết quả module VOCABULARY (Quiz, Matching, Anagram,
 //                                    Type the Answer, True/False – mọi cấp độ)
+//   Sheet 5 (tab thứ năm)          : kết quả KET – Vocabulary for Listening
 //
 // Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
 // bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
@@ -18,7 +19,7 @@
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-games-2026-12-26';
+const SCRIPT_VERSION = 'online-exercises-moet-dictation-vocab-games-listening-2026-12-29';
 
 // Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
 // Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
@@ -46,6 +47,12 @@ const GAMES_HEADERS = [
   'TRẠNG THÁI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
 const GAMES_SHEET_NAME = 'VOCABULARY';
+const LISTEN_HEADERS = [
+  'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
+  'TỈ LỆ ĐÚNG', 'KẾT QUẢ', 'SỐ LẦN NỐI SAI (BÀI 1 + BÀI 6)', 'SỐ LẦN BỊ KHOÁ VÌ CHỌN BỪA',
+  'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+];
+const LISTEN_SHEET_NAME = 'KET-VOCAB FOR LISTENING';
 
 // Cột gian lận (thêm vào cả 2 tab; tab cũ chưa có thì tự thêm vào cuối).
 // App đếm cả những thao tác đã bị chặn (copy, dán, chuột phải, chụp màn hình, mở công cụ dev).
@@ -102,11 +109,20 @@ function gamesSheet_() {
   return ss.insertSheet(GAMES_SHEET_NAME, 3);
 }
 
+// Sheet 5 = the tab after Sheet 4 (created if missing).
+function listenSheet_() {
+  const ss = spreadsheet_();
+  const used = [moetSheet_(), gapSheet_(), vocabSheet_(), gamesSheet_()].map(sh => sh.getSheetId());
+  const other = ss.getSheets().filter(sh => used.indexOf(sh.getSheetId()) < 0);
+  if (other.length) return other[0];
+  return ss.insertSheet(LISTEN_SHEET_NAME, 4);
+}
+
 // Mở link /exec trên trình duyệt để kiểm tra (không ghi dữ liệu).
 function doGet() {
   try {
-    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_(), w = gamesSheet_();
-    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName(), sheet4: w.getName() });
+    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_(), w = gamesSheet_(), l = listenSheet_();
+    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName(), sheet4: w.getName(), sheet5: l.getName() });
   } catch (error) {
     return json_({ ok: false, version: SCRIPT_VERSION, error: String(error.message || error) });
   }
@@ -121,6 +137,7 @@ function doPost(e) {
     if (category === 'GAP_FILLING') stt = addGapFilling_(data);
     else if (category === 'VOCAB_READING') stt = addVocabReading_(data);
     else if (category === 'VOCABULARY') stt = addVocabGame_(data);
+    else if (category === 'VOCAB_LISTENING') stt = addVocabReading_(data, listenSheet_(), LISTEN_HEADERS, 'VOCABULARY FOR LISTENING');
     else if (examName === 'MOET') stt = addMoet_(data);
     else if (['MOVERS', 'FLYERS', 'KET'].includes(examName)) stt = addLegacyResult_(data);
     else throw new Error('Không rõ loại bài: ' + (category || examName || '(trống)'));
@@ -389,7 +406,7 @@ function addGapFilling_(data) {
 //          score, total, passed, mistakes (lần nối sai ở Bài 1), spamLocks, parts[{title, correct, total}], durationSeconds,
 //          violationCount, autoSubmitted, cheat{tabSwitch, copy, paste, rightClick, screenshot, devtools, autoSubmitted}
 
-function addVocabReading_(data) {
+function addVocabReading_(data, sheet, headers, skill) {
   if ((data.eventType || 'result') !== 'result') return null;
   const st = requireStudent_(data);
   const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Vocabulary for Reading';
@@ -397,9 +414,9 @@ function addVocabReading_(data) {
   const pct = Math.round(Number(data.score) / Number(data.total) * 100);
   const englishName = String(data.englishName || '').trim();
   const n = v => { const x = Number(v); return Number.isFinite(x) && x >= 0 ? Math.floor(x) : ''; };
-  return appendRow_(vocabSheet_(), VOCAB_HEADERS, {
+  return appendRow_(sheet || vocabSheet_(), headers || VOCAB_HEADERS, {
     testTitle: testTitle,
-    skill: 'VOCABULARY FOR READING',
+    skill: skill || 'VOCABULARY FOR READING',
     name: englishName ? st.name + ' (' + englishName + ')' : st.name,
     englishName: englishName,
     className: st.className,
