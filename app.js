@@ -2289,7 +2289,9 @@ document.addEventListener('keydown', e => {
         if (!e.shiftKey && ['c', 'x'].includes(e.key.toLowerCase())) countCheat('copy');
         if (e.key.toLowerCase() === 'u') countCheat('devtools');
     }
-    if (e.key === 'PrintScreen' || e.key === 'Snapshot') { e.preventDefault(); document.body.style.filter = 'blur(30px)'; setTimeout(() => document.body.style.filter = '', 1500); }
+    if (e.key === 'PrintScreen' || e.key === 'Snapshot') { e.preventDefault(); shotGuard(true, 2500); }
+    // Mac: Cmd+Shift+3 / 4 / 5 (only when the browser receives the keys)
+    if (e.metaKey && e.shiftKey && ['3', '4', '5', '#', '$', '%'].includes(e.key)) { e.preventDefault(); countCheat('screenshot'); shotGuard(true, 2500); }
     if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c'].includes(e.key.toLowerCase())) { e.preventDefault(); countCheat('devtools'); }
     else if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 's') { e.preventDefault(); countCheat('screenshot'); }
     if (e.key === 'F12') { e.preventDefault(); countCheat('devtools'); }
@@ -2298,17 +2300,46 @@ document.addEventListener('keyup', e => {
     if (!isTestActive() || isTeacherMode) return;
     if (e.key === 'PrintScreen' || e.key === 'Snapshot') {
         countCheat('screenshot');
-        document.body.style.filter = 'blur(30px)';
-        navigator.clipboard.writeText('').catch(() => {});
-        setTimeout(() => document.body.style.filter = '', 2000);
+        shotGuard(true, 2500);
+        try { navigator.clipboard.writeText('').catch(() => {}); } catch (err) {}   // remove the picture from the clipboard
     }
 });
+
+// --- Che bài khi chụp màn hình / rời cửa sổ trong lúc làm bài ---
+// A web page cannot switch off the computer's or phone's own screenshot function. What it can do:
+// black out the test the moment a screenshot key arrives, and while the window is not in front
+// (snipping tool, Win+Shift+S, switching apps, the app switcher preview) so the picture shows nothing.
+let shotGuardTimer = null;
+function shotGuard(on, ms) {
+    let el = document.getElementById('shot-guard');
+    if (on) {
+        if (!isTestActive() || isTeacherMode) return;
+        if (!el) {
+            el = document.createElement('div'); el.id = 'shot-guard';
+            el.innerHTML = '<div><i class="fa-solid fa-eye-slash" style="font-size:48px"></i><div style="margin-top:14px;font-size:24px;font-weight:800">Không được chụp màn hình khi làm bài</div></div>';
+            document.body.appendChild(el);
+        }
+        el.style.display = 'flex';
+        clearTimeout(shotGuardTimer);
+        if (ms) shotGuardTimer = setTimeout(() => { if (document.hasFocus()) shotGuard(false); }, ms);
+    } else if (el) {
+        el.style.display = 'none';
+    }
+}
+window.addEventListener('blur', () => shotGuard(true));
+window.addEventListener('focus', () => { clearTimeout(shotGuardTimer); shotGuardTimer = setTimeout(() => shotGuard(false), 150); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) shotGuard(true); });
+// Printing (also from the browser menu) gives an empty page during a test
+window.addEventListener('beforeprint', () => { if (isTestActive() && !isTeacherMode) document.documentElement.classList.add('no-print'); });
+window.addEventListener('afterprint', () => document.documentElement.classList.remove('no-print'));
 (function antiScreenCapture() {
     const style = document.createElement('style');
     style.id = 'anti-copy-style';
     style.textContent = `
         .test-no-select { -webkit-user-select: none !important; user-select: none !important; -webkit-touch-callout: none !important; }
         .test-no-select input, .test-no-select textarea { -webkit-user-select: text !important; user-select: text !important; }
+        #shot-guard { position: fixed; inset: 0; z-index: 2147483647; background: #000; color: #fff; display: none; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+        @media print { html.no-print body * { visibility: hidden !important; opacity: 0 !important; } html.no-print body { background: #fff !important; } html.no-print body::after { content: 'Không được in bài khi đang làm bài.'; display: block; position: fixed; top: 40%; left: 0; right: 0; text-align: center; font-size: 28px; color: #000; } }
     `;
     document.head.appendChild(style);
 

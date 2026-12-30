@@ -24,6 +24,12 @@
 - I Dictionary `ketBar()` hides the ← back arrow when `window.studentMayOpen(backHash)` is false
 - Client-side only: a different device / private window with a typed parent link is not caught
 
+## Screenshot / print guard (during a test, students only)
+- `shotGuard()` in app.js: a full-screen black cover "Không được chụp màn hình khi làm bài" (#shot-guard, top z-index) while `isTestActive()` and not teacher
+- Shown on PrintScreen / Snapshot (and Cmd+Shift+3/4/5 if the browser gets them) for 2.5 s — counted as `screenshot` in the cheat columns, clipboard cleared — and whenever the window loses focus or is hidden (snipping tool, Win+Shift+S, app switch, app-switcher preview); removed on focus
+- Printing during a test (`beforeprint` → html.no-print) prints only "Không được in bài khi đang làm bài."
+- No watermark (teacher's choice). A web page cannot disable the OS screenshot: phone button screenshots, tools that capture before the page reacts, and photos with another device are not stopped
+
 ## Answer Review Restriction
 - Students must score >= 80% to view answers ("Xem lại bài làm")
 - If score < 80%, the review button is disabled and a lock message is shown
