@@ -4866,7 +4866,16 @@ function renderAnagram(words, container) {
         var lettersDiv = document.getElementById('anagram-letters');
         var feedback = document.getElementById('anagram-feedback');
         var picked = [];
-        var wrongThisQ = false;
+        var wrongThisQ = false, tries = 0;
+        function nextQ() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }
+        function wrongTry() {   // returns true when the drill took over
+            tries++;
+            if (!wrongThisQ) { wrong++; wrongThisQ = true; }
+            if (tries < 2) return false;
+            answered = true;
+            retypeDrill(container.querySelector('.dict-quiz-opts'), q.w, color, nextQ);
+            return true;
+        }
 
         lettersDiv.querySelectorAll('.anagram-letter').forEach(function(el) {
             el.onclick = function() {
@@ -4925,10 +4934,10 @@ function renderAnagram(words, container) {
                     feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
                     setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1300);
                 } else {
-                    if (!wrongThisQ) { wrong++; wrongThisQ = true; }
                     playSfx('wrong'); showEffect(typeInput, false);
+                    if (wrongTry()) return;
                     typeInput.style.borderColor = '#ef4444'; typeInput.style.background = '#fee2e2';
-                    feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
+                    feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i (c\u00F2n 1 l\u1EA7n)</span>';
                     typeInput.value = '';
                     typeInput.focus();
                     setTimeout(function() { typeInput.style.borderColor = color + '60'; typeInput.style.background = ''; feedback.innerHTML = ''; }, 1500);
@@ -4947,10 +4956,11 @@ function renderAnagram(words, container) {
                 feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>\u0110\u00FAng r\u1ED3i!</span>';
                 setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderAnagram(words, container); }); }, 1300);
             } else {
-                if (!wrongThisQ) { wrong++; wrongThisQ = true; }
                 playSfx('wrong'); showEffect(answerDiv, false);
                 answerDiv.style.borderColor = '#ef4444'; answerDiv.style.background = '#fee2e2';
-                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i</span>';
+                if (tries + 1 >= 2) { feedback.innerHTML = ''; setTimeout(function() { wrongTry(); }, 700); return; }
+                wrongTry();
+                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i (c\u00F2n 1 l\u1EA7n)</span>';
                 setTimeout(function() {
                     answered = false;
                     picked.forEach(function(p) { p.el.classList.remove('used'); p.el.style.opacity = '1'; });
@@ -4965,6 +4975,53 @@ function renderAnagram(words, container) {
     showQ();
 }
 
+// After the 2nd wrong try (Type the Answer, Anagram): show the right word and make the student
+// type it correctly 3 times before the next question. The question stays counted as wrong.
+function retypeDrill(box, word, color, onDone) {
+    var need = 3, done = 0, finished = false;
+    box.innerHTML = '<div class="dict-quiz-q" style="font-size:36px;font-weight:700;color:#1e293b;margin-bottom:10px">\u0110\u00E1p \u00E1n \u0111\u00FAng: <span style="color:#16a34a">' + esc(word) + '</span></div>'
+        + '<div class="drill-sub" style="font-size:28px;color:#64748b;margin-bottom:18px">Vi\u1EBFt l\u1EA1i t\u1EEB \u0111\u00FAng <b>3 l\u1EA7n</b> \u0111\u1EC3 sang c\u00E2u ti\u1EBFp theo</div>'
+        + '<div id="drill-dots" style="display:flex;gap:14px;justify-content:center;margin-bottom:20px"></div>'
+        + '<div style="display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap">'
+        + '<input type="text" id="drill-input" class="dict-type-input" autocomplete="off" autocapitalize="none" spellcheck="false" style="font-size:42px;font-weight:700;padding:24px 32px;border:4px solid #f59e0b;background:#fffbeb;border-radius:24px;text-align:center;width:min(480px,100%);outline:none">'
+        + '<button id="drill-check" class="dict-type-submit" style="padding:24px 40px;border-radius:24px;border:none;background:' + color + ';color:white;font-size:40px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane"></i></button>'
+        + '</div>'
+        + '<div id="drill-feedback" style="margin-top:20px;font-size:32px;font-weight:700;min-height:46px"></div>';
+    var input = document.getElementById('drill-input'), fb = document.getElementById('drill-feedback'), dots = document.getElementById('drill-dots');
+    function paintDots() {
+        var h = '';
+        for (var i = 0; i < need; i++) h += '<span style="width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;'
+            + (i < done ? 'background:#22c55e;color:white' : 'background:#e2e8f0;color:#94a3b8') + '">' + (i < done ? '<i class="fa-solid fa-check"></i>' : (i + 1)) + '</span>';
+        dots.innerHTML = h;
+    }
+    paintDots();
+    input.addEventListener('paste', function(e) { e.preventDefault(); });   // type it, don't paste it
+    function check() {
+        if (finished) return;
+        var v = normAns(input.value);
+        if (!v) return;
+        if (v === normAns(word)) {
+            done++; paintDots(); playSfx('correct');
+            input.value = '';
+            if (done >= need) {
+                finished = true; input.disabled = true;
+                fb.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>T\u1ED1t l\u1EAFm! Sang c\u00E2u ti\u1EBFp theo\u2026</span>';
+                setTimeout(onDone, 900);
+                return;
+            }
+            fb.innerHTML = '<span style="color:#22c55e">\u0110\u00FAng (' + done + '/' + need + ')</span>';
+        } else {
+            playSfx('wrong'); showEffect(input, false);
+            input.value = '';
+            fb.innerHTML = '<span style="color:#ef4444">Ch\u01B0a \u0111\u00FAng. Vi\u1EBFt l\u1EA1i: <strong>' + esc(word) + '</strong></span>';
+        }
+        input.focus();
+    }
+    document.getElementById('drill-check').onclick = check;
+    input.onkeydown = function(e) { if (e.key === 'Enter') check(); };
+    input.focus();
+}
+
 // ========== TYPE THE ANSWER ==========
 function renderTypeAnswer(words, container) {
     // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
@@ -4972,7 +5029,7 @@ function renderTypeAnswer(words, container) {
     var questions = shuffle(words);
     var current = 0, correct = 0, wrong = 0;
     var color = themeColor();
-    var mustRetype = false;
+    var tries = 0;
     var answered = false;
     startTimer();
     myRun = dictRun;
@@ -4982,7 +5039,7 @@ function renderTypeAnswer(words, container) {
     function showQ() {
         var q = questions[current];
         var hint = q.w[0] + '_'.repeat(q.w.length - 1);
-        mustRetype = false;
+        tries = 0;
         answered = false;
 
         container.innerHTML = '<div style="width:100%">'
@@ -5007,39 +5064,33 @@ function renderTypeAnswer(words, container) {
         var feedback = document.getElementById('type-feedback');
         input.focus();
 
+        function next() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }
         function checkAnswer() {
             if (answered) return;
             var ans = normAns(input.value);
             if (!ans) return;
-            if (mustRetype) {
-                if (ans === normAns(q.w)) {
-                    answered = true;
-                    playSfx('correct'); showConfetti(input);
-                    input.style.borderColor = '#22c55e'; input.style.background = '#dcfce7';
-                    feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
-                    setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }, 1000);
-                } else {
-                    playSfx('wrong'); showEffect(input, false);
-                    input.value = ''; input.focus();
-                    feedback.innerHTML = '<span style="color:#ef4444">Nh\u1EADp l\u1EA1i: <strong>' + esc(q.w) + '</strong></span>';
-                }
-                return;
-            }
-            var isCorrect = ans === normAns(q.w);
-            if (isCorrect) {
+            if (ans === normAns(q.w)) {
                 answered = true;
-                correct++; playSfx('correct'); speak(q.w);
+                if (tries === 0) correct++;          // right after a wrong try still counts as wrong
+                playSfx('correct'); speak(q.w);
                 showEffect(input, true);
                 input.style.borderColor = '#22c55e'; input.style.background = '#dcfce7';
                 feedback.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
-                setTimeout(function() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }, 1300);
-            } else {
-                wrong++; playSfx('wrong'); showEffect(input, false);
-                input.style.borderColor = '#ef4444'; input.style.background = '#fee2e2';
-                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! \u0110\u00E1p \u00E1n: <strong>' + esc(q.w) + '</strong>. Nh\u1EADp l\u1EA1i:</span>';
-                mustRetype = true;
-                input.value = ''; input.style.borderColor = '#f59e0b'; input.style.background = '#fffbeb'; input.focus();
+                setTimeout(next, 1300);
+                return;
             }
+            tries++;
+            if (tries === 1) wrong++;
+            playSfx('wrong'); showEffect(input, false);
+            if (tries < 2) {
+                input.style.borderColor = '#ef4444'; input.style.background = '#fee2e2';
+                feedback.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i (c\u00F2n 1 l\u1EA7n)</span>';
+                input.value = ''; input.focus();
+                setTimeout(function() { input.style.borderColor = '#e2e8f0'; input.style.background = ''; }, 1200);
+                return;
+            }
+            answered = true;   // 2nd wrong try: show the word, type it 3 times
+            retypeDrill(container.querySelector('.dict-quiz-opts'), q.w, color, next);
         }
         document.getElementById('type-check').onclick = checkAnswer;
         input.onkeydown = function(e) { if (e.key === 'Enter') checkAnswer(); };
