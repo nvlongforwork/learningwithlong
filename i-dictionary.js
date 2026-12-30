@@ -1815,6 +1815,102 @@ var TOPICS = {
             ]
         }
     },
+    // Irregular verbs (KET): V1 + Vietnamese meaning shown, students write V2 and V3. Only Anagram and Type the Answer.
+    'a2key-irregular-verbs': {
+        name: 'Irregular Verbs', icon: 'fa-code-branch', verbs: true, activities: ['anagram', 'type-answer'],
+        levels: {
+            'a2-key': [
+                {"w":"be","v2":["was","were"],"v3":["been"],"vi":"th\u00ec, l\u00e0, \u1edf"},
+                {"w":"bear","v2":["bore"],"v3":["born","borne"],"vi":"sinh ra (th\u01b0\u1eddng g\u1eb7p: be born = \u0111\u01b0\u1ee3c sinh ra)"},
+                {"w":"beat","v2":["beat"],"v3":["beaten"],"vi":"\u0111\u00e1nh b\u1ea1i, th\u1eafng"},
+                {"w":"become","v2":["became"],"v3":["become"],"vi":"tr\u1edf th\u00e0nh"},
+                {"w":"begin","v2":["began"],"v3":["begun"],"vi":"b\u1eaft \u0111\u1ea7u"},
+                {"w":"bet","v2":["bet"],"v3":["bet"],"vi":"c\u00e1 c\u01b0\u1ee3c (I bet = t\u00f4i ch\u1eafc l\u00e0)"},
+                {"w":"break","v2":["broke"],"v3":["broken"],"vi":"l\u00e0m v\u1ee1, l\u00e0m h\u1ecfng"},
+                {"w":"bring","v2":["brought"],"v3":["brought"],"vi":"mang \u0111\u1ebfn"},
+                {"w":"build","v2":["built"],"v3":["built"],"vi":"x\u00e2y d\u1ef1ng"},
+                {"w":"buy","v2":["bought"],"v3":["bought"],"vi":"mua"},
+                {"w":"catch","v2":["caught"],"v3":["caught"],"vi":"b\u1eaft; \u0111\u00f3n (xe); b\u1ecb (c\u1ea3m)"},
+                {"w":"choose","v2":["chose"],"v3":["chosen"],"vi":"ch\u1ecdn"},
+                {"w":"come","v2":["came"],"v3":["come"],"vi":"\u0111\u1ebfn"},
+                {"w":"cost","v2":["cost"],"v3":["cost"],"vi":"c\u00f3 gi\u00e1 l\u00e0"},
+                {"w":"cut","v2":["cut"],"v3":["cut"],"vi":"c\u1eaft"},
+                {"w":"do","v2":["did"],"v3":["done"],"vi":"l\u00e0m"},
+                {"w":"draw","v2":["drew"],"v3":["drawn"],"vi":"v\u1ebd"},
+                {"w":"dream","v2":["dreamt","dreamed"],"v3":["dreamt","dreamed"],"vi":"m\u01a1, m\u01a1 \u01b0\u1edbc"},
+                {"w":"drink","v2":["drank"],"v3":["drunk"],"vi":"u\u1ed1ng"},
+                {"w":"drive","v2":["drove"],"v3":["driven"],"vi":"l\u00e1i xe"},
+                {"w":"eat","v2":["ate"],"v3":["eaten"],"vi":"\u0103n"},
+                {"w":"fall","v2":["fell"],"v3":["fallen"],"vi":"ng\u00e3, r\u01a1i"},
+                {"w":"feed","v2":["fed"],"v3":["fed"],"vi":"cho \u0103n"},
+                {"w":"feel","v2":["felt"],"v3":["felt"],"vi":"c\u1ea3m th\u1ea5y"},
+                {"w":"find","v2":["found"],"v3":["found"],"vi":"t\u00ecm th\u1ea5y"},
+                {"w":"fly","v2":["flew"],"v3":["flown"],"vi":"bay"},
+                {"w":"forget","v2":["forgot"],"v3":["forgotten"],"vi":"qu\u00ean"},
+                {"w":"get","v2":["got"],"v3":["got","gotten"],"vi":"l\u1ea5y, nh\u1eadn \u0111\u01b0\u1ee3c; tr\u1edf n\u00ean"},
+                {"w":"give","v2":["gave"],"v3":["given"],"vi":"cho, \u0111\u01b0a"},
+                {"w":"go","v2":["went"],"v3":["gone"],"vi":"\u0111i"},
+                {"w":"grow","v2":["grew"],"v3":["grown"],"vi":"l\u1edbn l\u00ean; tr\u1ed3ng"},
+                {"w":"hang","v2":["hung"],"v3":["hung"],"vi":"treo (hang out = t\u1ee5 t\u1eadp, \u0111i ch\u01a1i)"},
+                {"w":"have","v2":["had"],"v3":["had"],"vi":"c\u00f3; \u0103n, u\u1ed1ng"},
+                {"w":"hear","v2":["heard"],"v3":["heard"],"vi":"nghe th\u1ea5y"},
+                {"w":"hide","v2":["hid"],"v3":["hidden"],"vi":"tr\u1ed1n, gi\u1ea5u"},
+                {"w":"hit","v2":["hit"],"v3":["hit"],"vi":"\u0111\u00e1nh, va v\u00e0o"},
+                {"w":"hold","v2":["held"],"v3":["held"],"vi":"c\u1ea7m, gi\u1eef; t\u1ed5 ch\u1ee9c"},
+                {"w":"hurt","v2":["hurt"],"v3":["hurt"],"vi":"l\u00e0m \u0111au, b\u1ecb \u0111au"},
+                {"w":"keep","v2":["kept"],"v3":["kept"],"vi":"gi\u1eef"},
+                {"w":"know","v2":["knew"],"v3":["known"],"vi":"bi\u1ebft"},
+                {"w":"learn","v2":["learnt","learned"],"v3":["learnt","learned"],"vi":"h\u1ecdc"},
+                {"w":"leave","v2":["left"],"v3":["left"],"vi":"r\u1eddi \u0111i; \u0111\u1ec3 l\u1ea1i"},
+                {"w":"lend","v2":["lent"],"v3":["lent"],"vi":"cho m\u01b0\u1ee3n"},
+                {"w":"let","v2":["let"],"v3":["let"],"vi":"\u0111\u1ec3, cho ph\u00e9p"},
+                {"w":"lie","v2":["lay"],"v3":["lain"],"vi":"n\u1eb1m"},
+                {"w":"lose","v2":["lost"],"v3":["lost"],"vi":"l\u00e0m m\u1ea5t; thua"},
+                {"w":"make","v2":["made"],"v3":["made"],"vi":"l\u00e0m, t\u1ea1o ra"},
+                {"w":"mean","v2":["meant"],"v3":["meant"],"vi":"c\u00f3 ngh\u0129a l\u00e0"},
+                {"w":"meet","v2":["met"],"v3":["met"],"vi":"g\u1eb7p"},
+                {"w":"pay","v2":["paid"],"v3":["paid"],"vi":"tr\u1ea3 ti\u1ec1n"},
+                {"w":"put","v2":["put"],"v3":["put"],"vi":"\u0111\u1eb7t, \u0111\u1ec3"},
+                {"w":"read","v2":["read"],"v3":["read"],"vi":"\u0111\u1ecdc","say":"red, red"},
+                {"w":"ride","v2":["rode"],"v3":["ridden"],"vi":"c\u01b0\u1ee1i, \u0111i (xe \u0111\u1ea1p, ng\u1ef1a)"},
+                {"w":"ring","v2":["rang"],"v3":["rung"],"vi":"g\u1ecdi \u0111i\u1ec7n; reo, rung chu\u00f4ng"},
+                {"w":"run","v2":["ran"],"v3":["run"],"vi":"ch\u1ea1y"},
+                {"w":"say","v2":["said"],"v3":["said"],"vi":"n\u00f3i"},
+                {"w":"see","v2":["saw"],"v3":["seen"],"vi":"nh\u00ecn th\u1ea5y"},
+                {"w":"sell","v2":["sold"],"v3":["sold"],"vi":"b\u00e1n"},
+                {"w":"send","v2":["sent"],"v3":["sent"],"vi":"g\u1eedi"},
+                {"w":"set","v2":["set"],"v3":["set"],"vi":"\u0111\u1eb7t, \u0111\u1ec3; thi\u1ebft l\u1eadp"},
+                {"w":"shine","v2":["shone"],"v3":["shone"],"vi":"chi\u1ebfu s\u00e1ng, t\u1ecfa s\u00e1ng"},
+                {"w":"show","v2":["showed"],"v3":["shown"],"vi":"cho xem, ch\u1ec9"},
+                {"w":"shut","v2":["shut"],"v3":["shut"],"vi":"\u0111\u00f3ng l\u1ea1i"},
+                {"w":"sing","v2":["sang"],"v3":["sung"],"vi":"h\u00e1t"},
+                {"w":"sit","v2":["sat"],"v3":["sat"],"vi":"ng\u1ed3i"},
+                {"w":"sleep","v2":["slept"],"v3":["slept"],"vi":"ng\u1ee7"},
+                {"w":"smell","v2":["smelt","smelled"],"v3":["smelt","smelled"],"vi":"ng\u1eedi, c\u00f3 m\u00f9i"},
+                {"w":"speak","v2":["spoke"],"v3":["spoken"],"vi":"n\u00f3i"},
+                {"w":"spell","v2":["spelt","spelled"],"v3":["spelt","spelled"],"vi":"\u0111\u00e1nh v\u1ea7n"},
+                {"w":"spend","v2":["spent"],"v3":["spent"],"vi":"ti\u00eau (ti\u1ec1n), d\u00e0nh (th\u1eddi gian)"},
+                {"w":"spoil","v2":["spoilt","spoiled"],"v3":["spoilt","spoiled"],"vi":"l\u00e0m h\u1ecfng"},
+                {"w":"stand","v2":["stood"],"v3":["stood"],"vi":"\u0111\u1ee9ng"},
+                {"w":"steal","v2":["stole"],"v3":["stolen"],"vi":"\u0103n tr\u1ed9m"},
+                {"w":"stick","v2":["stuck"],"v3":["stuck"],"vi":"d\u00e1n, d\u00ednh; m\u1eafc k\u1eb9t"},
+                {"w":"swim","v2":["swam"],"v3":["swum"],"vi":"b\u01a1i"},
+                {"w":"take","v2":["took"],"v3":["taken"],"vi":"c\u1ea7m, l\u1ea5y; m\u1ea5t (th\u1eddi gian)"},
+                {"w":"teach","v2":["taught"],"v3":["taught"],"vi":"d\u1ea1y"},
+                {"w":"tell","v2":["told"],"v3":["told"],"vi":"k\u1ec3, b\u1ea3o"},
+                {"w":"think","v2":["thought"],"v3":["thought"],"vi":"ngh\u0129"},
+                {"w":"throw","v2":["threw"],"v3":["thrown"],"vi":"n\u00e9m"},
+                {"w":"understand","v2":["understood"],"v3":["understood"],"vi":"hi\u1ec3u"},
+                {"w":"wake","v2":["woke"],"v3":["woken"],"vi":"th\u1ee9c d\u1eady, \u0111\u00e1nh th\u1ee9c"},
+                {"w":"wear","v2":["wore"],"v3":["worn"],"vi":"m\u1eb7c, \u0111\u1ed9i, mang"},
+                {"w":"win","v2":["won"],"v3":["won"],"vi":"chi\u1ebfn th\u1eafng"},
+                {"w":"write","v2":["wrote"],"v3":["written"],"vi":"vi\u1ebft"},
+                {"w":"freeze","v2":["froze"],"v3":["frozen"],"vi":"\u0111\u00f3ng b\u0103ng, \u0111\u00f4ng l\u1ea1nh (g\u1eb7p: frozen food, freezing)"},
+                {"w":"sew","v2":["sewed"],"v3":["sewn","sewed"],"vi":"may v\u00e1 (g\u1eb7p: a sewing club)"},
+                {"w":"upset","v2":["upset"],"v3":["upset"],"vi":"l\u00e0m bu\u1ed3n l\u00f2ng (g\u1eb7p: be upset = bu\u1ed3n b\u1ef1c)"}
+            ]
+        }
+    },
     'a2key-weather': {
         name: 'Weather', icon: 'fa-cloud-sun',
         levels: {
@@ -3736,7 +3832,8 @@ if (vocabMat && vocabMat.folders) {
             if (words.length === 0) return;
             folder.subfolders.push({
                 id: topicId, name: topic.name, vocabTopic: topicId,
-                skills: ACTIVITIES.map(function(a) { return {id:a.id,name:a.name,icon:a.icon,description:a.description}; })
+                skills: ACTIVITIES.filter(function(a) { return !topic.activities || topic.activities.indexOf(a.id) >= 0; })
+                    .map(function(a) { return {id:a.id,name:a.name,icon:a.icon,description:a.description}; })
             });
         });
     });
@@ -4395,6 +4492,15 @@ function showEffect(el, isCorrect) {
         + '.ket-t-topic{display:none}'
         + '.dict-quiz-grid{grid-template-columns:1fr!important;gap:10px!important}'
         + '.dict-quiz-opts{width:100%;max-width:none!important}'
+        + '.verb-layout{flex-direction:column!important;gap:14px!important}'
+        + '.verb-card{width:100%!important;padding:16px 12px!important;border-width:3px!important}'
+        + '.verb-v1{font-size:40px!important;margin:2px 0 4px!important}'
+        + '.verb-vi{font-size:22px!important}'
+        + '.verb-cols{gap:10px!important}'
+        + '.verb-label{font-size:20px!important;margin-bottom:6px!important}'
+        + '.verb-hint{font-size:24px!important;letter-spacing:4px!important}'
+        + '.verb-input{font-size:24px!important;padding:12px 6px!important;border-width:3px!important}'
+        + '.verb-tile{width:40px!important;height:40px!important;font-size:22px!important;border-width:2px!important;border-radius:10px!important}'
         + '.dict-quiz-grid .vocab-opt{padding:12px 14px!important;gap:12px!important}'
         + '#match-area{padding:10px!important;gap:12px!important}'
         + '.match-row>div:nth-child(2){display:none!important}'
@@ -5022,6 +5128,166 @@ function retypeDrill(box, word, color, onDone) {
     input.focus();
 }
 
+// ========== IRREGULAR VERBS: V1 + meaning shown, write V2 and V3 (Type the Answer / Anagram) ==========
+// Two answer boxes side by side. Type mode: first letter + gaps as a hint. Anagram mode: the letters of
+// each form as tiles (tap to add, or type). Every listed form counts (was / were, dreamt / dreamed).
+// 1st wrong try: try again; 2nd wrong try: show both forms and write them 3 times. Any wrong try = wrong.
+function renderVerbForms(words, container, mode) {
+    var myRun, resultPopup = function(c, t, retry, info) { if (myRun !== dictRun) return; dictRun++; dictShowResult(c, t, retry, info); };
+    var questions = shuffle(words);
+    var current = 0, correct = 0, wrong = 0;
+    var color = themeColor();
+    var again = function() { renderVerbForms(words, container, mode); };
+    startTimer();
+    myRun = dictRun;
+    enableDictAntiCheat();
+    window.dictAutoSubmit = function() { resultPopup(correct, questions.length, again, { auto: true, answered: correct + wrong }); };
+    var sayOf = function(q) { return q.say || (q.v2.join(' or ') + ', ' + q.v3.join(' or ')); };
+    var okIn = function(v, list) { v = normAns(v); return !!v && list.some(function(a) { return normAns(a) === v; }); };
+
+    function showQ() {
+        var q = questions[current];
+        var tries = 0, answered = false;
+        var col = function(key, label, forms) {
+            var target = forms[0];
+            var hint = mode === 'type'
+                ? '<div class="verb-hint" style="font-size:34px;color:#94a3b8;letter-spacing:7px;font-weight:700;margin-bottom:10px">' + esc(target[0] + '_'.repeat(target.length - 1)) + '</div>'
+                : '<div class="verb-tiles" data-for="' + key + '" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px">'
+                    + shuffle(target.split('')).map(function(l, i) { return '<button type="button" class="verb-tile" data-for="' + key + '" data-i="' + i + '" data-l="' + esc(l) + '" style="width:58px;height:58px;border-radius:14px;border:3px solid ' + color + ';background:white;font-size:30px;font-weight:800;color:' + color + ';cursor:pointer">' + esc(l) + '</button>'; }).join('')
+                  + '</div>';
+            return '<div class="verb-col" style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:stretch">'
+                + '<div class="verb-label" style="font-size:24px;font-weight:800;color:#475569;margin-bottom:10px">' + label + '</div>'
+                + hint
+                + '<input type="text" id="verb-' + key + '" class="dict-type-input verb-input" autocomplete="off" autocapitalize="none" spellcheck="false" style="font-size:36px;font-weight:700;padding:18px 14px;border:4px solid #e2e8f0;border-radius:20px;text-align:center;width:100%;box-sizing:border-box;outline:none">'
+                + '</div>';
+        };
+        container.innerHTML = '<div style="width:100%">'
+            + activityHeader('C\u00E2u ' + (current + 1) + ' / ' + questions.length, correct, wrong, color)
+            + progressBar(current, questions.length, color)
+            + '<div class="dict-quiz-layout verb-layout" style="display:flex;gap:48px;align-items:center;justify-content:center">'
+            + '<div class="verb-card" style="flex:0 0 auto;width:min(380px,100%);box-sizing:border-box;text-align:center;padding:32px 24px;border-radius:28px;background:#f0fdf4;border:4px solid #86efac">'
+            + '<div style="font-size:22px;font-weight:700;color:#16a34a;text-transform:uppercase;letter-spacing:1px">\u0110\u1ed9ng t\u1eeb (V1)</div>'
+            + '<div class="verb-v1" style="font-size:64px;font-weight:800;color:#14532d;margin:6px 0 10px">' + esc(q.w) + '</div>'
+            + '<div class="verb-vi" style="font-size:28px;font-weight:600;color:#166534;line-height:1.3">' + esc(q.vi) + '</div>'
+            + '<div style="margin-top:16px">' + speakerBtn(sayOf(q), '56px') + '</div>'
+            + '<div style="font-size:20px;color:#64748b">Nghe V2 v\u00e0 V3</div>'
+            + '</div>'
+            + '<div class="dict-quiz-opts" style="flex:1;max-width:760px;text-align:center">'
+            + '<div class="dict-quiz-q" style="font-size:36px;font-weight:700;color:#1e293b;margin-bottom:22px">' + (mode === 'type' ? 'Vi\u1ebft V2 v\u00e0 V3' : 'S\u1eafp x\u1ebfp ch\u1eef c\u00e1i th\u00e0nh V2 v\u00e0 V3') + '</div>'
+            + '<div class="verb-cols" style="display:flex;gap:18px;align-items:flex-start">'
+            + col('v2', 'Past tense (V2)', q.v2) + col('v3', 'Past participle (V3)', q.v3)
+            + '</div>'
+            + '<div style="display:flex;gap:16px;justify-content:center;margin-top:22px">'
+            + (mode === 'anagram' ? '<button type="button" id="verb-clear" style="padding:16px 32px;border-radius:20px;border:3px solid #e2e8f0;background:white;font-size:28px;cursor:pointer;color:#64748b"><i class="fa-solid fa-eraser mr-2"></i>X\u00f3a</button>' : '')
+            + '<button type="button" id="verb-check" class="dict-type-submit" style="padding:16px 40px;border-radius:20px;border:none;background:' + color + ';color:white;font-size:30px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane mr-2"></i>N\u1ed9p</button>'
+            + '</div>'
+            + '<div id="verb-feedback" style="margin-top:18px;font-size:30px;font-weight:700;min-height:44px"></div>'
+            + '</div></div></div>';
+
+        var in2 = document.getElementById('verb-v2'), in3 = document.getElementById('verb-v3');
+        var fb = document.getElementById('verb-feedback');
+        var inputs = { v2: in2, v3: in3 };
+        container.querySelectorAll('.verb-tile').forEach(function(t) {
+            t.onclick = function() {
+                if (answered || t.disabled) return;
+                inputs[t.dataset.for].value += t.dataset.l;
+                t.disabled = true; t.style.opacity = '0.3';
+            };
+        });
+        var resetTiles = function() { container.querySelectorAll('.verb-tile').forEach(function(t) { t.disabled = false; t.style.opacity = '1'; }); };
+        var clr = document.getElementById('verb-clear');
+        if (clr) clr.onclick = function() { if (answered) return; in2.value = ''; in3.value = ''; resetTiles(); in2.focus(); };
+        var mark = function(el, ok) { el.style.borderColor = ok ? '#22c55e' : '#ef4444'; el.style.background = ok ? '#dcfce7' : '#fee2e2'; };
+        function next() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, again); }
+        function check() {
+            if (answered) return;
+            if (!normAns(in2.value) || !normAns(in3.value)) { fb.innerHTML = '<span style="color:#f59e0b">\u0110i\u1ec1n c\u1ea3 V2 v\u00e0 V3</span>'; (normAns(in2.value) ? in3 : in2).focus(); return; }
+            var ok2 = okIn(in2.value, q.v2), ok3 = okIn(in3.value, q.v3);
+            mark(in2, ok2); mark(in3, ok3);
+            if (ok2 && ok3) {
+                answered = true;
+                if (tries === 0) correct++;   // right after a wrong try still counts as wrong
+                playSfx('correct'); speak(sayOf(q)); showConfetti(in3);
+                fb.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>Ch\u00EDnh x\u00E1c!</span>';
+                setTimeout(next, 1500);
+                return;
+            }
+            tries++;
+            if (tries === 1) wrong++;
+            playSfx('wrong'); showEffect(ok2 ? in3 : in2, false);
+            if (tries < 2) {
+                fb.innerHTML = '<span style="color:#ef4444"><i class="fa-solid fa-times-circle mr-2"></i>Sai! Th\u1EED l\u1EA1i (c\u00F2n 1 l\u1EA7n)</span>';
+                setTimeout(function() {
+                    if (!ok2) { in2.value = ''; in2.style.borderColor = '#e2e8f0'; in2.style.background = ''; }
+                    if (!ok3) { in3.value = ''; in3.style.borderColor = '#e2e8f0'; in3.style.background = ''; }
+                    if (mode === 'anagram') {   // give back the tiles of the boxes that were cleared
+                        container.querySelectorAll('.verb-tile').forEach(function(t) { if ((t.dataset.for === 'v2' && !ok2) || (t.dataset.for === 'v3' && !ok3)) { t.disabled = false; t.style.opacity = '1'; } });
+                    }
+                    (!ok2 ? in2 : in3).focus();
+                }, 900);
+                return;
+            }
+            answered = true;   // 2nd wrong try: show both forms, write them 3 times
+            verbDrill(container.querySelector('.dict-quiz-opts'), q, color, sayOf(q), next);
+        }
+        document.getElementById('verb-check').onclick = check;
+        in2.onkeydown = function(e) { if (e.key === 'Enter') { if (!normAns(in3.value)) in3.focus(); else check(); } };
+        in3.onkeydown = function(e) { if (e.key === 'Enter') check(); };
+        in2.focus();
+    }
+    showQ();
+}
+
+// Write both forms correctly 3 times (after 2 wrong tries on an irregular verb)
+function verbDrill(box, q, color, say, onDone) {
+    var need = 3, done = 0, finished = false;
+    var okIn = function(v, list) { v = normAns(v); return !!v && list.some(function(a) { return normAns(a) === v; }); };
+    box.innerHTML = '<div class="dict-quiz-q" style="font-size:32px;font-weight:700;color:#1e293b;margin-bottom:8px">\u0110\u00e1p \u00e1n \u0111\u00fang: <span style="color:#16a34a">' + esc(q.v2.join(' / ')) + '</span> \u00b7 <span style="color:#16a34a">' + esc(q.v3.join(' / ')) + '</span></div>'
+        + '<div class="drill-sub" style="font-size:26px;color:#64748b;margin-bottom:16px">Vi\u1ebft l\u1ea1i V2 v\u00e0 V3 \u0111\u00fang <b>3 l\u1ea7n</b> \u0111\u1ec3 sang c\u00e2u ti\u1ebfp theo</div>'
+        + '<div id="drill-dots" style="display:flex;gap:14px;justify-content:center;margin-bottom:18px"></div>'
+        + '<div class="verb-cols" style="display:flex;gap:18px">'
+        + '<div class="verb-col" style="flex:1 1 0;min-width:0"><div class="verb-label" style="font-size:24px;font-weight:800;color:#475569;margin-bottom:8px">Past tense (V2)</div><input type="text" id="drill-v2" class="dict-type-input verb-input" autocomplete="off" autocapitalize="none" spellcheck="false" style="font-size:36px;font-weight:700;padding:18px 14px;border:4px solid #f59e0b;background:#fffbeb;border-radius:20px;text-align:center;width:100%;box-sizing:border-box;outline:none"></div>'
+        + '<div class="verb-col" style="flex:1 1 0;min-width:0"><div class="verb-label" style="font-size:24px;font-weight:800;color:#475569;margin-bottom:8px">Past participle (V3)</div><input type="text" id="drill-v3" class="dict-type-input verb-input" autocomplete="off" autocapitalize="none" spellcheck="false" style="font-size:36px;font-weight:700;padding:18px 14px;border:4px solid #f59e0b;background:#fffbeb;border-radius:20px;text-align:center;width:100%;box-sizing:border-box;outline:none"></div>'
+        + '</div>'
+        + '<div style="margin-top:20px"><button type="button" id="drill-check" class="dict-type-submit" style="padding:16px 40px;border-radius:20px;border:none;background:' + color + ';color:white;font-size:30px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane"></i></button></div>'
+        + '<div id="drill-feedback" style="margin-top:18px;font-size:30px;font-weight:700;min-height:44px"></div>';
+    var a = document.getElementById('drill-v2'), b = document.getElementById('drill-v3');
+    var fb = document.getElementById('drill-feedback'), dots = document.getElementById('drill-dots');
+    function paint() {
+        var h = '';
+        for (var i = 0; i < need; i++) h += '<span style="width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;'
+            + (i < done ? 'background:#22c55e;color:white' : 'background:#e2e8f0;color:#94a3b8') + '">' + (i < done ? '<i class="fa-solid fa-check"></i>' : (i + 1)) + '</span>';
+        dots.innerHTML = h;
+    }
+    paint();
+    [a, b].forEach(function(el) { el.addEventListener('paste', function(e) { e.preventDefault(); }); });
+    speak(say);
+    function check() {
+        if (finished) return;
+        if (!normAns(a.value) || !normAns(b.value)) { (normAns(a.value) ? b : a).focus(); return; }
+        if (okIn(a.value, q.v2) && okIn(b.value, q.v3)) {
+            done++; paint(); playSfx('correct');
+            a.value = ''; b.value = '';
+            if (done >= need) {
+                finished = true; a.disabled = b.disabled = true;
+                fb.innerHTML = '<span style="color:#22c55e"><i class="fa-solid fa-check-circle mr-2"></i>T\u1ed1t l\u1eafm! Sang c\u00e2u ti\u1ebfp theo\u2026</span>';
+                setTimeout(onDone, 900);
+                return;
+            }
+            fb.innerHTML = '<span style="color:#22c55e">\u0110\u00fang (' + done + '/' + need + ')</span>';
+        } else {
+            playSfx('wrong'); showEffect(okIn(a.value, q.v2) ? b : a, false);
+            a.value = ''; b.value = '';
+            fb.innerHTML = '<span style="color:#ef4444">Ch\u01b0a \u0111\u00fang. Vi\u1ebft l\u1ea1i: <strong>' + esc(q.v2[0]) + '</strong> \u00b7 <strong>' + esc(q.v3[0]) + '</strong></span>';
+        }
+        a.focus();
+    }
+    document.getElementById('drill-check').onclick = check;
+    a.onkeydown = function(e) { if (e.key === 'Enter') { if (!normAns(b.value)) b.focus(); else check(); } };
+    b.onkeydown = function(e) { if (e.key === 'Enter') check(); };
+    a.focus();
+}
+
 // ========== TYPE THE ANSWER ==========
 function renderTypeAnswer(words, container) {
     // Only this attempt may report a result, and only once (a closed result popup must not let the old screen finish again)
@@ -5482,8 +5748,8 @@ window.handleDictAssignment = function() {
         switch (p.act) {
             case 'quiz': renderQuiz(selectedWords, box); break;
             case 'matching': renderMatching(selectedWords, box); break;
-            case 'anagram': renderAnagram(selectedWords, box); break;
-            case 'type-answer': renderTypeAnswer(selectedWords, box); break;
+            case 'anagram': if (topic.verbs) renderVerbForms(selectedWords, box, 'anagram'); else renderAnagram(selectedWords, box); break;
+            case 'type-answer': if (topic.verbs) renderVerbForms(selectedWords, box, 'type'); else renderTypeAnswer(selectedWords, box); break;
             case 'open-box': renderOpenBox(selectedWords, box); break;
             case 'true-false': renderTrueFalse(selectedWords, box); break;
             case 'flashcard': renderFlashcard(selectedWords, box); break;
@@ -5505,6 +5771,10 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
         box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Kh\u00F4ng t\u00ECm th\u1EA5y ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
         return;
     }
+    if (topic.activities && topic.activities.indexOf(activityId) < 0) {
+        box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ho\u1EA1t \u0111\u1ED9ng kh\u00F4ng h\u1EE3p l\u1EC7.</p></div>';
+        return;
+    }
     var allWords = getWordsForLevel(topic, levelId);
     if (allWords.length === 0) {
         box.innerHTML = '<div style="text-align:center;padding:40px"><p style="font-size:28px;color:#94a3b8">Ch\u01B0a c\u00F3 t\u1EEB v\u1EF1ng cho ch\u1EE7 \u0111\u1EC1 n\u00E0y.</p></div>';
@@ -5517,8 +5787,8 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
             switch (activityId) {
                 case 'quiz': renderQuiz(w, box); break;
                 case 'matching': renderMatching(w, box); break;
-                case 'anagram': renderAnagram(w, box); break;
-                case 'type-answer': renderTypeAnswer(w, box); break;
+                case 'anagram': if (topic.verbs) renderVerbForms(w, box, 'anagram'); else renderAnagram(w, box); break;
+                case 'type-answer': if (topic.verbs) renderVerbForms(w, box, 'type'); else renderTypeAnswer(w, box); break;
                 case 'open-box': renderOpenBox(w, box); break;
                 case 'true-false': renderTrueFalse(w, box); break;
                 case 'flashcard': renderFlashcard(w, box); break;
