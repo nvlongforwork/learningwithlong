@@ -224,10 +224,11 @@ function togglePasswordVisibility(inputId, btn) {
 let isLoggedIn = sessionStorage.getItem('elm_teacher_logged_in') === 'true';
 let isTeacherMode = sessionStorage.getItem('elm_teacher_mode') === 'true';
 
-// Khóa copy/paste/cut khi đang làm bài (trừ giáo viên)
+// Khóa copy/paste/cut khi đang làm bài (trừ giáo viên) — every module: tests, Listening Dictation,
+// Vocabulary games (dictExerciseActive) and Vocabulary for Reading / Listening (vsAttemptActive)
 ['copy', 'cut', 'paste'].forEach(evt => {
     document.addEventListener(evt, function(e) {
-        const isInTest = ['view-quiz', 'view-listening', 'view-reading', 'view-fulltest'].some(id => {
+        const isInTest = isTestActive() || ['view-quiz', 'view-listening', 'view-reading', 'view-fulltest'].some(id => {
             const el = document.getElementById(id);
             return el && el.classList.contains('active');
         });
@@ -2348,8 +2349,13 @@ document.addEventListener('keydown', e => {
 }, true);
 
 // --- CHỐNG COPY & CHỤP MÀN HÌNH ---
-document.addEventListener('copy', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
-document.addEventListener('cut', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
+// Dragging text from another window or tab into an answer box counts as pasting
+// (only text dropped on a box; the drag-and-drop games inside the page are not touched)
+document.addEventListener('drop', e => {
+    const t = e.target;
+    if (!t || !(t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    if (isTestActive() && !isTeacherMode) { e.preventDefault(); countCheat('paste'); }
+}, true);
 document.addEventListener('contextmenu', e => { if (isTestActive() && !isTeacherMode) { e.preventDefault(); countCheat('rightClick'); } });
 document.addEventListener('keydown', e => {
     if (!isTestActive() || isTeacherMode) return;
@@ -2417,7 +2423,7 @@ function showWatermark() {}
 function hideWatermark() {}
 function toggleAntiCopy(on) {
     const views = ['view-quiz','view-listening','view-reading','view-fulltest'];
-    views.forEach(id => { const el = document.getElementById(id); if (el) el.classList.toggle('test-no-select', on); });
+    views.concat(['vs-root']).forEach(id => { const el = document.getElementById(id); if (el) el.classList.toggle('test-no-select', on); });   // vs-root = Vocabulary for Reading / Listening
     if (on) showWatermark(); else hideWatermark();
 }
 

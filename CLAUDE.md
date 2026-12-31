@@ -34,6 +34,11 @@
 - Printing during a test (`beforeprint` → html.no-print) prints only "Không được in bài khi đang làm bài."
 - No watermark (teacher's choice). A web page cannot disable the OS screenshot: phone button screenshots, tools that capture before the page reacts, and photos with another device are not stopped
 
+## Copy / paste guard (during a test, students only)
+- app.js: copy / cut / paste blocked and counted (cheat columns) while `isTestActive()` — every module: tests, Listening Dictation, Vocabulary games (`dictExerciseActive`), Vocabulary for Reading / Listening (`vsAttemptActive`). Before 2026-12-31 paste was not blocked in the Vocabulary games and Vocabulary for Reading/Listening
+- Text dragged from another window onto an answer box (`drop` on input/textarea) = paste: blocked + counted; drag-and-drop games inside the page are untouched
+- Ctrl+C/X/A/S/P/U keys blocked; right-click blocked; text selection off (`.test-no-select`) on the test views, the Vocabulary overlay and `#vs-root`; answer boxes stay typable
+
 ## Answer Review Restriction
 - Students must score >= 80% to view answers ("Xem lại bài làm")
 - If score < 80%, the review button is disabled and a lock message is shown
