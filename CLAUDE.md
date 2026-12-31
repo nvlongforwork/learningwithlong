@@ -18,11 +18,14 @@
 - Teacher bypass code: `968903` — sets `isTeacherMode = true`, no restrictions (can always view answers)
 - Student code input: NO placeholder text (empty input field)
 
-## Student Link Scope (no going up to a parent link)
-- Not logged in (no teacher code `3106`) and not `isTeacherMode`: every link a student opens is remembered in localStorage `elm_student_link_roots` (steps material/folder/subfolder/skill + a `?assign=` / `?selection=` step; `?dict=` Vocabulary links map to vocabulary/<folder>/<topic>/<activity>)
-- `handleRouting()` → `checkStudentScope()`: the link itself and pages inside it open; a PARENT of a remembered link is blocked ("Không mở được trang này") and the student is sent back to that link (`?dict=` links are reloaded); an unrelated new link becomes a new root
+## Student Link Scope — only two ways in (teacher's rule, 2026-12-31)
+- 1) teacher logs in on the home page with `3106`; 2) a student opens a link the teacher SHARED. Nothing else opens for students (not logged in, not `isTeacherMode`)
+- Every share button signs the link: `signShareLink(url)` adds `?k=<code>` (put first in the query, before `dict=`), code = `shareHash(shareTarget)` (salted FNV of the hash route without k, or `dict:<value>`). Signed in: `copyCurrentLink` (incl. Full Test `?mode=`), multi-unit `?multi=`, multi-part `?parts=`, assign `#/a/<token>`, Vocabulary `generateAssignmentLink` (`?dict=`)
+- `handleRouting()` → `checkStudentScope(hash, search, remember)`: home/login and other non-app pages always allowed; the exact signed link opens and is remembered in localStorage `elm_student_shared_links` ({k, s: steps, u}); a page strictly INSIDE that link (same k) opens (e.g. Listening from a shared test page); anything else (no code, wrong code, parent page, another test, changed query such as mode=exam→practice) is refused: "Không mở được trang này" and back to the shared link of that code, or the home page (login)
+- Links shared before 2026-12-31 have no code and no longer open for students (teacher chose this) — share them again
+- Unsigned `?dict=` links are not started by i-dictionary.js (checks `window.studentMayOpen` before `handleDictAssignment`)
 - I Dictionary `ketBar()` hides the ← back arrow when `window.studentMayOpen(backHash)` is false
-- Client-side only: a different device / private window with a typed parent link is not caught
+- Client-side check: the salt is in the page source, so a determined student could forge a code; ordinary typing/editing of links is stopped
 
 ## Screenshot / print guard (during a test, students only)
 - `shotGuard()` in app.js: a full-screen black cover "Không được chụp màn hình khi làm bài" (#shot-guard, top z-index) while `isTestActive()` and not teacher

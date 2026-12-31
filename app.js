@@ -591,13 +591,53 @@ function renderDetail(pathString) {
 // Học sinh (chưa đăng nhập mã giáo viên) chỉ được mở link được giao và các trang bên trong nó.
 // Mỗi link mở lần đầu được nhớ trên máy (localStorage). Sửa link để đi lên thư mục cha của một
 // link đã nhận -> bị chặn và đưa về lại link đó. Một link mới khác hẳn (bài giao sau) vẫn mở được.
-const STUDENT_SCOPE_KEY = 'elm_student_link_roots';
+const STUDENT_SCOPE_KEY = 'elm_student_shared_links';
+// --- Only two ways in (teacher's rule) ---
+// 1. the teacher logs in on the home page with the teacher code;
+// 2. a student opens a link the teacher shared. Every share button adds a hidden code ?k=... made
+//    from the exact link, so a link a student types or edits (a parent page, another test, a
+//    changed query) has no valid code and is refused. Pages inside the shared link (e.g. a test
+//    opened from a shared unit page) open while the same code is in the address.
+// Links shared before this change have no code and no longer open for students.
+const SHARE_SALT = 'lwl-2026-share';
+function shareHash(str) {   // two 32-bit FNV-1a rounds → ~12 base36 characters
+    let h1 = 0x811c9dc5, h2 = 0x01000193 ^ 0x5bd1e995;
+    const t = SHARE_SALT + '|' + str;
+    for (let i = 0; i < t.length; i++) {
+        const c = t.charCodeAt(i);
+        h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0;
+        h2 = Math.imul(h2 ^ c, 0x5bd1e995) >>> 0; h2 ^= h2 >>> 13;
+    }
+    return h1.toString(36) + (h2 >>> 0).toString(36);
+}
+// What a code signs: the hash route (without k) for app pages, or the dict value for Vocabulary links
+function shareTarget(hash, search) {
+    hash = hash || ''; search = (search || '').replace(/^\?/, '');
+    if (hash.startsWith('#/material/') || hash.startsWith('#/a/')) return hash;
+    const m = search.match(/(?:^|&)dict=([^&]*)/);
+    return m ? 'dict:' + m[1] : null;
+}
+function shareCodeOf(search) { const m = (search || '').match(/[?&]k=([a-z0-9]+)/); return m ? m[1] : ''; }
+// Adds the code to a link that is about to be shared (removes an old code first)
+function signShareLink(url) {
+    url = String(url);
+    const hi = url.indexOf('#');
+    let before = hi >= 0 ? url.slice(0, hi) : url, hash = hi >= 0 ? url.slice(hi) : '';
+    const qi = before.indexOf('?');
+    let base = qi >= 0 ? before.slice(0, qi) : before;
+    let query = qi >= 0 ? before.slice(qi + 1).split('&').filter(kv => kv && !/^k=/.test(kv)).join('&') : '';
+    const target = shareTarget(hash, query);
+    if (!target) return url;
+    return base + '?k=' + shareHash(target) + (query ? '&' + query : '') + hash;
+}
+window.signShareLink = signShareLink;
+
 function studentScopeActive() { return !isLoggedIn && !isTeacherMode; }
-// Each root: { s: [steps], u: 'the link as it was opened' }
-function readScopeRoots() { try { const v = JSON.parse(localStorage.getItem(STUDENT_SCOPE_KEY) || '[]'); return Array.isArray(v) ? v.filter(x => x && Array.isArray(x.s)) : []; } catch (e) { return []; } }
+// Each shared link the student opened: { k: code, s: [steps], u: 'the link as opened' }
+function readScopeRoots() { try { const v = JSON.parse(localStorage.getItem(STUDENT_SCOPE_KEY) || '[]'); return Array.isArray(v) ? v.filter(x => x && x.k && Array.isArray(x.s)) : []; } catch (e) { return []; } }
 function saveScopeRoots(list) { try { localStorage.setItem(STUDENT_SCOPE_KEY, JSON.stringify(list.slice(-60))); } catch (e) {} }
 // A link as a list of steps: material / folder / subfolder / skill, plus one extra step for a
-// selection query (?assign=, ?selection=) so the plain folder page counts as its parent.
+// selection query (?assign=, ?selection=, ?multi=, ?parts=) so the plain folder page counts as its parent.
 function linkSteps(hash, search) {
     hash = hash || ''; search = search || '';
     let path = '', query = '';
@@ -617,25 +657,37 @@ function linkSteps(hash, search) {
         } catch (e) { return null; }
     } else return null;
     const steps = path.split('/').map(x => decodeURIComponent(x)).filter(Boolean);
-    const sel = (query.match(/(?:^|&)(assign|selection)=[^&]*/) || [])[0];
+    const sel = (query.match(/(?:^|&)(assign|selection|multi|parts)=[^&]*/) || [])[0];
     if (sel) steps.push('?' + sel.replace(/^&/, ''));
     return steps;
 }
 const isPrefixOf = (a, b) => a.length <= b.length && a.every((x, i) => x === b[i]);
-// true = may open; false = it is a parent of a link the student was given
-function checkStudentScope(steps, remember) {
-    if (!steps || !studentScopeActive()) return true;
+// true = may open. Pages that are not app pages (home = login, dashboard) are always allowed.
+function checkStudentScope(hash, search, remember) {
+    checkStudentScope.blockedFor = null;
+    if (!studentScopeActive()) return true;
+    const target = shareTarget(hash, search);
+    if (!target) return true;
+    const k = shareCodeOf(search);
     const roots = readScopeRoots();
-    if (roots.some(root => isPrefixOf(root.s, steps))) return true;                        // the link itself or inside it
-    const parentOf = roots.filter(root => steps.length < root.s.length && isPrefixOf(steps, root.s));
-    if (parentOf.length) { checkStudentScope.blockedFor = parentOf[parentOf.length - 1]; return false; }  // a parent
-    if (remember) { roots.push({ s: steps, u: window.location.search + window.location.hash }); saveScopeRoots(roots); }  // a new link
-    return true;
+    const steps = linkSteps(hash, search);
+    if (k && k === shareHash(target)) {          // the shared link itself
+        if (remember && steps) {
+            const rest = roots.filter(r => r.k !== k);
+            rest.push({ k: k, s: steps, u: window.location.search + window.location.hash });
+            saveScopeRoots(rest);
+        }
+        return true;
+    }
+    const root = k ? roots.find(r => r.k === k) : null;
+    if (root && steps && steps.length > root.s.length && isPrefixOf(root.s, steps)) return true;   // a page inside it
+    checkStudentScope.blockedFor = root || null;
+    return false;
 }
-window.studentMayOpen = function (hash) { return checkStudentScope(linkSteps(hash, ''), false); };
-// The link the student was given (the one whose parent they tried to open)
+window.studentMayOpen = function (hash) { return checkStudentScope(hash, window.location.search, false); };
+// Where a refused student goes: back to the shared link of this code, else the home page (login)
 function scopeReturnUrl() {
-    const root = checkStudentScope.blockedFor || readScopeRoots().slice(-1)[0];
+    const root = checkStudentScope.blockedFor;
     return root && root.u ? root.u : '#/';
 }
 
@@ -652,13 +704,14 @@ function handleRouting() {
     const hash = window.location.hash || '#/';
 
     // Học sinh: không được mở thư mục cha của link đã được giao
-    if (!checkStudentScope(linkSteps(hash, window.location.search), true)) {
+    if (!checkStudentScope(hash, window.location.search, true)) {
         const back = scopeReturnUrl();
         if (back.indexOf('dict=') >= 0) { window.location.replace(window.location.pathname + back); return; }   // Vocabulary link: reload it
-        history.replaceState(null, '', window.location.pathname + back);
+        history.replaceState(null, '', window.location.pathname + (back === '#/' ? '' : back.split('#')[0]) + '#' + (back.split('#')[1] || '/'));
         handleRouting();
         // shown after the page is drawn again (some pages close open popups while drawing)
-        setTimeout(() => Swal.fire({ icon: 'warning', title: 'Không mở được trang này', html: '<p style="font-size:20px">Em chỉ được mở đúng link bài tập mà thầy cô đã gửi.</p>', confirmButtonText: 'Quay lại bài tập', allowOutsideClick: false }), 400);
+        const toHome = back === '#/';
+        setTimeout(() => Swal.fire({ icon: 'warning', title: 'Không mở được trang này', html: '<p style="font-size:20px">Em chỉ được mở đúng link bài tập mà thầy cô đã gửi.</p>', confirmButtonText: toHome ? 'Về trang chủ' : 'Quay lại bài tập', allowOutsideClick: false }), 400);
         return;
     }
 
@@ -826,10 +879,11 @@ async function copyCurrentLink() {
             }
         });
         if (isDismissed) return;
-        const base = currentUrl.split('?')[0];
+        const base = window.location.origin + window.location.pathname + hash.split('?')[0];
         finalUrl = base + '?mode=' + (value || 'practice');
     }
 
+    finalUrl = signShareLink(finalUrl);   // hidden code: students can open only this exact link
     if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(finalUrl).then(showCopySuccess);
     } else {
@@ -1376,7 +1430,7 @@ function assignMultiUnit(materialId, folderId) {
         const sf = folder ? folder.subfolders.find(s => s.id === uid) : null;
         return sf ? sf.name : uid;
     });
-    const link = `${window.location.origin}${window.location.pathname}#/material/${materialId}/${folderId}?multi=${unitIds.join(',')}`;
+    const link = signShareLink(`${window.location.origin}${window.location.pathname}#/material/${materialId}/${folderId}?multi=${unitIds.join(',')}`);
     navigator.clipboard.writeText(link).catch(() => {});
     const nameList = unitNames.map((n, i) => `<div class="flex items-center gap-2 py-1"><span class="bg-slate-100 text-slate-600 w-6 h-6 rounded-full flex items-center justify-center font-bold" style="font-size:14px">${i+1}</span><span style="font-size:20px">${n}</span></div>`).join('');
     Swal.fire({
@@ -1520,7 +1574,7 @@ function assignMultiPart(materialId, folderId) {
         const sf = folder ? folder.subfolders.find(s => s.id === pid) : null;
         return sf ? sf.name : pid;
     });
-    const link = `${window.location.origin}${window.location.pathname}#/material/${materialId}/${folderId}?parts=${partIds.join(',')}`;
+    const link = signShareLink(`${window.location.origin}${window.location.pathname}#/material/${materialId}/${folderId}?parts=${partIds.join(',')}`);
     navigator.clipboard.writeText(link).catch(() => {});
     const nameList = partNames.map((n, i) => `<div class="flex items-center gap-2 py-1"><span class="bg-slate-100 text-slate-600 w-6 h-6 rounded-full flex items-center justify-center font-bold" style="font-size:14px">${i+1}</span><span style="font-size:20px">${n}</span></div>`).join('');
     Swal.fire({
@@ -1758,7 +1812,7 @@ function generateAssignmentLink() {
     const names = sorted.map(i => window._partExercises[i].contentName);
     const assignParam = sorted.join(',');
     const token = encodeAssign(meta.materialId, meta.folderId, meta.subfolder.id, assignParam);
-    const link = `${window.location.origin}${window.location.pathname}#/a/${token}`;
+    const link = signShareLink(`${window.location.origin}${window.location.pathname}#/a/${token}`);
     navigator.clipboard.writeText(link).catch(() => {});
     const nameList = names.map((n, i) => `<div class="flex items-center gap-2 py-1"><span class="bg-slate-100 text-slate-600 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">${i+1}</span><span>${n}</span></div>`).join('');
     Swal.fire({

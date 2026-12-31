@@ -5702,7 +5702,8 @@ function generateAssignmentLink(topicKey, materialId, activityId, indices, total
     if (indices.length < totalCount) {
         params += '&idx=' + compressIndices(indices);
     }
-    return base + '?dict=' + btoa(params);
+    var url = base + '?dict=' + btoa(params);
+    return window.signShareLink ? window.signShareLink(url) : url;   // hidden code: only this exact link opens for students
 }
 
 function checkAssignmentLink() {
@@ -5811,7 +5812,12 @@ window.renderVocabActivity = function(materialId, folderId, subfolderId, activit
 
 if (checkAssignmentLink()) {
     window.addEventListener('load', function() {
-        setTimeout(function() { window.handleDictAssignment(); }, 500);
+        setTimeout(function() {
+            // a student may open only a shared link (with its hidden code); app.js already sent them home
+            if (window.location.search.indexOf('dict=') === -1) return;
+            if (window.studentMayOpen && !window.studentMayOpen(window.location.hash || '#/')) return;
+            window.handleDictAssignment();
+        }, 500);
     });
 }
 
