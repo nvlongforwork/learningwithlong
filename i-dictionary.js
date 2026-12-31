@@ -4937,6 +4937,7 @@ function renderAnagram(words, container) {
     var answered = false;
     function showQ() {
         var q = questions[current];
+        autoSpeakNew(q.w, function() { return questions[current] === q; });
         var letters = shuffle(q.w.split(''));
         answered = false;
 
@@ -5081,6 +5082,12 @@ function renderAnagram(words, container) {
     showQ();
 }
 
+// Type the Answer / Anagram / Irregular Verbs: read each new word aloud when it appears
+// (a short delay so the previous "right answer" reading is not cut off), only if it is still on screen
+function autoSpeakNew(word, stillHere) {
+    setTimeout(function() { if (stillHere()) speak(word); }, 450);
+}
+
 // After the 2nd wrong try (Type the Answer, Anagram): show the right word and make the student
 // type it correctly 3 times before the next question. The question stays counted as wrong.
 function retypeDrill(box, word, color, onDone) {
@@ -5107,7 +5114,7 @@ function retypeDrill(box, word, color, onDone) {
         var v = normAns(input.value);
         if (!v) return;
         if (v === normAns(word)) {
-            done++; paintDots(); playSfx('correct');
+            done++; paintDots(); playSfx('correct'); speak(word);
             input.value = '';
             if (done >= need) {
                 finished = true; input.disabled = true;
@@ -5147,6 +5154,7 @@ function renderVerbForms(words, container, mode) {
 
     function showQ() {
         var q = questions[current];
+        autoSpeakNew(q.w, function() { return questions[current] === q; });
         var tries = 0, answered = false;
         var col = function(key, label, forms) {
             var target = forms[0];
@@ -5266,7 +5274,7 @@ function verbDrill(box, q, color, say, onDone) {
         if (finished) return;
         if (!normAns(a.value) || !normAns(b.value)) { (normAns(a.value) ? b : a).focus(); return; }
         if (okIn(a.value, q.v2) && okIn(b.value, q.v3)) {
-            done++; paint(); playSfx('correct');
+            done++; paint(); playSfx('correct'); speak(say);
             a.value = ''; b.value = '';
             if (done >= need) {
                 finished = true; a.disabled = b.disabled = true;
@@ -5304,6 +5312,7 @@ function renderTypeAnswer(words, container) {
 
     function showQ() {
         var q = questions[current];
+        autoSpeakNew(q.w, function() { return questions[current] === q; });
         var hint = q.w[0] + '_'.repeat(q.w.length - 1);
         tries = 0;
         answered = false;
