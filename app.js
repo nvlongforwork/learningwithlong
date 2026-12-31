@@ -2370,6 +2370,13 @@ document.addEventListener('keydown', e => {
     if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c'].includes(e.key.toLowerCase())) { e.preventDefault(); countCheat('devtools'); }
     else if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 's') { e.preventDefault(); countCheat('screenshot'); }
     if (e.key === 'F12') { e.preventDefault(); countCheat('devtools'); }
+    // Ctrl, Alt, Windows / Cmd keys and every shortcut with them do nothing during a test
+    if (e.ctrlKey || e.altKey || e.metaKey || MODIFIER_KEYS.includes(e.key)) { e.preventDefault(); e.stopPropagation(); }
+});
+const MODIFIER_KEYS = ['Control', 'Alt', 'AltGraph', 'Meta', 'OS', 'ContextMenu'];
+document.addEventListener('keyup', e => {   // Alt released alone would open the browser menu bar
+    if (!isTestActive() || isTeacherMode) return;
+    if (MODIFIER_KEYS.includes(e.key)) e.preventDefault();
 });
 document.addEventListener('keyup', e => {
     if (!isTestActive() || isTeacherMode) return;
@@ -2494,13 +2501,22 @@ function matchAnswerList(userAns, answerList) {
 
 function enterFullscreen() {
     const el = document.documentElement;
-    if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
+    if (el.requestFullscreen) el.requestFullscreen().then(lockSystemKeys).catch(() => {});
     else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
     fullscreenActive = true;
 }
+// Chrome / Edge on a computer: in full screen the page can take the keys the system would use
+// (Windows key, Alt+Tab, Ctrl+W, Esc, ...) so they reach the page and are ignored there.
+// Not available in Safari / Firefox / phones; Ctrl+Alt+Del and Win+L can never be taken.
+function lockSystemKeys() {
+    if (isTeacherMode || !navigator.keyboard || !navigator.keyboard.lock) return;
+    navigator.keyboard.lock().catch(() => {});
+}
+function unlockSystemKeys() { try { if (navigator.keyboard && navigator.keyboard.unlock) navigator.keyboard.unlock(); } catch (e) {} }
 
 function exitFullscreen() {
     fullscreenActive = false;
+    unlockSystemKeys();
     toggleAntiCopy(false);
     dismissLockscreen();
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
