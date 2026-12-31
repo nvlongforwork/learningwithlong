@@ -25,6 +25,7 @@
 - Links shared before 2026-12-31 have no code and no longer open for students (teacher chose this) — share them again
 - Unsigned `?dict=` links are not started by i-dictionary.js (checks `window.studentMayOpen` before `handleDictAssignment`)
 - I Dictionary `ketBar()` hides the ← back arrow when `window.studentMayOpen(backHash)` is false
+- Students (not logged in, not teacher mode) on EVERY page: right-click, F12, Ctrl+U/S, Ctrl+Shift+I/J/C/K, Mac Cmd+Option+I/J/C/U are blocked (`blockSourceForStudent()` in app.js; during a test the anti-cheat handlers count them). The salt is stored as char codes. Cannot block the browser menu or a typed view-source: address
 - Client-side check: the salt is in the page source, so a determined student could forge a code; ordinary typing/editing of links is stopped
 
 ## Screenshot / print guard (during a test, students only)

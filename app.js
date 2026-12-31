@@ -599,7 +599,7 @@ const STUDENT_SCOPE_KEY = 'elm_student_shared_links';
 //    changed query) has no valid code and is refused. Pages inside the shared link (e.g. a test
 //    opened from a shared unit page) open while the same code is in the address.
 // Links shared before this change have no code and no longer open for students.
-const SHARE_SALT = 'lwl-2026-share';
+const SHARE_SALT = [108, 119, 108, 45, 50, 48, 50, 54, 45, 115, 104, 97, 114, 101].map(c => String.fromCharCode(c)).join('');
 function shareHash(str) {   // two 32-bit FNV-1a rounds → ~12 base36 characters
     let h1 = 0x811c9dc5, h2 = 0x01000193 ^ 0x5bd1e995;
     const t = SHARE_SALT + '|' + str;
@@ -2331,6 +2331,21 @@ window.addEventListener('beforeunload', function(e) {
         e.returnValue = '';
     }
 });
+
+// --- Students: no right-click and no source / developer-tools shortcuts on ANY page ---
+// (during a test the handlers below also count these as cheating). A web page cannot block the
+// browser menu or a typed view-source: address; this stops the usual keys and the right-click menu.
+function blockSourceForStudent() { return studentScopeActive() && !isTestActive(); }
+document.addEventListener('contextmenu', e => { if (blockSourceForStudent()) e.preventDefault(); });
+document.addEventListener('keydown', e => {
+    if (!blockSourceForStudent()) return;
+    const c = e.code || '', mod = e.ctrlKey || e.metaKey;
+    const devtools = e.key === 'F12'
+        || (mod && e.shiftKey && ['KeyI', 'KeyJ', 'KeyC', 'KeyK'].includes(c))   // Ctrl+Shift+I/J/C/K
+        || (e.metaKey && e.altKey && ['KeyI', 'KeyJ', 'KeyC', 'KeyU'].includes(c)) // Mac Cmd+Option+I/J/C/U
+        || (mod && !e.shiftKey && ['KeyU', 'KeyS'].includes(c));                  // view source, save page
+    if (devtools) { e.preventDefault(); e.stopPropagation(); }
+}, true);
 
 // --- CHỐNG COPY & CHỤP MÀN HÌNH ---
 document.addEventListener('copy', e => { if (isTestActive() && !isTeacherMode) e.preventDefault(); });
