@@ -17,7 +17,10 @@
             "how to find the right platform for your train.",
             "what’s the best way to get to the station."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Railway station This way to the main exit Follow signs for passengers who need taxis This sign tells you"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "Please only use sports equipment that belongs to you.",
             "Ask gym staff if you want to buy sports equipment."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Please return things when you finish.",
+            "Other people may need them too."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "ask if he wants to go with her.",
             "tell him she is playing in a concert."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Ross Theres a school concert on 5 or 6 May (not sure which).",
+            "I can get us tickets, if you’re interested."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "giving students information about acting classes",
             "letting students know there are a variety of theatre jobs"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Did you know there are lots of careers in theatre like acting, lighting, costumes and so on?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "We want this park to be a good place for nature.",
             "Visitors must not touch the plants or animals at the park."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "CHESTERFIELD PARK This spring we’re growing more flowers for bees and insects than ever before!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,11 @@
             "in a cafe",
             "in a camera shop"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "You’re welcome to take photos of our pictures, but please don’t touch them.",
+            "No food or drink."
+          ]
         }
       ]
     },
@@ -98,37 +119,68 @@
         {
           "num": 7,
           "question": "Who wanted to help their parents?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Richard lives on a farm in Kenya which belongs to his mum and dad.",
+            "They were losing money because lions often came and killed their cows at night for food."
+          ]
         },
         {
           "num": 8,
           "question": "Who wanted to make life easier for poorer people?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Hannah had a friend who said that her that her parents didn’t have enough money for electricity.",
+            "So Hannah made a piece of equipment for the family, which makes electricity from the waves in the sea for free."
+          ]
         },
         {
           "num": 9,
           "question": "Who had an idea that didn’t work?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "At first, he tried to use fire, but unfortunately lions weren’t scar ed of it and came back to the farm again."
+          ]
         },
         {
           "num": 10,
           "question": "Who is sharing their idea with other people?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "She’s letting anyone who wants to use her idea to make the equipment for themselves, for free."
+          ]
         },
         {
           "num": 11,
           "question": "Who did not like how a place looked?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Madison always thought that beaches should be beautiful, but they aren’t when they’re covered in old plastic bottles!",
+            "She hated seeing beaches like this."
+          ]
         },
         {
           "num": 12,
           "question": "Who has helped to save the lives of some animals?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The lions saw this and never returned to the farm."
+          ]
         },
         {
           "num": 13,
           "question": "Who would like people to stop using something?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "She believes that the world will be a better place if people don’t use plastic any more."
+          ]
         }
       ]
     },
@@ -148,7 +200,10 @@
             "who suggested she should keep ducks",
             "how she chose the ducks’ names"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "When they were having ham and pea soup one day, her son said, ‘Why don’t we call them Ham and Pea?’ Everyone liked the idea."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,12 @@
             "describing why the family liked the ducks so much",
             "discussing where the ducks preferred spending most of their time"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Before long, the ducks were part of the family, and loved watching TV with Charlotte and her three boys.",
+            "One of their favourite activities was chasing the rubbish lorry which came to the house every Tuesday.",
+            "They were also happy to join Charlotte when she walked with her kids to school."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +228,12 @@
             "surprised by what they were able to do",
             "pleased that they were so clever"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "‘The first time they did that,’ Charlotte says, ‘I just couldn’t believe it.",
+            "I have a high wall.",
+            "They aren’t very big and can’t fly.’ The first time the ducks went out, a neighbour saw them in his garden and brought them home."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +243,10 @@
             "to suggest that American people are especially interested in duck",
             "to explain where the videos of the ducks are most popular"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I’ve even had messages from the USA, with people saying that Ham and Pea make them smile."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +256,11 @@
             "How ducks are helping a family from Chorley",
             "Why ducks are the perfect pet for someone you love"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Charlotte shares videos of her ducks most days with their online fans and says, ‘People everywhere want to see my latest videos of them.",
+            "I’ve even had messages from the USA, with people saying that Ham and Pea make them smile."
+          ]
         }
       ]
     },
@@ -207,7 +279,8 @@
             "transport",
             "trip"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"his favourite transport is his horse\" = phương tiện đi lại yêu thích của ông là con ngựa. \"journey\" và \"trip\" là chuyến đi, không phải phương tiện."
         },
         {
           "num": 20,
@@ -216,7 +289,8 @@
             "drive",
             "come"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"I ride 80 to 100 kilometres on my horse\" = tôi cưỡi ngựa 80–100 km (ride + ngựa/xe đạp). \"drive\" dùng cho ô tô; \"come\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +299,8 @@
             "wrong",
             "strange"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"looked at me in a strange way\" = nhìn tôi một cách kỳ lạ (in a … way). \"missing\" và \"wrong\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +309,8 @@
             "goes",
             "moves"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"When a doctor arrives on a horse\" = khi bác sĩ đến bằng ngựa. \"goes\" và \"moves\" không hợp nghĩa (bệnh nhân đang chờ bác sĩ đến)."
         },
         {
           "num": 23,
@@ -243,7 +319,8 @@
             "spend",
             "stay"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"they spend ten minutes talking about the horse\" = họ dành mười phút nói về con ngựa (spend + thời gian + V-ing). \"give\" và \"stay\" không có cấu trúc này."
         },
         {
           "num": 24,
@@ -252,7 +329,8 @@
             "offer",
             "suggest"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"they offer me food\" = họ mời tôi đồ ăn (offer + người + vật). \"ask\" và \"suggest\" không có cấu trúc này."
         }
       ]
     },
@@ -270,27 +348,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"How about a game of tennis?\" = chơi tennis nhé? (How about + N/V-ing để rủ rê)."
         },
         {
           "num": 26,
-          "answer": "what"
+          "answer": "what",
+          "hint": "\"what time is good for you\" = mấy giờ thì tiện cho bạn (what time)."
         },
         {
           "num": 27,
-          "answer": "if"
+          "answer": "if",
+          "hint": "\"afterwards if you like\" = sau đó, nếu bạn muốn (if you like, cụm thường dùng)."
         },
         {
           "num": 28,
-          "answer": "how"
+          "answer": "how",
+          "hint": "\"how to get to the tennis courts\" = đi đến sân tennis như thế nào (how to V)."
         },
         {
           "num": 29,
-          "answer": "It / That / This"
+          "answer": "It / That / This",
+          "hint": "\"It doesn't matter now\" = giờ thì không quan trọng (It doesn't matter, cụm cố định)."
         },
         {
           "num": 30,
-          "answer": "when"
+          "answer": "when",
+          "hint": "\"decide when we meet\" = quyết định khi gặp nhau (when + mệnh đề)."
         }
       ]
     },

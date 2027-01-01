@@ -17,7 +17,10 @@
             "Dorothy will see Emma tonight.",
             "Dorothy’s father will take her to the party."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Hi Dorothy, I’m sorry I can’t come to your birthday party tonight."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "just after 2pm",
             "one hour earlier than planned"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Peter’s school will start at 3pm and not at 4pm."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "All members of the club must have the same age.",
             "People who are under 10 years old cannot join the club."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "You must be over 10 years old."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,10 @@
             "CDs cost £5 each if you buy three.",
             "Books as well as CDs are at a special price."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Jim’s Music Shop Buy any 3 CDs for £15."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +69,10 @@
             "to ask him to close the windows",
             "to tell him to go home now"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Please can you close all the windows now?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +82,10 @@
             "On Thursdays you pay £5 to wash your car.",
             "Every Thursday you can park for £5."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "GET 50% OFF EVERY THURSDAY."
+          ]
         }
       ]
     },
@@ -98,37 +116,66 @@
         {
           "num": 7,
           "question": "Which car is the most expensive to run?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "You have to be rich to run this car as it uses a lot of petrol."
+          ]
         },
         {
           "num": 8,
           "question": "Which car would be good for a large family?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The car has eight seats which includes the driver’s seat.",
+            "The seats in the back have DVD players so the children can watch films during the journey."
+          ]
         },
         {
           "num": 9,
           "question": "Which car isn’t big enough to carry many shopping bags?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There is only room for one small bag in the back of the car."
+          ]
         },
         {
           "num": 10,
           "question": "Which car is not good for long journeys?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "It is only good for short journeys because of the battery."
+          ]
         },
         {
           "num": 11,
           "question": "Which car stops passengers getting bored?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The seats in the back have DVD players so the children can watch films during the journey."
+          ]
         },
         {
           "num": 12,
           "question": "Which car is used for sports events?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "This car is often used for racing other fast cars."
+          ]
         },
         {
           "num": 13,
           "question": "Which car is the cheapest to buy?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "You don’t have to spend a lot to buy this car and it’s also very cheap to run ."
+          ]
         }
       ]
     },
@@ -148,7 +195,10 @@
             "They will be sending messages to other people.",
             "They will be talking to their parents on the phone."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Watch a group of teenagers, and you will find that instead of talking to each other, most of us are texting on our smart phones."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +208,10 @@
             "their hands.",
             "their sleep."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Teenagers are always texting, and all this messaging can give us Teen Texting Tendonitis (TTT) which makes the hands, back and neck hurt."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +221,11 @@
             "find it easy to study.",
             "cannot sleep very well."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Teens who spend too much of their time with their phones are always tired; they also start having other problems.",
+            "This happens because most teens keep their smart phones near them while sleeping, so that they can answer texts and calls."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +235,10 @@
             "every time they feel sad.",
             "until they go to bed, at night."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "They often feel they have to be available around the clock."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +248,10 @@
             "his friends feel popular.",
             "it takes time to get a new text."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "However, if any of my friends take a long time to send back a text, then I can feel very sad."
+          ]
         }
       ]
     },
@@ -207,7 +270,8 @@
             "give",
             "offer"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Modern teenagers spend a lot of time on their mobile phones\" = thanh thiếu niên ngày nay dành nhiều thời gian cho điện thoại (spend time on). \"give\" và \"offer\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +280,8 @@
             "improved",
             "advanced"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"technology was not so advanced\" = công nghệ chưa tiên tiến như bây giờ. \"informed\" không hợp; \"improved\" không đi với \"so\" như vậy."
         },
         {
           "num": 21,
@@ -225,7 +290,8 @@
             "saves",
             "serves"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"it saves time and money\" = nó tiết kiệm thời gian và tiền bạc (save time/money). \"shares\" và \"serves\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +300,8 @@
             "how",
             "where"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"This is why so many teenagers today feel unhappy\" = đó là lý do vì sao nhiều bạn trẻ thấy không vui (This is why). \"how\" và \"where\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +310,8 @@
             "after",
             "to"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"nobody who is close to them\" = không có ai gần gũi với họ (close to). \"over\" và \"after\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +320,8 @@
             "help",
             "keep"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"they will not help teenagers to feel happier\" = họ không giúp các bạn trẻ vui hơn (help sb to V). \"make\" không đi với \"to\"; \"keep\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +339,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "them"
+          "answer": "them",
+          "hint": "\"You know some of them already\" = bạn đã biết vài người trong số họ (some of them)."
         },
         {
           "num": 26,
-          "answer": "Would"
+          "answer": "Would",
+          "hint": "\"Would you like to come, too?\" = bạn có muốn đến không? (Would you like to + V)."
         },
         {
           "num": 27,
-          "answer": "at"
+          "answer": "at",
+          "hint": "\"They're both very good at cooking\" = cả hai đều nấu ăn rất giỏi (good at + V-ing)."
         },
         {
           "num": 28,
-          "answer": "got"
+          "answer": "got",
+          "hint": "\"it's got a red front door\" = nhà có cửa chính màu đỏ (has got = có)."
         },
         {
           "num": 29,
-          "answer": "some"
+          "answer": "some",
+          "hint": "\"Could you also bring some music CDs with you?\" = bạn mang theo vài đĩa nhạc được không? (some + danh từ số nhiều)."
         },
         {
           "num": 30,
-          "answer": "you"
+          "answer": "you",
+          "hint": "\"I really hope you can come!\" = mình rất mong bạn đến được!"
         }
       ]
     },

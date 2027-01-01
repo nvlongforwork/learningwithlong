@@ -17,7 +17,10 @@
             "The person who lost his bag can get it from the school office.",
             "If you find a lost sports bag, please take it to the school office."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Found: blue sports bag Collect from school office (with student ID card)"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "Mrs Gray’s class is going to be on a different day this week.",
             "Mrs Gray isn’table to use her usual room at the moment."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Room 3.1 Mrs Gray’s students This room is closed for repairs.",
+            "Lessons in room 4.2 until Friday."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "The school is going to stop offering lunch to students after next week.",
             "Only a few types of food will be available for student lunches next week."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "From: Head teacher To: All students The school kitchen will be closed for hot lunches Monday–Friday next week.",
+            "We can still serve sandwiches and salads."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "Mark wants Suzy to help him complete their project.",
             "Mark thinks Suzy should give the project to the teacher."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Shall I bring it round later to show you before I give it to the teacher tomorrow?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "tell people that it is still possible for them to come to the concert",
             "ask if his father can collect them after the concert"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "There are some tickets left on the website if you know anyone who wants one."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,11 @@
             "Some people have told Mr Jones they want to leave the photography club.",
             "Mr Jones wants to find out more about photography software."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "From: Mr Jones To: Photography club members Some of you have asked to learn to use software to improve your pictures.",
+            "If enough people are interested, we’ll start next Tuesday."
+          ]
         }
       ]
     },
@@ -98,37 +119,66 @@
         {
           "num": 7,
           "question": "Who does not like the way the book ends?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I read it aga in recently, and I still think it’s great, except the last few pages.",
+            "What happens in them doesn’t seem real."
+          ]
         },
         {
           "num": 8,
           "question": "Who enjoyed the pictures in the book?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Even before I could read, I loved looking at the drawings as my parents read the story to me."
+          ]
         },
         {
           "num": 9,
           "question": "Who explains how he got the book?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "This well-known book was in a box of old books that a neighbour gave me."
+          ]
         },
         {
           "num": 10,
           "question": "Who enjoyed learning about lives which are different from his own?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "One of the reasons I liked it was that it was about people growing up in a place which I knew nothing about."
+          ]
         },
         {
           "num": 11,
           "question": "Who says something about what happens in the story?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It’s about two friends who play a game, and how it changes their lives."
+          ]
         },
         {
           "num": 12,
           "question": "Who says the book is not very well -known?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The writer has become quite famous, but this is the first book she wrote, and not many people have heard of it."
+          ]
         },
         {
           "num": 13,
           "question": "Who felt sad when he finished the book?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "After a few pages I couldn’t stop, and when I got to the last page, I was quite upset that there wasn’t more."
+          ]
         }
       ]
     },
@@ -148,7 +198,10 @@
             "by seeing how her mother did it.",
             "by practising at home on her own."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "‘It wasn’t great,’ she says, ‘but the workers told me what I was doing wrong and that helped me to slowly get better.’ Pat always needs good milk for her cheese, but she doesn’t have to buy it."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +211,11 @@
             "her father helps her to buy it",
             "her parents give it to her"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Her mother and father keep 100 cows on their farm.",
+            "Pat can just ask them when she needs more."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,12 @@
             "she can be the star of the family’s new advertisements.",
             "she was invited to visit another country."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "‘It’s been great for helping customers find out about us,’ says Pat.",
+            "‘Last month we started selling cheese in New Zealand.",
+            "People there read about our prize in a food magazine."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "being successful at school",
             "selling cheese to a restaurant"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "‘Making cheese is fun and winning a prize for it is great, but doing well in my studies matters more for now.’"
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "how to win a competition for making cheese.",
             "how she has become part of a cheese-making business."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Pat and her family make several types of cheese.",
+            "‘Last month we started selling cheese in New Zealand."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "studying",
             "understanding"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"spent a lot of time learning about it\" = dành nhiều thời gian tìm hiểu về nó (learn about). \"studying\" và \"understanding\" không đi với \"about\" như vậy."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "match",
             "competition"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"won a national competition for young engineers\" = thắng một cuộc thi quốc gia cho kỹ sư trẻ. \"game\" và \"match\" là trận đấu."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "turned",
             "started"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Farnsworth started his own business\" = Farnsworth mở công ty riêng (start a business). \"became\" và \"turned\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "way",
             "thing"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"a way of sending pictures using electricity\" = một cách truyền hình ảnh bằng điện (a way of + V-ing). \"plan\" và \"thing\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "took",
             "sold"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"another company offered him $1 million for his idea\" = một công ty khác trả ông 1 triệu đô cho ý tưởng (offer sb money). \"took\" và \"sold\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "days",
             "years"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"He is not very famous these days\" = ngày nay ông không nổi tiếng lắm (these days = ngày nay). \"times\" và \"years\" không dùng như vậy."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"It's the biggest country I've ever been to\" = đó là đất nước lớn nhất mình từng đến (the + so sánh nhất)."
         },
         {
           "num": 26,
-          "answer": "by"
+          "answer": "by",
+          "hint": "\"We travelled from Los Angeles to Seattle by car\" = cả nhà đi từ Los Angeles đến Seattle bằng ô tô (by + phương tiện)."
         },
         {
           "num": 27,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"the trip took us a very long time\" = chuyến đi mất rất nhiều thời gian (a long time)."
         },
         {
           "num": 28,
-          "answer": "but / although / though / however"
+          "answer": "but / although / though / however",
+          "hint": "\"My family liked Los Angeles best, but I didn't agree\" = cả nhà thích Los Angeles nhất nhưng mình không đồng ý (\"but\" nối hai ý trái ngược); \"although\", \"though\", \"however\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"It's smaller than Los Angeles\" = Seattle nhỏ hơn Los Angeles (so sánh hơn + than)."
         },
         {
           "num": 30,
-          "answer": "it"
+          "answer": "it",
+          "hint": "\"it rained almost every day\" = trời mưa gần như ngày nào (\"it\" dùng khi nói về thời tiết)."
         }
       ]
     },

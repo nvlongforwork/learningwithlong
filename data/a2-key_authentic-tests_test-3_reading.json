@@ -17,7 +17,10 @@
             "to tell John that Adam can’t play football",
             "to let John know about a change of plan"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Well, it isn’t – it’s on Thursday."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "read about explorers.",
             "come and listen to a writer."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "SCHOOL FESTIVAL OF BOOKS Meet Ralph Sparks.",
+            "Hear how he got ideas for his books, including History of Exploring the New World."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "Tell Mr Goss how you want to travel to the museum.",
             "Mr Goss will tell you if you need a ticket to the museum."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Science Museum trip next Friday Tickets are available for $4 (for coach transport to the museum, and for museum entry).",
+            "If you’re interested, see Mr Goss."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,11 @@
             "to tell Jenny about a shopping trip",
             "to ask about something that she’s lost"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "From: Lizzie To: Jenny Jenny, I think I left my scarf in your flat after the party.",
+            "Have you seen it?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,12 @@
             "borrow something from Dave.",
             "get help from Dave with the homework."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Dave, I broke my tennis racket.",
+            "Can I use yours?",
+            "I’ll give it back in maths tomorrow."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +87,10 @@
             "Class 4’s lesson is happening at a different time today.",
             "There will be more people in Room 7C than usual today."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Class 3, at 9 a.m., please go and join Class 4 in Room 7C for geography."
+          ]
         }
       ]
     },
@@ -98,37 +121,66 @@
         {
           "num": 7,
           "question": "Which sports person now works as a journalist?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "These days, she often appears on TV, talking about tennis matches at major competitions."
+          ]
         },
         {
           "num": 8,
           "question": "Which sports person made her sport more popular?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "She did so well that she helped large numbers of people become interested in gymnastics."
+          ]
         },
         {
           "num": 9,
           "question": "Which sports person won something that she couldn’t use?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "When Tracy Austin was given a car as a prize in a tennis competition in Stuttgart, Germany, she was 15 and still too young to drive, but she was already a professional tennis player."
+          ]
         },
         {
           "num": 10,
           "question": "Which sports person became rich when she was young?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Then, at the age of 17, the American became the youngest ever sports pers on to earn a million dollars."
+          ]
         },
         {
           "num": 11,
           "question": "Which sports person was the youngest person in a competition?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Gaurika is from Nepal, and she was the only under -14-year-old to take part in the 2016 Olympics in Rio de Janeiro."
+          ]
         },
         {
           "num": 12,
           "question": "Which sports person did something that people believed was not possible?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Everyone thought that nobody coulddo this and, in fact, 9.9 was the highest number that the score board could show."
+          ]
         },
         {
           "num": 13,
           "question": "Which sports person was born in one country and now lives in another?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Gaurika is from Nepal, and she was the only under -14-year-old to take part in the 2016 Olympics in Rio de Janeiro.",
+            "Home for Gaurika these days is in the UK, and she trains at the Copthall Swimming Club, where the coaches have trained other world-class swimmers."
+          ]
         }
       ]
     },
@@ -148,7 +200,12 @@
             "She started her own business when she was very young.",
             "She got interested in fashion when she was very young."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But not everyone opens their own company.",
+            "This is exactly what Isabella Rose Taylor has done.",
+            "She started des igning clothes when she was eight years old."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +215,10 @@
             "The colours in her paintings gave her ideas for clothes to make.",
             "She uses paint to put her favourite colours on the clothes she makes."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She used a lot of reds, blues and yellows, and these colours helped her to think of new clothes which she could make."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +228,10 @@
             "Her home is too small, so she’s looking for another one.",
             "She’s made changes to her home so that she can work there."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "She runs her business from the family home, wh ere she has made one room into an office, and another into a studio where the clothes are made."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +241,10 @@
             "She understands the fashion business.",
             "She has brilliant people who work for her."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Above all, she really knows what is needed to succeed in the world of fashion."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +254,12 @@
             "The problem with working and studying",
             "A hobby that is becoming a career"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "When she started designing and making clothes, Isabella just made clothes for fun.",
+            "But people liked her designs, so soon she started selling them online.",
+            "Now she has a business and takes part in fashion shows."
+          ]
         }
       ]
     },
@@ -207,7 +278,8 @@
             "complete",
             "finish"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"the school had to close\" = trường phải đóng cửa. \"complete\" và \"finish\" không dùng cho việc trường ngừng hoạt động."
         },
         {
           "num": 20,
@@ -216,7 +288,8 @@
             "only",
             "nearly"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"they can only use it in good weather\" = họ chỉ dùng được thuyền khi thời tiết tốt. \"almost\" và \"nearly\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +298,8 @@
             "liked",
             "had"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"A much larger boat is needed\" = cần một chiếc thuyền lớn hơn nhiều (bị động: is + V3). \"liked\" và \"had\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +308,8 @@
             "make",
             "catch"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"catch the ferry\" = đi phà (catch + phương tiện công cộng). \"travel\" phải có \"on/by\"; \"make\" không đi với \"ferry\"."
         },
         {
           "num": 23,
@@ -243,7 +318,8 @@
             "staying",
             "sleeping"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"he's staying the night at a friend's house\" = bạn ấy ở lại qua đêm nhà bạn (stay the night). \"resting\" và \"sleeping\" không đi với \"the night at\"."
         },
         {
           "num": 24,
@@ -252,7 +328,8 @@
             "transport",
             "mile"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"travel a long way\" = đi một quãng đường dài (cụm cố định). \"transport\" và \"mile\" không hợp (\"a long mile\" là sai)."
         }
       ]
     },
@@ -270,27 +347,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"such a beautiful place\" = một nơi đẹp đến thế (such + a + tính từ + danh từ số ít)."
         },
         {
           "num": 26,
-          "answer": "much"
+          "answer": "much",
+          "hint": "\"as much as you want\" = bao nhiêu tùy thích (as much as, dùng cho danh từ không đếm được như thức ăn)."
         },
         {
           "num": 27,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"lots for everyone to do\" = nhiều thứ cho mọi người làm (danh từ + to V)."
         },
         {
           "num": 28,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"for the first time\" = lần đầu tiên (cụm cố định)."
         },
         {
           "num": 29,
-          "answer": "have / ’ve / 've"
+          "answer": "have / ’ve / 've",
+          "hint": "\"I have never done it before\" = mình chưa bao giờ làm việc đó (thì hiện tại hoàn thành với never … before)."
         },
         {
           "num": 30,
-          "answer": "would / ’d / 'd"
+          "answer": "would / ’d / 'd",
+          "hint": "\"I would like to come back next year\" = mình muốn quay lại vào năm sau (would like to + V)."
         }
       ]
     },

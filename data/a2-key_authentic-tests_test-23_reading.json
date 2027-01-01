@@ -17,7 +17,10 @@
             "Martine is letting Ben know that she has changed her plans.",
             "Martine is checking what time she will meet Ben."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Did you say you booked for 5 or 6 o’clock?"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "There are books for teenagers on every floor.",
             "Adventure stories are the most popular books."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "New in store!",
+            "Great adventure stories for young adults See ‘Teenage Books’: 1st Floor"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "when they need to complete their homework.",
             "who may be able to help them with their homework."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "ABC Study App • Keep details in one place – including date to finish homework • No in-app advertisements • Share work with teachers and classmates"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "Castle visitors have to pay extra to join a tour group.",
             "Groups of more than 12 people must book tickets to enter the castle."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(not included in ticket price) 12 people only"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "telling everyone in the team they must come to this evening’s practice",
             "explaining that the hockey team is going to practise in a different place today"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "To: Hockey Team From: Mr Blake If you’re not at the stadium at 6 p.m. today for practice, you won’t be able to play in Saturday’s match."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,11 @@
             "to ask Lucy for her opinion of a video game",
             "to offer Lucy a video game he doesn’t need"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Lucy Grandma gave me the Race video game for my birthday, but I’ve already got it.",
+            "Would you like it?"
+          ]
         }
       ]
     },
@@ -98,37 +118,67 @@
         {
           "num": 7,
           "question": "Who says that not many other museums are like the one she visited?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "It has exhibitions about the news and is different from most other museums because it’s more about events than things."
+          ]
         },
         {
           "num": 8,
           "question": "Who plans to return to the museum?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Unfortunately, I didn’t have time to see everything, so I’ve already decided to go back."
+          ]
         },
         {
           "num": 9,
           "question": "Who says the museum was hard to find?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It’s a small museum and we had to ask for directions because we got lost on our way there."
+          ]
         },
         {
           "num": 10,
           "question": "Who visited the museum alone?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I visited the Natural History Museum with my dad when I was younger, but this was my first visit on my own."
+          ]
         },
         {
           "num": 11,
           "question": "Who liked an exhibition about an interesting career?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "There was also an exhibition about photo -journalists and their work.",
+            "I really enjoyed learning how they get such good pictures."
+          ]
         },
         {
           "num": 12,
           "question": "Who says she enjoyed taking part in an activity at the museum?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The best part for me was joining a one-hour drawing class.",
+            "An artist talked about his work and I did some cartoons of my own."
+          ]
         },
         {
           "num": 13,
           "question": "Who says than one exhibition was more popular than the others?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "It was the busiest part of the museum and full of people, but I didn’t mind that."
+          ]
         }
       ]
     },
@@ -148,7 +198,10 @@
             "She was surprised she was chosen to go on the trip.",
             "She was pleased that not many students wanted to go on the trip."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "A few weeks later, I couldn’t believe it when I heard I was in the group."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +211,10 @@
             "She wrote about the trip.",
             "She chose the day’s activities."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "He also asked me to keep a blog of our experiences and Toby agreed to make a short film."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +224,10 @@
             "They gave her advice about working on a space project.",
             "They wanted to change people’s ideas about space travel."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "They were really helpful and told me what I needed to do to get a job with a space project."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,10 @@
             "giving information about an astronaut’s work",
             "explaining how important her trip was"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "When I got back to school, I had to give a talk about the trip to the other students."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +250,10 @@
             "showing the students her photos",
             "answering the students’ questions"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "My favourite part was answering students’ questions at the end."
+          ]
         }
       ]
     },
@@ -207,7 +272,8 @@
             "called",
             "known"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"also called the Arctic wolf\" = còn được gọi là sói Bắc Cực (be called + tên). \"described\" phải có \"as\"; \"known\" cũng phải có \"as\"."
         },
         {
           "num": 20,
@@ -216,7 +282,8 @@
             "area",
             "piece"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"the area still has quite a large number of white wolves\" = khu vực này vẫn có khá nhiều sói trắng (area = vùng). \"part\" và \"piece\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +292,8 @@
             "tall",
             "full"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"quite a large number of\" = khá nhiều (a large number of, cụm cố định). \"tall\" và \"full\" không đi với \"number\"."
         },
         {
           "num": 22,
@@ -234,7 +302,8 @@
             "pass",
             "make"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"travel many kilometres a day\" = di chuyển nhiều km mỗi ngày (travel + quãng đường). \"pass\" và \"make\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +312,8 @@
             "change",
             "become"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"these change to a yellow-gold colour\" = mắt chuyển sang màu vàng (change to). \"take\" và \"become\" không đi với \"to\" như vậy."
         },
         {
           "num": 24,
@@ -252,7 +322,8 @@
             "Instead",
             "However"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"However, it is possible to find a few adult wolves with blue eyes\" = tuy nhiên, vẫn có vài con sói trưởng thành mắt xanh (However chỉ ý trái với câu trước). \"Especially\" và \"Instead\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +341,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "like / love"
+          "answer": "like / love",
+          "hint": "\"I would like to improve my English\" = mình muốn nâng cao tiếng Anh (would like to + V); \"love\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "with"
+          "answer": "with",
+          "hint": "\"I live in a flat in Budapest with my parents\" = mình sống trong một căn hộ ở Budapest với bố mẹ (live with + người)."
         },
         {
           "num": 27,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"a year older than me\" = lớn hơn mình một tuổi (so sánh hơn + than)."
         },
         {
           "num": 28,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"we go to the same school\" = chúng mình học cùng trường (the same)."
         },
         {
           "num": 29,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"I ski as much as I can\" = mình trượt tuyết nhiều nhất có thể (as much as)."
         },
         {
           "num": 30,
-          "answer": "What"
+          "answer": "What",
+          "hint": "\"What do you enjoy doing in your free time?\" = bạn thích làm gì lúc rảnh? (What hỏi về hoạt động)."
         }
       ]
     },

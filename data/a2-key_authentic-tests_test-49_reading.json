@@ -17,7 +17,10 @@
             "Cristina wants to change the time of tomorrow’s meeting.",
             "Cristina is telling Molly not to wait for her tomorrow."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I’ll probably arrive around 10.20 – start without me!"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "Students who come early get lower prices.",
             "Students cannot eat lunch here every day."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "20% student discount: 6.00 a.m.–10.00 a.m."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,12 @@
             "Missie is offering to lend her laptop to a friend.",
             "Missie wants to find someone to repair her laptop."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Tess, Could I borrow your laptop tonight?",
+            "Mine’s at the computer repair shop.",
+            "If not, do you know anyone who can lend me one?"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,11 @@
             "If you buy more than one shirt, you can save money.",
             "After Saturday, the price of these shirts will go down."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "SPECIAL OFFER UNTIL SATURDAY Shirts £10 each when you buy two!",
+            "Usual price £25"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,11 @@
             "He wants to eat something before the film.",
             "He needs to tell Matt where the cinema is."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The film starts soon and Ben wants to get some snacks.",
+            "Hurry up!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +86,10 @@
             "to find out more about the concert from Adam",
             "to tell Adam what the concert tickets cost"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I can get tickets for both of us – you can pay me tomorrow."
+          ]
         }
       ]
     },
@@ -98,37 +120,65 @@
         {
           "num": 7,
           "question": "Who didn’t enjoy tennis as much as other activities at the tennis centre?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "My favouri te things at the tennis centre were spending time at the pool or having barbecues with friends in the evenings."
+          ]
         },
         {
           "num": 8,
           "question": "Who had to change her plans for the future after an accident?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "My tennis really improved during my two years there, but when I broke my foot it became clear that a career as a tennis player wasn’t going to be possible."
+          ]
         },
         {
           "num": 9,
           "question": "Who says she missed people from home while she was at the tennis centre?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It was hard to be without my family and friends, especially when I hurt myself or got ill."
+          ]
         },
         {
           "num": 10,
           "question": "Who went back to the tennis centre to learn to become a coach?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I went home for a year and then returned to the centre to do a coaching course."
+          ]
         },
         {
           "num": 11,
           "question": "Who doesn’t like the idea of travelling a lot for her job?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "He thought I might become a top player like him, but I saw how much time he spent going from one country to another during his career, and I’ve never wanted that for myself."
+          ]
         },
         {
           "num": 12,
           "question": "Who moved to a different country with a member of her family?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "When I went to live in Spain so I could go to a famous tennis centre there, my dad came with me, and my mum stayed at home in central Scotland."
+          ]
         },
         {
           "num": 13,
           "question": "Who teaches tennis to young people who haven’t played before?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I now teach children who are just starting the game, which is fun."
+          ]
         }
       ]
     },
@@ -148,7 +198,10 @@
             "She didn’t have to pay for it.",
             "She didn’t like any of the other clubs."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The people there seemed to be having a great time, and it didn’t cost much, so I decided to join."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +211,10 @@
             "He often tells new members how good they are.",
             "He repeats new things until everyone can do them."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "When there’s a new thing to learn, he shows it to us lots of times and makes sure we’re all good at it before we do the next thing."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +224,10 @@
             "She is on the same course as some of them.",
             "She was friends with some of them before joining."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But it’s been a great way to meet people, and I’ve made some of my best friends in the club."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,12 @@
             "upset that she forgot the dances",
             "excited to take part"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I couldn’t wait to do my first one.",
+            "We were great.",
+            "We didn’t win a ny prizes, but it didn’t matter – we loved it!"
+          ]
         },
         {
           "num": 18,
@@ -188,7 +252,10 @@
             "she’s learned not to be afraid to do new things.",
             "she isn’t sure which activity to try next."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "In the past, I always did the same sports and activities, year after year, but ballroom dancing has taught me there’s nothing scary about doing something you’ve never tried before."
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "went",
             "spent"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"he spent his holidays in Bergamo\" = ông trải qua các kỳ nghỉ ở Bergamo (spend holidays). \"travelled\" và \"went\" phải có giới từ."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "began",
             "turned"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"he began to climb the highest and most difficult ones\" = ông bắt đầu leo những ngọn núi cao và khó nhất (begin to V). \"became\" và \"turned\" không đi với \"to climb\"."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "first",
             "soon"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"one of the first people to do this\" = một trong những người đầu tiên làm điều này (the first + N + to V). \"early\" và \"soon\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "interested",
             "popular"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"he was very successful at it\" = ông rất thành công với việc đó (successful at). \"interested\" đi với \"in\"; \"popular\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "close",
             "end"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"he decided to end his climbing career\" = ông quyết định kết thúc sự nghiệp leo núi (end a career). \"shut\" và \"close\" dùng cho cửa, cửa hàng."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "occupations",
             "subjects"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"books about his climbing experiences\" = sách về những trải nghiệm leo núi của ông. \"occupations\" và \"subjects\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "Do / Can"
+          "answer": "Do / Can",
+          "hint": "\"Do you remember our conversation last weekend\" = bạn có nhớ cuộc nói chuyện cuối tuần trước không; \"Can\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"going to the theatre\" = đi xem kịch (go to the theatre)."
         },
         {
           "num": 27,
-          "answer": "is"
+          "answer": "is",
+          "hint": "\"the play … is showing next week at West Theatre\" = vở kịch sẽ được diễn vào tuần sau ở nhà hát West (hiện tại tiếp diễn cho lịch đã định)."
         },
         {
           "num": 28,
-          "answer": "we"
+          "answer": "we",
+          "hint": "\"Shall we go and see it together?\" = chúng mình cùng đi xem nhé? (Shall we …? để rủ rê)."
         },
         {
           "num": 29,
-          "answer": "When"
+          "answer": "When",
+          "hint": "\"When would you like to go?\" = bạn muốn đi khi nào?"
         },
         {
           "num": 30,
-          "answer": "but / although / though / however"
+          "answer": "but / although / though / however",
+          "hint": "\"I'm busy on Friday next week, but I'm free the other days\" = thứ Sáu tuần sau mình bận, nhưng các ngày khác thì rảnh (\"but\"; \"although\", \"though\", \"however\" cũng đúng)."
         }
       ]
     },

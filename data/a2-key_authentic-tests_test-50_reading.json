@@ -17,7 +17,10 @@
             "The pool will be closed to all customers after Tuesday.",
             "Swimming lessons will be in a new pool on Tuesday."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Swimming pool closed for building work Open from Tuesday for lessons only"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "in a different place this week.",
             "at a different time this week."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "We’re meeting in the library this Wednesday instead of the hall, as there’s a dance show happening there at 7 p.m."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "to tell Rob where he left his laptop",
             "to offer to check Rob’s laptop"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Rob, Leave your laptop in the kitchen before you go out and I’ll see if I can find out why it’s not working."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,11 @@
             "Rafa will eat at work before going to the cinema.",
             "Rafa prefers to see the film at a later time."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Mark, I have to work until 6.00, so I can’t meet you at the café.",
+            "See you at the cinema instead, just before the film."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "Tourists must book both trips at 9.00 a.m.",
             "Each sightseeing trip takes two hours."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Tickets only available from tourist office"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,10 @@
             "People who want to see a film must drive to the shopping centre cinema.",
             "Cinema visitors should use a different car park."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Cinema park is full Please use the free one in the shopping centre"
+          ]
         }
       ]
     },
@@ -98,37 +117,65 @@
         {
           "num": 7,
           "question": "Who does her hobby with people in her family?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "All three of my children are learning to play instruments too, so now we can practise with each other!"
+          ]
         },
         {
           "num": 8,
           "question": "Who started classes after getting some good advice?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I didn’t have anything to do in the evenings, so one of my colleagues said I should try a class at the local college."
+          ]
         },
         {
           "num": 9,
           "question": "Who began her hobby after feeling unhappy at work?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Then last year, I was having a hard time in my job, and my husband bought me a violin as a present."
+          ]
         },
         {
           "num": 10,
           "question": "Who did her hobby for a long time before starting classes?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I work full time as a nurse, and don’t have much time for hobbies, but I’ve been interested in photography since I was a child."
+          ]
         },
         {
           "num": 11,
           "question": "Who has made new friends at her classes?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The other students on the course are around my age, and sometimes we go to restaurants together, or even the cinema."
+          ]
         },
         {
           "num": 12,
           "question": "Who felt worried before starting her classes?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "At first, I was afraid I might not be good enough."
+          ]
         },
         {
           "num": 13,
           "question": "Who first had classes in her hobby as a child?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "When I was still at school, I started learning the violin."
+          ]
         }
       ]
     },
@@ -148,7 +195,10 @@
             "Famous people often visit.",
             "The shops are very good."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I love it because there’s always something happening and there are people around whatever time it is."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +208,10 @@
             "She’s sorry she didn’t try harder.",
             "She’s glad she did them."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But she was good at what she did and I learned a lot of things that have helped me in my career."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +221,10 @@
             "on foot",
             "by bus"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "You can get a bus around the city, but we prefer to walk."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +234,11 @@
             "She thinks the building is beautiful.",
             "She enjoys visiting the exhibitions."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "They sometimes hold parties there, and last December my band and I played at one.",
+            "I’ll never forget it."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +248,10 @@
             "She feels excited about seeing new places.",
             "She’s worried she’ll miss her family."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "We’re playing in lots of new cities and I can’t wait to explore them."
+          ]
         }
       ]
     },
@@ -207,7 +270,8 @@
             "mistake",
             "problem"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"The hot weather and strong winds are not a problem for them\" = thời tiết nóng và gió mạnh không là vấn đề với chúng (a problem). \"trouble\" thường không đi với \"a\"; \"mistake\" = lỗi."
         },
         {
           "num": 20,
@@ -216,7 +280,8 @@
             "has",
             "makes"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"this makes them very useful\" = điều này khiến chúng rất hữu ích (make + N + tính từ). \"gets\" và \"has\" không có cấu trúc này."
         },
         {
           "num": 21,
@@ -225,7 +290,8 @@
             "path",
             "road"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"They can carry people or things a very long way\" = chúng có thể chở người hay hàng hóa đi rất xa (a long way). \"path\" và \"road\" chỉ con đường thật."
         },
         {
           "num": 22,
@@ -234,7 +300,8 @@
             "said",
             "called"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"they are sometimes called the 'ships of the desert'\" = đôi khi chúng được gọi là \"những con tàu sa mạc\" (be called + tên). \"described\" phải có \"as\"; \"said\" không dùng như vậy."
         },
         {
           "num": 23,
@@ -243,7 +310,8 @@
             "examples",
             "things"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"across some parts of the Sahara\" = băng qua một số vùng của Sahara. \"examples\" và \"things\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +320,8 @@
             "used",
             "done"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"buses and lorries are often used\" = xe buýt và xe tải thường được sử dụng (bị động: are used). \"put\" và \"done\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +339,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "next / this"
+          "answer": "next / this",
+          "hint": "\"It's my brother Tom's birthday next month\" = tháng sau là sinh nhật em trai mình, Tom; \"this month\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "what"
+          "answer": "what",
+          "hint": "\"I don't know what to buy him\" = mình không biết mua gì cho em ấy (what to V)."
         },
         {
           "num": 27,
-          "answer": "any / some"
+          "answer": "any / some",
+          "hint": "\"Have you got any ideas?\" = bạn có ý tưởng nào không? (\"any\" trong câu hỏi); \"some\" cũng đúng."
         },
         {
           "num": 28,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"He's the same age as you\" = em ấy bằng tuổi bạn (the same … as)."
         },
         {
           "num": 29,
-          "answer": "by"
+          "answer": "by",
+          "hint": "\"written by Michael Crichton\" = do Michael Crichton viết (bị động + by)."
         },
         {
           "num": 30,
-          "answer": "your"
+          "answer": "your",
+          "hint": "\"I think your brother would like it too\" = mình nghĩ em trai bạn cũng sẽ thích (your = của bạn)."
         }
       ]
     },

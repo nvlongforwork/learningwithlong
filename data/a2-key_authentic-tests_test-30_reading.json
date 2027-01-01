@@ -17,7 +17,10 @@
             "People need to work for the whole summer.",
             "You have to work 6 days a week in this job."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Summer Job For the months of July and August we are looking for people to work for us: Monday to Saturday 8 a.m. to 6 p.m. daily You will take orders and make sandwiches."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "to invite Freddie to his house",
             "to tell Freddie to come to his house to play football"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Freddie, Why don’t you come to my home and watch the football match tonight?",
+            "You can stay for the night if you want."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "There are four different dates that you can choose from to go on the summer camp.",
             "No sports are included in the summer camp activities."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Ages: 12 – 16"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "Everyone has to pay £2.00 to take part in the competition.",
             "The first runner will win £10.00 as a prize."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Entrance: £2.00"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,12 @@
             "tell Tommy to lend her money to buy a present for her sister.",
             "invite Tommy to her sister’s birthday party on Sunday."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I want to buy her that new magazine, Fashion Buzz.",
+            "The problem is that I’m too busy at work this week.",
+            "Can you please buy it for her?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "You can only get information by phoning.",
             "People can ask for help at this phone number any time."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "24hours / 7 days a week"
+          ]
         }
       ]
     },
@@ -98,37 +119,65 @@
         {
           "num": 7,
           "question": "Who plays sport more than once a week?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Every Tuesday and Thursday he plays tennis at school with his friends."
+          ]
         },
         {
           "num": 8,
           "question": "Who went to another country to watch their sport?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "He loves cricket so much that last year he went to India with two friends to watch the World Cricket Games."
+          ]
         },
         {
           "num": 9,
           "question": "Who never travels to watch a match?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "He never goes to watch a game outside his city."
+          ]
         },
         {
           "num": 10,
           "question": "Who goes to matches with a member of his family?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "He never travels on his own because his brother goes with him."
+          ]
         },
         {
           "num": 11,
           "question": "Who plays his favourite sport on his computer?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "If it rains, he goes to his friend’s house and plays cricket on the computer."
+          ]
         },
         {
           "num": 12,
           "question": "Who goes to a place that is full of people?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The stadium is very large and can get very noisy with thousands of people shouting and singing."
+          ]
         },
         {
           "num": 13,
           "question": "Who is having sport lessons?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Next week he willstart having classes with a tennis coach because he wants to play better than his friends."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "in school",
             "in church"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "“I started singing to other people in church when I was eight” she says."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,11 @@
             "none of her friends thought she was a good singer.",
             "she tried to find some friends to start a band."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Her dream was to be a famous singer, like Madonna or Lady Gaga.",
+            "“I hadn’t thought about being in a group."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +224,10 @@
             "She wouldn’t be known as a solo singer.",
             "Her parents would be happier."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She told her parents she wasn’t happy because no one would know her as a singer on her own."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,11 @@
             "She liked the other girls in the group.",
             "She didn’t think she was good enough on her own."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Although Carol wanted to sing on her own, she spent some time with the other girls and saw that she could have lots of fun with them.",
+            "So she decided to sing with them."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,10 @@
             "the money",
             "being away from home"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Carol says, “We have been to so many wonderful places and different countries."
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "who",
             "where"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"a shop in London where he made clothes\" = một cửa hàng ở London, nơi ông may quần áo (where thay cho nơi chốn). \"which\" và \"who\" không hợp ở đây."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "opened",
             "sold"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"he opened his own fashion business\" = ông mở công ty thời trang riêng. \"closed\" và \"sold\" trái nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "managers",
             "workers"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Many rich and famous people became his customers\" = nhiều người giàu và nổi tiếng trở thành khách hàng của ông. \"managers\" và \"workers\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "articles",
             "films"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Magazines and newspapers liked to write articles\" = báo và tạp chí thích viết bài về ông (write articles). \"books\" và \"films\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "afraid",
             "pleasant"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"he wasn't always pleasant to journalists\" = ông không phải lúc nào cũng dễ chịu với nhà báo (pleasant to). \"angry\" và \"afraid\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "old",
             "young"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"when he was only 41 years old\" = khi mới 41 tuổi (… years old). \"aged\" đứng trước số; \"young\" sai."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "How"
+          "answer": "How",
+          "hint": "\"How was the lesson?\" = buổi học thế nào? (How + be để hỏi cảm nhận)."
         },
         {
           "num": 26,
-          "answer": "an"
+          "answer": "an",
+          "hint": "\"we have an exam the day after tomorrow\" = ngày kia chúng mình có bài thi (\"an\" trước âm nguyên âm)."
         },
         {
           "num": 27,
-          "answer": "that"
+          "answer": "that",
+          "hint": "\"make sure that I pass\" = đảm bảo rằng mình đỗ (make sure that)."
         },
         {
           "num": 28,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"did you hear about Ralph Mathers\" = bạn có nghe tin về thầy Ralph Mathers không (hear about)."
         },
         {
           "num": 29,
-          "answer": "getting"
+          "answer": "getting",
+          "hint": "\"he, too, is getting married this weekend\" = thầy cũng sẽ cưới vào cuối tuần này (get married; hiện tại tiếp diễn cho kế hoạch)."
         },
         {
           "num": 30,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"Please write back as soon as possible\" = hãy trả lời sớm nhất có thể (as soon as possible)."
         }
       ]
     },

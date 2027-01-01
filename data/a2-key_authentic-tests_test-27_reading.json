@@ -17,7 +17,11 @@
             "The science exhibition is open all week.",
             "Adults pay a total of £12 to see the exhibition."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Adults: £10",
+            "Adults: £2 extra"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "Bob and Simon will have lunch at the factory.",
             "Bob and Simon won’t go to the office on Monday."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Hi Simon, We are visiting the factory on Monday at 10am to learn about the new toys we are making.",
+            "After the visit we will go back to the office for lunch."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,10 @@
             "There is a music event next week.",
             "The event has many types of music."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "take part in the best concert next Friday"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,11 @@
             "Helen wants Emma to go with her to the cinema.",
             "Helen will stay at home tonight."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Hi Emma, The film I want to see at the cinema isn’t on.",
+            "But there is a film on TV I want to see."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,10 @@
             "The green signs show the safe area.",
             "People aren’t allowed to swim on this beach."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "BEACH NOTICE Only swim between the green signs."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "Jane’s friends from work are coming.",
             "Friends will arrive after ordering the hot food."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "6p.m. buy pizzas • 7p.m. guests arrive"
+          ]
         }
       ]
     },
@@ -98,37 +119,67 @@
         {
           "num": 7,
           "question": "Which game allows players to listen to other people?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "This game also has an online part that allows for chat, so each player will hear everything that other online players say."
+          ]
         },
         {
           "num": 8,
           "question": "Which game is about having a strange friend?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "What kid hasn’t thought about how much fun it would be to have a pet dinosaur as a best friend, or maybe to go for a ride on the back of a fire -eating animal?",
+            "The game is all about becoming friends with your dinosaur and it is like going on an adventure with a loved family pet that has big teeth."
+          ]
         },
         {
           "num": 9,
           "question": "Which game tells players to do bad things?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Players are rewarded for driving on the wrong side of the road, driving into other cars or motorbikes, and creating problems all over a city."
+          ]
         },
         {
           "num": 10,
           "question": "Which game asks players to help someone?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Players have to build and look after a city in the future on another world.",
+            "They have to decide what to do in an ever - changing city and be sure that the city and its people have everything they need to live."
+          ]
         },
         {
           "num": 11,
           "question": "Which game can be useful for players in their life?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "This will probably help them in the real world."
+          ]
         },
         {
           "num": 12,
           "question": "Which game is not very exciting sometimes?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Sometimes the player has to repeat some actions too many times, which might be a bit boring, but most of the game is interesting."
+          ]
         },
         {
           "num": 13,
           "question": "Which game is suitable only for adults?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Players must be over eighteen years old to play this game."
+          ]
         }
       ]
     },
@@ -148,7 +199,10 @@
             "to help the hospital in his town",
             "to pay for his brother’s hospital bill"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I did it to get money for my local children’s hospital because they had helped my brother when he was very sick."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,10 @@
             "It was very difficult to walk up.",
             "The guide helped him when he got lost."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "When we started on the first mountain, I was worried that it would be too difficult for me but actually it wasn’t as bad as I thought it was going to be."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,11 @@
             "He had an accident because the weather was bad.",
             "He was worried about the weather but it was OK in the end."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I was very afraid.",
+            "No one was hurt but we did get very wet."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +239,11 @@
             "you need to wear the right clothes.",
             "you should wear a nice looking hat."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The most important thing about this challenge is the clothes you wear.",
+            "It doesn’t matter what your clothes look like but they must be comfortable."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,10 @@
             "the weather",
             "the people"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I didn’t really have many people to talk to but the places where we walked were really beautiful and I loved looking all around me, on the mountains."
+          ]
         }
       ]
     },
@@ -207,7 +275,8 @@
             "kinds",
             "parts"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"many different kinds of sports\" = nhiều môn thể thao khác nhau (kinds of = các loại). \"sides\" và \"parts\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +285,8 @@
             "furniture",
             "equipment"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"you need a lot of equipment\" = bạn cần nhiều dụng cụ (equipment, không đếm được). \"furniture\" = đồ nội thất; \"occupation\" = nghề nghiệp."
         },
         {
           "num": 21,
@@ -225,7 +295,8 @@
             "few",
             "many"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"you need very few things to play\" = bạn cần rất ít đồ để chơi (few + danh từ số nhiều). \"less\" dùng với danh từ không đếm được; \"many\" trái ý với \"However\"."
         },
         {
           "num": 22,
@@ -234,7 +305,8 @@
             "stage",
             "stadium"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"going to a stadium\" = đến sân vận động xem thi đấu. \"station\" và \"stage\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +315,8 @@
             "all",
             "whole"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"in each country\" = ở mỗi quốc gia (each + danh từ số ít). \"all\" phải có danh từ số nhiều; \"whole\" phải có \"the\"."
         },
         {
           "num": 24,
@@ -252,7 +325,8 @@
             "helpful",
             "popular"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"more popular than others\" = phổ biến hơn những môn khác. \"classical\" và \"helpful\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +344,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"I can't wait to come and visit\" = mình rất mong được đến chơi (can't wait to + V)."
         },
         {
           "num": 26,
-          "answer": "in"
+          "answer": "in",
+          "hint": "\"for two weeks in July\" = hai tuần vào tháng Bảy (in + tháng)."
         },
         {
           "num": 27,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"do a lot of shopping\" = mua sắm nhiều (a lot of)."
         },
         {
           "num": 28,
-          "answer": "they"
+          "answer": "they",
+          "hint": "\"but they will take a boat out\" = nhưng họ sẽ đi thuyền (\"they\" thay cho bố và anh trai)."
         },
         {
           "num": 29,
-          "answer": "like"
+          "answer": "like",
+          "hint": "\"Would you like to come with us?\" = bạn có muốn đi cùng gia đình mình không? (would like to + V)."
         },
         {
           "num": 30,
-          "answer": "We"
+          "answer": "We",
+          "hint": "\"We could go to the beach\" = chúng mình có thể đi biển (\"We\" = Jenny và Kate)."
         }
       ]
     },

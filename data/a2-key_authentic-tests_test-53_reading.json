@@ -17,7 +17,11 @@
             "learn how to make a nice garden.",
             "travel to see some beautiful gardens."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Woodside Train Station Gardening Group Help make our platforms beautiful!",
+            "If you’re over 16 and know how to grow plants and flowers, call Louise (046289432) Contact Louise if you want to"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "Mrs Jones thinks Chloe’s idea for the project is too difficult.",
             "Mrs Jones wants Chloe to do her project with someone else."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "To: Chloe From: Mrs Jones Thanks for your idea for the school project, but someone is already doing “Local Transport”.",
+            "What about “Fashion”?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,10 @@
             "It’s not possible for Jana to go to the gym today.",
             "Kate will not see Jana at the bus stop later today."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Kate, I’ll meet you at the gym this afternoon instead of at the bus stop."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "You can get further details about the play by talking to Ben.",
             "Ben is only interested in talking to people who have acted before."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "No experience needed For more information contact Ben"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,11 @@
             "letting Ms Thomas know where she’ll find the keys",
             "telling Ms Thomas that she can book the holiday flat"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Ms Thomas, I want to make sure I’m at the holiday flat so I can give you the keys.",
+            "When will you arrive?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,11 @@
             "getting music for the party.",
             "finding a hall for the party."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "We just need a band.",
+            "Do you know a good one?"
+          ]
         }
       ]
     },
@@ -98,37 +120,67 @@
         {
           "num": 7,
           "question": "Who thinks one of the actors in his favourite film is better than another?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The acting is very good, especially the woman – she has more acting experience than the man."
+          ]
         },
         {
           "num": 8,
           "question": "Who says his favourite film wasn’t very successful at the cinema?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "When the film first came out, not many people went to see it, but it’s a lot more popular now."
+          ]
         },
         {
           "num": 9,
           "question": "Who feels sad at the end of his favourite film?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The music is very beautiful, and the final moments always make me cry."
+          ]
         },
         {
           "num": 10,
           "question": "Who explains where he first saw his favourite film?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The first time I saw Silver River was at my friend’s house."
+          ]
         },
         {
           "num": 11,
           "question": "Who explains what happens in his favourite film?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "It’s about a musician who leaves his home in Mexico and goes looking for adventure.",
+            "He travels around the country for a year, playing his guitar everywhere he goes.",
+            "At the end of the film, he meets the woman who becomes his wife."
+          ]
         },
         {
           "num": 12,
           "question": "Who says his favourite film is a true story?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Th is actually happened in real life many years ago, which I didn’t know when I first saw it."
+          ]
         },
         {
           "num": 13,
           "question": "Who tries to see his favourite film every twelve months?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I can’t remember when or where I first saw Black Hole, but it’s a film I like to watch at least once a year."
+          ]
         }
       ]
     },
@@ -148,7 +200,11 @@
             "She needed a job that she could do in her university holidays.",
             "She got the job because she knew someone at the company."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I was looking for work after I finished university when a friend of mine told me about her fantastic job as a tour guide.",
+            "She was able to help me get a job with her company and now, every two weeks, a driver and I take a group of tourists across five Europ ean countries by coach."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,10 @@
             "checks that she has the documents she needs.",
             "makes sure that enough hotel rooms are booked."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "When I get to the hotel, I make sure I have all the right forms and visas for the new group of tourists."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +227,10 @@
             "meeting people who become friends",
             "helping people with problems"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "There’s no boss to help with problems, which can be difficult, but I love it when our coach is full of happy people, excited about their trip."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "places to visit.",
             "traffic problems."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "My posts are usually about interesting museums, castles and things like that."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "Talk to people who are already guides.",
             "Find a company that pays guides well."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "If you’re thinking of doing it, go on a tour as a customer first.",
+            "It’s a good way to see what guides do."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "immediately",
             "exactly"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"almost immediately they become famous\" = gần như ngay lập tức họ trở nên nổi tiếng. \"early\" và \"exactly\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "telling",
             "explaining"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"the phone call telling them they have won a Nobel Prize\" = cuộc điện thoại báo cho họ biết họ đã đoạt giải Nobel (tell sb that …). \"speaking\" và \"explaining\" không đi với tân ngữ là người như vậy."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "variety",
             "total"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"There are five Nobel Prizes in total\" = có tổng cộng năm giải Nobel (in total). \"part\" và \"variety\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "taken",
             "included"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"scientists from around the world have received one\" = các nhà khoa học khắp thế giới đã từng nhận giải (receive a prize). \"taken\" và \"included\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "reasons",
             "differences"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"There are several reasons why winning a Nobel Prize is important\" = có vài lý do vì sao đoạt giải Nobel lại quan trọng (reasons why). \"instructions\" và \"differences\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "However",
             "Especially"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"However, the most important thing about a Nobel Prize is …\" = tuy nhiên, điều quan trọng nhất của giải Nobel là … (However dùng để chuyển sang ý quan trọng hơn). \"Instead\" và \"Especially\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"It's a lot bigger than my old house\" = nhà mới lớn hơn nhà cũ nhiều (so sánh hơn + than)."
         },
         {
           "num": 26,
-          "answer": "there"
+          "answer": "there",
+          "hint": "\"there is a big garden at the back\" = có một khu vườn lớn phía sau (there is + danh từ số ít)."
         },
         {
           "num": 27,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"I can't wait to grow some vegetables in it!\" = mình rất mong được trồng rau trong đó! (can't wait to V)."
         },
         {
           "num": 28,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"It's taken me and my parents a long time to paint all the rooms\" = mình và bố mẹ mất rất lâu để sơn hết các phòng (a long time)."
         },
         {
           "num": 29,
-          "answer": "would"
+          "answer": "would",
+          "hint": "\"would you like to come and stay with me next weekend?\" = cuối tuần sau bạn có muốn đến ở với mình không? (would like to + V)."
         },
         {
           "num": 30,
-          "answer": "you"
+          "answer": "you",
+          "hint": "\"I can show you some interesting places in my town\" = mình có thể dẫn bạn đi xem vài nơi thú vị trong thị trấn (show + người + vật)."
         }
       ]
     },

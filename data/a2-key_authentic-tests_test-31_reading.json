@@ -17,7 +17,10 @@
             "You can try this app for two months before you have to pay.",
             "This app is only good for people who have experience of computer art."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "First 8 weeks free"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "to find out if Mark is going to badminton club next week",
             "to say that he is not able to play badminton with Mark this evening"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Mark I’ve got to finish my art project for Mrs Green tonight so I can’t go to badminton club."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "go and pay for tickets",
             "book a tour of the museum"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "School groups booked on museum tours must wait here while their teachers see receptionists."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,11 @@
             "to find out how they’ll get to the lake",
             "to check how long they’ll stay at the lake"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Isabel How about swimming at the lake tomorrow morning?",
+            "Mum can take us."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "checking if Patrick needs his book back immediately",
             "asking Patrick to lend him another book"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Do you want me to return it now, or can I lend it to my brother?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,10 @@
             "The students will have a lesson in the music room on Friday.",
             "The band can use the music room starting from Monday."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "To: Music students From: Mr Boyd Workers will finish painting the music room on Friday after school, so we can have band practice there on Monday."
+          ]
         }
       ]
     },
@@ -98,37 +117,67 @@
         {
           "num": 7,
           "question": "Who describes a market he visited?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There were some lovely beaches not far from the city and we also went to an attractive indoor market, which sold everything from fish to flowers."
+          ]
         },
         {
           "num": 8,
           "question": "Who plans to improve his spoken French?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I really need to work hard on my French though, so that next time it will be easier to talk to people."
+          ]
         },
         {
           "num": 9,
           "question": "Who was surprised he enjoyed a place his parents took him to?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Because my mum and dad are artists, they wanted to visit a museum about the painter, Van Gogh.",
+            "Usually I don’t like museums, but actually this one was really interesting."
+          ]
         },
         {
           "num": 10,
           "question": "Who preferred the pool to the beach?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "There was a beach not too far away but it was very crowded so I spent nearly all my time at the campsite pool, which was much nicer."
+          ]
         },
         {
           "num": 11,
           "question": "Who made some new friends during his holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I met some French kids there and we had a great time together."
+          ]
         },
         {
           "num": 12,
           "question": "Who learnt how to do something new on his holiday?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "However, the best thing we did was a one-day cooking course.",
+            "I’ve never cooked anything before and it was really fun!"
+          ]
         },
         {
           "num": 13,
           "question": "Who says he liked practising his French?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I also enjoyed using my French when we went shopping at the local market."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "where you can get them",
             "why some people like them"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They all thought that the bath bombs made bath-time feel special."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,10 @@
             "weren’t very good at it.",
             "couldn’t find any instructions."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Their first ones weren’t great, but they practised until their bath bombs were perfect."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +223,10 @@
             "how many other people were selling bath bombs",
             "how much money customers were happy to pay for the bath bombs"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The girls couldn’t believe it when they sold all the bombs in just a few hours."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +236,11 @@
             "It was difficult for them to get time off school.",
             "They got advice from lots of different people."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They had a lot to learn, and asked for help whenever they needed it.",
+            "They spoke to their teachers at school, called business owners, and of course talked to their parents."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +250,11 @@
             "saying what will happen to the business in the future",
             "explaining why the girls’ business has done well"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The girls think this is because of the little gift inside each bath bomb.",
+            "This made their bombs exciting and fun to use, especially for young people."
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "begin",
             "open"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Vanuatu decided to open an unusual post office\" = Vanuatu quyết định mở một bưu điện khác thường (open + bưu điện/cửa hàng). \"start\" và \"begin\" không dùng với \"post office\" như vậy."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "correct",
             "perfect"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"they use a special machine\" = họ dùng một cái máy đặc biệt. \"correct\" và \"perfect\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "prepared",
             "received"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"All post is collected … by a diver\" = toàn bộ thư được một thợ lặn thu gom (bị động; collect post). \"prepared\" và \"received\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "way",
             "event"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"a great way for tourists to see some of its local sea life\" = một cách tuyệt vời để du khách ngắm sinh vật biển (way for sb to V). \"thing\" và \"event\" không hợp."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "put",
             "built"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Japan, Norway and Malaysia have also built underwater post offices\" = Nhật, Na Uy và Malaysia cũng đã xây bưu điện dưới nước (build + công trình). \"included\" và \"put\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "travel",
             "explore"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Visitors who travel to these areas\" = du khách đến những nơi này (travel to). \"follow\" và \"explore\" không đi với \"to\"."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"I'm looking for a penfriend\" = mình đang tìm một người bạn qua thư (look for)."
         },
         {
           "num": 26,
-          "answer": "you"
+          "answer": "you",
+          "hint": "\"Let me tell you some things about myself\" = để mình kể cho bạn vài điều về mình (tell + người + điều gì)."
         },
         {
           "num": 27,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"the capital city of China\" = thủ đô của Trung Quốc (\"the\" với danh từ xác định, duy nhất)."
         },
         {
           "num": 28,
-          "answer": "are"
+          "answer": "are",
+          "hint": "\"My parents are both teachers\" = bố mẹ mình đều là giáo viên (\"are\" cho chủ ngữ số nhiều)."
         },
         {
           "num": 29,
-          "answer": "by"
+          "answer": "by",
+          "hint": "\"We all travel there together every morning by bus\" = sáng nào cả nhà cũng đi xe buýt đến trường (by + phương tiện)."
         },
         {
           "num": 30,
-          "answer": "If"
+          "answer": "If",
+          "hint": "\"If you'd like to make friends with me\" = nếu bạn muốn kết bạn với mình (câu điều kiện với \"if\")."
         }
       ]
     },

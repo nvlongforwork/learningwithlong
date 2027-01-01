@@ -17,7 +17,10 @@
             "Students of all ages can take part in the competition.",
             "Adults can’t take part in the competition."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Open to all students aged between 10 and 17 years old"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "Emma and James will both have a free meal today.",
             "Emma wants to meet James in the morning."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I know that you finish work at 8.",
+            "Shall we go at 8:30 p.m.?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "One platform cannot be used.",
             "Buses will stop running at the weekend."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Train Timetable Changes No buses on Saturday and Sunday.",
+            "There will be two trains an hour for the extra people."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "Jim wants Anna to tell the teacher about his delay.",
             "Jim tells Anna that he will go to school on foot."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Anna, Please can you tell the teacher I will be late because I missed the bus?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "2 kilograms of sweets cost £1.50 more than 1 kilogram.",
             "You can buy chocolate at half its usual price."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Sweet Shop All chocolate: 50% off Fruit Sweets: £1 for 1kg, or £1.50 for 2kg Special prices: Monday to Wednesday only"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,12 @@
             "to tell Susan what happened to her",
             "to tell Susan that she has done her homework"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Susan, I lost my school bag with all my books.",
+            "Our neighbour found it and returned it, but my homework is still at school.",
+            "It wasn’t in the bag."
+          ]
         }
       ]
     },
@@ -98,37 +120,66 @@
         {
           "num": 7,
           "question": "Who says their hobby makes them money?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Actually, we have too much food so I sell some of it to our neighbours."
+          ]
         },
         {
           "num": 8,
           "question": "Who plans to stop their hobby soon?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "My parents said I need to save my own money if I want to go snowboarding often, so I think I am going to find a new hobby very soon."
+          ]
         },
         {
           "num": 9,
           "question": "Who has just started doing their hobby?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I only started gardening as a hobby a few months ago."
+          ]
         },
         {
           "num": 10,
           "question": "Who does their hobby with someone in their family?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Also, my grandfather collects stamps and he helps me to make my collection bigger."
+          ]
         },
         {
           "num": 11,
           "question": "Who pays a lot of money to do their hobby?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The big problem is that there isn’t much snow where I live so I have to travel a lot and that is very expensive."
+          ]
         },
         {
           "num": 12,
           "question": "Who says their hobby makes them healthier?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Sometimes gardening is really hard work but that’s a good thing because it means that I don’t need to go to the gym."
+          ]
         },
         {
           "num": 13,
           "question": "Who says their hobby helps them with school work?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I learn a lot about different countries because of my stamp collection and it has made me really good at geography.",
+            "Actually, I am top of my geography class."
+          ]
         }
       ]
     },
@@ -148,7 +199,10 @@
             "get a job in a university",
             "have a job that would make her rich"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They wanted me to go to university and get a job that pays lots of money."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,10 @@
             "with a friend.",
             "at her primary school."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "What she didn’t know was that one of my friends had a drama teacher come to her ho use and her parents let me do the lessons with her."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,11 @@
             "that she will never become a good actor.",
             "that she should only be an actor if her parents agree."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "When I went to secondary school my drama teacher, Mrs Burton, said: “I have never seen such a good actor at your age.",
+            "You could be famous one day.” It was the first time someone made me believe that I could do what I wanted to do."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +239,10 @@
             "made her change her plans.",
             "made her feel happy about her decision."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "My father said: “In the future you will wish that you had listened to us.” This made me feel very sad as I wanted my parents to be happy for me."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +252,10 @@
             "They are angry that they were wrong.",
             "They are pleased that she did what she wanted to do."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Now my whole family agrees that I made all the right decisions when I was younger and my parents are very happy for me."
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "take",
             "turn"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"to take part in the Olympic Games\" = để tham gia Thế vận hội (take part in). \"try\" và \"turn\" không đi với \"part in\"."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "visit",
             "look"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"watch the Olympic Games on television\" = xem Thế vận hội trên TV (watch TV). \"visit\" không hợp nghĩa; \"look\" phải có \"at\"."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "ago",
             "past"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"more than 2,000 years ago\" = cách đây hơn 2.000 năm (khoảng thời gian + ago). \"since\" đi với mốc thời gian; \"past\" không dùng như vậy."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "improves",
             "changes"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"The number of sports … changes from year to year\" = số môn thi thay đổi qua từng kỳ. \"becomes\" và \"improves\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "snowboarding",
             "sailing"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"ice hockey, snowboarding and ski jumping\" = các môn mùa đông (snowboarding = trượt ván trên tuyết). \"windsurfing\" và \"sailing\" là môn dưới nước."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "rest",
             "success"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Personal and team success\" = thành công của cá nhân và đồng đội. \"business\" và \"rest\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "going"
+          "answer": "going",
+          "hint": "\"I'm going to play beach volleyball later\" = lát nữa mình sẽ chơi bóng chuyền bãi biển (be going to + V)."
         },
         {
           "num": 26,
-          "answer": "has"
+          "answer": "has",
+          "hint": "\"it has got a large swimming pool\" = khách sạn có bể bơi lớn (has got cho chủ ngữ số ít)."
         },
         {
           "num": 27,
-          "answer": "lots"
+          "answer": "lots",
+          "hint": "\"I have taken lots of photographs\" = mình đã chụp rất nhiều ảnh (lots of)."
         },
         {
           "num": 28,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"It's such a shame you couldn't come\" = tiếc quá bạn không đi được (such a + N)."
         },
         {
           "num": 29,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"you'll like this place as well\" = bạn cũng sẽ thích nơi này (as well = cũng)."
         },
         {
           "num": 30,
-          "answer": "here"
+          "answer": "here",
+          "hint": "\"Wish you were here\" = ước gì bạn ở đây (câu quen thuộc trong bưu thiếp)."
         }
       ]
     },

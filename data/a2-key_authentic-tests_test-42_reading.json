@@ -17,7 +17,11 @@
             "she can lend him some equipment.",
             "she is free to play badminton today."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Lisa About our badminton match at the sports club this afternoon – I can’t find my racket anywhere.",
+            "Do you have a spare one?"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "ask his father to give them a lift on Saturday.",
             "find out the quickest way to drive to the beach."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Mike, I looked online and there’s no bus to the beach on Saturday morning!",
+            "My mum can’t drive us – is your dad free?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,11 @@
             "Nancy needs help with some difficult homework.",
             "Nancy forgot to make a note of what she needs to do."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "From: Nancy To: Fred I didn’t copy down what our maths homework is for tomorrow.",
+            "Can you have a look in your homework diary and email me?"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,10 @@
             "Arrive early at the library if you would like to book a school laptop.",
             "The times when you can visit the library will change soon."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "From next week library will open at 8.00 and close at 5.30"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,10 @@
             "All students should come to the hall at 9.00 a.m. on Friday.",
             "Students can invite visitors to come and enjoy the day."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Parents and friends welcome"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,11 @@
             "helped him to understand his homework.",
             "needs to speak to her about his homework."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Joe, Did you discuss that homework with your teacher?",
+            "Is it clearer now what she wants?"
+          ]
         }
       ]
     },
@@ -98,37 +120,67 @@
         {
           "num": 7,
           "question": "Who says it was easy to travel around in Rome?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "We were able to do lots of sightseeing because the taxis and buses and the metro were cheap and fast."
+          ]
         },
         {
           "num": 8,
           "question": "Who says he felt very excited before his holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It was my first holiday outside my own country and I couldn’t wait to go."
+          ]
         },
         {
           "num": 9,
           "question": "Who says there was a lot of traffic in Rome?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I loved walking around famous places like the Trevi Fountain, but all the cars and buses in the city sometimes made walking difficult."
+          ]
         },
         {
           "num": 10,
           "question": "Who says he prepared carefully for his trip?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I found out all I could about Rome from the library and on the internet.",
+            "Knowing about the history made seeing all the old buildings, likethe Colosseum, much more interesting."
+          ]
         },
         {
           "num": 11,
           "question": "Who said his favourite food on the trip was Italian ice cream?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The pasta there is amazing, and I had some Italian ice cream, called ‘gelato’, for the first time.",
+            "That was the thing I liked most."
+          ]
         },
         {
           "num": 12,
           "question": "Who bought some things to give as gifts?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I also got some great things to take back for my friends."
+          ]
         },
         {
           "num": 13,
           "question": "Who took a short trip outside Rome?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "After a few days in Rome, we decided to take a train into the countryside for a day."
+          ]
         }
       ]
     },
@@ -148,7 +200,10 @@
             "have some new experiences",
             "meet up with old friends"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I wanted to see the world, improve my skiing, make new friends from other countries and, more than anything, try lots of things I’ve never done before."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,10 @@
             "to see the French countryside",
             "to learn to speak French"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I’ve always loved the French language and I wanted to study it."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +226,10 @@
             "with members of his family",
             "on a boat on the river"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "My cousins live near the river in Sydney, so I had somewhere to stay."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +239,10 @@
             "He knew he needed more practice.",
             "He wasn’t enjoying the first one."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But when I got there, I saw that I wasn’t actually that good, so I changed to a seven-week one."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +252,10 @@
             "He would love to do it again soon.",
             "It was the most interesting thing he’s ever done."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "That was quite interesting, but it was cold, so I can’t say I slept well!"
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "moved",
             "left"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"his family moved to the US\" = gia đình anh chuyển sang Mỹ (move to). \"changed\" không hợp nghĩa; \"left\" không đi với \"to\"."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "time",
             "age"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"at the age of 11\" = lúc 11 tuổi (at the age of, cụm cố định)."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "taught",
             "followed"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"he practised by himself every day\" = ngày nào anh cũng tự luyện tập. \"taught\" phải có tân ngữ (\"taught himself\"); \"followed\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "job",
             "work"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"offered him a summer job\" = mời anh làm việc trong kỳ nghỉ hè (a summer job). \"career\" = sự nghiệp; \"work\" không đếm được nên không đi với \"a\"."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "felt",
             "decided"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"he decided to make skateboarding his life\" = anh quyết định gắn cả đời với trượt ván (decide to V). \"thought\" và \"felt\" không đi với \"to V\"."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "taken",
             "tried"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Eric has won many international competitions\" = Eric đã thắng nhiều giải quốc tế (win a competition). \"taken\" và \"tried\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"It's not as famous as Cancun\" = nơi này không nổi tiếng bằng Cancun (as … as)."
         },
         {
           "num": 26,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"one of the most beautiful places in Mexico\" = một trong những nơi đẹp nhất Mexico (one of the + so sánh nhất)."
         },
         {
           "num": 27,
-          "answer": "all"
+          "answer": "all",
+          "hint": "\"from all over the world\" = từ khắp nơi trên thế giới."
         },
         {
           "num": 28,
-          "answer": "in"
+          "answer": "in",
+          "hint": "\"In fact, my friends and I go to the beach almost every day\" = thật ra ngày nào mình và các bạn cũng ra biển (in fact = thật ra)."
         },
         {
           "num": 29,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"Do you want to know more about Playa del Carmen?\" = bạn có muốn biết thêm về Playa del Carmen không? (want to V)."
         },
         {
           "num": 30,
-          "answer": "If"
+          "answer": "If",
+          "hint": "\"If you do, write to me soon\" = nếu có, hãy sớm viết cho mình nhé (câu điều kiện với \"if\")."
         }
       ]
     },

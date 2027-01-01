@@ -17,7 +17,11 @@
             "Jack won’t be on time for today’s football practice.",
             "Jack can’t go to football practice today because he’s at the dentist’s."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From: Jack To: Football coach I’m at the dentist’s, so I won’t be at football practice at 4 o’clock.",
+            "I can get there for 4.30 – sorry."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "to thank Ollie for doing something for him.",
             "to explain to Ollie why he has done something."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Ollie, I was late this morning, so I took your bike to go to college."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "People may sit here if they are eating food bought in this place.",
             "If you have brought your own sandwiches, you can eat them here."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Castle Restaurant These outside tables are for restaurant customers only."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "Students must decide what they want to do by the end of the week.",
             "Students must not book a club before speaking to the college secretary."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Book online or speak to college secretary before Friday."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "If you want a ticket for Sunday, you must wait here.",
             "If you go to another entrance, you can get a ticket."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "This entrance for people with tickets"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,11 @@
             "to check when she needs to meet Sophia",
             "to let Sophia know about a change of plan"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Sophia, I have to work late, so I can’t see you at 7 o’clock for dinner.",
+            "But I can still be at the cinema at 9 p.m."
+          ]
         }
       ]
     },
@@ -98,37 +118,66 @@
         {
           "num": 7,
           "question": "Who practises her dancing seven days a week?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I spend about three hours dancing every day."
+          ]
         },
         {
           "num": 8,
           "question": "Who feels scared before she goes on stage?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Before each show, I think of everything that mightgo wrong, but I try hard to tell myself it’ll all be OK."
+          ]
         },
         {
           "num": 9,
           "question": "Who would like to try a different type of dance?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I mostly dance in musicals, but in the future I’m hoping to start jazz dance."
+          ]
         },
         {
           "num": 10,
           "question": "Who feels sad that she can’t spend much time with her friends?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "We dance all over the country, so I’m away from home almost every day and I miss my friends a lot."
+          ]
         },
         {
           "num": 11,
           "question": "Who says she has no plans to change her job?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Being a dancer isn’t easy, but I want to do it as long as I can."
+          ]
         },
         {
           "num": 12,
           "question": "Who has a family member who is famous?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "My cousin also dances with me.",
+            "She’s been a dancer for seven years and people everywhere know her now."
+          ]
         },
         {
           "num": 13,
           "question": "Who says the people she dances with are older than her?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I’m the youngest member of my dance group."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "became interested in seeing the world.",
             "spent too much time watching TV."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "We never travelled as a family, but when I was a teenager I saw movies like Lawrence of Arabia and they made me want to travel."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,10 @@
             "It was more fun than college.",
             "It was not a great success."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "That trip didn’t go well – I was too young and didn’t know how to look after myself."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +223,10 @@
             "decide what to write about.",
             "sell many of his articles."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "At first, none of the travel magazines I sent them to wanted to buy them, but that slowly changed."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +236,10 @@
             "earn more from writing.",
             "change his job."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I’ll never stop writing, but one day I may have to do a few hours a week teaching just to pay the bills."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +249,11 @@
             "giving advice to people",
             "meeting other young writers"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I get letters from young people who’ve read my books and articles and enjoy my work.",
+            "I just love that!"
+          ]
         }
       ]
     },
@@ -207,7 +272,8 @@
             "possible",
             "available"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"it's possible to rent a flat above a bookshop\" = có thể thuê một căn hộ phía trên hiệu sách (it's possible to V). \"able\" phải có chủ ngữ là người; \"available\" không đi với \"to rent\"."
         },
         {
           "num": 20,
@@ -216,7 +282,8 @@
             "colleague",
             "customer"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"work as the manager of the bookshop\" = làm quản lý hiệu sách. \"colleague\" và \"customer\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +292,8 @@
             "wanted",
             "decided"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"who have always wanted their own bookshop\" = những người luôn muốn có hiệu sách của riêng mình (want + N). \"hoped\" phải có \"for\"; \"decided\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +302,8 @@
             "find",
             "choose"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"They can choose the opening hours of the shop\" = họ có thể chọn giờ mở cửa (choose = chọn). \"think\" và \"find\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +312,8 @@
             "adding",
             "filling"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"filling the shelves with books\" = xếp sách đầy các kệ (fill sth with sth). \"putting\" và \"adding\" không đi với \"with\" như vậy."
         },
         {
           "num": 24,
@@ -252,7 +322,8 @@
             "ride",
             "explore"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"so they can explore the area\" = để họ có thể khám phá khu vực (explore + nơi chốn). \"look\" phải có \"at/around\"; \"ride\" không dùng như vậy."
         }
       ]
     },
@@ -270,27 +341,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "go / enjoy"
+          "answer": "go / enjoy",
+          "hint": "\"we can go swimming every day\" = ngày nào chúng mình cũng có thể đi bơi (go swimming); \"enjoy swimming\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "a / this"
+          "answer": "a / this",
+          "hint": "\"had a lovely picnic in the mountains\" = có một buổi dã ngoại thật vui trên núi (a + tính từ + danh từ số ít)."
         },
         {
           "num": 27,
-          "answer": "Have"
+          "answer": "Have",
+          "hint": "\"Have you been on holiday yet?\" = bạn đã đi nghỉ chưa? (hiện tại hoàn thành với \"yet\")."
         },
         {
           "num": 28,
-          "answer": "Do"
+          "answer": "Do",
+          "hint": "\"Do you want to go to the cinema next week?\" = tuần sau bạn có muốn đi xem phim không?"
         },
         {
           "num": 29,
-          "answer": "next / this / that"
+          "answer": "next / this / that",
+          "hint": "\"next week\" = tuần sau; \"this week\" cũng đúng."
         },
         {
           "num": 30,
-          "answer": "let"
+          "answer": "let",
+          "hint": "\"Please let me know\" = hãy cho mình biết nhé (let + tân ngữ + V)."
         }
       ]
     },

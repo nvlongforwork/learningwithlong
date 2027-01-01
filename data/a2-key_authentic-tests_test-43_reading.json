@@ -17,7 +17,10 @@
             "the sailing trip will be very short.",
             "Lucy has never sailed before."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It doesn’t matter that it’s your first time."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "Mrs Topson is offering to give singing lessons on Thursdays and Fridays.",
             "Mrs Topson would like to know who wants to have singing lessons."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Friday singing lessons (Room 3B) Please tell Mrs Topson by Thursday afternoon if interested."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,11 @@
             "Max and Jamie will have a maths class tomorrow.",
             "Max has found Jamie’s school book."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Hi Jamie, You left your maths book at my house yesterday.",
+            "I’ll bring it to school tomorrow and give it to you."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "If you belong to a sports club, check online for details about it.",
             "The sports clubs aren’t taking new members because they’re already full."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "To: Students From: Mr Thomas Anyone interested in becoming a member of an after-school sports club this term must complete an online form first."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "she’s left some food ready for Jack.",
             "she’ll be home at the usual time."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "You’ll find some pasta in the fridge."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,10 @@
             "is looking for writers.",
             "needs new readers."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "To: All students Subject: School magazine We need some articles for the school magazine."
+          ]
         }
       ]
     },
@@ -98,37 +117,67 @@
         {
           "num": 7,
           "question": "Who describes the view from where he was staying?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "From our room, we could see beautiful mountains and fields of flowers."
+          ]
         },
         {
           "num": 8,
           "question": "Who says he didn’t enjoy the journey from his home?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It was a long journey and the coach was crowded, so I was really glad when we finally arrived."
+          ]
         },
         {
           "num": 9,
           "question": "Who bought some gifts while he was on holiday?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There was an interesting shop in town where I found things to take back home for my friends."
+          ]
         },
         {
           "num": 10,
           "question": "Who describes feeling excited by some bad weather?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The next day it was raining so hard you almost couldn’t see the lake.",
+            "But I thought, ‘Fantastic, that’s perfect for catching fish.’ And it was true, because I caught five that day."
+          ]
         },
         {
           "num": 11,
           "question": "Who says he enjoyed learning a new activity during his holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The best thing was the horse riding.",
+            "It was my first time on a horse, but I had lessons every day and by the end of the holiday I was quite good."
+          ]
         },
         {
           "num": 12,
           "question": "Who went on holiday with friends as well as family?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Last summer, my family and another family we’re close to went by coach to Canada."
+          ]
         },
         {
           "num": 13,
           "question": "Who explains why he and his family chose to go to Canada?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "They said Canada is great for fishing so we could go there for our holiday to try it out."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "spending time in the sun",
             "meeting new people"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But the thing I really love is that I can see the sea from my apartment and listen to it while I’m lying in bed at night."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,12 @@
             "when he was travelling.",
             "when he was sleeping."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I did 150 concerts last year with Big Time, so I was on buses and planes a lot.",
+            "There wasn’t much to do on those journeys, except think about music.",
+            "When I arrived at the hotel late at night, I often had something in my head."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,10 @@
             "harder to do at home.",
             "easier when it is quiet."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I write every morning at home, because there’s less noise then, and I can think."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +238,11 @@
             "he has got new fans.",
             "his music is more adult."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Big Time did dance music, but I’m older now and so are my fans.",
+            "I want to do music that’s right for the age we are now."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +252,10 @@
             "He can see all his friends there.",
             "He feels less afraid before playing."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "However, my favourite is smaller concerts because I like chatting with fans before I start."
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "put",
             "added"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"One of the things that was added to them\" = một trong những thứ được thêm vào đồ uống (add sth to sth; bị động). \"made\" không hợp; \"put\" đi với \"in/into\"."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "begins",
             "starts"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"This is where the word … comes from\" = đây là nguồn gốc của từ \"cola\" (come from). \"begins\" và \"starts\" không đi với \"from\" như vậy."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "think",
             "decide"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"They prefer hot places\" = cây thích nơi nóng (prefer + N). \"think\" và \"decide\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "long",
             "large"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Cola trees can be 25 metres tall\" = cây cola có thể cao 25 mét (chiều cao của cây: tall). \"long\" và \"large\" không dùng như vậy."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "important",
             "advanced"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Kola nuts are very important in the countries of West Africa\" = hạt cola rất quan trọng ở các nước Tây Phi. \"wonderful\" và \"advanced\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "used",
             "got"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"where they are used in food and medicine\" = nơi chúng được dùng trong đồ ăn và thuốc (bị động: are used). \"done\" và \"got\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"a lot bigger than our old one\" = lớn hơn nhà cũ nhiều (so sánh hơn + than)."
         },
         {
           "num": 26,
-          "answer": "it"
+          "answer": "it",
+          "hint": "\"I really like it\" = mình rất thích nó (\"it\" thay cho ngôi nhà mới)."
         },
         {
           "num": 27,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"My bedroom is at the top\" = phòng mình ở tầng trên cùng (at the top)."
         },
         {
           "num": 28,
-          "answer": "when / after / before"
+          "answer": "when / after / before",
+          "hint": "\"build me a treehouse when my school holiday begins\" = làm cho mình một ngôi nhà trên cây khi kỳ nghỉ bắt đầu (when + hiện tại đơn để nói về tương lai); \"after\" và \"before\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "be"
+          "answer": "be",
+          "hint": "\"I hope I'll be able to make new friends\" = mình mong sẽ có bạn mới (will be able to)."
         },
         {
           "num": 30,
-          "answer": "do / did"
+          "answer": "do / did",
+          "hint": "\"Do you have any news?\" = bạn có tin gì mới không?"
         }
       ]
     },

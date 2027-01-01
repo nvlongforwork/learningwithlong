@@ -17,7 +17,11 @@
             "The show is on two days of the week.",
             "Right now, parents’ tickets are half price."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Half-price tickets for children!",
+            "Show Time: Saturday and Sunday 7pm"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "Jane and her friend are going on a school trip.",
             "The trip to the museum is after next week."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Jane, We’re going to the local museum next week.",
+            "Anyway, do you want to sit together?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,11 @@
             "Children can go to the zoo on their own.",
             "Only adults can visit the city zoo."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "City Zoo The City Zoo is open every day from 9am to 5pm.",
+            "Mondays: closed all day"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,10 @@
             "will arrive at their school at 11:05.",
             "will be at their school in 20 minutes."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "11:05 – Bus to the local school We are sorry to tell you that there will be a delay of twenty minutes on this bus today."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,10 @@
             "to suggest meeting Alice next Monday",
             "to ask Alice if he can ride her new bicycle"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Can I ride your new bike when you get it?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "There is special food for children.",
             "The waiter can have a free dessert."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Beach Restaurant Please ask your waiter for the children’s menu."
+          ]
         }
       ]
     },
@@ -98,37 +119,68 @@
         {
           "num": 7,
           "question": "Which person doesn’t have a bookshelf?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I have a lot of books and I now want to buy a wooden bookshelf."
+          ]
         },
         {
           "num": 8,
           "question": "Which person’s house has a garage too full for a car?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "There is a garage next door but there is no room to put a car in it.",
+            "This is because there is a washing machine and a second fridge."
+          ]
         },
         {
           "num": 9,
           "question": "Which person lives in the countryside?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I live in a small house in a small village with my uncle."
+          ]
         },
         {
           "num": 10,
           "question": "Which person has a room for visitors in his house?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The other bedrooms are smaller and belong to me, my brother and any guests we may have."
+          ]
         },
         {
           "num": 11,
           "question": "Which person has two fridges in his house?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The kitchen in my house is very big and there is a very big fridge.",
+            "This is because there is a washing machine and a second fridge."
+          ]
         },
         {
           "num": 12,
           "question": "Which person’s house has the biggest garage?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "There is a garage next to the house where my parents park both their cars."
+          ]
         },
         {
           "num": 13,
           "question": "Which person lives with the most people?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "My parents have the biggest room and it has a big, double bed.",
+            "The other bedrooms are smaller and belong to me, my brother and any guests we may have."
+          ]
         }
       ]
     },
@@ -148,7 +200,11 @@
             "there is too much plastic everywhere.",
             "plastic is now killing some people."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It is everywhere.",
+            "Plastic kills thousands of birds, fish and a nimals and the problem is getting worse and worse."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,10 @@
             "They spend too much time on the beach.",
             "They should not be allowed on the beaches."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Of course, this problem is much worse in the summer when tourists spend lots of time on the beach and, sadly, many of them are too lazy to take their rubbish home with them, or at least, put it in a rubbish bin."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +227,11 @@
             "They had an art competition on the beach.",
             "They found an unusual way to keep the beach clean."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I also read that people at one local beach in the Mediterranean decided to do something about this problem.",
+            "Instead of trying to put lots of ugly rubbish bags on the beach, they made a huge fish, bigger than a person, and put it on the beach."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +241,10 @@
             "beautiful and useful",
             "dirty and expensive"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "There is a big sign on the fish which says: ‘I am Goby the fish and I love eating rubbish!’ The fish is actually beautiful and looks like a piece of art but it has a very important reason for being on the beach."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +254,11 @@
             "to encourage people to make art for the beach",
             "to help stop people from leaving rubbish on the beach"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "This is a very clever way to make people keep the beaches clean and it looks good too.",
+            "So the question is, ‘Why isn’t there a Goby on every beach in the world?’"
+          ]
         }
       ]
     },
@@ -207,7 +277,8 @@
             "appliances",
             "accessories"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"modern appliances for our homes, like washing machines and ovens\" = thiết bị gia dụng hiện đại như máy giặt, lò nướng. \"programmes\" và \"accessories\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +287,8 @@
             "noisy",
             "busy"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"many of us have busy lives\" = nhiều người trong chúng ta có cuộc sống bận rộn. \"cool\" và \"noisy\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +297,8 @@
             "think",
             "collect"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"do we really need these?\" = chúng ta có thật sự cần những thứ này không? \"think\" và \"collect\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +307,8 @@
             "even",
             "still"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"They don't even have cars\" = họ thậm chí không có ô tô (even nhấn mạnh). \"also\" và \"still\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +317,8 @@
             "expensive",
             "easy"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Their lives are very simple\" = cuộc sống của họ rất giản dị. \"expensive\" không hợp; \"easy\" trái ý với \"a difficult life\" ở sau."
         },
         {
           "num": 24,
@@ -252,7 +327,8 @@
             "enjoy",
             "thank"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"want to enjoy yourself and go to parties\" = muốn vui chơi và đi dự tiệc (enjoy yourself = vui chơi thỏa thích). \"play\" và \"thank\" không đi với \"yourself\" theo nghĩa này."
         }
       ]
     },
@@ -270,27 +346,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "such"
+          "answer": "such",
+          "hint": "\"after such a long time\" = sau một thời gian dài như vậy (such a + tính từ + danh từ)."
         },
         {
           "num": 26,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"our walks in the countryside\" = những buổi đi dạo ở vùng quê (in the countryside)."
         },
         {
           "num": 27,
-          "answer": "taken"
+          "answer": "taken",
+          "hint": "\"I have taken some photos\" = mình đã chụp vài tấm ảnh (have + V3: take – took – taken)."
         },
         {
           "num": 28,
-          "answer": "going"
+          "answer": "going",
+          "hint": "\"I'm going on a trip to London\" = mình sắp đi London (go on a trip; hiện tại tiếp diễn cho kế hoạch)."
         },
         {
           "num": 29,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"I haven't seen him for a very long time\" = lâu lắm rồi mình chưa gặp chú (for + khoảng thời gian, với thì hiện tại hoàn thành)."
         },
         {
           "num": 30,
-          "answer": "there"
+          "answer": "there",
+          "hint": "\"I hope we can go there together\" = mình hy vọng chúng mình có thể cùng đến đó (\"there\" = London)."
         }
       ]
     },

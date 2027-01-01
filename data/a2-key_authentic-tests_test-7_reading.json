@@ -17,7 +17,10 @@
             "Children can only come into the zoo if they’re with an adult.",
             "If three children visit the zoo, only two of them must buy a ticket."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Rockerfeller Zoo Adults: £15.50 Children under 16: £11.75 Buy two child tickets to receive a third for free"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "how much the concert tickets cost",
             "how many tickets to buy for the concert"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Shall I get one for your brother too?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,11 @@
             "what to do if you have a lot of heavy things to carry.",
             "where to go if something dangerous takes place."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Auckland Station Too much luggage?",
+            "Take the lift."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "Anyone can order food from the children’s menu.",
             "Guests who are 13 or over can have adult meals."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "If adults want to order something from our children’s menu for under 13s, just ask!"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,11 @@
             "make some new friends.",
             "help people who have problems."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Talk to us any time.",
+            "We’re here to listen."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,10 @@
             "where it is happening",
             "which instrument is being played"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Today’s piano performance will take place at the later time of 2:15."
+          ]
         }
       ]
     },
@@ -98,37 +118,67 @@
         {
           "num": 7,
           "question": "Which beach is good for water sports?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There’s lots to do and see – it’s a perfect place to go wi ndsurfing, or you can just sit on the beach, have an ice cream or read."
+          ]
         },
         {
           "num": 8,
           "question": "Which beach was in a film?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "If you’ve seen the movie Another Camera, you might remember that beautiful beach.",
+            "Well, that was actually Golden Sands, which is one of the most popular beaches in Greece."
+          ]
         },
         {
           "num": 9,
           "question": "Which beach can you only get to by boat?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The only way to go there is by sea."
+          ]
         },
         {
           "num": 10,
           "question": "Which beach is near a very old building?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "And just behind the beach is a 700-year-old castle, which looks beautiful in the evening."
+          ]
         },
         {
           "num": 11,
           "question": "Which beach is a popular place to cook a meal?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Then local people come here to have a barbecue with family and friends."
+          ]
         },
         {
           "num": 12,
           "question": "Which beach is a great place to watch wild animals?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Most days, thousands of whales come very close to this beach in South Africa.",
+            "If you’re there, you’ll probably see them, which is fantastic."
+          ]
         },
         {
           "num": 13,
           "question": "Which beach do people take a lot of photographs of?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "A lot of people do that, and many photographers travel there for the amazing views of the coast."
+          ]
         }
       ]
     },
@@ -148,7 +198,12 @@
             "She didn’t like the boys at her school.",
             "The nearest school was too far from her home."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But one day, all the children were told that girls had to stop coming to class.",
+            "Now, school was only for boys, and all the girls had to stop go ing.",
+            "Malala thought this was not right."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,10 @@
             "She was brave to speak out.",
             "She worked hard at her English."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "People said it was dangerous, but she wasn’t afraid."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +226,13 @@
             "She is good at explaining her ideas.",
             "She did lots of important things while she was still a child."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "She didn’t just give a talk to the United Nations in New York aged 16.",
+            "She also wrote a book about her life (with the help of a British journalist) that year!",
+            "She also won the Nobel Prize when she was 17.",
+            "And she had all that success before she even became an adult!"
+          ]
         },
         {
           "num": 17,
@@ -178,7 +242,10 @@
             "became more interested in learning because of Malala.",
             "would like to do the same kind of work as Malala."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I wish I could do that, but I’m not strong enough."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +255,10 @@
             "Teachers have to work very hard.",
             "Schools need to have good equipment."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Education is the only solution.’"
+          ]
         }
       ]
     },
@@ -207,7 +277,8 @@
             "just",
             "exactly"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"especially single-use plastic\" = đặc biệt là nhựa dùng một lần. \"just\" và \"exactly\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +287,8 @@
             "even",
             "still"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"even in our wardrobes\" = thậm chí cả trong tủ quần áo (even nhấn mạnh điều bất ngờ). \"almost\" và \"still\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +297,8 @@
             "taken",
             "made"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"made from plastic\" = làm từ nhựa (be made from). \"done\" và \"taken\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +307,8 @@
             "put",
             "stay"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"things that keep you cool\" = những thứ giữ cho bạn mát (keep + người + tính từ). \"put\" không đi với tính từ; \"stay\" không có tân ngữ."
         },
         {
           "num": 23,
@@ -243,7 +317,8 @@
             "possible",
             "ready"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"it's now possible to use old plastic\" = giờ đây có thể dùng nhựa cũ (it's possible to V). \"available\" và \"ready\" không dùng với cấu trúc này."
         },
         {
           "num": 24,
@@ -252,7 +327,8 @@
             "question",
             "reason"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"The question is, will customers want to buy them?\" = câu hỏi là khách hàng có muốn mua không (sau đó là một câu hỏi). \"advice\" và \"reason\" không hợp."
         }
       ]
     },
@@ -270,27 +346,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "with"
+          "answer": "with",
+          "hint": "\"an appointment with the doctor\" = cuộc hẹn với bác sĩ (appointment with + người)."
         },
         {
           "num": 26,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"I need to leave school\" = em cần rời trường (need to + V)."
         },
         {
           "num": 27,
-          "answer": "from"
+          "answer": "from",
+          "hint": "\"ten minutes away from school\" = cách trường mười phút (away from)."
         },
         {
           "num": 28,
-          "answer": "much"
+          "answer": "much",
+          "hint": "\"Thank you very much\" = cảm ơn em rất nhiều."
         },
         {
           "num": 29,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"it is fine for you to leave early\" = em về sớm cũng được (it's fine for + người + to V)."
         },
         {
           "num": 30,
-          "answer": "without"
+          "answer": "without",
+          "hint": "\"without hurrying\" = mà không cần vội (without + V-ing)."
         }
       ]
     },

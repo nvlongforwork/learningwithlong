@@ -17,7 +17,11 @@
             "James is not feeling well.",
             "James will go to a concert with Andrew this Saturday."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From: James To: Andrew Hello Andrew I’m very sorry, I can’t go to the concert on Saturday.",
+            "I feel very sick."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "On Sundays the market cafe opens at 5am.",
             "Sunday is the only day that the market is closed."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We’re open every day except Sundays."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "You must not wear sunglasses inside the bank.",
             "You can’t get into the bank after 10am."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Western Bank Please take off your hats and sunglasses inside the bank."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "He is not in their class.",
             "He goes to another school."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "He goes to our school but he’s in the year above us."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,11 @@
             "is now on fire.",
             "is not at the same place."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "New Address The post office has moved to a new building in the city because of a fire.",
+            "Please go to 125, High Street."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,11 @@
             "at a department store",
             "at a grocery store"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Summer Sale All clothes are half-price.",
+            "The sale doesn’t include shoes."
+          ]
         }
       ]
     },
@@ -98,37 +119,68 @@
         {
           "num": 7,
           "question": "Which city can you go for a swim in?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "There is a very long beach."
+          ]
         },
         {
           "num": 8,
           "question": "Which city can’t you fly to?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Lester is a city which doesn’t have an airport."
+          ]
         },
         {
           "num": 9,
           "question": "Which city has a museum free for students?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Visitors to the city can learn about the country’s history at the museum next to the bus station.",
+            "Students don’t have to pay to get in."
+          ]
         },
         {
           "num": 10,
           "question": "Which city has a university outside of the centre?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The university is not in the city centre but there is a bus every ten minutes."
+          ]
         },
         {
           "num": 11,
           "question": "Which city has a very good bus service?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The university is not in the city centre but there is a bus every ten minutes."
+          ]
         },
         {
           "num": 12,
           "question": "Which city has poor transport to get to?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "It’s far from the capital city.",
+            "There is a railway station but there is only one train every hour to the capital.",
+            "The train takes four hours."
+          ]
         },
         {
           "num": 13,
           "question": "Which city has a castle you climb up to?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "There is also a big castle on top of the hill."
+          ]
         }
       ]
     },
@@ -148,7 +200,10 @@
             "by herself.",
             "with her husband."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Dekker went on a journey to sail on her own around the world."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,10 @@
             "She is the oldest person to sail round the world.",
             "She was the youngest person to sail to New Zealand."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "However, Laura completed her journey when she was 16 years old, which made her the youngest person to ever sail around the world on her own."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +226,10 @@
             "asked her parents for the money.",
             "went to work."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "At the age of 10 she bought her first boat from money that she earned by do ing all kinds of different jobs."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +239,10 @@
             "people in her country",
             "her husband"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "After many difficulties, because everybody in her country thought she was too young for something like that, she completed her trip around the world on her boat, Guppy, on January 21st in 2012."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +252,10 @@
             "How to sail a boat",
             "A wonderful sailing holiday"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "However, Laura completed her journey when she was 16 years old, which made her the youngest person to ever sail around the world on her own."
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "win",
             "earn"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"These players often earn a lot of money\" = những cầu thủ này thường kiếm được rất nhiều tiền (earn money). \"lend\" và \"win\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "hours",
             "months"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"you need to train for many hours every day\" = bạn phải tập luyện nhiều giờ mỗi ngày. \"times\" và \"months\" không hợp với \"every day\"."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "less",
             "worse"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"What is worse, a football player's career is very short\" = tệ hơn nữa, sự nghiệp cầu thủ rất ngắn (what is worse, cụm thường dùng). \"further\" và \"less\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "young",
             "old"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"when they are still young\" = khi họ còn trẻ. \"new\" và \"old\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "quite",
             "too"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"never well enough to make a lot of money\" = không bao giờ đủ giỏi để kiếm nhiều tiền (tính từ/trạng từ + enough + to V). \"quite\" và \"too\" không đứng sau \"well\" như vậy."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "stop",
             "finish"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"this does not stop many young boys wanting to become a famous football player\" = điều đó không ngăn được nhiều cậu bé mơ làm cầu thủ nổi tiếng (stop sb doing). \"end\" và \"finish\" không có cấu trúc này."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "come"
+          "answer": "come",
+          "hint": "\"Would you and Pete like to come to my party?\" = bạn và Pete có muốn đến dự tiệc không? (would like to + V)."
         },
         {
           "num": 26,
-          "answer": "if"
+          "answer": "if",
+          "hint": "\"if it doesn't rain\" = nếu trời không mưa (câu điều kiện với \"if\")."
         },
         {
           "num": 27,
-          "answer": "got"
+          "answer": "got",
+          "hint": "\"I've got a great view of the town\" = mình có tầm nhìn tuyệt đẹp ra thị trấn (have got = có)."
         },
         {
           "num": 28,
-          "answer": "every"
+          "answer": "every",
+          "hint": "\"I have to go to school almost every day\" = hầu như ngày nào mình cũng phải đi học (every + danh từ số ít)."
         },
         {
           "num": 29,
-          "answer": "she"
+          "answer": "she",
+          "hint": "\"My mum loves cooking, so she won't mind\" = mẹ mình thích nấu ăn nên sẽ không phiền đâu (\"she\" thay cho \"my mum\")."
         },
         {
           "num": 30,
-          "answer": "from"
+          "answer": "from",
+          "hint": "\"a five-minute walk away from the train station\" = cách ga tàu năm phút đi bộ (away from)."
         }
       ]
     },

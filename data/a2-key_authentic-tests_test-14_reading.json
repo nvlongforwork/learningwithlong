@@ -17,7 +17,10 @@
             "after 5 p.m. on a weekday.",
             "on Saturday at 1.30 p.m."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Lunch break: 1.00 p.m.–2.00 p.m."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,12 @@
             "Ellen can’t remember the name of a café.",
             "Ellen wants to meet May in a café."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "You know that great café we went to in town last month?",
+            "Can you remember where it is?",
+            "I know it’s near the museum but I’ve forgotten the street and the number."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,10 @@
             "Students can go to an after -school club this week if they don’t have an exam at the same time.",
             "After-school clubs will not take place this week because there will be exams in those rooms."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "After-school club This is to remind all students that there will be no clubs this week because there are exams in the rooms at that time."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,11 @@
             "You can see the bicycle if you call the number.",
             "Go to the back entrance of the school to see the bicycle, then call the number."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I can bring it at 4.00 on any school day to the back entrance of the school.",
+            "Just call me on 04456 3421 first."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,11 @@
             "tell Sarah if she can come to the café at 5.00",
             "ask Sally if she is going to see Sarah at 5.00"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Jane I’ve agreed to meet Sally at Meg’s café at 5.00.",
+            "Let me know if you can come too."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +86,10 @@
             "This competition is for people who like musicals.",
             "If you can sing and dance, you might get a main part in the school play."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "All are welcome ... but you must be able to sing and dance."
+          ]
         }
       ]
     },
@@ -98,37 +120,67 @@
         {
           "num": 7,
           "question": "Who comes from a big family?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I have three brothers and two sisters and we have to share a lot of things, including bedrooms and clothes, so we often get angry with each other."
+          ]
         },
         {
           "num": 8,
           "question": "Who has a long train journey to school?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I’m 14 and I live with my parents in a house which is a long way from the school.",
+            "I have to travel on a train every day with a group of children from the school."
+          ]
         },
         {
           "num": 9,
           "question": "Who has written a funny story?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "My story is about a birthday party which he planned for me and the funny things which happened there."
+          ]
         },
         {
           "num": 10,
           "question": "Who wrote about a meal with her family?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Last week, we had a big problem with the family meal on Sunday.",
+            "Finally, my mother said that we had to make the dinner oursel ves and, well, the story is about what happened next."
+          ]
         },
         {
           "num": 11,
           "question": "Who likes to read about rockets and the planets?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I love sports and stories about space travel, but he bought me a doll last year and a book about horses."
+          ]
         },
         {
           "num": 12,
           "question": "Whose story teaches us something about family life?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "We all learnt an important lesson."
+          ]
         },
         {
           "num": 13,
           "question": "Whose story is scary?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Something funny or interesting happens nearly every day, but I chose to write about a frightening thing which happened one day."
+          ]
         }
       ]
     },
@@ -148,7 +200,10 @@
             "Because she is an interesting person.",
             "Because she is part of his family."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I decided to write about my grandmother, Rose, because she is the most interesting person I know."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,10 @@
             "It was wonderful.",
             "It was going too fast."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "She was walking to the shop in the village when a sudden noise frightened her."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +226,11 @@
             "He got back into the car and started it.",
             "He touched different parts of the engine."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "He was looking at the engine, which had wires and pipes all over the place.",
+            "He kept touching different parts and then, after a few moments, he said, ‘Ah!"
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "She wanted to drive cars in the future.",
             "She wanted to own a car when she was older."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "As the car drove out of the village, my grandmother said to herself, ‘When I grow up, I’m going to work with cars.’ She finished school and went to college, where she studied mechanical engineering."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,10 @@
             "She improved engine design in several ways.",
             "She became a mechanic with a top car company."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "During that time, she was responsible for making several important improvem ents to car engine design."
+          ]
         }
       ]
     },
@@ -207,7 +275,8 @@
             "leave",
             "take"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"when you leave school\" = khi bạn ra trường (leave school). \"go\" và \"take\" không dùng như vậy."
         },
         {
           "num": 20,
@@ -216,7 +285,8 @@
             "can",
             "could"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Or you might want to teach\" = hoặc có thể bạn muốn dạy (might = có lẽ, nói về khả năng). \"can\" và \"could\" không diễn tả phỏng đoán tự nhiên ở đây."
         },
         {
           "num": 21,
@@ -225,7 +295,8 @@
             "receive",
             "become"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"pay you to become a better cook\" = trả tiền để bạn trở thành đầu bếp giỏi hơn (become + N). \"arrive\" và \"receive\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +305,8 @@
             "come",
             "get"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Children … come to Forest Summer Camp\" = trẻ em đến trại hè (come to + nơi chốn). \"bring\" và \"get\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +315,8 @@
             "say",
             "talk"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"we explain the history of each place\" = chúng tôi giải thích lịch sử từng nơi (explain + N). \"say\" và \"talk\" không đi với tân ngữ như vậy."
         },
         {
           "num": 24,
@@ -252,7 +325,8 @@
             "game",
             "team"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"playing in a team\" = chơi theo đội (in a team). \"group\" và \"game\" không dùng như vậy."
         }
       ]
     },
@@ -270,27 +344,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "in"
+          "answer": "in",
+          "hint": "\"here in Kenya\" = ở Kenya (in + quốc gia)."
         },
         {
           "num": 26,
-          "answer": "but"
+          "answer": "but",
+          "hint": "\"very hot but everything is exciting\" = rất nóng nhưng mọi thứ đều thú vị (\"but\" nối hai ý trái ngược)."
         },
         {
           "num": 27,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"we went to look for big cats\" = chúng mình đi tìm các loài mèo lớn (to V chỉ mục đích)."
         },
         {
           "num": 28,
-          "answer": "where"
+          "answer": "where",
+          "hint": "\"a lake where we saw a group of lions\" = một cái hồ nơi chúng mình thấy đàn sư tử (where thay cho nơi chốn)."
         },
         {
           "num": 29,
-          "answer": "some / them"
+          "answer": "some / them",
+          "hint": "\"I'll send some to you later\" = mình sẽ gửi bạn vài tấm sau (\"some\" = một vài tấm ảnh); \"them\" cũng đúng."
         },
         {
           "num": 30,
-          "answer": "which"
+          "answer": "which",
+          "hint": "\"Mount Kenya, which is the second highest mountain in Africa\" = núi Kenya, ngọn núi cao thứ hai châu Phi (which sau dấu phẩy thay cho vật)."
         }
       ]
     },

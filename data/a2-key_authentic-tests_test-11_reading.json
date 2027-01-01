@@ -17,7 +17,10 @@
             "how to save money on horse rides.",
             "when and how to pay for a horse ride."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Horse rides £60 for children and adults Pay £20 now to book your ride online Pay the other £40 in cash on the day"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "Leo can go to Jack’s before noon if he likes.",
             "Jack’s mother wants to know what time Leo is coming."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Leo, I know I told you to come to my flat at noon, but mum says you’re welcome to come before."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,12 @@
             "people who want to understand their friends.",
             "people who like reading before they go to sleep."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I couldn’t stop reading this.",
+            "Don’t open this book!",
+            "Especially after dark!"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "to ask parents for information",
             "to let parents know about a school trip"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From: Ms Hansworth To: Parents Like I explained at the meeting, let us know if there’s anything your child can’t eat before the school skiing trip."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "Cakes are cheaper than usual today.",
             "You get a free drink if you buy some cake."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Order a slice of cake to receive a drink at no extra cost."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,11 @@
             "to say that some information is wrong",
             "to ask them to do their maths homework"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From: Mr Rosebush To: maths students It says on the answer sheet that question 7 is 125 cm.",
+            "It should say 125 km."
+          ]
         }
       ]
     },
@@ -98,37 +119,68 @@
         {
           "num": 7,
           "question": "Which person feels good when they win?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "And when I get first prize in a match, it’s such an amazing feeling!"
+          ]
         },
         {
           "num": 8,
           "question": "Which person doesn’t mind losing a game?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Our team are really good, but sometimes in a match the other team wins because they’re better than us on the day.",
+            "And that’s OK – I certainly don’t feel bad about it."
+          ]
         },
         {
           "num": 9,
           "question": "Which person is thinking about starting a new sport?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Some of them play tennis, so maybe I’ll try that with them one day, too."
+          ]
         },
         {
           "num": 10,
           "question": "Which person says which sport they like most?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "But hockey’s still my favourite sport."
+          ]
         },
         {
           "num": 11,
           "question": "Which person talks about a sport makes them move quickly?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The thing I love about it is that it’s fast.",
+            "When the other player hits, you’ve only got less than quarter of a second to decide what to do."
+          ]
         },
         {
           "num": 12,
           "question": "Which person explains that doing one sport helped them start another?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "One day, a friend in my team told me that if I can hit a hockey ball, I can also hit a cricket ball.",
+            "So I tried it, and I loved it."
+          ]
         },
         {
           "num": 13,
           "question": "Which person describes how the sport has stopped them feeling unhappy?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Before, I sometimes felt a bit sad and worried, but that never happens now."
+          ]
         }
       ]
     },
@@ -148,7 +200,11 @@
             "to show that learning music can be fun",
             "to make people’s journeys more pleasant"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "After all, travelling the same way every day isn’t just expensive– it can be boring too!",
+            "It’s much more fun if you can hear or play music for free while you wait."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,11 @@
             "He sometimes plays pianos at train stations.",
             "Putting pianos in station was his idea."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "One, at London’s St Pancras Station is from the famous musician Elton John, with a sign that says, ‘Enjoy this piano.",
+            "It’s a gift.’ These pianos have been very popular."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +228,10 @@
             "has visited stations to play the piano there.",
             "is often invited to play the piano at different stations."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Musician Danny Kantell says ‘I have been to every station where there’s a piano to play,’ he says."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +241,10 @@
             "It was a big surprise that he won.",
             "It made him want to start playing the piano."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Although he didn’t win (or expect to), he said that life has never been the same since the competition."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +254,10 @@
             "will probably sell lots of albums.",
             "uses the piano to show how she is feeling."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It’s all about making the piano sound sad, happy or excited when she is."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "matter",
             "bother"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"it doesn't matter how young you are\" = bạn bao nhiêu tuổi không quan trọng (it doesn't matter + how/what …). \"happen\" và \"bother\" không dùng như vậy."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "have",
             "make"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"I had to do something about it\" = tôi phải làm gì đó để giải quyết (do something about sth). \"have\" và \"make\" không đi với \"something about\"."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "discussed",
             "invited"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"this is what I decided\" = đây là điều tôi đã quyết định. \"discussed\" và \"invited\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "harder",
             "quicker"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"My idea made me try harder\" = ý tưởng khiến tôi cố gắng hơn (try harder). \"further\" và \"quicker\" không đi với \"try\"."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "member",
             "team"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"the other players in my team\" = các cầu thủ khác trong đội của tôi (team dùng cho đội thể thao). \"group\" không dùng cho đội bóng; \"member\" sai nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "last",
             "late"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"over the last two years\" = trong hai năm qua (the last + khoảng thời gian). \"final\" và \"late\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"Mr Billet was telling us about our homework\" = thầy Billet đang nói với chúng mình về bài tập (tell sb about sth)."
         },
         {
           "num": 26,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"I forgot to write it in my notebook\" = mình quên ghi vào vở (forget to V = quên làm việc gì)."
         },
         {
           "num": 27,
-          "answer": "what"
+          "answer": "what",
+          "hint": "\"I can't remember what to do for homework\" = mình không nhớ bài tập phải làm gì (what to V)."
         },
         {
           "num": 28,
-          "answer": "are"
+          "answer": "are",
+          "hint": "\"how the batteries … are usually made\" = pin thường được làm như thế nào (bị động: are + V3, vì \"batteries\" số nhiều)."
         },
         {
           "num": 29,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"At the end of the film\" = ở cuối phim (at the end of)."
         },
         {
           "num": 30,
-          "answer": "many"
+          "answer": "many",
+          "hint": "\"answer as many questions as we can\" = trả lời càng nhiều câu càng tốt (as many + danh từ số nhiều + as)."
         }
       ]
     },

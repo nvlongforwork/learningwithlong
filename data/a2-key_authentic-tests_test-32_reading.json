@@ -17,7 +17,11 @@
             "You must clean the beach before you leave.",
             "You aren’t allowed to use plastic on the beach."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Please do not leave dirty dishes, plastic bottles or paper on the beach.",
+            "Place all your rubbish in the rubbish bins when you leave."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "Students don’t need to pay anything to come to the concert.",
             "Next Saturday’s concert is not an important music event in this town."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Free entrance for schoolchildren ."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "to tell Tim her news",
             "to ask Tim about his new school"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Please tell me if you like your new school.",
+            "Have you made any friends?"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "John Preston teaches Maths only to excellent students.",
             "You can’t have a lesson with John Preston at the weekend."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Only on weekdays after 5 p.m."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "go to the pool party by train.",
             "go to the pool party in Pedro’s car."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "To: Pedro From: Emily Hi Pedro, Shall we go to the pool party?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,10 @@
             "You don’t need to pay extra money to eat at the party.",
             "Wednesday is the only day you can give your name to Mr Brown."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Included in entrance: food and drinks Interested?"
+          ]
         }
       ]
     },
@@ -98,37 +118,66 @@
         {
           "num": 7,
           "question": "Who likes places with a lot of history?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Jane loves going on holiday to places which have a lot of old buildings.",
+            "She especially likes looking around old castles and learning about how people lived hundreds of years ago."
+          ]
         },
         {
           "num": 8,
           "question": "Who likes to do things that are not very safe?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Every time she goes on holiday, she likes doing some very dangerous activities."
+          ]
         },
         {
           "num": 9,
           "question": "Who likes to eat a little in the middle of the day?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "At lunchtime she only has a sandwich and some orange juice."
+          ]
         },
         {
           "num": 10,
           "question": "Who doesn’t like to eat at fast food restaurants?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "She hates eating burgers and other unhealthy snacks."
+          ]
         },
         {
           "num": 11,
           "question": "Who travels with other people on holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "She usually travels with her friends, so she spends most of her day talking to them."
+          ]
         },
         {
           "num": 12,
           "question": "Who had a problem when she was on holiday?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "She tries to be careful but once she ended her holiday in hospital and was taken home in an ambulance."
+          ]
         },
         {
           "num": 13,
           "question": "Who likes to sleep a lot on holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "She likes to go to bed early in the evening and wake up late in the morning."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "his parents hadn’t bought him a computer.",
             "his mum had asked him to do so."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "My parents didn’t let me have a computer so I used to go to my cousin’s house and play games on his computer when his mum and dad were at work."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,10 @@
             "not to waste his time playing games",
             "to ask his parents to buy him a computer"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "My cousin Freddie showed me how to play games that older children usually play and he said that I was much better than most of his friends who were three years older than me."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +223,10 @@
             "He didn’t want to go to his cousin’s house anymore.",
             "He understood what job he wanted to do in the future."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "From that time, I knew that making games was all I would ever want to do."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +236,10 @@
             "Freddie’s parents.",
             "his cousin."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Then one evening it was parents’ day at my school and my computer teacher told them that I had a brilliant future making computer games."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +249,11 @@
             "continue to earn money making games",
             "study computers at university"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Now I am 20 and I enjoy student life.",
+            "I have already sold one game to a small computer company but I don’t have much time to make games now because I have a lot of exams soon."
+          ]
         }
       ]
     },
@@ -207,7 +272,8 @@
             "field",
             "flat"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"is part of the Science Museum Group\" = là một phần của nhóm Bảo tàng Khoa học (part of). \"field\" và \"flat\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +282,8 @@
             "discusses",
             "tells"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"The museum tells the story of rail transport\" = bảo tàng kể câu chuyện về ngành đường sắt (tell a story). \"says\" và \"discusses\" không đi với \"story\"."
         },
         {
           "num": 21,
@@ -225,7 +292,8 @@
             "owns",
             "includes"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"a big collection that includes furniture\" = bộ sưu tập lớn gồm cả đồ nội thất (include = bao gồm). \"saves\" và \"owns\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +302,8 @@
             "space",
             "circus"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"a space especially for children\" = một không gian dành riêng cho trẻ em. \"box\" và \"circus\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +312,8 @@
             "against",
             "to"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"learn about railways through play\" = học về đường sắt thông qua trò chơi (through = thông qua). \"against\" và \"to\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +322,8 @@
             "visit",
             "arrive"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"thousands of people visit it every year\" = mỗi năm hàng nghìn người đến tham quan (visit + nơi chốn). \"go\" và \"arrive\" phải có giới từ."
         }
       ]
     },
@@ -270,27 +341,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "me"
+          "answer": "me",
+          "hint": "\"My music teacher told me this morning\" = sáng nay thầy dạy nhạc báo cho mình (tell + người)."
         },
         {
           "num": 26,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"It has the best music course in the country\" = trường có khóa nhạc tốt nhất cả nước (the + so sánh nhất)."
         },
         {
           "num": 27,
-          "answer": "your"
+          "answer": "your",
+          "hint": "\"tell me all your news\" = kể cho mình mọi tin của bạn nhé (your = của bạn)."
         },
         {
           "num": 28,
-          "answer": "what"
+          "answer": "what",
+          "hint": "\"you'll never guess what happened\" = bạn không đoán được chuyện gì đã xảy ra đâu (what + mệnh đề)."
         },
         {
           "num": 29,
-          "answer": "got"
+          "answer": "got",
+          "hint": "\"I got an A in maths\" = mình được điểm A môn toán (get – got: đạt điểm)."
         },
         {
           "num": 30,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"I can work as an engineer\" = mình có thể làm kỹ sư (work as + nghề nghiệp)."
         }
       ]
     },

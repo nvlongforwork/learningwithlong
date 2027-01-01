@@ -17,7 +17,11 @@
             "Two people can join for the price of one.",
             "New members will pay nothing for a month."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Greenfields Sports Club Half-price when you join with a friend!",
+            "Offer available January only."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "to ask Holly if she has found his textbook",
             "to ask Holly to lend him a textbook"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Can I borrow yours so I can do the homework?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "tidy his bedroom",
             "change his clothes"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Tom, Make sure you’ve put your homework in your school bag – and pick up those clothes from your bedroom floor before I get home."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "Some kinds of food won’t be available for part of next week.",
             "Students are asked to bring sandwiches to school next week."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Monday / Tuesday next week – no hot food"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "to ask Hannah why she didn’t go to the tennis club",
             "to give Hannah new information about the competition"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "To: Hannah From: Kate You missed tennis club today, and the day of the competition has changed to Monday."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,10 @@
             "Students who don’t have a computer can get their timetable this week.",
             "Go to the school office next week for information about printing your timetable."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Timetables for next term will be ready to collect from the school office next week, or you can print them from the website from tomorrow."
+          ]
         }
       ]
     },
@@ -98,37 +117,66 @@
         {
           "num": 7,
           "question": "Who says his family will have another adventure holiday in the future?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "We’re planning to book with this company again next year."
+          ]
         },
         {
           "num": 8,
           "question": "Who says he got better at one of the sports he did on holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It wasn’t as difficult as it looked, and during the week I really improved."
+          ]
         },
         {
           "num": 9,
           "question": "Who says that his parents made some new friends on holiday?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Mum and Dad met some really nice people, and I loved doing all the sports."
+          ]
         },
         {
           "num": 10,
           "question": "Who preferred the second week of his holiday to the first?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Then we moved to a different hotel near a beach for the second week, where we learned to do lots of water sports.",
+            "That was my favourite part of the holiday."
+          ]
         },
         {
           "num": 11,
           "question": "Who says there were too many people at the hotel where he stayed?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "It was really crowded and it was hard to get a seat in the dining room."
+          ]
         },
         {
           "num": 12,
           "question": "Who says he was worried about going on an adventure holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "My parents booked this adventure holiday, and to begin with I thought it sounded a bit scary."
+          ]
         },
         {
           "num": 13,
           "question": "Who gave his parents the idea of going on an adventure holiday?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I found the website for this company and showed my parents."
+          ]
         }
       ]
     },
@@ -148,7 +196,10 @@
             "He never went anywhere by car.",
             "His favourite place was the beach."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "On small islands, everybody knows everybody, so I always had someone to be with."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +209,10 @@
             "The lessons are very long.",
             "There are not many students."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "There are only three in my class, so we each get lots of time with the teacher."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +222,10 @@
             "look for a different place to live.",
             "make new friends in other places."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I felt that there wasn’t enough for me to do."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +235,10 @@
             "He didn’t enjoy helping his father to fish.",
             "He has always preferred farming to fishing."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’ve been fishing with Dad sometimes, but I always feel sick o n a boat, so I might prefer farming."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +248,12 @@
             "describing the good and the bad things about living on an island",
             "giving advice to people who might want to move to an island"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "When I was a child, life was great.",
+            "I had some difficult times when I first became a teenager.",
+            "Unfortunately, there aren’t many jobs for young people."
+          ]
         }
       ]
     },
@@ -207,7 +272,8 @@
             "decided",
             "preferred"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"he decided he didn't want to stop working with children\" = ông quyết định không muốn thôi làm việc với trẻ em (decide + mệnh đề). \"planned\" và \"preferred\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +282,8 @@
             "bought",
             "spent"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"he bought an old three-wheeled motorbike\" = ông mua một chiếc xe máy ba bánh cũ. \"paid\" phải có \"for\"; \"spent\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +292,8 @@
             "carried",
             "collected"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"he filled it with more than 700 books\" = ông chất vào đó hơn 700 cuốn sách (fill sth with sth). \"carried\" và \"collected\" không đi với \"with\" như vậy."
         },
         {
           "num": 22,
@@ -234,7 +302,8 @@
             "far",
             "long"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"The whole trip is more than 500 kilometres long\" = cả chuyến đi dài hơn 500 km (số + long). \"large\" và \"far\" không đứng sau số km như vậy."
         },
         {
           "num": 23,
@@ -243,7 +312,8 @@
             "puts",
             "sends"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"he plays loud music\" = ông bật nhạc thật to (play music). \"puts\" và \"sends\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +322,8 @@
             "lends",
             "belongs"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Antonio lends children hundreds of books every week\" = mỗi tuần Antonio cho trẻ em mượn hàng trăm cuốn sách (lend sb sth = cho ai mượn). \"borrows\" = đi mượn; \"belongs\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +341,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "there"
+          "answer": "there",
+          "hint": "\"there is a beautiful beach not far away\" = có một bãi biển đẹp gần đó (there is + danh từ số ít)."
         },
         {
           "num": 26,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"much warmer than it is at home\" = ấm hơn nhiều so với ở nhà (so sánh hơn + than)."
         },
         {
           "num": 27,
-          "answer": "It"
+          "answer": "It",
+          "hint": "\"It rained yesterday\" = hôm qua trời mưa (\"it\" khi nói về thời tiết)."
         },
         {
           "num": 28,
-          "answer": "lot / load"
+          "answer": "lot / load",
+          "hint": "\"The day was a lot of fun\" = hôm đó rất vui (a lot of fun); \"a load of fun\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"We're planning to do some shopping\" = chúng mình định đi mua sắm (plan to V)."
         },
         {
           "num": 30,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"at the weekend\" = vào cuối tuần."
         }
       ]
     },

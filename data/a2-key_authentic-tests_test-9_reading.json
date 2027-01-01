@@ -17,7 +17,11 @@
             "are interested in trying something new.",
             "have experience of playing computer chess."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Bored with computer games?Looking for a different hobby?",
+            "Join us at chess club!"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "to ask if Zoe can collect something from the gym",
             "to check if Zoe has remembered to bring the right sports kit"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Zoe Have you got an extra T -shirt I can borrow for gym class?",
+            "I’ve forgotten mine and it’s too late to go back home."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,11 @@
             "The visitor centre wants more people to give food to the ducks.",
             "Visitors must be careful about the kind of food they give to the ducks."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "BREAD ISN’T GOOD FOR DUCKS!",
+            "Bird food available at visitor centre £1 per bag"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,10 @@
             "It’s a shame you missed the last match, but I’m glad you’re feeling better.",
             "You must contact me if your health doesn’t improve over the next few days."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "If you aren’t able to play in the big match next week, let me know soon."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,11 @@
             "to tell her his plans for getting home",
             "to find out if she can give him a lift"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Mum The 4 p.m. bus is delayed and won’t arrive for another hour.",
+            "If I can’t get a lift with anyone, I’ll walk home."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +86,10 @@
             "If you’ve got a place on the trip, you need to pay today.",
             "Students who have paid for the trip should come to a meeting at 3 p.m."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From: Mrs Brown To: All students Subject: Theatre trip Anyone who’s already on the list for this trip but hasn’t paid, please give me £15.00 by 3 p.m."
+          ]
         }
       ]
     },
@@ -98,37 +120,68 @@
         {
           "num": 7,
           "question": "Who says he’s pleased about how quickly he improved?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "But I worked hard and after just six months I was able to speak and write the language quite well, which I’m really happy about."
+          ]
         },
         {
           "num": 8,
           "question": "Who is learning a foreign language without a teacher?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I’ve downloaded a new app with exercises in Thai, and I can’t wait to use it each morning because it’s so much fun."
+          ]
         },
         {
           "num": 9,
           "question": "Who needs to know a foreign language for the career he wants?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "At the moment , I’m learning Arabic because I’d like to be a journalist one day, and being able to speak other languages is important for this job."
+          ]
         },
         {
           "num": 10,
           "question": "Who says he remembers all the new words he learns in his language lessons?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I think that’s why I never forget any of the vocabulary she teaches us."
+          ]
         },
         {
           "num": 11,
           "question": "Who is practising a language so he can have conversations with friends?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I’m still studying the language so I can continue to chat with my Thai classmates now I’m back in my home country."
+          ]
         },
         {
           "num": 12,
           "question": "Who is studying a foreign language for family reasons?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "My mum comes from Russiaand her parents still live there.",
+            "We often stay with them during the school holidays, but unfortunately I didn’t learn Russian when I was little so talking to them has always been hard.",
+            "After our last trip I decided it was time for me to learn the language and I found a course at my local college – we work hard but the teacher makes us laugh."
+          ]
         },
         {
           "num": 13,
           "question": "Who says he has lots of experience learning new languages?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I’ve lived in lots of different countries because of my dad’s career, so I’ve had to learn several different languages.",
+            "I seem to learn them quite easily."
+          ]
         }
       ]
     },
@@ -148,7 +201,10 @@
             "They don’t have a summer holiday every year.",
             "They have careers in the film business."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "My mum and dad are journalists and sometimes work there, so they know the city really well."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,10 @@
             "She was pleased she visited it more than once.",
             "She liked being able to see it from her hotel room."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "We walked along it every day, and I’m glad about that, as there were so many names to read!"
+          ]
         },
         {
           "num": 16,
@@ -168,7 +227,10 @@
             "meeting some famous actors",
             "seeing where films were made"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The rides were good, but visiting the places where movies such as Jurassic Park were made was my favourite part of the tour."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "The guide was a bit boring.",
             "The homes were quite hard to see."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Actually, most of the homes were a really long way from the road or behind trees or gates, which is a pity."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "the number of people at the film",
             "the fact that people sang during the film"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The Sound of Musicis my dad’s favourite film so I know the story and songs quite well, but I couldn’t believe 17,500 other people wanted to watch it too.",
+            "I had no idea it was so popular!"
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "moved",
             "got"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"the family moved to Hannibal\" = gia đình chuyển đến Hannibal (move to + nơi chốn). \"left\" không đi với \"to\"; \"got\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "took",
             "used"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"spent most of his free time chatting\" = dành phần lớn thời gian rảnh để trò chuyện (spend + thời gian + V-ing). \"took\" và \"used\" không dùng với V-ing như vậy."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "said",
             "told"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"the stories they told\" = những câu chuyện họ kể (tell a story). \"spoke\" và \"said\" không đi với \"stories\"."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "start",
             "begin"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"to become a river boat captain\" = trở thành thuyền trưởng (become + nghề nghiệp). \"start\" và \"begin\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "hard",
             "right"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"He studied hard\" = ông học chăm chỉ (hard = chăm chỉ). \"long\" và \"right\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "famous",
             "known"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Twain's most famous book\" = cuốn sách nổi tiếng nhất của Twain (the most famous). \"excellent\" không đi với \"most\" như vậy; \"known\" phải là \"well-known\"."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "the"
+          "answer": "the",
+          "hint": "\"the latest computer game\" = trò chơi máy tính mới nhất (the + so sánh nhất)."
         },
         {
           "num": 26,
-          "answer": "it / This"
+          "answer": "it / This",
+          "hint": "\"It is very easy to play\" = trò này rất dễ chơi (It thay cho MathsFun)."
         },
         {
           "num": 27,
-          "answer": "There"
+          "answer": "There",
+          "hint": "\"There are two reasons\" = có hai lý do (there are + danh từ số nhiều)."
         },
         {
           "num": 28,
-          "answer": "with / against"
+          "answer": "with / against",
+          "hint": "\"play alone or with friends\" = chơi một mình hoặc với bạn bè; \"against friends\" (đấu với bạn) cũng đúng."
         },
         {
           "num": 29,
-          "answer": "ago / back"
+          "answer": "ago / back",
+          "hint": "\"A month ago\" = một tháng trước (khoảng thời gian + ago)."
         },
         {
           "num": 30,
-          "answer": "If"
+          "answer": "If",
+          "hint": "\"If you want to improve too\" = nếu bạn cũng muốn tiến bộ (câu điều kiện với \"if\")."
         }
       ]
     },

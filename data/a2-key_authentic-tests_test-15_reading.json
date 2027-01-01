@@ -17,7 +17,11 @@
             "There is a problem with the heating in Room C31.",
             "The Science Club is at a different time this afternoon but in the same room."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Science Club The club meeting this afternoon will not be in the Science Room because the heating will not turn on.",
+            "Come to Room C31 instead at the normal time."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,12 @@
             "call the school office and tell them about Emily",
             "call Emily and give her the school office telephone number"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Morning Lily I’ve forgotten the number of the school office.",
+            "I have to call to tell them I’m going to be late.",
+            "Can you text it to me?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +46,10 @@
             "nearly everything is 10% cheaper for one day.",
             "you can get 10% off from Friday."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "For one day only: Everything = 10% off [except children’s clothes] In this shop,"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,10 @@
             "which exercise numbers to do.",
             "when they must hand in the Maths homework."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Is it Exercises 1–5 on page 15 or page 18?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,10 @@
             "The game set includes two different games.",
             "You must play Football Manager before you can play World Cup."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Everything you need to play Football Manager AND World Cup!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,11 @@
             "The school band needs players of particular instruments who are quite good.",
             "You don’t have to play your instrument in the hall at lunchtime."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "If you can play the violin or the guitar, come to the main hall at lunchtime today.",
+            "We are looking for someone who can play well."
+          ]
         }
       ]
     },
@@ -98,37 +120,70 @@
         {
           "num": 7,
           "question": "Who uses lots of pieces of paper?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I write each area which will be in the test on a different piece of paper.",
+            "Then I put the pieces of paper up a ll around my bedroom and, every time I look at a word, I try to remember all the important points."
+          ]
         },
         {
           "num": 8,
           "question": "Who uses important words to remember things?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Then I get a big piece of paper and I write the most important word or phrase, like Geography, in the middle, and I draw a bubble around it.",
+            "When I’m doing the test, I get pictures in my head of all the main words in bubbles, and that helps me to remember the important facts."
+          ]
         },
         {
           "num": 9,
           "question": "Who uses colour to remember things?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Then I write all the things which are connec ted to that point around it in different colours in bubbles – mountains, rivers, weather.",
+            "And then I write the important facts for each thing around each bubble – again, I use different colours."
+          ]
         },
         {
           "num": 10,
           "question": "Who uses sound to remember things?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I find that music helps me remember things."
+          ]
         },
         {
           "num": 11,
           "question": "Whose bedroom is important in preparing for a test?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Then I put the pieces of paper up a ll around my bedroom and, every time I look at a word, I try to remember all the important points.",
+            "Then, in the test, I walk round my bedroom in my head to find a piece of information."
+          ]
         },
         {
           "num": 12,
           "question": "Who doesn’t use paper in preparing for a test?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "In the test room, I play them in my head."
+          ]
         },
         {
           "num": 13,
           "question": "Whose way of preparing doesn’t always work?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Sometimes!",
+            "It’s not a perfect way of preparing."
+          ]
         }
       ]
     },
@@ -148,7 +203,10 @@
             "Maybe because she was a tall girl at 4.",
             "Because she was good at acting."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "‘The plays were only for parents, and I couldn’t act well then,’ she told me, ‘but for some reason, the teacher always chose me for the main part.’ It seems that she was tall for her age, so perhaps that was why she was chosen."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +216,10 @@
             "He was looking for a young child to star in his play.",
             "His child was at the same school."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Most of the people who came to watch were parents, and one of those parents was called Mike Brown."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +229,10 @@
             "singing lessons",
             "dancing lessons"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "He thought that Clare was a perfect actor and dancer but, for his show, he needed someone who could sing, so Mike paid for lessons."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +242,10 @@
             "She didn’t act very well.",
             "She forgot her words."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "‘I wasn’t very good in that first play in London,’ she said, ‘ but I remembered all my words, and I sang my songs quite well.’ The people in the theatre loved her, and someone wrote a very nice piece about her in the newspaper the next day."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +255,10 @@
             "Because she has to act during the school holidays.",
             "Because she has to study for exams."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It is a little easier in the school holidays, but it will be very hard next year because I have important exams.’ Perhaps Clare’s life is going to become more difficult."
+          ]
         }
       ]
     },
@@ -207,7 +277,8 @@
             "hear",
             "see"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"came to watch the boys and girls\" = đến xem các em thi đấu (watch = xem một hoạt động). \"hear\" và \"see\" không tự nhiên với sự kiện thể thao như vậy."
         },
         {
           "num": 20,
@@ -216,7 +287,8 @@
             "explained",
             "said"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"explained the programme for the day\" = giới thiệu chương trình trong ngày (explain + N). \"told\" phải có người nghe; \"said\" không đi với \"the programme\"."
         },
         {
           "num": 21,
@@ -225,7 +297,8 @@
             "field",
             "land"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"the sports field\" = sân thể thao (cụm cố định). \"place\" và \"land\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +307,8 @@
             "came",
             "gave"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"points … which went to their teams\" = điểm được cộng cho đội của họ (go to = thuộc về). \"came\" và \"gave\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +317,8 @@
             "became",
             "received"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"received a cup from the headteacher\" = nhận cúp từ cô hiệu trưởng. \"had\" và \"became\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +327,8 @@
             "make",
             "follow"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"they didn't follow the rules\" = họ không theo đúng luật (follow the rules, cụm cố định). \"do\" và \"make\" không dùng."
         }
       ]
     },
@@ -270,27 +346,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "could"
+          "answer": "could",
+          "hint": "\"my parents said I could invite one person\" = bố mẹ nói mình được mời một người (could: quá khứ của can, xin phép)."
         },
         {
           "num": 26,
-          "answer": "which"
+          "answer": "which",
+          "hint": "\"next Saturday, which is the 8th\" = thứ Bảy tới, tức là ngày mùng 8 (which thay cho cụm thời gian phía trước)."
         },
         {
           "num": 27,
-          "answer": "because"
+          "answer": "because",
+          "hint": "\"You needn't bring a present because she'll get hundreds\" = bạn không cần mang quà vì em ấy sẽ nhận rất nhiều (\"because\" chỉ lý do)."
         },
         {
           "num": 28,
-          "answer": "garden / yard"
+          "answer": "garden / yard",
+          "hint": "\"we will have it in the garden\" = tiệc sẽ tổ chức ngoài vườn; \"yard\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "if"
+          "answer": "if",
+          "hint": "\"even if it's raining\" = ngay cả khi trời mưa (even if)."
         },
         {
           "num": 30,
-          "answer": "able"
+          "answer": "able",
+          "hint": "\"if you'll be able to come\" = bạn có đến được không (be able to + V)."
         }
       ]
     },

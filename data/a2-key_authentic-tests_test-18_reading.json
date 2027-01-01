@@ -17,7 +17,10 @@
             "students must wait until 4.00 for their bus.",
             "students who want to go home at 2.30 must bring a letter from their parents."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Bring a letter from your parents if you want to go home at that time, or wait for the buses at 4.00 in the normal way."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "call Holly and tell her the name of the website",
             "send Holly an email with the name as a link"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Email the link so I can just click it."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "on westschool@gmail.com",
             "on either of the addresses"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The address westschool@gmail.com will be closed down on 25th February."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,11 @@
             "information about the film Space Team.",
             "information about the ABC Cinema."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Hi Harry, What shall we do after school?",
+            "I wanted to see Space Team but it isn’t on at the ABC Cinema until next week."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "Lily is 12. She has never been on a skateboard.",
             "Julia is just starting to skateboard. She is 10."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Skateboard for sale Beginner’s board, 18 cms wide Perfect for 9–12-year-old!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,11 @@
             "to send home children who are ill.",
             "to stop children who are ill coming to school."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Please do not send your child to school if you think they might be ill.",
+            "Just email the school office to let us know that your child will be away."
+          ]
         }
       ]
     },
@@ -98,37 +118,66 @@
         {
           "num": 7,
           "question": "Who gets up at the normal time on Saturday?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I have a paper round to get pocket money, and the newspapers come out on Saturday as well as every weekday, so I can’t stay in bed later."
+          ]
         },
         {
           "num": 8,
           "question": "Who has a cooked breakfast?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "My mother cooks something for me, like boiled eggs or bacon."
+          ]
         },
         {
           "num": 9,
           "question": "Who eats lunch with his parents?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I work in the shop all morning, then we shut the shop for an hour and go upstairs to have lunch."
+          ]
         },
         {
           "num": 10,
           "question": "Who goes to the school on Saturday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I’m in our football team, so I need to get to the school playing field by 2.00 and it’s quite a long way from my house."
+          ]
         },
         {
           "num": 11,
           "question": "Who doesn’t work on Saturday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I try to do my school work for Monday on Saturday morning, but if one of my friends is doing something interesting, I may go and see him.On Saturday afternoon, I make some sandwiches for lunch then I leave home.",
+            "I’m in our football team, so I need to get to the school playing field by 2.00 and it’s quite a long way from my house."
+          ]
         },
         {
           "num": 12,
           "question": "Who never plays football on Saturday?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "After my job, I’m quite tired – there are a lot of hills on my paper round, so I lie on the sofa and watch television if there’s a baseball game on, but I read instead if they show a football game."
+          ]
         },
         {
           "num": 13,
           "question": "Who sometimes goes to a restaurant for dinner?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "In the evening, we usually have a family meal, either at home or we go to a fast food place."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "Because the man was an astronaut.",
             "Because the man was stepping onto the Moon."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It was amazing because the door was on a small spaceship, the man was an astronaut and the ground was the Moon."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,10 @@
             "It was about halfway to the Moon.",
             "It was very close to the Moon."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Another astronaut, Buzz Aldrin, waited in the small spaceship while the third person in the team, Michael Collins, was in a large spaceship above the Moon."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +223,11 @@
             "He waited in the Eagle with Aldrin.",
             "He went round the Moon in the main spaceship with Aldrin."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Another astronaut, Buzz Aldrin, waited in the small spaceship while the third person in the team, Michael Collins, was in a large spaceship above the Moon.",
+            "The large spaceship went round the Moon while a small spaceship called Eagle went down to the Moon."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,11 @@
             "780,000 kilometres",
             "more than 780,000 kilometres"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It took 76 hours to travel the 390,000 kilometres from the Earth to the Moon.",
+            "They arrived back on 24th July and landed in the ocean near the island of Hawaii."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,10 @@
             "No one has ever driven a vehicle on the Moon.",
             "No Chinese astronauts have ever gone on the Moon."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Only American astronauts have ever walked on the Moon, but several countries, including China, India and Japan, have sent spacecraft to the Moon without humans on board."
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "place",
             "room"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"It takes place over three days\" = hội chợ diễn ra trong ba ngày (take place = diễn ra). \"take part\" = tham gia; \"take room\" là sai."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "while",
             "with"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"come during the three days\" = đến trong suốt ba ngày (during + danh từ). \"while\" phải có mệnh đề; \"with\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "self",
             "team"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"work on your own\" = làm một mình (on your own = tự mình). \"self\" và \"team\" không đi với \"on your\"."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "can",
             "possible"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"some possible answers\" = vài câu trả lời có thể đúng (possible + danh từ). \"could\" và \"can\" là động từ, không đứng trước danh từ."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "do",
             "make"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"do an experiment\" = làm thí nghiệm (do an experiment). \"have\" và \"make\" không dùng như vậy."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "trip",
             "journey"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"How far can a model car travel\" = xe mô hình đi được bao xa (travel là động từ). \"trip\" và \"journey\" là danh từ."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "until"
+          "answer": "until",
+          "hint": "\"I couldn't get the internet working … until now\" = mãi đến giờ mình mới vào mạng được (not … until)."
         },
         {
           "num": 26,
-          "answer": "like / love"
+          "answer": "like / love",
+          "hint": "\"I really like it here\" = mình rất thích ở đây; \"love\" cũng đúng."
         },
         {
           "num": 27,
-          "answer": "where"
+          "answer": "where",
+          "hint": "\"I didn't know where I was\" = mình không biết mình đang ở đâu (where + mệnh đề)."
         },
         {
           "num": 28,
-          "answer": "because"
+          "answer": "because",
+          "hint": "\"I thought I was in a hotel room because the room looked so different\" = mình tưởng đang ở khách sạn vì căn phòng trông rất khác (\"because\" chỉ lý do)."
         },
         {
           "num": 29,
-          "answer": "but"
+          "answer": "but",
+          "hint": "\"it still feels very strange, but I'm getting to know where everything is\" = vẫn thấy lạ, nhưng mình đang quen dần (\"but\" nối hai ý trái ngược)."
         },
         {
           "num": 30,
-          "answer": "got"
+          "answer": "got",
+          "hint": "\"We've got plenty of room for guests\" = nhà mình có nhiều chỗ cho khách (have got = có)."
         }
       ]
     },

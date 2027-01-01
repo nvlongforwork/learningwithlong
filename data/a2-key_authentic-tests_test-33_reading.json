@@ -17,7 +17,10 @@
             "The programme is not on at the weekend.",
             "The programme is about people killing animals."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Every Monday, Wednesday and Friday."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "Peter wants John to travel with him to Japan.",
             "Peter wants to eat different kinds of food."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "There will be food from all over the world.",
+            "I want to try the food from Japan and Korea."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "The tour is half price for children.",
             "There is a tour of the castle every hour."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Adults: £10 Children: £6 Times: 10am, 11am and 3pm."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "Staff must book days off at least a week earlier.",
             "The coffee shop is next to Mrs Jones’ office."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Please book your day off more than seven days before you want it."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,11 @@
             "to invite Kim to come to his home on Saturday",
             "to ask Kim to let him practise on her piano"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The school is closed, and I need a piano to practise on.",
+            "Please, can I come to your house on Saturday afternoon and practise on your piano?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,10 @@
             "The shop will make you pay extra to take the appliance to your home.",
             "All the appliances cost half price on Saturday."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "television £300 £150"
+          ]
         }
       ]
     },
@@ -98,37 +118,65 @@
         {
           "num": 7,
           "question": "Which person works at the biggest school?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Ken works at a very big school with over eight hundred students and forty teachers."
+          ]
         },
         {
           "num": 8,
           "question": "Which person lives with other people in the same house?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "He lives with two other teachers in a guest -house for free."
+          ]
         },
         {
           "num": 9,
           "question": "Which person has colleagues from other countries?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The school has pupils as well as teachers who have different nationalities."
+          ]
         },
         {
           "num": 10,
           "question": "Which person works at a school that offers outdoor sports?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "His school has a lot of land with three football fields, one rugby field and one cricket field."
+          ]
         },
         {
           "num": 11,
           "question": "Which person goes to school on foot?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The house is only a five -minute walk to school."
+          ]
         },
         {
           "num": 12,
           "question": "Which person stays at school 24 hours a day?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "During the term, he lives at the school and goes home for the holidays."
+          ]
         },
         {
           "num": 13,
           "question": "Which person works at an expensive school?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "This is why parents have to pay a lot of money to send their children there."
+          ]
         }
       ]
     },
@@ -148,7 +196,10 @@
             "dog walker",
             "shop assistant"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "These days Anna Collins has stopped working as a doctor and she spends her days selling pet food, toys and just about everything an animal could need."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +209,10 @@
             "a rabbit",
             "a cat"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She had wanted a cat when she was little but they all agreed that a rabbit was a much better pet for a little girl."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +222,10 @@
             "they can only have one more animal.",
             "they give some animals to other people."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We always try to find them new homes with kind people.” Georgia understands that the animals they save need a good home and it’s a good thing if they don’t have too many animals to look after."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +235,11 @@
             "when they only have a few animals at the shelter",
             "when people are unkind to animals"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "She still finds it difficult when a new animal that someone has left on the street or hurt in some way comes to them.",
+            "“ I don’t understand how anyone could do that.” she says."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +249,11 @@
             "to the school",
             "to the shops"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Georgia wants to work with animals when she leaves school so every weekend, when her friends go shopping, she goes to her Saturday job.",
+            "She helps collect eggs from the chickens and gives water to the cows."
+          ]
         }
       ]
     },
@@ -207,7 +272,8 @@
             "biggest",
             "most"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"the most popular pets\" = thú cưng được ưa chuộng nhất (the most + tính từ dài). \"best\" và \"biggest\" không đi với \"popular\"."
         },
         {
           "num": 20,
@@ -216,7 +282,8 @@
             "after",
             "out"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"easy to feed and look after\" = dễ cho ăn và chăm sóc (look after = chăm sóc). \"look for\" = tìm; \"look out\" = coi chừng."
         },
         {
           "num": 21,
@@ -225,7 +292,8 @@
             "type",
             "piece"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"they can also become part of the family\" = chúng còn trở thành một thành viên trong gia đình (part of). \"type\" và \"piece\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +302,8 @@
             "even",
             "instead"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"or even make new friends\" = hoặc thậm chí giúp ta có bạn mới (even nhấn mạnh). \"still\" và \"instead\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +312,8 @@
             "say",
             "chat"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"people with dogs often love to chat with other people\" = người nuôi chó thường thích trò chuyện với người khác (chat with). \"tell\" và \"say\" không đi với \"with\"."
         },
         {
           "num": 24,
@@ -252,7 +322,8 @@
             "work",
             "career"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"help people do their work\" = giúp con người làm công việc của họ (do one's work). \"business\" và \"career\" không đi với \"do\"."
         }
       ]
     },
@@ -270,27 +341,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "ever"
+          "answer": "ever",
+          "hint": "\"the first time I have ever been to another country\" = lần đầu tiên mình ra nước ngoài (the first time + have ever + V3)."
         },
         {
           "num": 26,
-          "answer": "my"
+          "answer": "my",
+          "hint": "\"a group of kids my age\" = một nhóm bạn bằng tuổi mình (my age = cùng tuổi với mình)."
         },
         {
           "num": 27,
-          "answer": "say"
+          "answer": "say",
+          "hint": "\"I had to say goodbye to them\" = mình phải tạm biệt các bạn ấy (say goodbye, cụm cố định)."
         },
         {
           "num": 28,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"I'll tell you more about my holiday tomorrow\" = ngày mai mình sẽ kể thêm về kỳ nghỉ (tell sb about sth)."
         },
         {
           "num": 29,
-          "answer": "If"
+          "answer": "If",
+          "hint": "\"If you have any news\" = nếu bạn có tin gì (câu điều kiện với \"if\")."
         },
         {
           "num": 30,
-          "answer": "from"
+          "answer": "from",
+          "hint": "\"I can't wait to hear from you\" = mình mong tin bạn lắm (hear from + người = nhận tin từ ai)."
         }
       ]
     },

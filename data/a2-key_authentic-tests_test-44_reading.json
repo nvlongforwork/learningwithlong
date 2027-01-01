@@ -17,7 +17,11 @@
             "Harry is offering to help Maria find her trainers.",
             "Harry is telling Maria to take her trainers to football practice."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Maria Are you sure you picked up the right trainers after football practice today?",
+            "Mine are missing, and they look exactly like yours."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,12 @@
             "worried about having such a busy day",
             "sorry that she will have to miss an event"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Lizzie Liam’s party’s on the same day as the concert!",
+            "I’ve spoken to Liam but there’s nothing that he can do.",
+            "What a shame!"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +46,10 @@
             "an exhibition.",
             "a competition."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Upload your photos by March 17th Winners decided on April 25th £6 to enter This message on a website gives information about"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,10 @@
             "It is not possible to take books out of the library at the moment.",
             "Visitors are invited to a special event at the library this morning."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "To borrow books, come back later."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,10 @@
             "which book he needs from her.",
             "what time he’ll leave the library."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Wait for me outside the library at 2 o’clock and I’ll give it back."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "If you pay now and return this week, you won’t pay a second time.",
             "People who have already visited can pay less next time."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Adventure Park Ticket price £20 Visit again in the next 7 days and enter free!"
+          ]
         }
       ]
     },
@@ -98,37 +119,69 @@
         {
           "num": 7,
           "question": "Who was frightened of a kind of farm animal when he was younger?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "When I was little, the cows looked so big.",
+            "I always ran away when they came near me."
+          ]
         },
         {
           "num": 8,
           "question": "Who describes the views from the farm?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "From every window of our farmhouse, you can see beautiful countryside for miles."
+          ]
         },
         {
           "num": 9,
           "question": "Who thinks living on a farm is not very exciting?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There are so many jobs to do and most of them are quite boring."
+          ]
         },
         {
           "num": 10,
           "question": "Who enjoys repairing things on the farm?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "One thing I’m good at is helping Dad when the farm machines break – it’s a great feeling to get them working again."
+          ]
         },
         {
           "num": 11,
           "question": "Who explains why it’s difficult for farmers to go away on holiday?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "There are always machines to repair, and farmers never get time off because the animals need them every day.",
+            "That’s the reason my family and I can’t visit other countries in the summer."
+          ]
         },
         {
           "num": 12,
           "question": "Who thinks his parents don’t rest enough?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "They often work from early morning until late at night, and always seem so tired.",
+            "They do too much really, so I try to help if I can."
+          ]
         },
         {
           "num": 13,
           "question": "Who is happy to get up early in the morning?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "One thing I love is being up before the sun each day.",
+            "That’s when I feedthe chickens."
+          ]
         }
       ]
     },
@@ -148,7 +201,10 @@
             "It has a problem that lots of other countries have.",
             "The number of tourists who visit it is going up."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "This is because the sea brings in rubbish, just as it does in many countries."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,11 @@
             "visiting the beach.",
             "listening to their teacher."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "A few years ago, Melati and Isabel’s school teacher told them about people who helped make important changes in other countries.",
+            "The girls thought about changes they could make in Bali, and as they loved going to their local beach with their parents, they agreed that trying to clean it up was a good idea."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +228,11 @@
             "how the girls got the idea for starting their group",
             "which beach in Bali had the biggest problem with plastic"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Melati and Isabel learnt that some countries don’t allow companies to make or sell plastic bags anymore.",
+            "“We thought, ‘If they can do that, well, Bali can, too,’” explains Melati."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +242,10 @@
             "how news stories helped Melati and Isabel",
             "how long it took people to stop using plastic bags"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But then journalists started writing about the group, so more people heard about the idea and thought it was important."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +255,11 @@
             "try to start Bye Bye Plastic Bags groups in other countries",
             "visit other places in the world that have problems with rubbish"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Now, the sisters want to help those people by telling them everything they have learnt.",
+            "That way, more and more young people can help make the world a cleaner place."
+          ]
         }
       ]
     },
@@ -207,7 +278,8 @@
             "somewhere",
             "anywhere"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"the clearest lake anywhere in the world\" = hồ nước trong nhất ở bất cứ đâu trên thế giới (so sánh nhất + anywhere). \"everywhere\" và \"somewhere\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +288,8 @@
             "reason",
             "answer"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"For this reason you can't wash anything in the lake\" = vì lý do này, bạn không được giặt giũ gì trong hồ (for this reason, cụm cố định)."
         },
         {
           "num": 21,
@@ -225,7 +298,8 @@
             "liked",
             "agreed"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"visitors are not allowed to swim there\" = du khách không được phép bơi ở đó (be allowed to V). \"liked\" và \"agreed\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +308,8 @@
             "suppose",
             "decide"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"if you decide to walk there\" = nếu bạn quyết định đi bộ tới đó (decide to V). \"think\" và \"suppose\" không đi với \"to V\"."
         },
         {
           "num": 23,
@@ -243,7 +318,8 @@
             "take",
             "need"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"it will take you two days\" = bạn sẽ mất hai ngày (it takes sb + thời gian). \"spend\" phải có chủ ngữ là người; \"need\" không có cấu trúc này."
         },
         {
           "num": 24,
@@ -252,7 +328,8 @@
             "available",
             "possible"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"it is possible to fly over the lake in a helicopter\" = có thể bay trên hồ bằng trực thăng (it is possible to V). \"able\" phải có chủ ngữ là người; \"available\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +347,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"my mum has offered to take me to the new fashion museum\" = mẹ mình đề nghị đưa mình đến bảo tàng thời trang mới (take sb to + nơi chốn)."
         },
         {
           "num": 26,
-          "answer": "What / How"
+          "answer": "What / How",
+          "hint": "\"What about you?\" = còn bạn thì sao?; \"How about you?\" cũng đúng."
         },
         {
           "num": 27,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"That's a great idea\" = ý hay đấy (a + tính từ + danh từ số ít)."
         },
         {
           "num": 28,
-          "answer": "with"
+          "answer": "with",
+          "hint": "\"I'd love to come with you and your mum\" = mình rất muốn đi cùng bạn và mẹ bạn (come with)."
         },
         {
           "num": 29,
-          "answer": "Can / Will / Could / Would"
+          "answer": "Can / Will / Could / Would",
+          "hint": "\"Can you give me your mum's phone number?\" = bạn cho mình số điện thoại của mẹ bạn được không? (Can/Could you …? để nhờ)."
         },
         {
           "num": 30,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"My mum wants to talk to her about the plans\" = mẹ mình muốn bàn với bác về kế hoạch (talk to sb about sth)."
         }
       ]
     },

@@ -17,7 +17,11 @@
             "Charles is checking if Lucy has lost her backpack.",
             "Charles is letting Lucy know where her backpack is."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Lucy, Do you know you left your backpack in the college cafeteria?",
+            "I won’t see you tomorrow, so I left it at the reception."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "You should send an email to find out when the next walking tour is.",
             "You need to contact the guide before you can go on the walking tour."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Please email guide to book free place"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "they need to book cinema tickets by 3 p.m.",
             "it’s not possible for them to see the film at 8 p.m."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The 3 p.m. show’s full, but there are seats for 5.30 p.m. and 8 p.m.",
+            "There’s a discount before 6 p.m."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "to explain to Steve that he will be late",
             "to tell Steve why he can’t meet him"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’m nearly finished, but I won’t be able to get to the restaurant until after 7.30."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,11 @@
             "telling Henry about the restaurant she has chosen for tonight",
             "checking who is going to be at the restaurant tonight"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Ella wants to join us.",
+            "Is that OK?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "won’t see their dentist that day.",
             "must wait until a dentist is free to see them."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "If you miss your appointment, you’ll need to make one for another day."
+          ]
         }
       ]
     },
@@ -98,37 +119,67 @@
         {
           "num": 7,
           "question": "Who needed help with the internet on his first day?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "On that first morning, I couldn’t get online, so I went looking for someone who knew what to do.",
+            "The student I found got my wi-fi working and is now my best friend."
+          ]
         },
         {
           "num": 8,
           "question": "Who felt sad when his parents went home?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "After they left, I felt terrible."
+          ]
         },
         {
           "num": 9,
           "question": "Who took something to university to help him make friends?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "One person on there said that on her sister’s first day, she brought sweets from home to offer to everyone she met, as a way to start a conversation.",
+            "I thought that was a good idea, so I did the same."
+          ]
         },
         {
           "num": 10,
           "question": "Who started university later than other students?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I was away on holiday with my parents for the first week of my university course, so I missed all of the activities where people make friends."
+          ]
         },
         {
           "num": 11,
           "question": "Who is still friends with someone he met on his first day at university?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The student I found got my wi-fi working and is now my best friend."
+          ]
         },
         {
           "num": 12,
           "question": "Who thinks he has changed since he started university?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Before I came to university, I was a quiet person, but these days I can talk to people more easily."
+          ]
         },
         {
           "num": 13,
           "question": "Who met other new students online before starting university?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "My university has an internet group for new students, which I joined before I went."
+          ]
         }
       ]
     },
@@ -148,7 +199,10 @@
             "He believes that modern life is too safe.",
             "He wants to meet people who like adventures."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "His idea is to give people some danger in their lives, as he thinks we don’t have enough of that these days."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,10 @@
             "his friends.",
             "a magazine article."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Jonathan Trappe from the USA has done it, but i t was an article in an adventure magazine that made Tom want to try it."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,10 @@
             "the weather was bad.",
             "he wanted to be nearer to the sea."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "However, the weather was so windy there that they lost lots of balloons, so they went to South Africa instead."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +238,10 @@
             "surprised to have good views",
             "scared about what might happen"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "However, he spent most of the time worrying about what to do if he flew too high and how to get back down."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,10 @@
             "winning a balloon competition",
             "flying further with balloons"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Now he knows it is, he’s planning the first party balloon air race in Africa."
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "short",
             "quick"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"During the winter, the days are short\" = vào mùa đông ngày rất ngắn. \"early\" và \"quick\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "small",
             "low"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"temperatures can go as low as –68°C\" = nhiệt độ có thể xuống thấp tới –68°C (as low as; nhiệt độ dùng \"low\"). \"deep\" và \"small\" không dùng cho nhiệt độ."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "spend",
             "come"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"people only stay there for a few weeks\" = người ta chỉ ở đó vài tuần (stay + for + thời gian). \"spend\" phải có tân ngữ thời gian ngay sau; \"come\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "waited",
             "left"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"if a car is left outside\" = nếu ô tô bị để ngoài trời (bị động: is left). \"gone\" và \"waited\" không có dạng bị động này."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "put",
             "grow"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"It is also very difficult to grow plants for food\" = cũng rất khó trồng cây lương thực (grow plants). \"make\" và \"put\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "passes",
             "arrives"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"that only happens in Oymyakon if it's colder than –52°C\" = ở Oymyakon việc đó chỉ xảy ra khi lạnh hơn –52°C (happen = xảy ra). \"passes\" và \"arrives\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "Do"
+          "answer": "Do",
+          "hint": "\"Do you think the college library will have some useful books\" = bạn có nghĩ thư viện trường có sách hữu ích không?"
         },
         {
           "num": 26,
-          "answer": "Why"
+          "answer": "Why",
+          "hint": "\"Why don't we meet there tomorrow?\" = sao mai chúng mình không gặp ở đó nhỉ? (Why don't we + V: rủ rê)."
         },
         {
           "num": 27,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"before we have to give the project to the teacher\" = trước khi phải nộp bài cho thầy cô (have to + V)."
         },
         {
           "num": 28,
-          "answer": "If"
+          "answer": "If",
+          "hint": "\"If we work really hard, then our project will be brilliant\" = nếu chúng mình làm thật chăm thì bài sẽ rất tốt (câu điều kiện loại 1)."
         },
         {
           "num": 29,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"I'm sure we'll find lots of interesting books there\" = mình chắc sẽ tìm được nhiều sách hay ở đó (lots of)."
         },
         {
           "num": 30,
-          "answer": "but / however / although"
+          "answer": "but / however / although",
+          "hint": "\"I'm busy tomorrow, but I'm free on Friday\" = mai mình bận nhưng thứ Sáu thì rảnh (\"but\"; \"however\", \"although\" cũng đúng)."
         }
       ]
     },

@@ -17,7 +17,10 @@
             "Mr Hall can’t come to the football class tomorrow.",
             "You can choose to go to the football class today or tomorrow."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "this afternoon’s football class will be tomorrow instead"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "Louise wants her book back from Jane.",
             "Louise’s brother has borrowed a book from Jane."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Jane, Have you finished with that book I lent you?",
+            "It’s just that my brother needs it for a school project."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "Please don’t eat while you are playing sport here.",
             "This is a place for eating and you can’t play football here."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Picnic area No ball games here – please use the other side of the park."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,11 @@
             "Adults with children over 12 will enjoy the museum.",
             "Children can visit the museum if they are with an adult."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Museum open from 12.",
+            "Children must be with an adult."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,11 @@
             "to tell pupils to get to school on time",
             "to explain about a health problem at school"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "From: Mrs Monmouth, Head Teacher To: All Pupils and Parents Hello, This week, please don’t use the car to get to school.",
+            "Coming on foot is healthy and doesn’t take much time."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "The third time you visit, you get a free pizza.",
             "Three pizzas cost the same as two."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Pedro’s Pizza Bar Buy two pizzas at the same time, and we’ll give you a third one for free!"
+          ]
         }
       ]
     },
@@ -98,37 +119,67 @@
         {
           "num": 7,
           "question": "Which museum has an exhibition of clothes?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "At the museum, you can now see these and much more, including the uniforms that cinema staff once had to wear."
+          ]
         },
         {
           "num": 8,
           "question": "Which museum is full of things which visitors can touch?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Eureka! is a complete hands-on experience, which means that visitors can actually pick up any object in the museum."
+          ]
         },
         {
           "num": 9,
           "question": "Which museum is a good place to learn about how people travelled in the past?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The museum always has lots of different vehicles, from ice-cream vans and old motorbikes to the different kinds of public transport people used to get to work many years ago."
+          ]
         },
         {
           "num": 10,
           "question": "Which museum can you visit again for free after you pay once?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "And when you buy an entry ticket, it allows you to come back as many times as you want for a whole year for no extra cost."
+          ]
         },
         {
           "num": 11,
           "question": "Which museum do you need to contact before you visit?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Please let us know by phone or email if you’d like to come.",
+            "We’ll be happy to see you, but we need to arrange a guide, as it’s only possible to visit the museum on an organised tour."
+          ]
         },
         {
           "num": 12,
           "question": "Which museum shows things that were borrowed from other places?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "And that’s because the things you see there areactually lent by other museums around the country."
+          ]
         },
         {
           "num": 13,
           "question": "Which museum has some furniture which wasn’t needed any more?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Ronald Grant, who opened the Cinema Museum in the 1960s, travelled round the country and bought things from cinemas which were closing down .",
+            "This included old film posters and wooden cinema seating."
+          ]
         }
       ]
     },
@@ -148,7 +199,10 @@
             "There hasn’t been a street party for a long time.",
             "Many people remembered the last street party."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I couldn’t believe that since 1977 they never had another one."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,10 @@
             "There are more children living in the street now.",
             "The same people still live on the street now."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It was interesting to see that the buildings on the street haven’t changed at all!"
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,11 @@
             "She thought that people might not come to the party.",
             "She thought that the guests might not talk to each other."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "‘But a lot of people on the street don’t really know each other’, she said.",
+            "‘What if they don’t have anything to talk about?’ I just said, ‘Relax, Mum."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +239,11 @@
             "meeting Louisa’s friends.",
             "telling Louisa about their lives."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "My friends and I really liked speaking to an old lady called Louisa.",
+            "She’s 89 and was telling us about when she and her friends were our age."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "The street party we had",
             "How to have a street party"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It was fantastic!",
+            "I didn’t know who she was before, so I’m glad we had the party."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "much",
             "well"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"as well as in China\" = và cả ở Trung Quốc (as well as = cũng như, ngoài ra). \"as soon as\" = ngay khi, \"as much as\" = nhiều bằng – không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "live",
             "take"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"spend a lot of their time in trees\" = dành nhiều thời gian trên cây (spend + thời gian). \"live\" và \"take\" không đi với \"their time\" theo nghĩa này."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "great",
             "good"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"very good at climbing\" = rất giỏi leo trèo (be good at + V-ing). \"nice\" không đi với \"at\"; \"great\" không đi với \"very\"."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "see",
             "find"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"look for food\" = tìm thức ăn (look for = tìm kiếm). \"see\" và \"find\" không đi với \"for\"."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "quite",
             "still"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"and even small birds\" = và thậm chí cả chim nhỏ (even nhấn mạnh điều bất ngờ). \"quite\" và \"still\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "low",
             "short"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"the number … is low\" = số lượng ít (number đi với low/high). \"little\" và \"short\" không dùng cho \"number\"."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"It was very kind of you\" = Cô thật tốt bụng (kind of + người)."
         },
         {
           "num": 26,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"sounds like a brilliant title\" = nghe như một tựa đề tuyệt vời (danh từ số ít đếm được cần \"a\")."
         },
         {
           "num": 27,
-          "answer": "in"
+          "answer": "in",
+          "hint": "\"I'm really interested in that kind of thing\" = cháu rất thích những thứ như vậy (be interested in + N/V-ing)."
         },
         {
           "num": 28,
-          "answer": "which"
+          "answer": "which",
+          "hint": "\"the one I'm reading now, which is about how cars are made\" = cuốn cháu đang đọc, cuốn mà nói về cách làm ô tô (which thay cho vật, sau dấu phẩy)."
         },
         {
           "num": 29,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"I go back to school next week\" = tuần sau cháu đi học lại (go back to + nơi chốn)."
         },
         {
           "num": 30,
-          "answer": "what"
+          "answer": "what",
+          "hint": "\"decide what to do next\" = quyết định sẽ làm gì tiếp theo (decide + what to do)."
         }
       ]
     },

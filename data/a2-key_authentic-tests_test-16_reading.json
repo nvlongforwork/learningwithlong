@@ -17,7 +17,10 @@
             "Students must go to the hall at lunchtime to hear about the school trip.",
             "There is a meeting of students who are going on the school trip at lunchtime in the hall."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "School Trip If you have booked for the school trip next Monday, you must come to a meeting in the hall at lunchtime."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "send George a message",
             "meet George in half an hour"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Text me!"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "on 01202 777546 at lunchtime on weekdays.",
             "on 01202 777864 at the weekend."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Contact numbers You can contact the school during office hours 8.00–5.00, Mon–Fri, including lunchtimes on 01202 777864."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,11 @@
             "whether she has to send a copy of her passport to the school.",
             "how many copies of her passport she has to send."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Well, which email address should we use?",
+            "Is it the main office one or the Geography teacher’s?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "wants more than £25 pounds.",
             "wants £50."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The Game Exchange has offered me £25 but it’s worth more than that!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,10 @@
             "get a plastic card from the café.",
             "only use a café card to buy food."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Your child will only be able to buy food after that date with a plastic card."
+          ]
         }
       ]
     },
@@ -98,37 +117,65 @@
         {
           "num": 7,
           "question": "Who comes from a large family?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I’ve got three brothers and two older sisters, so my parents get a lot of help."
+          ]
         },
         {
           "num": 8,
           "question": "Who has a younger sister?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "She’s only six, though."
+          ]
         },
         {
           "num": 9,
           "question": "Whose chores are on a list?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "We each have a set of jobs which are on a piece of paper in the kitchen."
+          ]
         },
         {
           "num": 10,
           "question": "Whose chores include looking after the pets?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "We’ve got two dogs and a cat, and my special job is making sure they have food at the right times and that they always have water."
+          ]
         },
         {
           "num": 11,
           "question": "Who shares with her sister?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I make my bed every day and I try to keep my room tidy, but it’s difficult because my sister is in the same room and she’s very messy."
+          ]
         },
         {
           "num": 12,
           "question": "Who has to do things twice sometimes?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "But she wants everything to be perfect, so she often tells me to clean something again when I think it’s fine."
+          ]
         },
         {
           "num": 13,
           "question": "Who doesn’t know where everything goes in the kitchen?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I always help with the washing -up after a meal, but I’m no good at putting things away in the right place."
+          ]
         }
       ]
     },
@@ -148,7 +195,11 @@
             "from her parents",
             "from travelling before the age of 18"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "They taught her to find out about places before going.",
+            "They also showed her how to book plane tickets and hotels."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +209,10 @@
             "You need to find out a lot of information about a country before you go there.",
             "You should research a new place well when you get there."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But she also learnt in those years that, if you find out about foreign places before you go, you can travel the world at a low cost."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +222,11 @@
             "with money that she earned through the internet",
             "with savings from jobs when she was living at home"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "She saved money for her later travels without her parents.",
+            "While she was visiting more than 120 countries between 18 and 21, she made some money by writing a diary and selling her photographs through her website."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +236,10 @@
             "She didn’t have the correct kind of passport.",
             "She had the wrong stamp in her passport."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Sometimes police officers would not let her into a country at first, but in the end she always got the stamp in her passport."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +249,10 @@
             "because she visited North Korea in May 2019",
             "because she is the youngest person to visit all the countries in the world"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "At the time of writing, she is the youngest person to visit every country, which earns her a place in the Guinness Book of World Records."
+          ]
         }
       ]
     },
@@ -207,7 +271,8 @@
             "have",
             "do"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"have some fun straight after school\" = vui chơi ngay sau giờ học (have fun, cụm cố định). \"get\" và \"do\" không đi với \"fun\"."
         },
         {
           "num": 20,
@@ -216,7 +281,8 @@
             "While",
             "With"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"During the first half hour\" = trong nửa giờ đầu (during + danh từ). \"While\" phải có mệnh đề; \"With\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +291,8 @@
             "such",
             "example"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"a new skill like passing the ball\" = một kỹ năng như chuyền bóng (like = ví dụ như). \"such\" phải có \"as\"; \"example\" phải có \"for\"."
         },
         {
           "num": 22,
@@ -234,7 +301,8 @@
             "want",
             "prefer"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"If you prefer board games\" = nếu bạn thích trò chơi cờ bàn hơn (prefer = thích hơn). \"wish\" và \"want\" không mang nghĩa \"thích hơn\"."
         },
         {
           "num": 23,
@@ -243,7 +311,8 @@
             "recognize",
             "remember"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"recognize birds from their shape and their colours\" = nhận ra các loài chim qua hình dáng và màu sắc (recognize = nhận biết). \"watch\" và \"remember\" không hợp với \"from their shape\"."
         },
         {
           "num": 24,
@@ -252,7 +321,8 @@
             "music",
             "sounds"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"listen to their songs\" = nghe tiếng hót của chúng (tiếng chim hót: songs). \"music\" không đếm được, không dùng cho chim."
         }
       ]
     },
@@ -270,27 +340,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "been / felt"
+          "answer": "been / felt",
+          "hint": "\"I have been so bored at home\" = mình đã rất chán khi ở nhà (have been + tính từ); \"felt\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "because"
+          "answer": "because",
+          "hint": "\"quite fun because I didn't have any pain\" = khá vui vì mình không bị đau (\"because\" chỉ lý do)."
         },
         {
           "num": 27,
-          "answer": "couldn’t / couldn't"
+          "answer": "couldn’t / couldn't",
+          "hint": "\"the doctor said I couldn't go to school\" = bác sĩ nói mình không được đi học (couldn't: quá khứ của can't trong câu tường thuật)."
         },
         {
           "num": 28,
-          "answer": "so / and"
+          "answer": "so / and",
+          "hint": "\"I'm better now, so I'll see you on Monday\" = giờ mình khỏe rồi, nên thứ Hai gặp nhé (\"so\" chỉ kết quả); \"and\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "be"
+          "answer": "be",
+          "hint": "\"there will be a lot of school work\" = sẽ có nhiều bài vở (there will be)."
         },
         {
           "num": 30,
-          "answer": "which"
+          "answer": "which",
+          "hint": "\"tell me which things are really important\" = cho mình biết những phần nào thật sự quan trọng (which + danh từ)."
         }
       ]
     },

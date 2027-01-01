@@ -17,7 +17,10 @@
             "The repairs to the gym roof will be finished at 4:00 p.m. tomorrow.",
             "Dance practice will not be in the usual place tomorrow."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "To: Dance group From: Ms Graham The gym’s not available tomorrow for practice because of the roof repairs, but we can use the school hall after 4:00 p.m."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "Tilly may not be well enough to go on the school trip.",
             "Julia should tell the teacher if Tilly is going on the trip or not."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Julia, The history trip’s this Friday, but I’m still feeling ill.",
+            "I’ll decide tomorrow if I’m going and then I’ll let the teacher know."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "The members of this club need to have experience of making websites.",
             "The club wants students to think of ideas to make the school website interesting."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Learn how to make interesting websites"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "He would like to talk to them about their projects on Friday.",
             "They can have some extra time to complete their projects."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "If you haven’t finished, bring them to my office by Monday 9:00 a.m."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "Simon is thinking of going to football practice with Joe.",
             "Simon wants Joe to help him with his homework."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Can I invite him for supper afterwards?"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,12 @@
             "David is going to lend Chloe his sunglasses.",
             "David is trying to find out if Chloe has his sunglasses."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "To: Chloe From: David Did I leave my sunglasses at your house?",
+            "Check the kitchen table.",
+            "If you find them, can you bring them to school tomorrow?"
+          ]
         }
       ]
     },
@@ -98,37 +119,65 @@
         {
           "num": 7,
           "question": "Which school has a course at the weekend?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "For those busy students who cannot get there after school, there are also morning classes every Saturday."
+          ]
         },
         {
           "num": 8,
           "question": "Which school teaches students about foods which are good for them?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Students learn what they should and shouldn’t eat and also how to cook with fruit and vegetables."
+          ]
         },
         {
           "num": 9,
           "question": "At which school can the whole family take a class together?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Students of all ages are welcome at this school, and children can even do a course with their parents."
+          ]
         },
         {
           "num": 10,
           "question": "Which school invites someone special to come and teach students?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Several times a year, the school asks a different professional chef to visit to give students ideas for new dishes."
+          ]
         },
         {
           "num": 11,
           "question": "Which school puts extra cooking instructions on the internet?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The course includes online videos that give ideas for dishes students can practise at home at weekends."
+          ]
         },
         {
           "num": 12,
           "question": "At which school do students take home the food they have cooked?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Then they carefully pack their dishes, so they can enjoy them later with their family that evening."
+          ]
         },
         {
           "num": 13,
           "question": "Which school’s cooking course includes a shopping trip?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Before starting each day, the group goes to the local market to buy fresh food to cook with, and at the end of the morning everyone has a meal together a nd shares the dishes they’ve made."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "to be like her brother",
             "to make her dad happy"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "My older brother was already a really good snowboarder, and at that age, I always wanted to do everything he did."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,10 @@
             "surprised.",
             "worried."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I wanted to say no because I was scared of hurting myself."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +223,11 @@
             "how important it is to have more than one hobby",
             "how long it takes for most people to learn to snowboard"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Because of all the gymnastics, I was strong and fit and it wasn’t difficult for me.",
+            "In just a couple of hours I was able to stay on my feet from the top of the slope to the bottom."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,11 @@
             "She missed snowboarding with her friends.",
             "She met a lot of excellent snowboarders there."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "We lived in the north of the country, near the mountains, and I was able to go snowboarding a lot.",
+            "When we returned home, my friends couldn’t believe how good I was."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,11 @@
             "She’s sorry she can’t go more often.",
             "She never gets bored of going."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But more than anything, I love the fact that there’s always something new to learn.",
+            "That’s what keeps it interesting for me."
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "full",
             "large"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Honey bees live in large groups\" = ong mật sống thành đàn lớn. \"high\" và \"full\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "ways",
             "things"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"There are three kinds of bee\" = có ba loại ong (kinds of). \"ways\" và \"things\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "much",
             "several"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"The queen lives for several years\" = ong chúa sống được vài năm (several + danh từ số nhiều). \"lots\" phải có \"of\"; \"much\" dùng với danh từ không đếm được."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "go",
             "arrive"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"the only bees which visit flowers\" = loại ong duy nhất đến các bông hoa (visit + nơi/vật). \"go\" và \"arrive\" phải có giới từ."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "explain",
             "discuss"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Scientists can't explain all the reasons for this\" = các nhà khoa học chưa giải thích được hết nguyên nhân (explain the reasons). \"describe\" và \"discuss\" không hợp nghĩa ở đây."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "However",
             "Instead"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"However, they are worried because fewer bees means less food\" = tuy nhiên, họ lo vì ít ong đồng nghĩa với ít thức ăn (However chỉ ý trái ngược). \"Especially\" và \"Instead\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "was / is"
+          "answer": "was / is",
+          "hint": "\"it was really good fun\" = chơi rất vui (thì quá khứ vì nói về trường cũ); \"is\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"We liked it more than all the other sports\" = chúng mình thích nó hơn mọi môn khác (more than)."
         },
         {
           "num": 27,
-          "answer": "do"
+          "answer": "do",
+          "hint": "\"What do you think?\" = bạn nghĩ sao?"
         },
         {
           "num": 28,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"That sounds like a great idea!\" = nghe hay đấy! (a + tính từ + danh từ số ít)."
         },
         {
           "num": 29,
-          "answer": "Why"
+          "answer": "Why",
+          "hint": "\"Why don't you make a poster\" = sao bạn không làm một tấm áp phích (Why don't you + V: gợi ý)."
         },
         {
           "num": 30,
-          "answer": "there"
+          "answer": "there",
+          "hint": "\"I'm sure there are lots of students\" = mình chắc là có nhiều bạn (there are + danh từ số nhiều)."
         }
       ]
     },

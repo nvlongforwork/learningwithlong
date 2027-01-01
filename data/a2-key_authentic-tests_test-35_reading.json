@@ -17,7 +17,11 @@
             "meet Shirley in the evening.",
             "walk to the bookshop with Shirley."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "From: Jane To: Shirley Hi Shirley Would you like to go to the bookshop with me?",
+            "We can meet at the bus stop at 11 a.m."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "This competition is for people who can run over 100 metres.",
             "The races in the competition will be no more than 100 metres long."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Running Competition To enter these races, you must be able to run more than 100 metres."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "John needs help with his school work.",
             "John wants to help Bill with his homework."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Bill, Are you free to come and help me with the geography homework?",
+            "I can’t find my map!"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "The door must be kept closed all the time.",
             "Everyone can enter the waiting room when it is cold."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Waiting Room The waiting room is only for train passengers."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "on a laptop screen",
             "at a school’s gym"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Football match tickets Members of the school team can get free tickets to this Sunday’s match."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,11 @@
             "It’s easy to hit your head if you’re tall.",
             "Old children may have an accident."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Mind Your Head The ceilings in this old building are very low.",
+            "Very tall children must be careful."
+          ]
         }
       ]
     },
@@ -98,37 +119,67 @@
         {
           "num": 7,
           "question": "Which person doesn’t need to stay and rest at home?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The dentist checked my teeth and told me to get some medicine for the pain.",
+            "He also said that I might have a toothache for a week."
+          ]
         },
         {
           "num": 8,
           "question": "Which person had an accident while playing a sport?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I tried to kick the ball into the goal but I fell over and broke my leg."
+          ]
         },
         {
           "num": 9,
           "question": "Which person travelled in an ambulance?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The teacher called an ambulance and I was taken to hospital."
+          ]
         },
         {
           "num": 10,
           "question": "Which person is told to go to the chemist’s?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The dentist checked my teeth and told me to get some medicine for the pain."
+          ]
         },
         {
           "num": 11,
           "question": "Which person was seen by a doctor in a hospital?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The doctor has said that I will have to stay here for three days.",
+            "Tomorrow the doctor will repair the break in my leg."
+          ]
         },
         {
           "num": 12,
           "question": "Which person was out with her parents?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I went to the cinema with my parents to see the latest comedy film."
+          ]
         },
         {
           "num": 13,
           "question": "Which person didn’t hurt any part of her body?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "He said I was fine but he also told me to go home and rest for two days."
+          ]
         }
       ]
     },
@@ -148,7 +199,11 @@
             "a friend of the person from the tourist centre",
             "a tourist staying at the guest house"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The story goes that the local guide was saying goodbye to a good friend of his, when he asked for something to remember her by.",
+            "She cut off a piece of her hair and gave it to him."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,11 @@
             "All the hair is shown to visitors.",
             "Someone can win a free night’s stay at the guest house."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "There’s also another reason to leave some hair; twice a year there is a competition a nd the winning pieces of hair are chosen.",
+            "The people who left the pieces of hair that won get a message inviting them back to stay for one night in the guest house next door, without having to pay, during the summer months."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +227,10 @@
             "during the summer months.",
             "twice a year."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "While the tourist informationcentre and the guest house are busy all year round, the museum is also full of hair and they have now filled up an area of the information centre with more pieces of hair."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "They don’t have any more room for the hair.",
             "There aren’t any more rooms in the guest house."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "While the tourist informationcentre and the guest house are busy all year round, the museum is also full of hair and they have now filled up an area of the information centre with more pieces of hair."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "must ask for the guest house’s name and address.",
             "should give the museum some information about themselves."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Pencils, paper and scissors are offered to those wanting to add their own piece to the museum.",
+            "They write their name, age and address on the paper."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "become",
             "seemed"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Online shopping has become very popular\" = mua sắm trực tuyến đã trở nên rất phổ biến (become + tính từ). \"done\" không hợp; \"seemed\" phải có \"to be\"."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "available",
             "comfortable"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"what is available in stores all over the world\" = những gì đang có bán ở các cửa hàng khắp thế giới (available = có sẵn). \"favourite\" và \"comfortable\" không hợp nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "offices",
             "companies"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Online companies just send your order to your house\" = các công ty bán hàng trực tuyến gửi hàng đến nhà bạn. \"lorries\" và \"offices\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "turn",
             "look"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"you can't try on any clothes\" = bạn không mặc thử quần áo được (try on = mặc thử). \"turn\" và \"look\" không đi với \"on\" theo nghĩa này."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "weight",
             "number"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"larger or smaller than the size you wanted\" = to hơn hoặc nhỏ hơn cỡ bạn muốn (size = kích cỡ). \"weight\" và \"number\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "give",
             "return"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"return clothes they bought on the internet\" = trả lại quần áo đã mua trên mạng (return = trả lại). \"get\" và \"give\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "at"
+          "answer": "at",
+          "hint": "\"a camping trip at the weekend\" = chuyến cắm trại vào cuối tuần (at the weekend, cụm cố định)."
         },
         {
           "num": 26,
-          "answer": "stay"
+          "answer": "stay",
+          "hint": "\"we'll stay at a campsite\" = chúng ta sẽ ở tại một khu cắm trại (stay at)."
         },
         {
           "num": 27,
-          "answer": "from"
+          "answer": "from",
+          "hint": "\"from Friday to Sunday\" = từ thứ Sáu đến Chủ nhật (from … to …)."
         },
         {
           "num": 28,
-          "answer": "if"
+          "answer": "if",
+          "hint": "\"come to my office during the break if you need any more information\" = đến văn phòng thầy giờ ra chơi nếu cần thêm thông tin (\"if\" chỉ điều kiện)."
         },
         {
           "num": 29,
-          "answer": "more / further"
+          "answer": "more / further",
+          "hint": "\"any more information\" = thêm thông tin (more); \"further\" cũng đúng."
         },
         {
           "num": 30,
-          "answer": "me"
+          "answer": "me",
+          "hint": "\"you must let me know by tomorrow\" = các em phải báo cho thầy trước ngày mai (let + tân ngữ + V)."
         }
       ]
     },

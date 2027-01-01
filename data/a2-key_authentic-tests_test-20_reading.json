@@ -17,7 +17,11 @@
             "he/she must give details of the colour(s) and length to the office staff.",
             "he/she must show a photograph of it."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "You can get it back from the school office if you can describe it!",
+            "A photo of you wearing it is even better."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,12 @@
             "tell George if he will still be there at 4.30",
             "tell George where to meet him at 4.30"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Matt I can’t make it for our football practice at 4.00 this afternoon in the park.",
+            "Is 4.30 too late?",
+            "Phone or text me."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +46,10 @@
             "should come to this room instead of Room A1 at 3.00.",
             "do not need to do anything different today."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "C3 - Your class will be in this room at 3.00 as normal."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,12 @@
             "the user name for the homework club site.",
             "how to get a copy of the book."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "To: Katy From: Sarah Hi What’s the book which the teacher talked about this afternoon.",
+            "It’s called something like ‘The Science of Food’.",
+            "I know it’s by Jane somebody."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +74,10 @@
             "wait until Monday",
             "call the telephone number"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Opening hours: 9–5, Mon–Sat If you need to contact us out of hours call 01020777816."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +87,10 @@
             "get off his bicycle and push it",
             "carry his bicycle"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Do not ride your bicycle here!"
+          ]
         }
       ]
     },
@@ -98,37 +121,67 @@
         {
           "num": 7,
           "question": "Who put notes in her diary in the past?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "When I was younger, I wrote everything in my diary, but I never took it with me in my bag so I kept forgetting things."
+          ]
         },
         {
           "num": 8,
           "question": "Who writes times of important things in her diary?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "For example, my diary for this week says for Monday: ‘3.00 Dentist’ – I’m not looking forward to that.",
+            "Then for Wednesday, I have ‘6.30 Football’ – I’m going to see our local team with my father."
+          ]
         },
         {
           "num": 9,
           "question": "Who will use her phone for times of important things in the future?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "But sometimes I forget to look at my diary, so I’m going to start using the calendar on my phone.",
+            "Then it will play a tune or something when it is time to go to the dentist or the football match."
+          ]
         },
         {
           "num": 10,
           "question": "Who writes information about homework in a special book?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I haven’t tidied my room yet.’ At my school, we have homework books and the teachers make sure we fill them in at the end of every lesson, so I can’t forget my homework."
+          ]
         },
         {
           "num": 11,
           "question": "Who can check things to do on a list?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I don’t really need to remember anything around the house because my mother always tells me, ‘Don’t forget to make your bed,’ or my father says, ‘Remember to feed the cat.’ There is also a list of jobs for me to do on the fridge, so every time I go to get a drink, I think, ‘Oh, no!"
+          ]
         },
         {
           "num": 12,
           "question": "Whose parents make sure she remembers things?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I don’t really need to remember anything around the house because my mother always tells me, ‘Don’t forget to make your bed,’ or my father says, ‘Remember to feed the cat.’ There is also a list of jobs for me to do on the fridge, so every time I go to get a drink, I think, ‘Oh, no!"
+          ]
         },
         {
           "num": 13,
           "question": "Who has emails from herself on her phone?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "But if it’s something long, likehomework, I send an email to myself.Of course, I can’t use my phone at school, so I have to remember to put things like homework and meetings with friends in my phone on the way home."
+          ]
         }
       ]
     },
@@ -148,7 +201,11 @@
             "a half",
             "more than a half"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "For example, in America, most adults have about five hours of free time each day.",
+            "A report this year says that they spend nearly three hours watching television."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +215,10 @@
             "It’s enough.",
             "It’s too much."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "In fact, they only spend about 20 minutes a day on sports, so adults in America spend too much time sitting down and not doing exercise."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +228,10 @@
             "They don’t watch as much television as other people.",
             "There are no interesting television programmes for them."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "For example, people who have been to university watch less television than people who left education after school."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +241,10 @@
             "They prefer watching television.",
             "Many of them might not have a computer."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Perhaps many older people do not have computers."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +254,10 @@
             "You do all the activities sitting down.",
             "Both teenagers and older people do all these activities."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "People sit down during most of the day at school, at university and in most modern jobs."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "near",
             "nearby"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"a project about a local place\" = dự án về một địa điểm ở địa phương (local + danh từ). \"near\" không đứng trước danh từ như vậy; \"nearby\" không hợp ngữ cảnh."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "history",
             "time"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"a shop with a long history\" = một cửa hàng có lịch sử lâu đời. \"age\" và \"time\" không đi với \"long\" theo nghĩa này."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "owned",
             "bought"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"the people who have owned the shop in the past\" = những người từng làm chủ cửa hàng. \"lived\" phải có \"in\"; \"bought\" chỉ một hành động, không hợp."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "reason",
             "how"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"find out why it is a good place for them\" = tìm hiểu vì sao đó là nơi tốt cho chúng. \"reason\" là danh từ; \"how\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "job",
             "thing"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"each person has a job to do\" = mỗi người có một việc để làm (\"job\" đếm được, đi với \"a\"). \"work\" không đếm được; \"thing\" không tự nhiên ở đây."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "put away",
             "put up"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"a poster which your teacher will put up in the classroom\" = tấm áp phích giáo viên sẽ treo trong lớp (put up = treo lên). \"put on\" = mặc vào; \"put away\" = cất đi."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "flew"
+          "answer": "flew",
+          "hint": "\"we flew through a storm\" = máy bay bay qua một cơn bão (fly – flew – flown)."
         },
         {
           "num": 26,
-          "answer": "some / many"
+          "answer": "some / many",
+          "hint": "\"made some jokes\" = kể vài câu chuyện cười (make a joke); \"many\" cũng đúng."
         },
         {
           "num": 27,
-          "answer": "which"
+          "answer": "which",
+          "hint": "\"the hotel, which is quite close to the beach\" = khách sạn, nơi khá gần bãi biển (which sau dấu phẩy thay cho vật)."
         },
         {
           "num": 28,
-          "answer": "like"
+          "answer": "like",
+          "hint": "\"the hotel looks just like in the photos\" = khách sạn trông giống y như trong ảnh (look like)."
         },
         {
           "num": 29,
-          "answer": "will"
+          "answer": "will",
+          "hint": "\"I think we will have a great time here\" = mình nghĩ chúng mình sẽ rất vui ở đây (I think + will)."
         },
         {
           "num": 30,
-          "answer": "when / after"
+          "answer": "when / after",
+          "hint": "\"I'll write tomorrow when we get back from the beach\" = mai mình sẽ viết khi đi biển về (when + hiện tại đơn để nói về tương lai); \"after\" cũng đúng."
         }
       ]
     },

@@ -17,7 +17,10 @@
             "People studying have to pay less to buy the new smartphone.",
             "The free gift is only available on weekdays."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "10% Discount for students"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,12 @@
             "to tell Jeremy that he’ll visit a university next week",
             "to ask Jeremy to join him when he visits a university"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Hi Jeremy, I’m going to visit a university this Friday.",
+            "If I pass my exams, I want to be a student at this one.",
+            "Do you want to come with me?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,10 @@
             "Guests can arrive at the church before 11 a.m.",
             "Guests should leave the presents at the church."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Lunch will be at the restaurant next door."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "the flight is a couple of hours long.",
             "she is travelling in a large plane."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I have never flown before."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "The shop will open an hour earlier in July.",
             "Frozen food is available all day."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(From 1st July we will open at 6 a.m.!)"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,10 @@
             "All students need to pay at the school office.",
             "Some students can pay less for the trip."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Price: £50 online, or £40 if you pay in cash"
+          ]
         }
       ]
     },
@@ -98,37 +118,67 @@
         {
           "num": 7,
           "question": "Which person is said to be a beginner at something?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "It was the first time that she had ever cooked anything."
+          ]
         },
         {
           "num": 8,
           "question": "Which person knows what they want to be in the future?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Spiros says that he will always write stories and he is sure that he will become a rich and famous writer in the future."
+          ]
         },
         {
           "num": 9,
           "question": "Which person did something different from other people of their age?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Most students painted a famous building or a bea utiful landscape.",
+            "Charles, however, surprised everyone by painting a traditional Sunday roast dinner!"
+          ]
         },
         {
           "num": 10,
           "question": "Which person used a computer to win a competition?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "She found out on the internet what she needed to buy and what to do."
+          ]
         },
         {
           "num": 11,
           "question": "Which person doesn’t like the internet?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "He hates the internet and technology, in general."
+          ]
         },
         {
           "num": 12,
           "question": "Which person was the best in their country?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "He is so good that he won a competition that was held for students all over the United Kingdom."
+          ]
         },
         {
           "num": 13,
           "question": "Which person will meet someone famous?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Maria’s prize was a cooking lesson with a TV chef.",
+            "She can’t wait to meet him!"
+          ]
         }
       ]
     },
@@ -148,7 +198,10 @@
             "Her parents didn’t want her to have nice things.",
             "Her friends laughed at her because she was poor."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "She comes from quite a poor family and when she was a child her parents couldn’t buy her things that her friends had."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +211,10 @@
             "She became rich with the first thing she sold.",
             "She did it just for fun."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "“It started as a hobby” she said."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +224,10 @@
             "be sorry that she didn’t go to university.",
             "still enjoy life when she’s a bit older."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "“I think university life would be fun but I believe there will be enough time for me to have fun in the future” she said."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,10 @@
             "She felt very special.",
             "She didn’t understand why she had won it."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She was very happy and she felt that she had done something that none of her friends had ever done."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +250,10 @@
             "look for staff",
             "move to a new office"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Now she is planning to find one or two people to work for her in the next few weeks as there is too much for her to do on her own."
+          ]
         }
       ]
     },
@@ -207,7 +272,8 @@
             "path",
             "way"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Camping is a great way to spend a holiday\" = cắm trại là một cách tuyệt vời để đi nghỉ (way to V). \"plan\" và \"path\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +282,8 @@
             "rest",
             "tour"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"have a rest\" = nghỉ ngơi (cụm cố định). \"stuff\" không hợp; \"have a tour\" khác nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +292,8 @@
             "move",
             "travel"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"a small backpack in which you can carry water\" = chiếc ba lô nhỏ để mang nước (carry = mang theo). \"move\" và \"travel\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +302,8 @@
             "kit",
             "map"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"a map of the area\" = bản đồ khu vực, giúp bạn khi bị lạc. \"menu\" và \"kit\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +312,8 @@
             "sure",
             "right"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"make sure that you make your fire well away from tents\" = nhớ đốt lửa thật xa lều (make sure, cụm cố định). \"safe\" và \"right\" không đi với \"make … that\"."
         },
         {
           "num": 24,
@@ -252,7 +322,8 @@
             "throw",
             "fall"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"throw your rubbish in the bins\" = bỏ rác vào thùng (throw). \"let\" và \"fall\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +341,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "lot / few"
+          "answer": "lot / few",
+          "hint": "\"I have invited a lot of my friends\" = mình đã mời nhiều bạn (a lot of); \"a few of my friends\" (vài người bạn) cũng đúng."
         },
         {
           "num": 26,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"Would you like to come, too?\" = bạn có muốn đến không? (would like to + V)."
         },
         {
           "num": 27,
-          "answer": "me"
+          "answer": "me",
+          "hint": "\"Call me if you can't find the road\" = gọi mình nếu không tìm được đường (call + người)."
         },
         {
           "num": 28,
-          "answer": "with"
+          "answer": "with",
+          "hint": "\"bring some music playlists or CDs with you\" = mang theo vài danh sách nhạc hoặc đĩa CD (bring sth with you)."
         },
         {
           "num": 29,
-          "answer": "not"
+          "answer": "not",
+          "hint": "\"do not forget your funny hat\" = đừng quên chiếc mũ ngộ nghĩnh (do not + V: câu mệnh lệnh phủ định)."
         },
         {
           "num": 30,
-          "answer": "hope"
+          "answer": "hope",
+          "hint": "\"I hope you can come\" = mình hy vọng bạn đến được (hope + mệnh đề)."
         }
       ]
     },

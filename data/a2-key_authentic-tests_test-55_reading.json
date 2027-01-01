@@ -17,7 +17,11 @@
             "Harry’s mother is telling Harry not to be late home tonight.",
             "Harry’s mother is asking Harry to buy something for her."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Harry, We’re out of milk.",
+            "We’ll need some tonight, so can you stop somewhere on your way home from college?"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "the place where he’ll meet Sammy",
             "the movie he and Sammy will see"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Sammy, The movie at the film club tonight is very popular.",
+            "So shall I see you at our usual meeting place, but a bit earlier?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,10 @@
             "The picnic won’t happen if the weather is bad.",
             "Some people who come to the picnic must pay."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Harwood students – free/ Guests – £5"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "to give her a lift to college some days.",
             "to help pay for parking at college."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "If you can pay a bit for petrol, I’ll take you too."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "Passengers might fall.",
             "The station might need to close."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Be careful of ice on platforms"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,11 @@
             "asking Emma for some advice",
             "asking Emma to a party"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Emma, Any ideas for Frank’s birthday present?",
+            "I can get something at the shopping centre on my way to his party on Saturday."
+          ]
         }
       ]
     },
@@ -98,37 +119,66 @@
         {
           "num": 7,
           "question": "Who thinks not enough music is taught in schools?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "In my opinion, more schools should offer music lessons."
+          ]
         },
         {
           "num": 8,
           "question": "Who grew up in a home without much classical music?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "When I was a child, my father had a café and the only music there, and in our house, was jazz on the radio."
+          ]
         },
         {
           "num": 9,
           "question": "Who likes to share ideas about music with people online?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I love using the internet to discuss things I’m working on with other musicians."
+          ]
         },
         {
           "num": 10,
           "question": "Who says she thinks people should go to concerts?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I believe it’s important for everyone to go to see music being played.",
+            "Tickets are expensive, but it’s a much better experience than just listening to recorded music."
+          ]
         },
         {
           "num": 11,
           "question": "Who started learning to play an instrument after she was given one?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I loved it, and my mother bought me a guitar and paid for lessons."
+          ]
         },
         {
           "num": 12,
           "question": "Who is now studying music at university?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I’m now playing in my university orchestra and taking classes there in writing music, which is what I want to do as a career."
+          ]
         },
         {
           "num": 13,
           "question": "Who says her parents were surprised when she won a competition?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "My parents couldn’t believe it when I came first in a national guitar competition."
+          ]
         }
       ]
     },
@@ -148,7 +198,10 @@
             "He has lots of unusual hobbies.",
             "He enjoys collecting old things."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Davis has always loved learning about the past."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +211,11 @@
             "saying how some equipment works",
             "describing a problem Jonathan had"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "To get started, he had to have something called a detector.",
+            "You hold this machine over the ground, and it makes a loud noise if there is metal there."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,10 @@
             "It took several days to find all of them.",
             "He was pleased when his friend found them."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "As soon as I saw them, I had a feeling they might be really old, so I showed them to my friend."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +238,10 @@
             "It’s a shame they were so small.",
             "In the past, people used them to buy and sell things."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They explained that at that time people sometimes cut silver bowls and cups into small pieces, and then used the pieces as money."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,10 @@
             "happy he could share the silver with others",
             "sad that the silver looked so different"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’m so pleased I found them and that now other people can see them too.”"
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "studied",
             "taught"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"her parents taught her about African-American history and music\" = bố mẹ dạy bà về lịch sử và âm nhạc của người Mỹ gốc Phi (teach sb about sth). \"learned\" và \"studied\" không có tân ngữ là người như vậy."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "saying",
             "talking"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"telling stories was an important part of her family's daily life\" = kể chuyện là một phần quan trọng trong đời sống gia đình bà (tell stories). \"saying\" và \"talking\" không đi với \"stories\"."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "piece",
             "part"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"an important part of her family's daily life\" = một phần quan trọng trong sinh hoạt hằng ngày (part of). \"thing\" và \"piece\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "finishing",
             "returning"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"After finishing her course, her first job was teaching\" = học xong, công việc đầu tiên của bà là dạy học (after + V-ing). \"closing\" và \"returning\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "really",
             "especially"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Her later books were very popular, especially Beloved\" = những cuốn sau rất nổi tiếng, đặc biệt là Beloved. \"usually\" và \"really\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "made",
             "took"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Toni Morrison won many national and international prizes\" = Toni Morrison giành nhiều giải thưởng trong nước và quốc tế (win a prize). \"made\" và \"took\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "in"
+          "answer": "in",
+          "hint": "\"Are you interested in joining it?\" = bạn có muốn tham gia không? (interested in + V-ing)."
         },
         {
           "num": 26,
-          "answer": "an"
+          "answer": "an",
+          "hint": "\"Basketball's an excellent way to get exercise\" = bóng rổ là một cách tập thể dục rất tốt (\"an\" trước âm nguyên âm)."
         },
         {
           "num": 27,
-          "answer": "lot / load"
+          "answer": "lot / load",
+          "hint": "\"it can also be a lot of fun\" = nó cũng có thể rất vui (a lot of fun); \"a load of fun\" cũng đúng."
         },
         {
           "num": 28,
-          "answer": "if / when"
+          "answer": "if / when",
+          "hint": "\"but only if we can get enough girls for a team\" = nhưng chỉ khi chúng mình có đủ người cho một đội (only if); \"when\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "Do"
+          "answer": "Do",
+          "hint": "\"Do you know any other girls we can ask?\" = bạn có biết bạn nữ nào khác mà chúng mình có thể rủ không?"
         },
         {
           "num": 30,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"Let me know as soon as possible\" = hãy báo cho mình càng sớm càng tốt (as soon as possible)."
         }
       ]
     },

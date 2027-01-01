@@ -17,7 +17,10 @@
             "The special offer is only for a few days.",
             "Everything is on sale for the next two months."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From 29th May to 6th June"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,11 @@
             "The coffee shop opens at the same time every day.",
             "You can only buy coffee here."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Starway Coffee Shop Coffees and snacks Monday - Friday from 7 a.m. to 2 p.m.",
+            "Saturday & Sunday from 7 a.m. to 3 p.m."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,11 @@
             "People over 65 years old pay more to buy a ticket.",
             "There are free tickets for 65 students."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Cinema tickets Buy one and get one free!",
+            "Only for students and over 65s"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +58,10 @@
             "Sophia will go to Anna’s home in her brother’s car.",
             "Sophia’s brother doesn’t want to go to Anna’s party."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Ah, please tell your brother to come with you if he wants to."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,10 @@
             "If you park your car here, you pay £5 per hour.",
             "Mr Black can give you details about the job."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Information: Mr Black at: 200 50754"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,12 @@
             "to ask Ms Brown to help her find a summer job",
             "to ask Ms Brown to tell her when the art classes finish"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "From: Jinnie To: Ms Brown Hello Ms Brown My art classes finish at the end of June.",
+            "I want to find a job where I can practise my French.",
+            "Do you know where I can work?"
+          ]
         }
       ]
     },
@@ -98,37 +120,65 @@
         {
           "num": 7,
           "question": "Who gets a 50% discount at the cinema?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I go on Thursdays because it’s half price for students."
+          ]
         },
         {
           "num": 8,
           "question": "Who watches films at the weekend?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I go to the cinema about once a month, usually on a Saturday."
+          ]
         },
         {
           "num": 9,
           "question": "Who sometimes has to go before the film finishes?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Sometimes they find us in the middle of the film and ask us to leave."
+          ]
         },
         {
           "num": 10,
           "question": "Who says that films sometimes make his schoolwork easier?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Watching such films sometimes helps me with my homework."
+          ]
         },
         {
           "num": 11,
           "question": "Who prefers films with a lot of action?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I like the action in the police films, not the science part."
+          ]
         },
         {
           "num": 12,
           "question": "Who goes to the cinema with a family member?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There are some funny films my parents won’t let me see because they are for adults, but my brother takes me to see them."
+          ]
         },
         {
           "num": 13,
           "question": "Who goes online after watching a film?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "After watching these kinds of films, I dream about going to these places and look at the places on Google maps."
+          ]
         }
       ]
     },
@@ -148,7 +198,11 @@
             "She is very strong for her age.",
             "She is strong until she gets into the water."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Celismar Guzman – a young swimming champion If you look at 8 -year-old Celismar Guzman, she doesn’t look strong at all.",
+            "That is until you see her in the water."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,11 @@
             "just a good hobby",
             "a way to have fun with friends"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "She believes that she can do everything she wants to do in the world of swimming.",
+            "It’s already her life."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +226,11 @@
             "was a champion from the beginning.",
             "is doing well because she works hard."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Her swimming coach, Morag Betz, explained that Guzman, known as Celi, didn’t start as a champion.",
+            "She had to practise a lot to get here."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "She won gold medals in all her races.",
             "She didn’t do as well as she wanted."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "A few months ago she also took part in the Junior Olympics and she improved her time by 4 seconds."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "she wants to swim with her parents at the Olympics.",
             "she is doing what her parents do."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Both of my parents were athletes.",
+            "Sport is what my family does.” So what comes next for this 8 -year-old winner in the water?"
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "popular",
             "helpful"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"a popular tourist destination\" = một điểm du lịch được nhiều người yêu thích. \"useful\" và \"helpful\" không dùng cho điểm du lịch."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "in",
             "above"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"plants that are collected from all over the world\" = cây được thu thập từ khắp nơi trên thế giới (all over the world)."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "look",
             "show"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"They look like two big glass balls\" = chúng trông giống hai quả cầu thủy tinh lớn (look like). \"seem\" không đi với \"like\" như vậy ở đây; \"show\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "river",
             "ruler"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"walk high up in the air on a wooden bridge\" = đi trên một cây cầu gỗ trên cao. \"river\" và \"ruler\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "what",
             "which"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"an outside garden which is home to many plants\" = một khu vườn ngoài trời, nơi có nhiều loài cây (which thay cho vật). \"who\" dùng cho người; \"what\" không phải đại từ quan hệ."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "travel",
             "visit"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Over 850,000 people visit the Eden Project every year\" = mỗi năm hơn 850.000 người đến tham quan (visit + nơi chốn). \"arrive\" và \"travel\" phải có giới từ."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "at"
+          "answer": "at",
+          "hint": "\"at 7 p.m. this Saturday\" = lúc 7 giờ tối thứ Bảy này (at + giờ)."
         },
         {
           "num": 26,
-          "answer": "be"
+          "answer": "be",
+          "hint": "\"it must be hard trying to make new friends\" = chắc hẳn làm quen bạn mới rất khó (must be: phỏng đoán chắc chắn)."
         },
         {
           "num": 27,
-          "answer": "By"
+          "answer": "By",
+          "hint": "\"By the way, my dad said he could drive us there\" = nhân tiện, bố mình nói có thể chở chúng mình (by the way = nhân tiện)."
         },
         {
           "num": 28,
-          "answer": "why"
+          "answer": "why",
+          "hint": "\"why not invite Sarah, too?\" = sao không mời cả Sarah? (Why not + V: đưa ra gợi ý)."
         },
         {
           "num": 29,
-          "answer": "give"
+          "answer": "give",
+          "hint": "\"If your dad can give us a lift\" = nếu bố bạn chở chúng mình được (give sb a lift = cho đi nhờ xe)."
         },
         {
           "num": 30,
-          "answer": "me"
+          "answer": "me",
+          "hint": "\"let me pay for the tickets\" = để mình trả tiền vé (let + tân ngữ + V)."
         }
       ]
     },

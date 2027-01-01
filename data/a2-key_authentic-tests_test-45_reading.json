@@ -17,7 +17,10 @@
             "Students will not have a picnic if the weather’s bad.",
             "Students can bring any food they like to the picnic."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I have bottles of water for everyone."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "Call Kevin to find out how much the bike costs.",
             "You can use the bike in different kinds of places."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Good for riding in town or exploring the countryside"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "Students need to tell the school if they are interested in receiving a newsletter.",
             "Students should let the school know what they want included in the newsletter."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "This month’s newsletter available to download Includes everything students need to know about school"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,10 @@
             "The school library will be closed on Friday.",
             "Students should borrow books by the end of Friday."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Library If you would like to take out any books to read during the school holidays, Friday is the last day you can do this."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +69,10 @@
             "post his project online",
             "bring his project to school"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Mr Morgan said don’t worry about bringing your history project to class – you can upload it instead."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +82,11 @@
             "to tell Priti he will eat with her this evening",
             "to ask Priti to contact her grandmother"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Grandma will meet you after school and take you back to hers for dinner.",
+            "I’ll be there soon after that."
+          ]
         }
       ]
     },
@@ -98,37 +117,66 @@
         {
           "num": 7,
           "question": "Which place is only good for beginners at one time of year?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Beginners need to go in autumn when the sea is safe and the water is nice and warm."
+          ]
         },
         {
           "num": 8,
           "question": "Where can you learn from a well-known teacher?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "However, Zed Layson, a famous surfer, has a school there at Surfer’s Point, which is excellent for those who want to try the sport for the first time."
+          ]
         },
         {
           "num": 9,
           "question": "Which place has something to do when you’re not surfing?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "The town’s also famous for its wildlife park, where you can see some amazing sea animals."
+          ]
         },
         {
           "num": 10,
           "question": "Which place has wet weather at one time of the year?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "In summer it rains a lot, but the water is warm so surfing is still possible."
+          ]
         },
         {
           "num": 11,
           "question": "Where is it possible to stay without paying a lot?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The area’s well known for having a large number of surf camps.",
+            "These are comfortable and friendly and don’t cost much."
+          ]
         },
         {
           "num": 12,
           "question": "Which place is not well known as a good place to learn to surf?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "A surprising number of people haven’t heard that the southern side of the island of Barbados is excellent for beginner surfers."
+          ]
         },
         {
           "num": 13,
           "question": "From which town can you get to the surfing beaches on foot?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "From the centre of the town of Nosara, you can easily walk to several good beaches for beginner surfers."
+          ]
         }
       ]
     },
@@ -148,7 +196,10 @@
             "She had a cousin who was from there.",
             "She saw a travel website about it."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "As a teenager she went travelling there with a cousin, and she always planned to go back one day."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +209,10 @@
             "the bathroom.",
             "the swimming pool."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Campsites usually have showers, but when we got there, we found that this one had a real bath – I couldn’t believe it."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +222,10 @@
             "She enjoyed listening to the animals.",
             "She slept well because she was tired."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "However, hearing them was one of the best things about the holiday."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +235,10 @@
             "upset because she didn’t have her camera",
             "sorry because they were hard to see"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Unfortunately, they were sleeping in long grass by a tree, and I couldn’t get any good photos of them."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +248,10 @@
             "‘I loved watching the wild animals, but camping is hard work.’",
             "‘I’d like to try camping again, but in a warmer place.’"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Now I know how much fun it is, I think I’ll try it in my own country with some friends, maybe as soon as next summer."
+          ]
         }
       ]
     },
@@ -207,7 +270,8 @@
             "miss",
             "lose"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"make sure you don't miss the Nimrah Bakery\" = nhớ đừng bỏ lỡ tiệm bánh Nimrah (miss = bỏ lỡ). \"leave\" và \"lose\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +280,8 @@
             "bought",
             "sold"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"are sold hot to customers\" = được bán nóng hổi cho khách (bị động: are sold). \"paid\" và \"bought\" không đi với \"to customers\"."
         },
         {
           "num": 21,
@@ -225,7 +290,8 @@
             "suddenly",
             "actually"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Customers can eat them immediately with a cup of tea\" = khách có thể ăn ngay với một tách trà. \"suddenly\" và \"actually\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +300,8 @@
             "belongs",
             "lends"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"The bakery belongs to Aslam\" = tiệm bánh là của ông Aslam (belong to). \"keeps\" và \"lends\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +310,8 @@
             "thinking",
             "waiting"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"There are always people waiting to buy biscuits\" = luôn có người chờ mua bánh (wait to V). \"standing\" và \"thinking\" không đi tự nhiên với \"to buy\"."
         },
         {
           "num": 24,
@@ -252,7 +320,8 @@
             "career",
             "occupation"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"his business is still so popular and successful\" = việc kinh doanh của ông vẫn đắt khách và thành công. \"career\" và \"occupation\" chỉ nghề nghiệp."
         }
       ]
     },
@@ -270,27 +339,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "be"
+          "answer": "be",
+          "hint": "\"the weather is going to be really nice\" = thời tiết sẽ rất đẹp (be going to be)."
         },
         {
           "num": 26,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"I'll make a few sandwiches\" = mình sẽ làm vài cái bánh mì kẹp (a few + danh từ số nhiều)."
         },
         {
           "num": 27,
-          "answer": "on"
+          "answer": "on",
+          "hint": "\"I can get some drinks on my way\" = mình có thể mua đồ uống trên đường đi (on my way)."
         },
         {
           "num": 28,
-          "answer": "or / to"
+          "answer": "or / to",
+          "hint": "\"Would you prefer cola or orange juice?\" = bạn thích cola hay nước cam? (prefer A or B); \"to\" cũng đúng (prefer A to B)."
         },
         {
           "num": 29,
-          "answer": "them / these / those"
+          "answer": "them / these / those",
+          "hint": "\"The shop near my house sells both of them\" = cửa hàng gần nhà mình bán cả hai (both of them)."
         },
         {
           "num": 30,
-          "answer": "if"
+          "answer": "if",
+          "hint": "\"I'll bring my football if I can find it\" = mình sẽ mang bóng nếu tìm thấy (câu điều kiện với \"if\")."
         }
       ]
     },

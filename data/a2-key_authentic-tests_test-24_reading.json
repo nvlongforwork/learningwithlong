@@ -17,7 +17,11 @@
             "will be at the school on 11th September.",
             "will not be at the school on 12th September."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Please do not come to school on Monday 11th.",
+            "This is a staff training day."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,11 @@
             "text Lily with the answers to the Science homework",
             "email, call or text Lily with the correct exercise number"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I know it’s page 84 but I don’t know if it’s Exercise 1 or 2.",
+            "Can you get back to me as soon as possible?"
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,11 @@
             "you can’t leave your bicycle here because people sometimes take bicycles.",
             "you can’t leave your bicycle here because people need to open the gates."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We use these gates 24 hours a day 7 days a week!",
+            "We will take away bicycles which are in front of the gates."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,11 @@
             "a suggestion from Dan for the weekend.",
             "to go to the skateboard park."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "To: Dan From: Hugo Hi Any ideas for the weekend?",
+            "I wanted to go to the skateboard park but it’s closed for a week!"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +73,10 @@
             "people to pay at least £135 for the bike.",
             "£135 for the bike."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Make me an offer!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +86,10 @@
             "call the school on Thursday to see if the school is open on Friday.",
             "take their children to school on Friday if there is no snow on Thursday night."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "If it snows on Thursday night, please phone the school to check if we are open or not."
+          ]
         }
       ]
     },
@@ -98,37 +120,66 @@
         {
           "num": 7,
           "question": "Who didn’t do a painting?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I used a pencil instead of paints."
+          ]
         },
         {
           "num": 8,
           "question": "Who used a lot of different colours?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "It had all the colours from my paintbox in it."
+          ]
         },
         {
           "num": 9,
           "question": "Who usually paints animals?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I usually do horses and dogs and cats, but I wanted to do something different for the competition."
+          ]
         },
         {
           "num": 10,
           "question": "Who chose the subject of the painting quickly?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "As soon as I heard about the competition, I knew what I wanted to paint, but my mother was surprised when she saw it, because I’ve never done an animal before."
+          ]
         },
         {
           "num": 11,
           "question": "Who didn’t follow his mother’s suggestion?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "My mother said, ‘You could paint those apples and oranges in the bowl,’ but I thought that was boring.",
+            "In the en d, I chose a woman who lives in my village."
+          ]
         },
         {
           "num": 12,
           "question": "Who chose a pet as the subject?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "But he’s my dog and he’s lovely and I’ve always wanted to paint him."
+          ]
         },
         {
           "num": 13,
           "question": "Who painted several pictures then chose one?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I painted the same picture again and again, but the one I sent in was from a sunny summer evening."
+          ]
         }
       ]
     },
@@ -148,7 +199,11 @@
             "the World Wide Web",
             "the internet"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "We know that the World Wide Web joins information sites and online shops to the internet.",
+            "Through the web, I can find information and buy things."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +213,10 @@
             "quite quickly",
             "quite slowly"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Many people in IT believe that 20 billion things will be part of the internet in the next few years."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +226,11 @@
             "It could add items to your shopping list as you throw them away.",
             "It could tell you how much is left of everything."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Every time you throw something away, your rubbish bin will read the bar code.",
+            "Then it will add that item to your online shopping list."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "They could check the traffic with a maps app.",
             "They could look at your phone calendar."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I will arrive in 28 minutes.’ Of course, your car, bicycle or shoes will know where you are going and the traffic which you will meet on the way."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,10 @@
             "Don’t join your home network to the internet.",
             "Don’t use poor passwords on your home network."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It is better to use future IT but also to have very good passwords to make it safe."
+          ]
         }
       ]
     },
@@ -207,7 +275,8 @@
             "place",
             "room"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"It takes place for one hour after school\" = cuộc đua diễn ra một giờ sau giờ học (take place = diễn ra). \"take part\" = tham gia; \"take room\" là sai."
         },
         {
           "num": 20,
@@ -216,7 +285,8 @@
             "arrive",
             "become"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Students from all the other years come\" = học sinh các khối khác đều đến (come). \"arrive\" phải có at/in; \"become\" sai nghĩa."
         },
         {
           "num": 21,
@@ -225,7 +295,8 @@
             "tell",
             "say"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"your science teacher will explain to you how robots work\" = thầy cô sẽ giải thích cho các em cách robot hoạt động (explain to + người). \"tell\" không đi với \"to you\" như vậy; \"say\" không đi với \"how\"."
         },
         {
           "num": 22,
@@ -234,7 +305,8 @@
             "own",
             "team"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"build a robot on your own\" = tự mình làm robot (on your own = một mình)."
         },
         {
           "num": 23,
@@ -243,7 +315,8 @@
             "quiz",
             "competition"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"won the competition last year\" = thắng cuộc thi năm ngoái. \"test\" và \"quiz\" không phải là cuộc đua."
         },
         {
           "num": 24,
@@ -252,7 +325,8 @@
             "first",
             "top"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"in the end it was the winner\" = cuối cùng nó vẫn thắng (the winner = người/vật thắng). \"first\" và \"top\" không dùng như danh từ ở đây."
         }
       ]
     },
@@ -270,27 +344,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"too busy looking after them to send you an email\" = quá bận chăm chúng nên không gửi email được (too + tính từ + to V)."
         },
         {
           "num": 26,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"They didn't sleep for the first two days\" = hai ngày đầu chúng không ngủ (for + khoảng thời gian)."
         },
         {
           "num": 27,
-          "answer": "going"
+          "answer": "going",
+          "hint": "\"I was going to buy one\" = mình đã định mua một con (was going to = đã định)."
         },
         {
           "num": 28,
-          "answer": "because"
+          "answer": "because",
+          "hint": "\"It was a bit scary at first because I kept losing them\" = lúc đầu hơi sợ vì mình cứ lạc mất chúng (\"because\" chỉ lý do)."
         },
         {
           "num": 29,
-          "answer": "can"
+          "answer": "can",
+          "hint": "\"they can get into a shoe or under the sofa\" = chúng có thể chui vào giày hay gầm ghế sofa (can + V)."
         },
         {
           "num": 30,
-          "answer": "where"
+          "answer": "where",
+          "hint": "\"I often don't know where they are\" = mình thường không biết chúng ở đâu (where + mệnh đề)."
         }
       ]
     },

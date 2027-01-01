@@ -17,7 +17,12 @@
             "Markus is asking Jessica if she has arrived home from work yet.",
             "Markus is checking if Jessica will be home early enough to go running."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Jessica, Let’s go running this evening.",
+            "What time do you think you’ll be home from work?",
+            "I’d like to go before it’s too dark."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +32,10 @@
             "share members’ experiences online",
             "find out what people think of their website"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Tell us and we’ll put your story on our website."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,11 @@
             "to ask if she is feeling better",
             "to find out how he can help"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Do you need me to get you anything at the shops?",
+            "Maybe some medicine or fruit?"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +59,10 @@
             "to ask him for his opinion of the tennis club.",
             "to find out which tennis club he belongs to."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Why don’t you become a member too?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +72,10 @@
             "The winner of the quiz will get a prize of £10.",
             "The quiz will finish by 9 p.m. on 22nd March."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "£10 to enter Book soon, almost full!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,10 @@
             "to ask about the traffic.",
             "to offer him a lift."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Shall we pick you up on the way?"
+          ]
         }
       ]
     },
@@ -98,37 +119,65 @@
         {
           "num": 7,
           "question": "Which campsite is good for people who enjoy outdoor sports?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "There are lots of activities for adults and teenagers to do on the campsite, including a golf course and a lake where you can go fishing and sailing."
+          ]
         },
         {
           "num": 8,
           "question": "Which campsite is near the sea?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Castletown is right next to a village, and just a short walk from a beach."
+          ]
         },
         {
           "num": 9,
           "question": "Which campsite has its own shop?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "If you need to buy food, there’s a small supermarket next to the office."
+          ]
         },
         {
           "num": 10,
           "question": "Which campsite can be difficult to find?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "You can easily get lost on the way to Green Farm if you don’t know where you’re going."
+          ]
         },
         {
           "num": 11,
           "question": "Which campsite has friendly staff?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Campsite staff can help you with any problems or questions, and are always smiling and chatting with visitors."
+          ]
         },
         {
           "num": 12,
           "question": "Which campsite is good for people with young children?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Families will enjoy it here, as the pool is very safe and there’s a lovely playground."
+          ]
         },
         {
           "num": 13,
           "question": "Which campsite can be noisy at night?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "It’s probably not the best place for older people or young children, as there’s a disco in the village that plays loud music until quite late."
+          ]
         }
       ]
     },
@@ -148,7 +197,10 @@
             "her friends told her it was a good idea.",
             "she wanted a better way to travel to her job."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I was living in Edinburgh at the time, and I was using the bus to get to work, which I hated."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +210,11 @@
             "after riding through a forest",
             "after meeting someone in Australia"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Then a friend invited me on a motorbike ride through the Australian desert.",
+            "It was amazing, and when I got home, I bought an adventure motorbike and started riding in wild places like forests in my free time."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +224,11 @@
             "She can look at the countryside.",
             "She can stop thinking about other things."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Then when I’m riding, I can just forget about everything except me and the bike.",
+            "That’s what I like best."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +238,10 @@
             "she’ll go at a different time of year.",
             "she’ll spend more time there."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’d like to go again in summer when there’s more light and then I can go on the smaller paths."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,10 @@
             "how tired she felt.",
             "how difficult the race was."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But then I found out I was the winner – I couldn’t believe it!"
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "pleased",
             "special"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"He was interested in music from an early age\" = ông yêu thích âm nhạc từ nhỏ (interested in). \"pleased\" đi với \"with\"; \"special\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "where",
             "who"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"another musician in the US who was also called David Jones\" = một nhạc sĩ khác ở Mỹ cũng tên David Jones (who thay cho người). \"which\" dùng cho vật; \"where\" cho nơi chốn."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "explained",
             "talked"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"He explained later that he got the idea …\" = sau này ông giải thích rằng … (explain that). \"told\" phải có tân ngữ người; \"talked\" không đi với \"that\"."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "experience",
             "reason"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"he got the idea for the song while he was watching a film\" = ông nảy ra ý tưởng cho bài hát khi đang xem phim (get the idea for). \"experience\" và \"reason\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "way",
             "type"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"David Bowie often changed the way he looked\" = David Bowie thường thay đổi vẻ ngoài của mình (the way + mệnh đề). \"thing\" và \"type\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "possible",
             "available"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"it became available to his fans on his 69th birthday\" = album được phát hành đến người hâm mộ đúng sinh nhật 69 tuổi của ông (become available to). \"able\" và \"possible\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"We haven't seen each other for such a long time!\" = lâu lắm rồi chúng mình không gặp nhau! (such a + tính từ + danh từ)."
         },
         {
           "num": 26,
-          "answer": "There"
+          "answer": "There",
+          "hint": "\"There are lots of things to do\" = có rất nhiều thứ để làm (there are + danh từ số nhiều)."
         },
         {
           "num": 27,
-          "answer": "in / near / around"
+          "answer": "in / near / around",
+          "hint": "\"lots of things to do in my town\" = nhiều thứ để làm ở thị trấn của mình; \"near\" và \"around\" cũng đúng."
         },
         {
           "num": 28,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"they're cheaper than the ones in the city\" = chúng rẻ hơn các cửa hàng trong thành phố (so sánh hơn + than)."
         },
         {
           "num": 29,
-          "answer": "What"
+          "answer": "What",
+          "hint": "\"What time does your flight arrive?\" = chuyến bay của bạn mấy giờ hạ cánh?"
         },
         {
           "num": 30,
-          "answer": "me / us"
+          "answer": "me / us",
+          "hint": "\"Please let me know\" = hãy cho mình biết nhé; \"let us know\" cũng đúng."
         }
       ]
     },

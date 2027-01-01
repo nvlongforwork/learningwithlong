@@ -17,7 +17,10 @@
             "The water is colder than usual.",
             "There have been swimming accidents here recently."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The pool temperature is much lower than normal."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "will be able to swim every day.",
             "should tell him when they want to go swimming."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "From: Mr Nairobi To: All students Subject: School trip You may use the hotel pool most days, but if you don’t want to, that’s no problem – just let me know."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "how much of the medicine to take",
             "who to contact if you have any questions"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "For help with headaches Do not take if you have heart problems Take 20 minutes after food Tell your doctor if you feel worse"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,11 @@
             "The cafe offers a wide selection of food.",
             "There are several things to do at the park."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Victoria Park ★★★★★ It has a huge playground and a brilliant area for skateboarding.",
+            "There’s also a cafe with delicious cakes!"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "what to do if you arrive late",
             "how long the event takes place"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Talk starts at 7pm Event is fully booked After 7pm enter through back door"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,11 @@
             "can lend him a jacket.",
             "wants to buy a jacket."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "From: jake@mymail.com To: Class 8 Subject: My school jacket Hi I’ve lost my new school jacket.",
+            "If you know where it is, please let me know."
+          ]
         }
       ]
     },
@@ -98,37 +118,68 @@
         {
           "num": 7,
           "question": "At which competition is there a race?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Anyone who wants to must run as fast as they can down the hill beh ind it.",
+            "The first one to get to the bottom wins."
+          ]
         },
         {
           "num": 8,
           "question": "Which competition is difficult?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "This is not easy, and many fall and hurt themselves running down the hill– every year, some are even taken to hospital."
+          ]
         },
         {
           "num": 9,
           "question": "Which competition is used in adverts?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "To enter the competition, you must agree that the staff can come and take your photo.",
+            "The staff can then use this on the pool’s website to tell more people about Takhini Hot Springs."
+          ]
         },
         {
           "num": 10,
           "question": "Which competition also takes place in other countries?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Every year it got bigger and bigger, and now there are even other air guitar festivals like it a cross Europe and Asia."
+          ]
         },
         {
           "num": 11,
           "question": "At which competition do people do something in a warm place?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Near Yukon, in the northwest of Canada, there is a natural pool called Takhini Hot Springs.",
+            "In winter, visitors get into the water, put their head under for a second, and then wait for their wet hair to become ice."
+          ]
         },
         {
           "num": 12,
           "question": "At which competition does the winner get a prize?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The cheese of course!"
+          ]
         },
         {
           "num": 13,
           "question": "Which competition is good for taking interesting pictures?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It’s fun, and it’s perfect for photographers, especially if you get a place by the stage, because you’ll have an amazing view of the performance."
+          ]
         }
       ]
     },
@@ -148,7 +199,10 @@
             "He is the reason why she became a science journalist.",
             "He helped her learn to write so well."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "His films were amazing, and made me choose a career like his."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,10 @@
             "She’ll never complete it.",
             "It won’t teach her about film-making."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "When I said I wanted to study Earth Science at university, people said ‘What will you do with your life after studying that?’ Actually I’m already using it, and I haven’t even finished studying yet!"
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,12 @@
             "describing the kind of mistakes she sometimes makes",
             "showing how she gets new followers"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I write about things I want to find out about.",
+            "I always say if I’m not sure about something.",
+            "And I often write, ‘I’m finding out new stuff, just like you guys!’ People often ask about simple ways to help nature."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,11 @@
             "to show that you can’t always help nature",
             "to say that people buy too many things from them"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But my local supermarket only sells fruit in plastic bags.",
+            "I’d love to buy it without these, but I can’t."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +254,10 @@
             "make children do things that help animals and nature",
             "teach pupils about things that are bad for animals and nature"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’d like more schools to actually do activities, for example taking kids out to pick up rubbish near their school, to make the world safer for them."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "back",
             "out"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"decided to go back home\" = quyết định về nước (go back home). \"away\" và \"out\" không đi với \"home\" theo nghĩa này."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "had",
             "made"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"staff made a mistake\" = nhân viên đã nhầm (make a mistake, cụm cố định). \"did\" và \"had\" không dùng."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "missing",
             "wrong"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"put on the wrong plane\" = đưa lên nhầm máy bay (the wrong + N = nhầm). \"bad\" và \"missing\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "saw",
             "watched"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"looked after Bluebell\" = chăm sóc Bluebell (look after = chăm sóc). \"saw\" và \"watched\" không đi với \"after\"."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "finally",
             "slowly"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"she finally arrived in Nashville\" = cuối cùng nó cũng đến Nashville (sau ba ngày). \"immediately\" và \"slowly\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "happened",
             "continued"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"why this happened\" = vì sao chuyện này xảy ra (happen = xảy ra). \"became\" và \"continued\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"took more than two hours\" = mất hơn hai tiếng (more than)."
         },
         {
           "num": 26,
-          "answer": "with / to"
+          "answer": "with / to",
+          "hint": "\"chatting with my school friends\" = trò chuyện với các bạn cùng trường (chat with/to + người)."
         },
         {
           "num": 27,
-          "answer": "There"
+          "answer": "There",
+          "hint": "\"There are lots of fun activities\" = có rất nhiều hoạt động vui (there are + danh từ số nhiều)."
         },
         {
           "num": 28,
-          "answer": "well"
+          "answer": "well",
+          "hint": "\"as well as play beach volleyball\" = và cả chơi bóng chuyền bãi biển (as well as = cũng như)."
         },
         {
           "num": 29,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"excited about sleeping in my tent\" = háo hức được ngủ trong lều (excited about + V-ing)."
         },
         {
           "num": 30,
-          "answer": "need / have"
+          "answer": "need / have",
+          "hint": "\"I don't need to get up early\" = con không cần dậy sớm (need to + V); \"have to\" cũng đúng."
         }
       ]
     },

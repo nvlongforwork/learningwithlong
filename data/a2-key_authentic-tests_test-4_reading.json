@@ -17,7 +17,12 @@
             "You can save money this week.",
             "Tickets are only available this week."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "COMPUTER GAMES SHOW Buy two tickets and get the third one half price.",
+            "Last few days of offer.",
+            "Only until the end of the week."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +32,11 @@
             "Pupils must fill in a form and show it to their parents.",
             "The school can take pupils on the trip if their parents let them go."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We can only take you on the school trip if your parents have said it’s OK.",
+            "Please ask them to fill in the form."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +46,11 @@
             "explaining where you can do sports at the school.",
             "saying that the pupils at the school are good at sports."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The school’s sports hall is used by all pupils for gym and indoor sports.",
+            "There is also an outdoor area for hockey and football."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +60,11 @@
             "travel home with Jim",
             "invite Jim to visit him"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Jim, Any chance your mum could take me home in the car after school today?",
+            "I forgot to bring the money for my bus ticket!"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +74,11 @@
             "pupils who have music lessons",
             "people who can already read music"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It doesn’t matter if you can’t read music.",
+            "All staff and pupils welcome!"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +88,10 @@
             "pupils who couldn’t go to a lesson",
             "pupils who would like to help their friends"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "If you are not well and miss a class, please ask a classmate to tell you what was taught."
+          ]
         }
       ]
     },
@@ -98,37 +122,66 @@
         {
           "num": 7,
           "question": "Which book won a prize?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The author re ceived £4,000 when the book was chosen as Cookbook of the Year in a competition this year."
+          ]
         },
         {
           "num": 8,
           "question": "Which book has healthy recipes?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The meals are very simple, like cheese on toast, but they’re easy to prepare and good for you, too."
+          ]
         },
         {
           "num": 9,
           "question": "Which book shows that cooking can be fun?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It explains in an easy-to-read way how to cook and makes it clear that cooking can be a hobby that young and old can really enjoy."
+          ]
         },
         {
           "num": 10,
           "question": "Which book has dishes from different countries?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Many of them come from all four corners of the world."
+          ]
         },
         {
           "num": 11,
           "question": "Which book teaches words to talk about food?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It has lots of lovely reading activities, so that children can get to know the names of more unusual foods."
+          ]
         },
         {
           "num": 12,
           "question": "Which book is about food that the writer’s family liked?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The idea for this book came when Cormac O’Dally’s two sons went away to university.",
+            "They never cooked and had no idea what to do in the kitchen, so Cormac wrote this book to help them."
+          ]
         },
         {
           "num": 13,
           "question": "Which book has pictures of someone preparing the food?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "With its ‘look-as-you-cook’ photos, you can see the author doing everything that you need to do in this wonderful new book."
+          ]
         }
       ]
     },
@@ -148,7 +201,12 @@
             "sad because she was leaving her cousins.",
             "angry because of the delay in her journey."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But last June I wasn’t.",
+            "We had to change planes in the Middle East on the way back and had to stay overnight.",
+            "I just couldn’t wait to get to our hotel."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +216,10 @@
             "noisy",
             "busy"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "There was also loud rock music playing, which I loved (but my parents didn’t)!"
+          ]
         },
         {
           "num": 16,
@@ -168,7 +229,10 @@
             "on the roof of the hotel",
             "close to the hotel’s reception area"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "‘Dad,’ I said, ‘you told me there was a pool!’ He took me back into the reception area and then up in the lift to the 39th floor and out onto the top of the building."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +242,10 @@
             "She didn’t have time to see everything in the hotel.",
             "She didn’t know the hotel is so big."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I saw photographs of it before I went, but they don’t really show how large the building is."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +255,11 @@
             "to say how the hotel could improve",
             "to explain why she loved the hotel"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I’ve stayed in some great hotels around the world, but nothing as cool as that one!",
+            "I hope we can go back again and stay for longer!"
+          ]
         }
       ]
     },
@@ -207,7 +278,8 @@
             "look",
             "see"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Visitors can see dolls houses\" = khách có thể xem nhà búp bê (see + vật trưng bày). \"watch\" dùng cho thứ đang chuyển động; \"look\" phải có \"at\"."
         },
         {
           "num": 20,
@@ -216,7 +288,8 @@
             "competitions",
             "matches"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"board games\" = trò chơi cờ bàn (cụm cố định). \"competitions\" và \"matches\" không đi với \"board\"."
         },
         {
           "num": 21,
@@ -225,7 +298,8 @@
             "collected",
             "took"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"collected many toys\" = sưu tầm nhiều đồ chơi. \"picked\" và \"took\" không mang nghĩa sưu tầm."
         },
         {
           "num": 22,
@@ -234,7 +308,8 @@
             "just",
             "yet"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"more than just a museum of toys\" = không chỉ là một bảo tàng đồ chơi (more than just). \"already\" và \"yet\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +318,8 @@
             "out",
             "away"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"all parts of growing up\" = mọi giai đoạn lớn lên (grow up = lớn lên). \"grow out/away\" khác nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +328,8 @@
             "food",
             "meal"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"baby food\" = thức ăn cho em bé (cụm cố định). \"snack\" và \"meal\" không dùng như vậy."
         }
       ]
     },
@@ -270,27 +347,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "much"
+          "answer": "much",
+          "hint": "\"doesn't charge too much\" = không lấy quá nhiều tiền (too much)."
         },
         {
           "num": 26,
-          "answer": "at"
+          "answer": "at",
+          "hint": "\"Is he good at explaining things?\" = thầy có giỏi giải thích không? (good at + V-ing)."
         },
         {
           "num": 27,
-          "answer": "me"
+          "answer": "me",
+          "hint": "\"let me know soon\" = sớm cho mình biết nhé (let + tân ngữ + V)."
         },
         {
           "num": 28,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"I always have a good time\" = mình luôn thấy vui (have a good time, cụm cố định)."
         },
         {
           "num": 29,
-          "answer": "am / ’m / 'm"
+          "answer": "am / ’m / 'm",
+          "hint": "\"if I am getting any better\" = mình có tiến bộ hơn không (thì hiện tại tiếp diễn: am + V-ing)."
         },
         {
           "num": 30,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"if you're looking for a teacher\" = nếu bạn đang tìm giáo viên (look for = tìm kiếm)."
         }
       ]
     },

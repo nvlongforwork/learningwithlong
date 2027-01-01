@@ -17,7 +17,10 @@
             "to tell him she is feeling bored",
             "to ask him if he wants to meet"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "That's great, except now I've got nothing to do all evening!"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "to tell pupils what to bring",
             "to suggest what pupils can buy on the trip"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Please come with your own lunch, because we'll be several kilometres from the nearest shop."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,11 @@
             "Passengers with bikes can get cheaper tickets.",
             "You must buy a ticket for your bike when you're on the train."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Please check if there's enough space for you and your bicycle on certain trains.",
+            "It's easy, and there's no extra cost for passengers with bicycles."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,11 @@
             "wants someone to join them on walks with a dog.",
             "needs help looking after a pet."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Unfortunately I can't take him for a walk at the moment.",
+            "But if you can, please call 07893487233."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +71,11 @@
             "have watched the match against Elston School.",
             "are collecting their children after a sports match."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "From: Mr Ashcroft To: Parents of class 4B Subject: Your child’s hockey game today Dear Parents, The coach back from our match at Elston School is delayed by 30 minutes.",
+            "Please wait for pupils outside school."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +85,11 @@
             "at a swimming pool",
             "in a classroom"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Please don't use equipment for more than ten minutes if someone's waiting.",
+            "We want all our members to stay fit!"
+          ]
         }
       ]
     },
@@ -98,37 +120,68 @@
         {
           "num": 7,
           "question": "Which book has beautiful pictures?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Most pages also have lovely drawings of the animals by the artist Edgar McDaniels."
+          ]
         },
         {
           "num": 8,
           "question": "Which book has lots of interesting facts?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "It includes many amazing bits of information that you probably didn't know."
+          ]
         },
         {
           "num": 9,
           "question": "Which book is about animals that live in water?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The world's rivers, lakes and seas are full of animals of all shapes and sizes!"
+          ]
         },
         {
           "num": 10,
           "question": "Which book tells us that people must help nature?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "That's why they need us.",
+            "If we don't try to save them, says writer Marla Semmens, who will?"
+          ]
         },
         {
           "num": 11,
           "question": "Which book has texts about lots of kinds of animals?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "This book has an article about a different animal on every page.",
+            "It's a big book, and there's one for every day of the year."
+          ]
         },
         {
           "num": 12,
           "question": "Which book shows how different animals need each other?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "If snakes eat some of the rats, this helps the mice because there are fewer rats.",
+            "So, snakes are dangerous for rats, but they actually make the world safer for mice."
+          ]
         },
         {
           "num": 13,
           "question": "Which book talks about something dangerous that animals eat?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Sadly, the seas are full of plastic, and when animals see this, they often think it is food."
+          ]
         }
       ]
     },
@@ -148,7 +201,10 @@
             "They were all happy that they lived near a gym.",
             "One of her sisters wanted her to start gym classes."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "This was because Joyelle asked their mother to pay for classes for Gabby at a gym near their home in Virginia."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,10 @@
             "to begin a new school there",
             "to start working with a new coach"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The reason was for Gabby to begin training with a very successful coach there, called Liang Chow who had a gym in a town called Des Moines."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +227,10 @@
             "preparing for a lot of competitions",
             "spending so much time in the gym"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Not having her family near was sometimes hard for her, especially because she was still so young."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "what it’s like to be famous",
             "why she enjoys her sport"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "In it, she explains that to win and to be the best people at a sport you love, you need to always try your hardest."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,11 @@
             "Alicia Keys and Nicki Minaj sang a song about Gabby.",
             "Gabby showed Alicia Keys and Nicki Minaj how to do gymnastics."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She even did her gymnastics on stage at a music concert while singer Alicia Keys and rapper Nicki Minaj performed the songGirl on Fire.",
+            "In it, they changed some of the words, including ‘I win the gold like Gabby!’ The audience loved it."
+          ]
         }
       ]
     },
@@ -207,7 +276,8 @@
             "especially",
             "nearly"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"Luke also sings, especially the songs of Ed Sheeran\" = Luke cũng hát, đặc biệt là các bài của Ed Sheeran. \"probably\" và \"nearly\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +286,8 @@
             "watched",
             "saw"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"Ed saw Luke in the crowd\" = Ed nhìn thấy Luke trong đám đông (see = nhìn thấy). \"looked\" phải có \"at\"; \"watched\" = xem/theo dõi một lúc."
         },
         {
           "num": 21,
@@ -225,7 +296,8 @@
             "described",
             "known"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"This guy's called Luke\" = anh chàng này tên là Luke (be called + tên). \"described\" và \"known\" không dùng như vậy."
         },
         {
           "num": 22,
@@ -234,7 +306,8 @@
             "agreed",
             "offered"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"invited Luke to come on stage\" = mời Luke lên sân khấu (invite + người + to V). \"agreed\" không có tân ngữ là người; \"offered\" không dùng như vậy."
         },
         {
           "num": 23,
@@ -243,7 +316,8 @@
             "fine",
             "right"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"it was clear to everyone that …\" = ai cũng thấy rõ là … (it is clear that). \"fine\" và \"right\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +326,8 @@
             "put",
             "show"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"show people what you can do\" = cho mọi người thấy bạn làm được gì (show + người + điều gì). \"explain\" không đi ngay với người; \"put\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +345,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "about"
+          "answer": "about",
+          "hint": "\"tell you all about it\" = kể cho bạn nghe hết về nó (tell sb about sth)."
         },
         {
           "num": 26,
-          "answer": "what"
+          "answer": "what",
+          "hint": "\"you see what it's like to drive a train\" = bạn thấy lái tàu là như thế nào (what it's like to V)."
         },
         {
           "num": 27,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"You have to get your passengers around the city\" = bạn phải đưa hành khách đi khắp thành phố (have to + V = phải)."
         },
         {
           "num": 28,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"as quickly as possible\" = càng nhanh càng tốt (as … as possible)."
         },
         {
           "num": 29,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"the kind of game that you would like\" = kiểu trò chơi mà bạn sẽ thích (the kind of + N)."
         },
         {
           "num": 30,
-          "answer": "If / When"
+          "answer": "If / When",
+          "hint": "\"If you have time\" = nếu bạn có thời gian; \"When you have time\" cũng đúng."
         }
       ]
     },

@@ -17,7 +17,12 @@
             "in a library",
             "in a picnic area"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Please don’t eat ice creams here.",
+            "They aren’t good for our books!",
+            "Please finish them outside before you come in."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +32,10 @@
             "you have lost something.",
             "you know where the bag is."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "FOUND One school bag Inside: one key and a phone Contact Mrs Thompson if you think it might be yours."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +45,12 @@
             "ask Linda what films she’s interested in.",
             "tell Linda where to meet Jim tomorrow."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I have bought two tickets for the cinema tomorrow afternoon for me and Jim.",
+            "But he can’t come.",
+            "Are you interested?"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +60,10 @@
             "had a birthday",
             "done well in an exam"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I heard that you passed maths!"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +73,11 @@
             "You can’t go out through this door.",
             "The science laboratory is being used by other people today."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "NO EXIT The door isn’t working correctly.",
+            "Use door opposite to get to the science room."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +87,13 @@
             "a picture that he saw.",
             "some people that he has just met."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Tom: Thanks to all my guests!",
+            "It’s brilliant you could come.",
+            "Hope you’ve made new friends.",
+            "I’ll add the pictures I took soon!"
+          ]
         }
       ]
     },
@@ -98,37 +124,67 @@
         {
           "num": 7,
           "question": "Which person has made new friends because of her hobby?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "I’ve joined a running club in the town centre.",
+            "I didn’t know any of the members before, but now most of them are my mates."
+          ]
         },
         {
           "num": 8,
           "question": "Which person does her hobby near her home?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I suppose that’s quite a lot, but the park is only a minute or two from our apartment, and I only stay there half an hour or so."
+          ]
         },
         {
           "num": 9,
           "question": "Which person says she is getting better at her hobby?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "My speed is improving too."
+          ]
         },
         {
           "num": 10,
           "question": "Which person does her hobby with a family member?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Sometimes my cousin’s there too .",
+            "He’s a beginner, and I’m teaching him a few moves."
+          ]
         },
         {
           "num": 11,
           "question": "Which person wants to do her hobby more often?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "The mother of one of them takes us once or twice a month, but I’d like to do it every week."
+          ]
         },
         {
           "num": 12,
           "question": "Which person needs to buy something for her hobby?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Actually, I need to order some new running shoes – just a simple pair."
+          ]
         },
         {
           "num": 13,
           "question": "Which person says her hobby was more expensive than she thought?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "When I started, I didn’t know you need to get so much stuff – and it isn’t exactly cheap!"
+          ]
         }
       ]
     },
@@ -148,7 +204,11 @@
             "there are astronauts from all countries.",
             "only 14 people from Europe have become astronauts."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "You don’t have to be Superman to fly in space.",
+            "Many men and women from many different countries have done it."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +218,10 @@
             "it’s important to know that being an astronaut is right for you.",
             "when you start training to be an astronaut, you must be between 27 and 37."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The first thing is this – you need to be sure it’s the job that you really want to do."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +231,10 @@
             "English and Japanese",
             "English, Japanese and Russian"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "They have to speak English, and they are given Russian lessons."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +244,10 @@
             "Video games can teach you to think fast.",
             "Video games help you to understand how computers work."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Playing video games is a great thing to do, as it helps you to think quickly and clearly."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +257,10 @@
             "They give you something to do in your free time.",
             "They help you to work well with other people."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They make you fit, of course, but more importantly, they help you learn how to do things together with your colleagues."
+          ]
         }
       ]
     },
@@ -207,7 +279,8 @@
             "against",
             "after"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"competing against her brother\" = thi đấu với anh trai mình (compete against + người). \"over\" và \"after\" không dùng như vậy."
         },
         {
           "num": 20,
@@ -216,7 +289,8 @@
             "years",
             "time"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"under the age of 21\" = dưới 21 tuổi (under the age of, cụm cố định)."
         },
         {
           "num": 21,
@@ -225,7 +299,8 @@
             "found",
             "chosen"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"The winner was chosen\" = người thắng được chọn (bị động: was + V3). \"taken\" và \"found\" không hợp nghĩa."
         },
         {
           "num": 22,
@@ -234,7 +309,8 @@
             "listened",
             "agreed"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"When she heard that she was the winner\" = khi cô ấy nghe tin mình thắng (hear that + mệnh đề). \"listened\" phải có \"to\"; \"agreed\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +319,8 @@
             "believe",
             "thank"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"I just couldn't believe it\" = tôi không thể tin được. \"guess\" và \"thank\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +329,8 @@
             "fun",
             "game"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"Music has always been a hobby\" = âm nhạc luôn là một sở thích (\"hobby\" đếm được, đi với \"a\"). \"fun\" không đếm được; \"game\" khác nghĩa."
         }
       ]
     },
@@ -270,27 +348,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"an excellent way to practise your English\" = một cách rất tốt để luyện tiếng Anh (way + to V)."
         },
         {
           "num": 26,
-          "answer": "would / ’d / 'd"
+          "answer": "would / ’d / 'd",
+          "hint": "\"If you would like to do this\" = nếu em muốn làm việc này (would like to + V)."
         },
         {
           "num": 27,
-          "answer": "let"
+          "answer": "let",
+          "hint": "\"please let me know\" = hãy cho cô biết (let + tân ngữ + V)."
         },
         {
           "num": 28,
-          "answer": "for"
+          "answer": "for",
+          "hint": "\"Thank you for your email\" = cảm ơn cô vì email (thank you for + N)."
         },
         {
           "num": 29,
-          "answer": "tell / inform"
+          "answer": "tell / inform",
+          "hint": "\"tell everybody about the team\" = kể cho mọi người về đội bóng (tell + người + about); \"inform everybody about\" cũng đúng."
         },
         {
           "num": 30,
-          "answer": "on / most"
+          "answer": "on / most",
+          "hint": "\"on Saturday afternoons\" = vào các buổi chiều thứ Bảy (on + ngày); \"most Saturday afternoons\" (hầu hết các chiều thứ Bảy) cũng đúng."
         }
       ]
     },

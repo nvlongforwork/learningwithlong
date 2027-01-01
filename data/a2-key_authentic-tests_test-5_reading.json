@@ -17,7 +17,10 @@
             "There is no singing practice this week.",
             "Please arrive early for singing practice."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Please don’t arrive later than 1:25, as we must all be ready by 1:30."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "you don’t like it.",
             "you haven’t used it."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "You may return games that aren’t opened to the shop and get your money back."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,11 @@
             "you would like to borrow a book from the club.",
             "you have read the same book as your classmates."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Then come along to the book club.",
+            "To join, contact Mr Sponforth."
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "borrow some money.",
             "ask what to get for Sam."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Could you lend me enough to get him something from the bookshop?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,11 @@
             "We are looking for more staff.",
             "Tomorrow we open at a different time."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "HONEY CAFÉ Unfortunately two of our staff are ill today.",
+            "(We must have at least three to open.) Open at 9 a.m. tomorrow."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,10 @@
             "Old laptops are for sale for £100.",
             "Save money when you buy a new laptop."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Smitford’s Computer Store Bring us your old laptop* when you get a new one from us and receive £100 off. *must still work"
+          ]
         }
       ]
     },
@@ -98,37 +118,69 @@
         {
           "num": 7,
           "question": "Which person is helping wildlife?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "The drink is sold in several shops in Mikaila’s home town and online, and some of the money is given to nature groups that work with bees and other insects."
+          ]
         },
         {
           "num": 8,
           "question": "Which person has given someone a job?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "She also pays someone to help her with the business."
+          ]
         },
         {
           "num": 9,
           "question": "Which person gets ideas for her business from nature?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "She looks at flowers and plants, and then uses the shapes and co lours she sees in her jewellery."
+          ]
         },
         {
           "num": 10,
           "question": "Which person wants to teach children about business?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Mikaila also shows children and their familieshow to get ideas to make money.",
+            "She says, ‘I think I’ve got lots of good advice for them.’"
+          ]
         },
         {
           "num": 11,
           "question": "Which person has opened other companies before?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Noa started a business when she was 8, holding art classes for children.",
+            "Two years later, she began a party planning business for children."
+          ]
         },
         {
           "num": 12,
           "question": "Which person is pleased that she took some good advice?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "When Jessie was really young, her parents told her that she should find something that she loved doing.",
+            "She’s happy she did because she thinks everyone should love their work."
+          ]
         },
         {
           "num": 13,
           "question": "Which personthinks she has improved as a business person?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "She thinks that because she was very young, the business wasn’t exactly perfect.",
+            "These days, she is sure that she knows what she’s doing, as she has a business that finds staff to look after other people’s children."
+          ]
         }
       ]
     },
@@ -148,7 +200,11 @@
             "getting better at video games",
             "finding enough time to play video games"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "‘I practise as much as I can so I will improve,’ she says.",
+            "‘This is what I really need to do.’ Seo-yun and her friends are members of KS Fireflies 6, a video game team."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +214,10 @@
             "went to school together.",
             "have a business together."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "She and the other members share a flat in Seoul’s business district."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +227,10 @@
             "It’s the time that she most enjoys playing.",
             "It sometimes makes her tired."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She and her friends have a few breaks to eat and relax during the day and the evening, but Seo-yun thinks that after midnight is when she has more fun playing than at any other time."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +240,10 @@
             "Seo-yun and her friends play sports to get fit.",
             "Seo-yun and her friends are more famous than some sports players."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Video games are big business in South Korea, and the best players like KS Fireflies 6 usually become even better -known than top baseball or volleyball players."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +253,10 @@
             "because they don’t need to look for another job",
             "because they are doing something that they love"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But these guys are actually getting paid to do something they love as a job."
+          ]
         }
       ]
     },
@@ -207,7 +275,8 @@
             "journey",
             "trip"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"a school camping trip\" = chuyến cắm trại của trường (camping trip). \"way\" và \"journey\" không đi với \"camping\" như vậy."
         },
         {
           "num": 20,
@@ -216,7 +285,8 @@
             "least",
             "low"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"at least once a year\" = ít nhất mỗi năm một lần (at least, cụm cố định)."
         },
         {
           "num": 21,
@@ -225,7 +295,8 @@
             "bigger",
             "higher"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"it's sometimes longer\" = đôi khi dài hơn (so sánh hơn của \"long\" khi nói về thời gian). \"bigger\" và \"higher\" không dùng cho thời gian."
         },
         {
           "num": 22,
@@ -234,7 +305,8 @@
             "do",
             "make"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"make sure that everything goes well\" = đảm bảo mọi việc suôn sẻ (make sure, cụm cố định). \"get\" và \"do\" không đi với \"sure\"."
         },
         {
           "num": 23,
@@ -243,7 +315,8 @@
             "work",
             "occupation"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"a really important job\" = một việc rất quan trọng (\"job\" đếm được nên đi với \"a\"). \"work\" không đếm được; \"occupation\" = nghề nghiệp."
         },
         {
           "num": 24,
@@ -252,7 +325,8 @@
             "like",
             "need"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"more clothes than you think you will need\" = nhiều quần áo hơn số bạn nghĩ mình sẽ cần. \"have\" và \"like\" không hợp nghĩa."
         }
       ]
     },
@@ -270,27 +344,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "for / on"
+          "answer": "for / on",
+          "hint": "\"go for a bike ride\" = đi đạp xe (go for a ride/walk); \"go on a bike ride\" cũng đúng."
         },
         {
           "num": 26,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"get something to eat\" = kiếm gì đó để ăn (something + to V)."
         },
         {
           "num": 27,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"there were six of us\" = chúng mình có sáu người (số + of us)."
         },
         {
           "num": 28,
-          "answer": "a"
+          "answer": "a",
+          "hint": "\"we had a really amazing day\" = chúng mình có một ngày thật tuyệt (danh từ số ít đếm được cần \"a\")."
         },
         {
           "num": 29,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"more than four hours\" = hơn bốn tiếng (more than)."
         },
         {
           "num": 30,
-          "answer": "me"
+          "answer": "me",
+          "hint": "\"Can you let me know\" = bạn cho mình biết nhé (let + tân ngữ + V)."
         }
       ]
     },

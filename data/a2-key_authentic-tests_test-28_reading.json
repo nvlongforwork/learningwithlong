@@ -17,7 +17,11 @@
             "John is too sick to go to work.",
             "John will go to work in the morning."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I was very ill last night.",
+            "I had a high temperature, so I need to go to the doctor this morning."
+          ]
         },
         {
           "num": 2,
@@ -27,7 +31,10 @@
             "You can buy a new tablet today.",
             "There will be more tablets at the end of the week."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We will have some more on Friday."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +44,10 @@
             "The festival finishes on Sunday.",
             "The festival is only for farmers."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "3-day event starting on Friday"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +57,10 @@
             "The park is closed during the summer.",
             "You can’t get into the lake."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The lake is very dirty, so please do not swim in it."
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,11 @@
             "to tell Billy that she’s happy about her uncle’s visit",
             "to tell Billy that she saw her uncle ten days ago"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "To: Billy From: Margaret Hi Billy, I am very excited!",
+            "My uncle is coming to visit us tomorrow for ten days."
+          ]
         },
         {
           "num": 6,
@@ -67,7 +84,10 @@
             "There are more bathrooms than bedrooms.",
             "The house is close to the train station."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "5 minutes’ walk to get the train"
+          ]
         }
       ]
     },
@@ -98,37 +118,66 @@
         {
           "num": 7,
           "question": "Who says working in an office is easier now?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I can be comfortable in my office and do all my work."
+          ]
         },
         {
           "num": 8,
           "question": "Who says their best friend is in a different country?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Also, my best friend lives in Germany at the moment because she works there so we talk on the internet nearly every day."
+          ]
         },
         {
           "num": 9,
           "question": "Who says their colleagues worry about them?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "Sometimes my frien ds at work think I should stop playing because games can make you do bad things in real life."
+          ]
         },
         {
           "num": 10,
           "question": "Who says they are different from their friends?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "I’m not really interested in playing games on the internet although most of my friends are."
+          ]
         },
         {
           "num": 11,
           "question": "Who says they are learning a new language?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Also, I am learning German on the internet."
+          ]
         },
         {
           "num": 12,
           "question": "Who says they have made new friends on the internet?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "I also play games with people that I have not met in real life.",
+            "Some of them are even in different countries, which is exciting."
+          ]
         },
         {
           "num": 13,
           "question": "Who says the internet saves them money?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "It would be very expensive if we talked to each other on the phone but it doesn’t cost us anything to talk on the internet."
+          ]
         }
       ]
     },
@@ -148,7 +197,12 @@
             "her mum",
             "a restaurant"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Katie had been watching a cooking programme with her mum who works as a waitress in a restaurant.",
+            "On the programme they were making soups out of differe nt kinds of vegetables and they were showing people how to make lots of food cheaply.",
+            "Cabbage was one of the vegetables that they used and so Katie started to grow some."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +212,10 @@
             "to her garden.",
             "to a cafe."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "That cabbage was big enough to make food for 275 people at her local soup cafe where people who are hungry can go and get free food."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +225,10 @@
             "how to get free food for her family.",
             "how she could easily make someone’s life better."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Katie said, “When I saw how many hungry people had soup from my cabbage I thought that it doesn’t have to be difficult or expensive to help people”."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +238,10 @@
             "The workers get paid with food.",
             "She grows all the food by herself."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "We don’t make any money but everyone working with us takes food for free."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +251,11 @@
             "grow food in her neighbour’s garden",
             "start a business that sells food to shops"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "We grow lots of fruit and vege tables and take them to places all over the city.” Katie says that she wants to ask people to open more of these gardens all over the country.",
+            "“I want them to be looked after by young people like myself."
+          ]
         }
       ]
     },
@@ -207,7 +274,8 @@
             "study",
             "know"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"to go to university to study medicine\" = vào đại học để học ngành y (study + môn học). \"prepare\" và \"know\" không hợp nghĩa."
         },
         {
           "num": 20,
@@ -216,7 +284,8 @@
             "sad",
             "worried"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"very interested in health problems\" = rất quan tâm đến các vấn đề sức khỏe (interested in). \"sad\" và \"worried\" đi với \"about\"."
         },
         {
           "num": 21,
@@ -225,7 +294,8 @@
             "listen",
             "believe"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"make people listen to her ideas\" = khiến mọi người lắng nghe ý kiến của bà (make + người + V; listen to). \"hear\" và \"believe\" không đi với \"to\"."
         },
         {
           "num": 22,
@@ -234,7 +304,8 @@
             "arrived",
             "became"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"She became famous\" = bà trở nên nổi tiếng (become + tính từ). \"began\" và \"arrived\" không hợp nghĩa."
         },
         {
           "num": 23,
@@ -243,7 +314,8 @@
             "broken",
             "terrible"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"stop babies and children from getting sick\" = giúp trẻ nhỏ không bị ốm (get sick = bị ốm). \"broken\" và \"terrible\" không hợp nghĩa."
         },
         {
           "num": 24,
@@ -252,7 +324,8 @@
             "way",
             "road"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"she found a way to help many babies\" = bà tìm ra cách giúp nhiều em bé (a way to V = cách để). \"path\" và \"road\" chỉ con đường thật."
         }
       ]
     },
@@ -270,27 +343,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"a great view of the sea\" = tầm nhìn tuyệt đẹp ra biển (a view of)."
         },
         {
           "num": 26,
-          "answer": "go"
+          "answer": "go",
+          "hint": "\"In the morning, I go swimming in the sea\" = buổi sáng mình đi bơi ở biển (hiện tại đơn cho việc lặp lại; go swimming)."
         },
         {
           "num": 27,
-          "answer": "too"
+          "answer": "too",
+          "hint": "\"a nice big piece of cake, too\" = thêm một miếng bánh to nữa (too = cũng, đứng cuối câu)."
         },
         {
           "num": 28,
-          "answer": "also / have"
+          "answer": "also / have",
+          "hint": "\"I also found a present\" = mình cũng tìm được một món quà (also đứng trước động từ); \"I have found\" cũng đúng."
         },
         {
           "num": 29,
-          "answer": "it"
+          "answer": "it",
+          "hint": "\"she will love it\" = chị ấy sẽ rất thích nó (\"it\" thay cho bức tranh)."
         },
         {
           "num": 30,
-          "answer": "take"
+          "answer": "take",
+          "hint": "\"I will take lots of photos\" = mình sẽ chụp thật nhiều ảnh (take photos)."
         }
       ]
     },
