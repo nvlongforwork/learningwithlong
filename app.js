@@ -1971,6 +1971,7 @@ async function openFullscreenQuiz(title, materialId, folderId) {
 
 function openMultipleChoiceQuiz(data, title) {
     toggleAntiCopy(true);
+    enterFullscreen();   // same rule as the other tests (no data uses this old quiz flow at the moment)
     quizData = data;
     quizTitle = title;
     quizStartTime = Date.now();

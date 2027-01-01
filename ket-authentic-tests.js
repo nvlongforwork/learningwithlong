@@ -104,7 +104,7 @@
     function assignmentUrl(ids, customName) {
         let url = `${window.location.origin}${window.location.pathname}${base}?selection=${encodeURIComponent(ids.join(','))}`;
         if (customName) url += `&name=${encodeURIComponent(customName)}`;
-        return url;
+        return window.signShareLink ? window.signShareLink(url) : url;   // hidden code: only this exact link opens for students
     }
 
     function startSelected(entries, customName) {
