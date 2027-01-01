@@ -91,14 +91,6 @@ const materialsData = [
             { id: 'unit-13', name: "What's your hobby?" },
             { id: 'unit-14', name: 'Keep in touch!' }
         ]},
-        { id: 'a2-key-trainer-1', name: 'A2 Key Trainer 1', subfolders: [
-            { id: 'test-1', name: 'Test 1', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
-            { id: 'test-2', name: 'Test 2', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
-            { id: 'test-3', name: 'Test 3', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
-            { id: 'test-4', name: 'Test 4', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
-            { id: 'test-5', name: 'Test 5', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] },
-            { id: 'test-6', name: 'Test 6', skills: [{id:'listening',name:'Listening'},{id:'reading',name:'Reading'},{id:'full-test',name:'Full Test'}] }
-        ]},
         { id: 'vocab-reading', name: 'Vocabulary for Reading', subfolders: [
             { id: 'kfs-test-1', name: 'KFS - Test 1' },
             { id: 'kfs-test-2', name: 'KFS - Test 2' },
