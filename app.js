@@ -951,7 +951,9 @@ function isMultipleChoiceOnlyTest(data) {
 // MOET, Listening Dictation, Vocabulary): Reading → Sheet 1 "READING", Listening → Sheet 2 "LISTENING",
 // a Full Test → one row in each. Writing and Speaking answers go to Sheets 3 / 4 (sendWritingToSheet).
 const partsForSheet = list => (list || []).filter(p => p && p.total > 0).map(p => ({
-    title: String(p.title || '').replace(/<[^>]*>/g, '').replace(/\u2011/g, '-').replace(/\s*\(Q[^)]*\)\s*$/, '').trim(),
+    // "Test 48 · Listening Part 1" → "Part 1", so every test fills the same Part columns
+    title: String(p.title || '').replace(/<[^>]*>/g, '').replace(/\u2011/g, '-').replace(/\s*\(Q[^)]*\)\s*$/, '')
+        .replace(/^.*?·\s*/, '').replace(/^(?:Reading|Listening)\s+(?=Part\b)/i, '').trim(),
     correct: p.correct != null ? p.correct : p.score, total: p.total
 }));
 function sendResultToSlides({ skill, score = null, total = null, listeningCorrect = null, listeningTotal = null, readingCorrect = null, readingTotal = null, durationSeconds, testTitle, eventType = 'result', lisParts = null, readParts = null, grade = '', scaleScore = '', lisGrade = null, readGrade = null }) {

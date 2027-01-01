@@ -23,7 +23,7 @@
 
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-v6-8-sheets-2027-01-01';
+const SCRIPT_VERSION = 'online-exercises-v6.1-part-columns-2027-01-01';
 
 const READING_HEADERS = [
   'STT', 'KỲ THI', 'TÊN BÀI', 'LOẠI BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
@@ -31,13 +31,15 @@ const READING_HEADERS = [
   'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
 ];
 const LISTENING_HEADERS = READING_HEADERS;
+// Writing / Speaking: một dòng cho mỗi lần nộp; mỗi bài viết là một cột "BÀI VIẾT 1", "BÀI VIẾT 2"…,
+// mỗi câu Speaking là một cột "CÂU 1", "CÂU 2"… (cột còn thiếu tự được thêm vào cuối).
 const WRITING_HEADERS = [
-  'STT', 'KỲ THI', 'TÊN BÀI', 'PHẦN', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
-  'SỐ TỪ', 'SỐ TỪ TỐI THIỂU', 'ĐỦ SỐ TỪ', 'BÀI VIẾT', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+  'STT', 'KỲ THI', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
+  'SỐ BÀI VIẾT', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
 const SPEAKING_HEADERS = [
-  'STT', 'KỲ THI', 'TÊN BÀI', 'PHẦN', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
-  'SỐ CÂU ĐÃ TRẢ LỜI', 'CÂU HỎI VÀ CÂU TRẢ LỜI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+  'STT', 'KỲ THI', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
+  'SỐ CÂU ĐÃ TRẢ LỜI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
 const VOCAB_HEADERS = [
   'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
@@ -208,6 +210,13 @@ function headersOf_(sheet, defaults) {
     headers = defaults.map(normHeader_);
   }
   while (headers.length && headers[headers.length - 1] === '') headers.pop();
+  // Tab chưa có dòng dữ liệu nào nhưng tiêu đề khác mặc định (vd. WRITING/SPEAKING của bản v6): ghi lại tiêu đề
+  if (sheet.getLastRow() <= 1 && headers.slice(0, defaults.length).join('|') !== defaults.map(normHeader_).join('|')) {
+    sheet.getRange(1, 1, 1, Math.max(headers.length, defaults.length)).clearContent().clearNote();
+    sheet.getRange(1, 1, 1, defaults.length).setValues([defaults]).setFontWeight('bold');
+    sheet.setFrozenRows(1);
+    headers = defaults.map(normHeader_);
+  }
   return headers;
 }
 
@@ -226,6 +235,7 @@ function pick_(header, f) {
   if (h === 'ĐỦ SỐ TỪ') return f.enough || '';
   if (h === 'BÀI VIẾT') return f.text || '';
   if (h === 'SỐ CÂU ĐÃ TRẢ LỜI') return f.answeredText || '';
+  if (h === 'SỐ BÀI VIẾT') return f.count != null ? f.count : '';
   if (h === 'CÂU HỎI VÀ CÂU TRẢ LỜI') return f.qa || '';
   // Sheet 4 (module Vocabulary) – checked first: "DẠNG BÀI", "SỐ CÂU SAI" would match the general rules below
   if (h === 'CẤP ĐỘ') return f.level || '';
@@ -306,7 +316,7 @@ function partColumns_(parts) {
   parts.forEach(p => {
     const title = String(p && p.title || '').replace(/\s*\(Q[^)]*\)\s*$/, '').trim().slice(0, 60);
     if (!title) return;
-    out.push({ header: title, key: normHeader_(title), text: scoreText_(p.correct, p.total) });
+    out.push({ header: title, key: normHeader_(title), text: p.text !== undefined ? String(p.text) : scoreText_(p.correct, p.total) });
   });
   return out;
 }
@@ -432,46 +442,51 @@ function addFullTest_(data) {
 function addWriting_(data) {
   const st = requireStudent_(data);
   const englishName = String(data.englishName || '').trim();
-  let stt = null;
-  (data.entries || []).forEach(en => {
+  const entries = data.entries || [];
+  if (!entries.length) return null;
+  const cols = entries.map((en, i) => {
     const words = Number(en.words) || 0, min = Number(en.minWords) || 0;
-    stt = appendRow_(tab_('WRITING'), WRITING_HEADERS, {
-      exam: String(data.examName || '').trim().toUpperCase(),
-      testTitle: String(data.testTitle || '').trim().slice(0, 160),
-      part: String(en.part || '').slice(0, 60),
-      name: englishName ? st.name + ' (' + englishName + ')' : st.name,
-      englishName: englishName, className: st.className, code: String(data.studentCode || '').trim(),
-      words: words, minWords: min || '', enough: min ? (words >= min ? 'ĐỦ' : 'CHƯA ĐỦ') : '',
-      text: String(en.text || '').slice(0, 45000) || '(chưa viết)',
-      duration: String(data.duration || ''), submittedAt: now_(),
-      cheat: cheat_(data)
-    }, null);
+    const head = [String(en.part || '').trim(), words + ' từ' + (min ? ' / tối thiểu ' + min + (words >= min ? ' – ĐỦ' : ' – CHƯA ĐỦ') : '')].filter(String).join(' · ');
+    return { title: 'BÀI VIẾT ' + (i + 1), text: (head + '\n\n' + (String(en.text || '').trim() || '(chưa viết)')).slice(0, 45000) };
   });
-  return stt;
+  return appendRow_(tab_('WRITING'), WRITING_HEADERS, {
+    exam: String(data.examName || '').trim().toUpperCase(),
+    testTitle: String(data.testTitle || '').trim().slice(0, 160),
+    name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+    englishName: englishName, className: st.className, code: String(data.studentCode || '').trim(),
+    count: entries.length,
+    duration: String(data.duration || ''), submittedAt: now_(),
+    cheat: cheat_(data)
+  }, cols);
 }
 
 // ----------------------------- SPEAKING -----------------------------
 // App gửi: category 'SPEAKING', …, entries[{part, answered, total, qa[{question, answer}]}]
+// Mỗi câu hỏi một cột "CÂU 1", "CÂU 2"… (đánh số liên tục qua các Part của lần nộp)
 function addSpeaking_(data) {
   const st = requireStudent_(data);
   const englishName = String(data.englishName || '').trim();
-  let stt = null;
+  const cols = [];
+  let answered = 0;
   (data.entries || []).forEach(en => {
-    const qa = (en.qa || []).map((x, i) => (i + 1) + '. ' + String(x.question || '') + '\n→ ' + (String(x.answer || '').trim() || '(chưa trả lời)')).join('\n\n');
-    stt = appendRow_(tab_('SPEAKING'), SPEAKING_HEADERS, {
-      exam: String(data.examName || '').trim().toUpperCase(),
-      testTitle: String(data.testTitle || '').trim().slice(0, 160),
-      part: String(en.part || '').slice(0, 60),
-      name: englishName ? st.name + ' (' + englishName + ')' : st.name,
-      englishName: englishName, className: st.className, code: String(data.studentCode || '').trim(),
-      answeredText: "'" + (Number(en.answered) || 0) + '/' + (Number(en.total) || 0),
-      qa: qa.slice(0, 45000),
-      duration: String(data.duration || ''), submittedAt: now_(),
-      cheat: cheat_(data)
-    }, null);
+    (en.qa || []).forEach(x => {
+      const a = String(x.answer || '').trim();
+      if (a) answered++;
+      cols.push({ title: 'CÂU ' + (cols.length + 1), text: ((en.part ? '[' + en.part + '] ' : '') + String(x.question || '') + '\n→ ' + (a || '(chưa trả lời)')).slice(0, 45000) });
+    });
   });
-  return stt;
+  if (!cols.length) return null;
+  return appendRow_(tab_('SPEAKING'), SPEAKING_HEADERS, {
+    exam: String(data.examName || '').trim().toUpperCase(),
+    testTitle: String(data.testTitle || '').trim().slice(0, 160),
+    name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+    englishName: englishName, className: st.className, code: String(data.studentCode || '').trim(),
+    answeredText: "'" + answered + '/' + cols.length,
+    duration: String(data.duration || ''), submittedAt: now_(),
+    cheat: cheat_(data)
+  }, cols);
 }
+
 // ------------------------------- MOET --------------------------------
 // App gửi: name, className, examName 'MOET', skill, score, total,
 //          durationSeconds, testTitle, eventType, violationCount, autoSubmitted
