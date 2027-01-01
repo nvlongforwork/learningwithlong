@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "No, the car didn’t start so she had to call a taxi."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +59,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I said we had to leave at 4.30 to catch the train at 4.45."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -101,6 +107,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "So is fried chicken OK?",
+            "Yes, that’s fine."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -150,6 +160,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Today was great because we had double Art in the afternoon."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -203,6 +216,11 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "The screen seems fine, but when I type, nothing happens.",
+            "Have you changed the battery in the keyboard?",
+            "I didn’t know there was a battery in the keyboard!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -543,7 +561,40 @@
             "four nights",
             "five nights"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I went in on Monday evening and I came out on Thursday morning."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Emma talking to her friend Richard about her time off school."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi, Emma! Are you OK?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hi, Richard. Yes, I’m OK now."
+            },
+            {
+              "speaker": "M",
+              "text": "Why have you been off school?"
+            },
+            {
+              "speaker": "F",
+              "text": "I was in hospital."
+            },
+            {
+              "speaker": "M",
+              "text": "In hospital? How long were you in there for?"
+            },
+            {
+              "speaker": "F",
+              "text": "I went in on Monday evening and I came out on Thursday morning."
+            }
+          ]
         },
         {
           "num": 12,
@@ -553,7 +604,21 @@
             "during dinner",
             "after dinner"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I started to feel ill at dinner time on Monday.",
+            "I ate the first part of the meal, which was fish and rice, and I was eating the ice cream when I started to get a stomach ache."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I had no idea! What happened exactly?"
+            },
+            {
+              "speaker": "F",
+              "text": "I started to feel ill at dinner time on Monday. I ate the first part of the meal, which was fish and rice, and I was eating the ice cream when I started to get a stomach ache."
+            }
+          ]
         },
         {
           "num": 13,
@@ -563,7 +628,18 @@
             "a stomach ache and a headache.",
             "a stomach ache, a headache and a temperature."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I ate the first part of the meal, which was fish and rice, and I was eating the ice cream when I started to get a stomach ache.",
+            "Then my head started to hurt.",
+            "My mother took my temperature but she said it was normal."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I ate the first part of the meal, which was fish and rice, and I was eating the ice cream when I started to get a stomach ache. Then my head started to hurt. My mother took my temperature but she said it was normal."
+            }
+          ]
         },
         {
           "num": 14,
@@ -573,7 +649,20 @@
             "because they knew what was wrong with her",
             "because they knew that she was frightened"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "They couldn’t find the problem, so the doctor said I had to stay in the hospital."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Did you take any medicine?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I took the usual stuff for headaches but it didn’t help. The stomach ache got worse and finally my father took me to the hospital. They couldn’t find the problem, so the doctor said I had to stay in the hospital."
+            }
+          ]
         },
         {
           "num": 15,
@@ -583,14 +672,35 @@
             "they didn’t have the rice.",
             "they didn’t have the fish."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They didn’t have the fish because they don’t like fish!"
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I expect you were very frightened."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, it was frightening. They gave me something to help me to sleep, but I still had pain in the morning. They did lots of tests the next day and finally they found the problem. It was food poisoning. There was something bad in the food at dinner time."
+            },
+            {
+              "speaker": "M",
+              "text": "Why didn’t your parents get sick as well? Didn’t they have the fish and the rice and the ice cream?"
+            },
+            {
+              "speaker": "F",
+              "text": "They didn’t have the fish because they don’t like fish! My mother cooked it specially for me! And they had potatoes with their meat."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-15/part3.mp3",
       "script": [
         {
           "speaker": "Narrator",
-          "text": "You will hear Emma talking to her friend Richard about her time o: school."
+          "text": "You will hear Emma talking to her friend Richard about her time off school."
         },
         {
           "speaker": "M",
@@ -666,6 +776,9 @@
             "to W6"
           ],
           "answer": 2,
+          "evidence": [
+            "E1 will be in the Science Lab in the West Building, E2 will be in the hall and E3 will study in W6."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -686,6 +799,9 @@
             "She has cut her hand."
           ],
           "answer": 1,
+          "evidence": [
+            "I’ve washed it, but it hurts."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -726,6 +842,9 @@
             "It’s raining."
           ],
           "answer": 0,
+          "evidence": [
+            "It’s very cloudy, but there’s a strong wind so the clothes will dry quickly."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -774,6 +893,10 @@
             "a hotel with a swimming pool"
           ],
           "answer": 0,
+          "evidence": [
+            "Science World.",
+            "There are spaceships and rides with planets and stars."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -826,6 +949,9 @@
             "to do Maths homework"
           ],
           "answer": 2,
+          "evidence": [
+            "But I need Frank to help me with the Maths."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -1058,23 +1184,137 @@
       "answers": [
         {
           "person": "father",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "I mean a gift card for £50."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Betty talking about birthday presents for her sister, May. What will each person give her?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Have you bought May’s birthday present yet, Betty?"
+            },
+            {
+              "speaker": "F2",
+              "text": "No, I haven’t. I’m not sure what to get her. What have you got her, Mum?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Well, I’ve got her that sweater which she liked when we went shopping together last week."
+            },
+            {
+              "speaker": "F2",
+              "text": "I liked that sweater, too. What has everyone else bought?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Your father has got a card."
+            },
+            {
+              "speaker": "F2",
+              "text": "Only a card?"
+            },
+            {
+              "speaker": "F1",
+              "text": "I mean a gift card for £50."
+            }
+          ]
         },
         {
           "person": "aunt",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Aunt Grace is getting her some perfume."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "She can spend it on several websites."
+            },
+            {
+              "speaker": "F2",
+              "text": "Oh, right. What about Aunt and Uncle?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Aunt Grace is getting her some perfume."
+            }
+          ]
         },
         {
           "person": "uncle",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "I think he decided to get her a bracelet.",
+            "At least, Aunt Grace chose the bracelet and he paid for it!"
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "I told her that May likes White Gold."
+            },
+            {
+              "speaker": "F2",
+              "text": "Yes, she does. And Uncle Jack?"
+            },
+            {
+              "speaker": "F1",
+              "text": "I think he decided to get her a bracelet. At least, Aunt Grace chose the bracelet and he paid for it!"
+            }
+          ]
         },
         {
           "person": "grandparents",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "They bought her the new snowboard which she wanted."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "I expect the grandparents have bought her something really expensive!"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes, they have, actually. They bought her the new snowboard which she wanted."
+            }
+          ]
         },
         {
           "person": "Betty",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "I’ll get her some soap."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "I told them that it was too much money and we hardly ever get snow, but …"
+            },
+            {
+              "speaker": "F2",
+              "text": "So what’s left? What can I get her?"
+            },
+            {
+              "speaker": "F1",
+              "text": "I know she needs some soap …"
+            },
+            {
+              "speaker": "F2",
+              "text": "That’s not very interesting!"
+            },
+            {
+              "speaker": "F1",
+              "text": "But she loves all those soaps with different perfumes from Nature World."
+            },
+            {
+              "speaker": "F2",
+              "text": "OK. I’ll get her some soap. I hope she likes it."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-15/part5.mp3",

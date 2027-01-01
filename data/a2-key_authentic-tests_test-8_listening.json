@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I’m washing them now, they were dirty.",
+            "If they’re still in the washing machine, I can’t wear them."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +60,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Next to the window, but it was behind the curtain, so I couldn’t see it."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +100,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "She wanted someone to paint it, so she asked me."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +140,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "My mum left some plates on the table in the garden.",
+            "But when I kicked the ball and it hit the table, they all fell and broke."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -163,6 +177,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "It’s the second lesson of the day, after chemistry."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -380,7 +397,7 @@
           "script": [
             {
               "speaker": "Rosie",
-              "text": "That’s H-E-N-R-I-E double-T-A. And another thing – you know there’ll be lots of wild flowers at this time of year, well, I want to take pictures of the bees that visit them. We can use our phones to take photos. Oh, and I have a new phone number – it’s 07 double 6 823901. See you soon!"
+              "text": "That’s H-E-N-R-I-E double-T-A. And another thing – you know there’ll be lots of wild flowers at this time of year, well, I want to take pictures of the bees that visit them."
             }
           ]
         },
@@ -388,7 +405,16 @@
           "num": 10,
           "label": "Rosie’s new phone number:",
           "prefix": "",
-          "answer": "0766823901"
+          "answer": "0766823901",
+          "evidence": [
+            "Oh, and I have a new phone number – it’s 07 double 6 823901."
+          ],
+          "script": [
+            {
+              "speaker": "Rosie",
+              "text": "We can use our phones to take photos. Oh, and I have a new phone number – it’s 07 double 6 823901. See you soon!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-8/part2.mp3",
@@ -414,7 +440,21 @@
             "She was at the doctor’s.",
             "She had a music lesson."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Actually, I’m learning the violin.",
+            "And my class was at the same time as English."
+          ],
+          "script": [
+            {
+              "speaker": "Joe",
+              "text": "Hi Emily, you missed English. Were you at the doctor’s?"
+            },
+            {
+              "speaker": "Emily",
+              "text": "Actually, I’m learning the violin. And my class was at the same time as English."
+            }
+          ]
         },
         {
           "num": 12,
@@ -424,7 +464,33 @@
             "at a castle",
             "on an island"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Oh, that play where a king left his castle and his ship was in a thunderstorm, and they got to this island.",
+            "Exactly, and stay there for the whole play."
+          ],
+          "script": [
+            {
+              "speaker": "Joe",
+              "text": "Oh."
+            },
+            {
+              "speaker": "Emily",
+              "text": "But I forgot to tell the teacher."
+            },
+            {
+              "speaker": "Joe",
+              "text": "Oh, we started reading Thunderstorm."
+            },
+            {
+              "speaker": "Emily",
+              "text": "Oh, that play where a king left his castle and his ship was in a thunderstorm, and they got to this island."
+            },
+            {
+              "speaker": "Joe",
+              "text": "Exactly, and stay there for the whole play."
+            }
+          ]
         },
         {
           "num": 13,
@@ -434,7 +500,21 @@
             "pleased to start a new topic",
             "bored because it is difficult"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But guess what – I was wrong!",
+            "It’s not, and I really want to know what happens."
+          ],
+          "script": [
+            {
+              "speaker": "Emily",
+              "text": "Are you enjoying it?"
+            },
+            {
+              "speaker": "Joe",
+              "text": "Well, I loved our last topic, and I thought an old play might be boring. And hard. But guess what – I was wrong! It’s not, and I really want to know what happens."
+            }
+          ]
         },
         {
           "num": 14,
@@ -444,7 +524,41 @@
             "watch Thunderstorm at a local theatre.",
             "see another play by the writer of Thunderstorm."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Do the play ourselves!",
+            "That’d be fun!"
+          ],
+          "script": [
+            {
+              "speaker": "Emily",
+              "text": "Amazing – you’re a theatre fan, Joe!"
+            },
+            {
+              "speaker": "Joe",
+              "text": "Exactly! The teacher said Thunderstorm is the only play the man wrote."
+            },
+            {
+              "speaker": "Emily",
+              "text": "Shame. I’ve never seen it. Thunderstorm is at the theatre in town."
+            },
+            {
+              "speaker": "Joe",
+              "text": "You know what our class should do? Do the play ourselves!"
+            },
+            {
+              "speaker": "Emily",
+              "text": "What, us acting?"
+            },
+            {
+              "speaker": "Joe",
+              "text": "Yeah! I’ll be the king!"
+            },
+            {
+              "speaker": "Emily",
+              "text": "That’d be fun!"
+            }
+          ]
         },
         {
           "num": 15,
@@ -454,7 +568,24 @@
             "Her classmates will tell her.",
             "The teacher will email about it."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The teacher put us in groups, so the other members of yours should email you and let you know about it."
+          ],
+          "script": [
+            {
+              "speaker": "Joe",
+              "text": "Yeah!"
+            },
+            {
+              "speaker": "Emily",
+              "text": "Is the homework online?"
+            },
+            {
+              "speaker": "Joe",
+              "text": "Actually, it’s a group project. The teacher put us in groups, so the other members of yours should email you and let you know about it."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-8/part3.mp3",
@@ -553,6 +684,10 @@
             "He gave her some wrong information."
           ],
           "answer": 2,
+          "evidence": [
+            "Look, I’m really sorry, but I told you the film starts at 6.30.",
+            "Well, I got that wrong I’m afraid, it’s 7:30."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -573,6 +708,10 @@
             "to ask if she paid the correct price for the clock"
           ],
           "answer": 1,
+          "evidence": [
+            "I have 28 days to send it back if I want, right?",
+            "I’d like to do that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -609,6 +748,9 @@
             "tell him what she thinks about the jacket"
           ],
           "answer": 1,
+          "evidence": [
+            "Could you let me have a discount, do you think?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -641,6 +783,9 @@
             "how good the music was"
           ],
           "answer": 0,
+          "evidence": [
+            "He had such a lot of guests there, I was amazed."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -661,6 +806,10 @@
             "His room isn’t quiet enough."
           ],
           "answer": 2,
+          "evidence": [
+            "It’s not that, it’s all the noise the water heater makes.",
+            "It’s keeping me awake."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -817,23 +966,125 @@
       "answers": [
         {
           "person": "Monday",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "It’ll be foggy all day."
+          ],
+          "script": [
+            {
+              "speaker": "Father",
+              "text": "Can you check the weather on your phone? I know tomorrow there’ll be a lot of cloud."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Yeah. That’s right."
+            },
+            {
+              "speaker": "Father",
+              "text": "What about Monday? I have to drive a long way for a business trip."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "It’ll be foggy all day."
+            }
+          ]
         },
         {
           "person": "Tuesday",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "Actually, it’s going to be dry and bright all day."
+          ],
+          "script": [
+            {
+              "speaker": "Father",
+              "text": "Oh dear, that’s not good for driving."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Isn’t rain worse?"
+            },
+            {
+              "speaker": "Father",
+              "text": "Maybe. But I don’t mind if there’s rain on Tuesday."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Actually, it’s going to be dry and bright all day."
+            }
+          ]
         },
         {
           "person": "Wednesday",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "On Wednesday, there’ll be a lot of wind."
+          ],
+          "script": [
+            {
+              "speaker": "Father",
+              "text": "Oh no, the sun’ll be out when I’m working. Why can’t it just snow?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Hmm, good question. On Wednesday, there’ll be a lot of wind."
+            }
+          ]
         },
         {
           "person": "Thursday",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Actually, the temperature’s going to be very low then."
+          ],
+          "script": [
+            {
+              "speaker": "Father",
+              "text": "Oh – so you could go surfing after school. Except the water might be cold if you fall in."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "True. When are you coming back?"
+            },
+            {
+              "speaker": "Father",
+              "text": "Thursday, so I’d like some normal weather if possible – not foggy, not too wet."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Actually, the temperature’s going to be very low then."
+            }
+          ]
         },
         {
           "person": "Friday",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "And I’m free on Friday, so I suppose there’ll be rain, and lots of it.",
+            "I’m afraid so."
+          ],
+          "script": [
+            {
+              "speaker": "Father",
+              "text": "Oh, perhaps I’ll go by train if there’s ice."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Yeah. That sounds like a good idea."
+            },
+            {
+              "speaker": "Father",
+              "text": "And I’m free on Friday, so I suppose there’ll be rain, and lots of it."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "I’m afraid so."
+            },
+            {
+              "speaker": "Father",
+              "text": "Oh well, perhaps my next day off will be nice and sunny instead!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-8/part5.mp3",

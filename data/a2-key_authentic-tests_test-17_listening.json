@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "We usually play volleyball, but today we’ve got a hockey lesson.",
+            "Ice hockey, Dad!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -72,6 +76,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "It’s £25.00!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -121,6 +128,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "The problem is his neck.",
+            "His head went back in the accident and now he has to wear something on his neck for the next eight weeks."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -166,6 +177,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "We’re going to the History Museum."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -235,6 +249,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "No, I’m going to paint the walls.",
+            "I’m going to change from yellow to green."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -538,13 +556,31 @@
           "num": 8,
           "label": "Students to help from: Year",
           "prefix": "",
-          "answer": "6"
+          "answer": "6",
+          "evidence": [
+            "Now, we do need some help from the students in Year 6."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Now, we do need some help from the students in Year 6."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Price to parents: £ (each)",
           "prefix": "",
-          "answer": "3"
+          "answer": "3",
+          "evidence": [
+            "The fair is free to all our students and it is only £3.00 each for parents."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "We would like you all to put things on the tables, help people to choose things and so on. The fair is free to all our students and it is only £3.00 each for parents."
+            }
+          ]
         },
         {
           "num": 10,
@@ -557,7 +593,7 @@
           "script": [
             {
               "speaker": "M",
-              "text": "Now, we do need some help from the students in Year 6. We would like you all to put things on the tables, help people to choose things and so on. The fair is free to all our students and it is only £3.00 each for parents. If your parents bring your brothers and sisters who go to other schools, they will get into the fair free. Yes, free!"
+              "text": "The fair is free to all our students and it is only £3.00 each for parents. If your parents bring your brothers and sisters who go to other schools, they will get into the fair free. Yes, free!"
             }
           ]
         }
@@ -589,7 +625,32 @@
             "because she was looking for pictures on the web",
             "because she was checking spelling and grammar"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I was just getting some good pictures from the web."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Charlie talking to his friend Julia about a television programme."
+            },
+            {
+              "speaker": "M",
+              "text": "Did you watch the Explorer channel last night, Julia?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, I didn’t see anything last night on television. I had some school work – the Science project."
+            },
+            {
+              "speaker": "M",
+              "text": "Haven’t you finished that yet?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’ve finished it. I was just getting some good pictures from the web."
+            }
+          ]
         },
         {
           "num": 12,
@@ -599,7 +660,32 @@
             "It was quite good.",
             "It was really bad."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It was great, but the actor who played Columbus was awful."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I’ve done my project. I’ve just got to check the spelling and grammar."
+            },
+            {
+              "speaker": "F",
+              "text": "Anyway, what did you watch last night?"
+            },
+            {
+              "speaker": "M",
+              "text": "There was a programme about Columbus. You know, the man who discovered America."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, right. Was it any good?"
+            },
+            {
+              "speaker": "M",
+              "text": "It was great, but the actor who played Columbus was awful."
+            }
+          ]
         },
         {
           "num": 13,
@@ -609,7 +695,28 @@
             "Columbus’s sailors wanted to turn round.",
             "Columbus went to America four times."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Yes, I knew about him discovering America and that he thought it was India, but I didn’t know that his sailors got scared and wanted to turn round and go back to Europe."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Oh, so was it a play, then?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, it was a historical programme, you know, a documentary, but they did some of the scenes like a play."
+            },
+            {
+              "speaker": "F",
+              "text": "But you knew the story of Columbus, didn’t you?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, I knew about him discovering America and that he thought it was India, but I didn’t know that his sailors got scared and wanted to turn round and go back to Europe."
+            }
+          ]
         },
         {
           "num": 14,
@@ -619,7 +726,24 @@
             "because there was nothing else on television",
             "because he found it by chance"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "There was nothing I really wanted to watch, so I was just changing channels and I clicked on this programme."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "And I had no idea that he went back three more times."
+            },
+            {
+              "speaker": "F",
+              "text": "You don’t usually watch historical programmes, do you? You prefer comedy programmes … oh, and horror films!"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, that’s true. There was nothing I really wanted to watch, so I was just changing channels and I clicked on this programme."
+            }
+          ]
         },
         {
           "num": 15,
@@ -629,7 +753,20 @@
             "is not interested in watching the programme.",
             "may watch the programme some time."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I might try to find it this evening or later in the week."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I might try to find it this evening or later in the week."
+            },
+            {
+              "speaker": "M",
+              "text": "I’m sure it’s on the player. Just look for The Story of Columbus."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-17/part3.mp3",
@@ -724,6 +861,10 @@
             "two days"
           ],
           "answer": 2,
+          "evidence": [
+            "I won’t be here on Monday or Tuesday, Miss.",
+            "I’ll be back at school on Wednesday."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -772,6 +913,9 @@
             "put the plates on the table"
           ],
           "answer": 0,
+          "evidence": [
+            "Put the knives and forks on the table."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -824,6 +968,9 @@
             "two-thirty"
           ],
           "answer": 1,
+          "evidence": [
+            "I know, Harry, so the time for all of you is 2.00."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -860,6 +1007,10 @@
             "It was very hot."
           ],
           "answer": 2,
+          "evidence": [
+            "It was sunny every day.",
+            "It was too hot at night!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -908,6 +1059,10 @@
             "He has just put his sandwiches in his bag."
           ],
           "answer": 1,
+          "evidence": [
+            "Yes!",
+            "I was in the bathroom when you called me."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -1188,23 +1343,137 @@
       "answers": [
         {
           "person": "Pat",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "And Pat has chosen a photo of a forest which is near the school."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Lily talking to her mother about the school photography competition. What photograph has each child entered for the competition?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Mum. There’s a photography competition at school. I’d like to enter."
+            },
+            {
+              "speaker": "F2",
+              "text": "Oh. What is the competition about?"
+            },
+            {
+              "speaker": "F1",
+              "text": "It’s about nature. You have to enter a photograph of something from nature."
+            },
+            {
+              "speaker": "F2",
+              "text": "Like an animal?"
+            },
+            {
+              "speaker": "F1",
+              "text": "No, not animals. Something like a mountain or a river. Or clouds."
+            },
+            {
+              "speaker": "F2",
+              "text": "Well, you took a lot of photographs on holiday. Are you going to enter one of them?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Maybe. But I’ve looked at some of my friends’ photos and they’re very good. Mary has entered a photo of an island. It’s beautiful. And Pat has chosen a photo of a forest which is near the school."
+            }
+          ]
         },
         {
           "person": "Dan",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "His photo is a field from his parents’ farm."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "The sun is shining through the trees. It looks lovely."
+            },
+            {
+              "speaker": "F2",
+              "text": "What about your friend Dan? Has he entered anything?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes. His photo is a field from his parents’ farm."
+            }
+          ]
         },
         {
           "person": "Paul",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Paul is going to be a photographer, so his photo of mountains is perfect."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "With cows or sheep or something?"
+            },
+            {
+              "speaker": "F1",
+              "text": "No, just a field, but it looks so nice. The wind is blowing the grass."
+            },
+            {
+              "speaker": "F2",
+              "text": "Dear me! It’s difficult, isn’t it?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Paul is going to be a photographer, so his photo of mountains is perfect."
+            }
+          ]
         },
         {
           "person": "Mark",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Mark’s sent in a photo of a desert."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Do the mountains have lots of snow on them?"
+            },
+            {
+              "speaker": "F1",
+              "text": "No. He took the photo last summer. There’s no snow, but the mountains look … frightening in a way."
+            },
+            {
+              "speaker": "F2",
+              "text": "So what’s left, Lily?"
+            },
+            {
+              "speaker": "F1",
+              "text": "I don’t know. Mark’s sent in a photo of a desert."
+            }
+          ]
         },
         {
           "person": "Lily",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "You took some photos of the river by your uncle’s house.",
+            "I’ll enter one of those."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "He went there with his parents in the summer holidays."
+            },
+            {
+              "speaker": "F2",
+              "text": "I’ve just thought. You took some photos of the river by your uncle’s house. They were very good."
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes. That’s right. I still have them on my phone. I’ll enter one of those. Thanks, Mum."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-17/part5.mp3",

@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "We’ll go on the 13th."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -64,6 +67,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I’ll see you at the restaurant at 6.00 and then I’ll come with you to the cinema."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -109,6 +115,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "What about 1 o’clock?",
+            "Well, that’s lunchtime but I think it’s OK."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -162,6 +172,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "No, it was cloudy all the time, but we did a lot of sightseeing and exploring."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -211,6 +224,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "It’s £20."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -551,7 +567,32 @@
             "She was in her mother’s car.",
             "She was beside the road."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I was riding my bike and a car pulled out in front of me."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Matt talking to a school friend, Katy."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi, Katy. You haven’t been at school for a long time."
+            },
+            {
+              "speaker": "F",
+              "text": "I know. I’ve been away for two weeks. I had an accident."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, dear! What happened? Were you in your mum’s car?"
+            },
+            {
+              "speaker": "F",
+              "text": "No. I was riding my bike and a car pulled out in front of me."
+            }
+          ]
         },
         {
           "num": 12,
@@ -561,7 +602,40 @@
             "She couldn’t ride her bike.",
             "She took a lift home."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The man in the car offered me a lift, but I just got back on my bicycle and rode home."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I couldn’t stop."
+            },
+            {
+              "speaker": "M",
+              "text": "That’s terrible. So did you hit the car?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, but I went onto the pavement beside the road and came off my bike. I fell on my hand."
+            },
+            {
+              "speaker": "M",
+              "text": "That sounds painful."
+            },
+            {
+              "speaker": "F",
+              "text": "It was awful! But I didn’t think anything was broken. And I didn’t have any cuts or anything."
+            },
+            {
+              "speaker": "M",
+              "text": "That was lucky."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, yes. The man in the car offered me a lift, but I just got back on my bicycle and rode home."
+            }
+          ]
         },
         {
           "num": 13,
@@ -571,7 +645,25 @@
             "broke her thumb.",
             "broke her wrist."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Not my thumb.",
+            "My wrist!"
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "But that evening, my thumb really started to hurt so I went to the hospital."
+            },
+            {
+              "speaker": "M",
+              "text": "And was your thumb broken?"
+            },
+            {
+              "speaker": "F",
+              "text": "Not my thumb. My wrist!"
+            }
+          ]
         },
         {
           "num": 14,
@@ -581,7 +673,24 @@
             "had an operation after two weeks.",
             "will have an operation in two weeks’ time."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Yes, but I had to wait two weeks."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "See, I still have the bandage on."
+            },
+            {
+              "speaker": "M",
+              "text": "Did you need an operation?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, but I had to wait two weeks."
+            }
+          ]
         },
         {
           "num": 15,
@@ -591,7 +700,24 @@
             "because she can move her fingers",
             "because she writes with her left hand"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "My right wrist still hurts, but I write with my left hand."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I couldn’t do much until after the operation."
+            },
+            {
+              "speaker": "M",
+              "text": "Goodness. But you’re back now. Can you do school work?"
+            },
+            {
+              "speaker": "F",
+              "text": "I think so. My right wrist still hurts, but I write with my left hand. Look. I can move my fingers."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-19/part3.mp3",
@@ -682,6 +808,9 @@
             "a board game"
           ],
           "answer": 0,
+          "evidence": [
+            "Finally, I decided on a pair of pyjamas with tigers on."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -714,6 +843,10 @@
             "a house"
           ],
           "answer": 1,
+          "evidence": [
+            "My grandmother had to sit in the garden of their house for hours, she said.",
+            "But it really looks like her, doesn’t it?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -750,6 +883,9 @@
             "Her friend won’t give back her Science book."
           ],
           "answer": 0,
+          "evidence": [
+            "Zoe took my History book and she won’t give it back."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -802,6 +938,9 @@
             "Her father likes sightseeing."
           ],
           "answer": 0,
+          "evidence": [
+            "My mother and I prefer seeing the latest fashions in the wonderful clothes shops."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -842,6 +981,9 @@
             "German"
           ],
           "answer": 1,
+          "evidence": [
+            "I chose French, but now I think it was a mistake."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -1058,23 +1200,128 @@
       "answers": [
         {
           "person": "Nick",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Well, Nick’s going to do the music."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Daisy talking to her friend about a school play. How will each person help?"
+            },
+            {
+              "speaker": "M",
+              "text": "Is everything ready for the play on Saturday, Daisy?"
+            },
+            {
+              "speaker": "F",
+              "text": "I think we’re nearly ready. I’ve got all the clothes for the actors and all my friends are helping with different things."
+            },
+            {
+              "speaker": "M",
+              "text": "That’s great. So what’s everyone doing?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, Nick’s going to do the music."
+            }
+          ]
         },
         {
           "person": "Alison",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Alison is on the lights."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "You know he’s brilliant at that."
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, he did all the music for your birthday party."
+            },
+            {
+              "speaker": "F",
+              "text": "Right. Alison is on the lights."
+            }
+          ]
         },
         {
           "person": "Jim",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Then Jim … um, Jim wants to do all the painting."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "She has never done it before but she wants to learn, so …"
+            },
+            {
+              "speaker": "M",
+              "text": "Let’s hope she learns quickly!"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes! Then Jim … um, Jim wants to do all the painting."
+            }
+          ]
         },
         {
           "person": "Kim",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "Yes, she’s in charge of the programmes."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Haven’t you got the scenery painted yet?"
+            },
+            {
+              "speaker": "F",
+              "text": "He has done most of it. Don’t worry! He’ll finish it in time."
+            },
+            {
+              "speaker": "M",
+              "text": "Mmm. What about Kim? Is she helping with anything?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, she’s in charge of the programmes."
+            }
+          ]
         },
         {
           "person": "Jack",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "And then Jack is doing the drinks in the middle of the play."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "You know, we give them to the people as they come in. They have all the information about the actors and the story."
+            },
+            {
+              "speaker": "M",
+              "text": "She’ll be good at that. She writes for the school magazine."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. And then Jack is doing the drinks in the middle of the play."
+            },
+            {
+              "speaker": "M",
+              "text": "You’re going to have drinks?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, we make a lot of money from that. Lemonade, 10 pence, cola 20 pence. More than the money from the tickets, actually!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-19/part5.mp3",

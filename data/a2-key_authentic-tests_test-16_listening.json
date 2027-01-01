@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I’ve chosen Chinese."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -72,6 +75,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "The programme starts at 7.30, but there are lots of adverts before the film.",
+            "So the film will start at quarter to eight?",
+            "Yes, about that time."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -113,6 +121,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "No, we met in the park and then we went to the park swimming pool."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -154,6 +165,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Well, yes, but I’m sad because we had a big argument."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -207,6 +221,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "My friend Eva has booked a tennis court.",
+            "We can take it in turns to play against her."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -474,7 +492,16 @@
           "num": 8,
           "label": "Students from: Year",
           "prefix": "",
-          "answer": "5"
+          "answer": "5",
+          "evidence": [
+            "As you know, this competition is only for students from Year 5."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "As you know, this competition is only for students from Year 5."
+            }
+          ]
         },
         {
           "num": 9,
@@ -487,7 +514,7 @@
           "script": [
             {
               "speaker": "M",
-              "text": "As you know, this competition is only for students from Year 5. All the other years will have their normal lessons. There are … um … two, four, six … 14 events … no sorry, 15 events, so we won’t finish until about 4.30."
+              "text": "All the other years will have their normal lessons. There are … um … two, four, six … 14 events … no sorry, 15 events, so we won’t finish until about 4.30."
             }
           ]
         },
@@ -534,7 +561,32 @@
             "last month",
             "last Friday"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Well, last Friday actually."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Lucy talking to her friend Richard about her new house."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi, Lucy! How are you?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hi, Richard. I’m fine."
+            },
+            {
+              "speaker": "M",
+              "text": "I hear that you’ve got a new house."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, my parents bought it last month and we moved at the weekend. Well, last Friday actually."
+            }
+          ]
         },
         {
           "num": 12,
@@ -544,7 +596,32 @@
             "a front garden.",
             "a garden."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The other place was nice, but there was nowhere for the dog to run outside."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Saturday was our first day in our new home."
+            },
+            {
+              "speaker": "M",
+              "text": "Cool! Have you got a bigger place?"
+            },
+            {
+              "speaker": "F",
+              "text": "It’s a bit bigger, but it’s much better because it’s got a big garden."
+            },
+            {
+              "speaker": "M",
+              "text": "That’s good for your dog!"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, that’s why my parents bought it, really. The other place was nice, but there was nowhere for the dog to run outside."
+            }
+          ]
         },
         {
           "num": 13,
@@ -554,7 +631,32 @@
             "in Green Road",
             "in South Road"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "We’re actually in South Road, which is a turning off West Road."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Well, there was the front garden, but we were on a main road."
+            },
+            {
+              "speaker": "M",
+              "text": "Where is the new place, exactly?"
+            },
+            {
+              "speaker": "F",
+              "text": "It’s not far from the school. Do you know West Road?"
+            },
+            {
+              "speaker": "M",
+              "text": "Is that one of the roads off Green Road?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. You go past the supermarket in Green Road and turn left. We’re actually in South Road, which is a turning off West Road."
+            }
+          ]
         },
         {
           "num": 14,
@@ -564,7 +666,30 @@
             "She comes by car with her mother.",
             "She comes by car with her mother and her younger sister."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Well, I could walk because it’s not very far, but I have to come to school with my little sister and my mother doesn’t like her walking.",
+            "So you still come in the car?",
+            "Yes, with my sister being silly all the way."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "So can you walk to school now?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, I could walk because it’s not very far, but I have to come to school with my little sister and my mother doesn’t like her walking."
+            },
+            {
+              "speaker": "M",
+              "text": "So you still come in the car?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, with my sister being silly all the way."
+            }
+          ]
         },
         {
           "num": 15,
@@ -574,7 +699,20 @@
             "she had to share her bedroom with her younger sister.",
             "she had to share her bedroom with her older sister."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Yes, I don’t have to share with my little sister anymore."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Have you got your own bedroom this time?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I don’t have to share with my little sister anymore. She’s OK most of the time, but it’s good to be alone sometimes. All three of us have bedrooms. My older sister’s room is huge!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-16/part3.mp3",
@@ -673,6 +811,9 @@
             "choose a local building to research"
           ],
           "answer": 1,
+          "evidence": [
+            "You must choose a local place, a building or the park or the river, and you must do some research into the history of the place."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -693,6 +834,9 @@
             "It will be windy and cold."
           ],
           "answer": 2,
+          "evidence": [
+            "It will be sunny but there will be a strong wind."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -737,6 +881,9 @@
             "Her mother was in hospital."
           ],
           "answer": 1,
+          "evidence": [
+            "But my mother couldn’t bring me to school."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -793,6 +940,10 @@
             "He has dried the glasses."
           ],
           "answer": 1,
+          "evidence": [
+            "I dropped one on the floor.",
+            "Yes, there’s glass all over the kitchen floor."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -853,6 +1004,10 @@
             "take the dirty clothes to the kitchen"
           ],
           "answer": 2,
+          "evidence": [
+            "So when your programme finishes, can you collect up all the dirty washing?",
+            "And put them all in the kitchen next to the washing machine."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -1145,23 +1300,133 @@
       "answers": [
         {
           "person": "Clare",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Well, I wanted to be a musician, but Clare has chosen that job already because she plays the violin."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Sally talking with her mother about a special party. Each guest must dress up as a person with a particular job. What will each guest go as?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Mum, my friend Grace is having a special party next week."
+            },
+            {
+              "speaker": "F2",
+              "text": "What do you mean, special? Is it her birthday party?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes, it is, but it’s special because she wants all the guests to dress up."
+            },
+            {
+              "speaker": "F2",
+              "text": "So the children come as animals?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Not animals. She wants each child to come as a person with a particular job. For example, Mary is going to be a doctor."
+            },
+            {
+              "speaker": "F2",
+              "text": "OK. So you need to choose a job so we can get you some clothes?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes. Can you help me?"
+            },
+            {
+              "speaker": "F2",
+              "text": "Of course. What would you like to be?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Well, I wanted to be a musician, but Clare has chosen that job already because she plays the violin."
+            }
+          ]
         },
         {
           "person": "Robert",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Robert wants to go as an artist even though he’s hopeless at art!"
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "What about an artist? You love painting."
+            },
+            {
+              "speaker": "F1",
+              "text": "Robert wants to go as an artist even though he’s hopeless at art!"
+            }
+          ]
         },
         {
           "person": "Fred",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Fred is going to be a photographer."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Dear me! It’s difficult, isn’t it?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes. Fred is going to be a photographer."
+            }
+          ]
         },
         {
           "person": "Sue",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Um … oh, yes, she’s going to be a mechanic when she grows up so she has chosen that."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "He takes photos all the time."
+            },
+            {
+              "speaker": "F2",
+              "text": "What about your friend, Sue?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Um … oh, yes, she’s going to be a mechanic when she grows up so she has chosen that."
+            }
+          ]
         },
         {
           "person": "Sally",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "What about a pilot?",
+            "That’s a brilliant idea!"
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "So what’s left!"
+            },
+            {
+              "speaker": "F1",
+              "text": "Well, nobody is going as a farmer … or a police officer."
+            },
+            {
+              "speaker": "F2",
+              "text": "What about a pilot? You could borrow one of your uncle’s hats. I don’t think he’s flying next week."
+            },
+            {
+              "speaker": "F1",
+              "text": "That’s a brilliant idea! Thanks, Mum!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-16/part5.mp3",

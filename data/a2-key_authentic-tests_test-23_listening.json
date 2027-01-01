@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "They were 75.50 but I got them for only 47.99."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +55,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "My grandmother loves them.",
+            "I'll print that photo for her."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +92,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "And Mum wants us to go on a bike ride after that.",
+            "OK, we'll play the game after the bike ride."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -118,6 +129,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "We didn't have any mushrooms left, so I used tomatoes with the onion instead."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -151,6 +165,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Well, she's got long hair but it's dark.",
+            "I thought it was strange that the girl in the dentist wasn't wearing glasses like your sister does."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -403,7 +421,24 @@
             "Emma’s neighbour",
             "Emma’s cousin"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But we can go with Annie, who lives next door."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two friends, Emma and Jamie, planning a trip to a market."
+            },
+            {
+              "speaker": "Jamie",
+              "text": "Is your mum driving us to the market on Saturday, Emma?"
+            },
+            {
+              "speaker": "Emma",
+              "text": "She's visiting my cousin. But we can go with Annie, who lives next door."
+            }
+          ]
         },
         {
           "num": 12,
@@ -413,7 +448,24 @@
             "10.30",
             "10.45"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We'll come to your house at quarter to eleven, Jamie."
+          ],
+          "script": [
+            {
+              "speaker": "Emma",
+              "text": "She's really nice."
+            },
+            {
+              "speaker": "Jamie",
+              "text": "Great! What time are we going?"
+            },
+            {
+              "speaker": "Emma",
+              "text": "We'll come to your house at quarter to eleven, Jamie."
+            }
+          ]
         },
         {
           "num": 13,
@@ -423,7 +475,28 @@
             "clothes",
             "toys"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I'm borrowing my friend Katie's actually, but I need to find a necklace and earrings to wear with it."
+          ],
+          "script": [
+            {
+              "speaker": "Jamie",
+              "text": "That's quite late."
+            },
+            {
+              "speaker": "Emma",
+              "text": "Well, I've got my piano lesson until quarter past ten. I won't be ready to leave home before half past ten."
+            },
+            {
+              "speaker": "Jamie",
+              "text": "OK. Do you want to get a dress for the school dance at the market?"
+            },
+            {
+              "speaker": "Emma",
+              "text": "I'm borrowing my friend Katie's actually, but I need to find a necklace and earrings to wear with it."
+            }
+          ]
         },
         {
           "num": 14,
@@ -433,7 +506,24 @@
             "They’re new.",
             "They’re unusual."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "They're ones you can't get in other places."
+          ],
+          "script": [
+            {
+              "speaker": "Jamie",
+              "text": "I want to buy a toy for my brother's birthday."
+            },
+            {
+              "speaker": "Emma",
+              "text": "The market's great for old computer games too."
+            },
+            {
+              "speaker": "Jamie",
+              "text": "Yeah! They're ones you can't get in other places."
+            }
+          ]
         },
         {
           "num": 15,
@@ -443,7 +533,45 @@
             "serves great food.",
             "is very noisy"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "And the burgers are fantastic.",
+            "That's true!"
+          ],
+          "script": [
+            {
+              "speaker": "Jamie",
+              "text": "You can get new ones anywhere."
+            },
+            {
+              "speaker": "Emma",
+              "text": "Are they expensive?"
+            },
+            {
+              "speaker": "Jamie",
+              "text": "A little."
+            },
+            {
+              "speaker": "Emma",
+              "text": "We can have lunch at the Moon Café later."
+            },
+            {
+              "speaker": "Jamie",
+              "text": "They play very loud music."
+            },
+            {
+              "speaker": "Emma",
+              "text": "Not really, Jamie! And the burgers are fantastic."
+            },
+            {
+              "speaker": "Jamie",
+              "text": "That's true! But it's a shame the waiters never have time to chat."
+            },
+            {
+              "speaker": "Emma",
+              "text": "They're always smiling!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-23/part3.mp3",
@@ -542,6 +670,9 @@
             "She had to look after her sister."
           ],
           "answer": 2,
+          "evidence": [
+            "Actually, Mum was working late so I had to give Annie her tea and a bath."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -574,6 +705,9 @@
             "change the subject of her project"
           ],
           "answer": 2,
+          "evidence": [
+            "I'm not really sure there's enough to write on the topic you've chosen, so I'd like you to choose something else to write about."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -594,6 +728,9 @@
             "It’s a bright colour."
           ],
           "answer": 1,
+          "evidence": [
+            "Now I use my laptop, so I got one which was a better size for that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -630,6 +767,11 @@
             "to ask her about some directions"
           ],
           "answer": 1,
+          "evidence": [
+            "Sorry, I can't meet you from school this afternoon.",
+            "Your brother somehow caught the wrong train to get to his friend's house.",
+            "He managed to get directions and finally arrived at his friend's, but I've offered to drive there and bring him back."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -650,6 +792,9 @@
             "sorry that her friend can’t go"
           ],
           "answer": 1,
+          "evidence": [
+            "That's no problem, but what if everyone's better than me – I don't want to feel embarrassed."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -774,23 +919,117 @@
       "answers": [
         {
           "person": "Sofia",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Yeah, but it's the basketball team she plays for."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Carlos talking to his grandmother about the school sports teams he and his classmates are in. Which team is each person in?"
+            },
+            {
+              "speaker": "Granny",
+              "text": "Are there many sports teams at your school, Carlos?"
+            },
+            {
+              "speaker": "Carlos",
+              "text": "Yes, Granny. I wanted to be in the cycling team, but there weren't any places, so I joined the football team. It's fun."
+            },
+            {
+              "speaker": "Granny",
+              "text": "And your sister Sofia? She's good at sports where you hit the ball, like hockey."
+            },
+            {
+              "speaker": "Carlos",
+              "text": "Yeah, but it's the basketball team she plays for."
+            }
+          ]
         },
         {
           "person": "Aidan",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "He's bought a racket and loves using that."
+          ],
+          "script": [
+            {
+              "speaker": "Granny",
+              "text": "Oh. And what about your friend Aidan?"
+            },
+            {
+              "speaker": "Carlos",
+              "text": "He's bought a racket and loves using that."
+            }
+          ]
         },
         {
           "person": "Tina",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Well, she loves being in the pool."
+          ],
+          "script": [
+            {
+              "speaker": "Carlos",
+              "text": "I was surprised, because he's tall enough to play basketball, but the team is full! Do you know my neighbour, Tina?"
+            },
+            {
+              "speaker": "Granny",
+              "text": "The one I sometimes see riding her bicycle?"
+            },
+            {
+              "speaker": "Carlos",
+              "text": "Yes. Well, she loves being in the pool."
+            }
+          ]
         },
         {
           "person": "Nick",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "The sports teacher wanted him to join the hockey team, but he prefers volleyball!"
+          ],
+          "script": [
+            {
+              "speaker": "Carlos",
+              "text": "She wins lots of races."
+            },
+            {
+              "speaker": "Granny",
+              "text": "That's good. And she has a brother, doesn't she?"
+            },
+            {
+              "speaker": "Carlos",
+              "text": "Yeah. Nick. The sports teacher wanted him to join the hockey team, but he prefers volleyball!"
+            }
+          ]
         },
         {
           "person": "Katrina",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "She joined a new team called \"Fast wheels\"!",
+            "It's perfect for her because she goes everywhere by bike."
+          ],
+          "script": [
+            {
+              "speaker": "Carlos",
+              "text": "He's really good at that."
+            },
+            {
+              "speaker": "Granny",
+              "text": "And your friend Katrina?"
+            },
+            {
+              "speaker": "Carlos",
+              "text": "She joined a new team called \"Fast wheels\"! It's perfect for her because she goes everywhere by bike. She wanted to be in the basketball team too, but she doesn't have time."
+            },
+            {
+              "speaker": "Granny",
+              "text": "It's great that you all do sports."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-23/part5.mp3",

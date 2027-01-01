@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I’d love to, but I’m meeting my classmate Susan.",
+            "We’re going to see that new Japanese cartoon."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +60,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Mine’s got two drawers on the left and three shelves on the right."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +100,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "But I’ve got a problem with my back wheel, so I’d prefer to go by bus.",
+            "Or we could walk.",
+            "Good idea."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -126,6 +138,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Anyway, it’s the other woman, with short dark hair and glasses."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -159,6 +174,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "We all like volleyball, and that’s good exercise, too, so I’ll think about that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -357,7 +375,17 @@
           "num": 9,
           "label": "Teacher’s phone number:",
           "prefix": "",
-          "answer": "0779386521"
+          "answer": "0779386521",
+          "evidence": [
+            "If your parents would like to phone him, he’s happy for me to give you his phone number.",
+            "It’s zero-double seven-nine, three-eight-six, five-two-one."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I’ll spell that for you T-A-Y-L-O-R. You don’t know him because he’s new. If your parents would like to phone him, he’s happy for me to give you his phone number. It’s zero-double seven-nine, three-eight-six, five-two-one."
+            }
+          ]
         },
         {
           "num": 10,
@@ -370,7 +398,7 @@
           "script": [
             {
               "speaker": "Woman",
-              "text": "I’ll spell that for you T-A-Y-L-O-R. You don’t know him because he’s new. If your parents would like to phone him, he’s happy for me to give you his phone number. It’s zero-double seven-nine, three-eight-six, five-two-one. Oh, you need to know where to go for the club. It’s going to be in the library. Use the doors next to the art room because the other doors won’t be open then."
+              "text": "Oh, you need to know where to go for the club. It’s going to be in the library. Use the doors next to the art room because the other doors won’t be open then."
             }
           ]
         }
@@ -398,7 +426,24 @@
             "from a school friend",
             "from a magazine advertisement"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I borrowed a magazine from a schoolfriend and there was an ad for it."
+          ],
+          "script": [
+            {
+              "speaker": "Luis",
+              "text": "Charlotte! I’ve got the computer game called Green Space."
+            },
+            {
+              "speaker": "Charlotte",
+              "text": "Where did you find out about it, Luis?"
+            },
+            {
+              "speaker": "Luis",
+              "text": "I borrowed a magazine from a schoolfriend and there was an ad for it."
+            }
+          ]
         },
         {
           "num": 12,
@@ -408,7 +453,20 @@
             "it’s hard.",
             "it’s new."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It’s not new, but it’s my favourite game because it isn’t easy."
+          ],
+          "script": [
+            {
+              "speaker": "Luis",
+              "text": "I asked my mum and she bought it for me from their website."
+            },
+            {
+              "speaker": "Charlotte",
+              "text": "I really like that game. It’s not new, but it’s my favourite game because it isn’t easy."
+            }
+          ]
         },
         {
           "num": 13,
@@ -418,7 +476,20 @@
             "his granddad",
             "his cousin"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But my granddad has lots of time, so I want to play with him."
+          ],
+          "script": [
+            {
+              "speaker": "Charlotte",
+              "text": "I play it a lot, which is strange because it’s not funny at all! Who are you going to play it with?"
+            },
+            {
+              "speaker": "Luis",
+              "text": "Well, my brother’s too busy studying, and my cousin Amy only likes board games. But my granddad has lots of time, so I want to play with him."
+            }
+          ]
         },
         {
           "num": 14,
@@ -428,7 +499,20 @@
             "one hour",
             "one hour and thirty minutes"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "And on Saturday, three quarters of an hour!"
+          ],
+          "script": [
+            {
+              "speaker": "Luis",
+              "text": "How long do you usually play it for?"
+            },
+            {
+              "speaker": "Charlotte",
+              "text": "When I was sick last Wednesday, I played for an hour and a half. Then, on Friday, an hour. And on Saturday, three quarters of an hour!"
+            }
+          ]
         },
         {
           "num": 15,
@@ -438,7 +522,20 @@
             "building a hut",
             "crossing the river."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Crossing the river’s really good, but the bit I enjoy most is finding something to eat."
+          ],
+          "script": [
+            {
+              "speaker": "Charlotte",
+              "text": "Which part do you like best?"
+            },
+            {
+              "speaker": "Luis",
+              "text": "Crossing the river’s really good, but the bit I enjoy most is finding something to eat. The part about building a hut’s my least favourite."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-1/part3.mp3",
@@ -469,7 +566,7 @@
         },
         {
           "speaker": "Luis",
-          "text": "Crossing the river’s really good, but the bit I enjoy most is finding something to eat. The part about building a hut’s my least favourite. —"
+          "text": "Crossing the river’s really good, but the bit I enjoy most is finding something to eat. The part about building a hut’s my least favourite."
         }
       ]
     },
@@ -489,6 +586,9 @@
             "something to read"
           ],
           "answer": 0,
+          "evidence": [
+            "Everyone thinks the gloves I got yesterday are cool, too."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -525,6 +625,10 @@
             "She arrived back late from holiday."
           ],
           "answer": 2,
+          "evidence": [
+            "Oh, I wasn’t ill.",
+            "We were camping in Switzerland for a week and our flight was cancelled on Sunday."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -557,6 +661,10 @@
             "by practising by himself"
           ],
           "answer": 1,
+          "evidence": [
+            "In the end, I found a website with a famous surfer showing people the best way to learn.",
+            "That’s what helped me."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -577,6 +685,9 @@
             "biology"
           ],
           "answer": 2,
+          "evidence": [
+            "But the most interesting lesson was about bees – how they live together and how they develop from eggs to adults."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -597,6 +708,10 @@
             "They were excited about going on holiday."
           ],
           "answer": 0,
+          "evidence": [
+            "Let’s ask Dad to turn down the heating in our room.",
+            "Yes, that was the problem."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -753,23 +868,109 @@
       "answers": [
         {
           "person": "Tyler",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "His mum’s a receptionist there, but he wants to take care of people’s teeth!"
+          ],
+          "script": [
+            {
+              "speaker": "Lucas",
+              "text": "Mum, we talked about different jobs in class today and I’m surprised about the jobs some of my friends want to do."
+            },
+            {
+              "speaker": "Mum",
+              "text": "What do you want to do?"
+            },
+            {
+              "speaker": "Lucas",
+              "text": "You know I love planes, so I’d like to fly them for my job."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Great idea. What job does Tyler want to do?"
+            },
+            {
+              "speaker": "Lucas",
+              "text": "He wants to work at the hospital. His mum’s a receptionist there, but he wants to take care of people’s teeth!"
+            }
+          ]
         },
         {
           "person": "Ava",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "Not now, she wants to show tourists round different towns."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "That’s a good job. Ava wants to be a sports coach, doesn’t she?"
+            },
+            {
+              "speaker": "Lucas",
+              "text": "Not now, she wants to show tourists round different towns."
+            }
+          ]
         },
         {
           "person": "Mark",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "He’s always helping his dad repair cars.",
+            "And that’s what he wants to do."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "Oh. And Mark?"
+            },
+            {
+              "speaker": "Lucas",
+              "text": "He’s always helping his dad repair cars. Remember, his dad’s got a garage? And that’s what he wants to do."
+            }
+          ]
         },
         {
           "person": "Victoria",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Yes, to write articles for a newspaper."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "He’ll be good at that. Does Victoria know what she wants to do?"
+            },
+            {
+              "speaker": "Lucas",
+              "text": "Yes, to write articles for a newspaper."
+            }
+          ]
         },
         {
           "person": "Bobby",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "He wants to be in plays and work in theatres all over the world."
+          ],
+          "script": [
+            {
+              "speaker": "Lucas",
+              "text": "She wrote a good story about an actor for English last week."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Great! What about Bobby?"
+            },
+            {
+              "speaker": "Lucas",
+              "text": "He wants to be in plays and work in theatres all over the world."
+            },
+            {
+              "speaker": "Mum",
+              "text": "He was good in the school play about a hospital."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-1/part5.mp3",
@@ -816,7 +1017,7 @@
         },
         {
           "speaker": "Lucas",
-          "text": "Yes, to write articles for a newspaper. She wrote a good story about an actor for English last week. Test"
+          "text": "Yes, to write articles for a newspaper. She wrote a good story about an actor for English last week."
         },
         {
           "speaker": "Mum",
@@ -828,7 +1029,7 @@
         },
         {
           "speaker": "Mum",
-          "text": "He was good in the school play about a hospital. '"
+          "text": "He was good in the school play about a hospital."
         }
       ]
     }

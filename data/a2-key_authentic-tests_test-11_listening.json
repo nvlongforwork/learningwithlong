@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Well, she’s got a coat and a scarf, but it’s not striped, it’s got flowers on.",
+            "And she usually wears glasses, but she doesn’t have them on today."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +56,12 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "A pen of course.",
+            "And the teacher doesn’t like it if we don’t have a ruler, so I’ve always got one.",
+            "And I never forget my pencil!",
+            "It’s OK, I don’t need one."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +95,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "He often takes people to the airport, or picks them up from the stadium after matches.",
+            "Once he even had a famous footballer in his car, who had his own plane!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -118,6 +132,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Yesterday, water started coming out of it and going onto the floor."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -151,6 +168,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "You stay here by the vegetables and find some.",
+            "I’ll get the meat from over there."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -359,7 +380,7 @@
           "script": [
             {
               "speaker": "Mum",
-              "text": "You’ll have enough time. I’ve checked online and there’s a bus that takes you from just by your school straight there. It’s the 84, make sure you get that one, not the 85. The 85 goes the other way, so don’t get that one. And I forgot to bring my mobile today, so call me at work if you need to. The number is 0 double 1 7 2 3 8 7 9 double 2. Thanks love, Grandad will be so pleased to see you!"
+              "text": "You’ll have enough time. I’ve checked online and there’s a bus that takes you from just by your school straight there. It’s the 84, make sure you get that one, not the 85."
             }
           ]
         },
@@ -367,7 +388,16 @@
           "num": 10,
           "label": "Mum’s work phone number:",
           "prefix": "",
-          "answer": "0117 238 7922"
+          "answer": "0117 238 7922",
+          "evidence": [
+            "The number is 0 double 1 7 2 3 8 7 9 double 2."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "The 85 goes the other way, so don’t get that one. And I forgot to bring my mobile today, so call me at work if you need to. The number is 0 double 1 7 2 3 8 7 9 double 2. Thanks love, Grandad will be so pleased to see you!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-11/part2.mp3",
@@ -393,7 +423,24 @@
             "surprised by what the teacher said",
             "happy that her friends told her about it"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But I’m glad I did."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two classmates discussing a talk about maths in daily life."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you like that talk?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah. My friends decided not to go. They said, ‘Well, the teacher said we don’t have to go’. But I’m glad I did."
+            }
+          ]
         },
         {
           "num": 12,
@@ -403,7 +450,17 @@
             "how far he has travelled",
             "how long a journey will take"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "For example if my family are driving somewhere, 90 kilometers away, I like guessing what time we’ll arrive.",
+            "But it’s always hard, because some roads are fast, and others are slow."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Me too. I like using maths. For example if my family are driving somewhere, 90 kilometers away, I like guessing what time we’ll arrive. But it’s always hard, because some roads are fast, and others are slow."
+            }
+          ]
         },
         {
           "num": 13,
@@ -413,7 +470,24 @@
             "playing a sport.",
             "shopping for food."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But I never knew it helps tennis players know exactly where to hit the ball."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Everyone knows maths helps you check prices when you’re buying food."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Or deciding how much paint you need for a wall or a room."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah. But I never knew it helps tennis players know exactly where to hit the ball."
+            }
+          ]
         },
         {
           "num": 14,
@@ -423,7 +497,21 @@
             "how much food he needs.",
             "how long to cook the cake."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I have a recipe but I’m making a bigger cake, so everything’s double.",
+            "So, not 175 grammes of butter, but …."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "That was amazing!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Actually, I’ll need maths tomorrow. I have a recipe but I’m making a bigger cake, so everything’s double. So, not 175 grammes of butter, but …."
+            }
+          ]
         },
         {
           "num": 15,
@@ -433,7 +521,34 @@
             "She’d like to do a degree in maths.",
             "Her parents would like her to study maths."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Well, I’m only 13.",
+            "I might start university when I’m 18.",
+            "That’s still a long time."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "350?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Very good! Without changing the cooking time."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Or temperature?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Exactly. What do you think about studying maths at university?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Me? Well, I’m only 13. I might start university when I’m 18. That’s still a long time. I’ll talk about it with my parents when I’m older."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-11/part3.mp3",
@@ -508,6 +623,9 @@
             "why the boy likes it so much"
           ],
           "answer": 1,
+          "evidence": [
+            "How many grammes in a hundred milliliters of lemonade?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -544,6 +662,9 @@
             "why Maria changes her hair so often"
           ],
           "answer": 2,
+          "evidence": [
+            "Yeah, she really loves changing her hair all the time."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -580,6 +701,11 @@
             "Some exercise machines are more useful than others."
           ],
           "answer": 0,
+          "evidence": [
+            "But time goes really slowly.",
+            "I mean, I sit there, look at myself in the mirror, doing the same thing again and again.",
+            "It’s a bit boring but it’s good to do exercise."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -600,6 +726,9 @@
             "Someone was ill during the journey."
           ],
           "answer": 2,
+          "evidence": [
+            "Except Rosana felt really sick on the way, so the coach had to stop for her for a few minutes."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -632,6 +761,10 @@
             "geography"
           ],
           "answer": 2,
+          "evidence": [
+            "Istanbul is Europe’s largest city, and in fact, it used to be the largest in the world, in the seventeenth century.",
+            "Although most of them live in Europe, about one third live in Asia, because the city is actually in two continents, Europe and Asia."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -772,23 +905,117 @@
       "answers": [
         {
           "person": "Amelia",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Amelia and I love the same writer, so she got me his latest."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Hi Sunita, what did you get for your birthday?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Lina got me a chess board and pieces."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Cool! What else?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Amelia and I love the same writer, so she got me his latest."
+            }
+          ]
         },
         {
           "person": "Rajiv",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "He got me some tennis balls because we’re playing a game later!"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "It’s a story about a guy cycling around the world."
+            },
+            {
+              "speaker": "Boy",
+              "text": "How about Rajiv? Didn’t he get you sports shoes?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, no, they’re an expensive present. He got me some tennis balls because we’re playing a game later!"
+            }
+          ]
         },
         {
           "person": "Daisy",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "And Daisy got me a bracelet and necklace, like my favourite singer had at a concert we went to."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Oh, good luck!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "And Daisy got me a bracelet and necklace, like my favourite singer had at a concert we went to."
+            }
+          ]
         },
         {
           "person": "Uncle Rick",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "And this year he got me some boots to play the game."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "We both really liked them!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "What about your family?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Uncle Rick’s crazy about rugby and wants me to play. He gave me a rugby ball last year. And this year he got me some boots to play the game."
+            }
+          ]
         },
         {
           "person": "Grandma",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "… but I must have lights.",
+            "So she got me some for it."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Can’t you wear those for football, too?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, I will. And Grandma – she worries about me when I’m cycling. She says I mustn’t wear jewellery or listen to music on my bike."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK."
+            },
+            {
+              "speaker": "Girl",
+              "text": "… but I must have lights. So she got me some for it."
+            },
+            {
+              "speaker": "Boy",
+              "text": "It sounds like you got some cool stuff!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-11/part5.mp3",

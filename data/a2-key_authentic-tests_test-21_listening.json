@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "My grandparents live near a river.",
+            "We’re going there."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +56,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "£13.30."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -101,6 +108,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "My grandmother."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -138,6 +148,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I loved the end, when they finally got out of the jungle."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -175,6 +188,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "There’s a bus, but I’m going by train so I can take my bicycle."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -352,7 +368,24 @@
           "num": 6,
           "label": "Place: (Zoo)",
           "prefix": "",
-          "answer": "Newton"
+          "answer": "Newtown",
+          "altAnswers": [
+            "Newton"
+          ],
+          "evidence": [
+            "Now, as you know, we are going to Newtown Zoo.",
+            "Tell your parents that’s Newtown: N-E- W-T-O-W-N."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling students about a school trip."
+            },
+            {
+              "speaker": "M",
+              "text": "Good afternoon, everyone. I’ve got some information for you all about the school trip in a few weeks. We’ve got the date now – it will be Wednesday 31st August. That’s the 31st. Now, as you know, we are going to Newtown Zoo. Tell your parents that’s Newtown: N-E- W-T-O-W-N."
+            }
+          ]
         },
         {
           "num": 7,
@@ -364,12 +397,8 @@
           ],
           "script": [
             {
-              "speaker": "Narrator",
-              "text": "You will hear a teacher telling students about a school trip."
-            },
-            {
               "speaker": "M",
-              "text": "Good afternoon, everyone. I’ve got some information for you all about the school trip in a few weeks. We’ve got the date now – it will be Wednesday 31st August. That’s the 31st. Now, as you know, we are going to Newtown Zoo. Tell your parents that’s Newtown: N-E- W-T-O-W-N. Now, we will leave the school at 8.30 on that day, so don’t be late."
+              "text": "Now, we will leave the school at 8.30 on that day, so don’t be late."
             }
           ]
         },
@@ -446,7 +475,32 @@
             "two weeks",
             "more than two weeks"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I went to France with my family for two weeks – well, 13 days, actually."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Daisy talking to her friend Paul about her summer holiday."
+            },
+            {
+              "speaker": "M",
+              "text": "Daisy! Good to see you again."
+            },
+            {
+              "speaker": "F",
+              "text": "Hi, Paul. Nice to see you, too."
+            },
+            {
+              "speaker": "M",
+              "text": "Did you have a good holiday?"
+            },
+            {
+              "speaker": "F",
+              "text": "It was terrible. I went to France with my family for two weeks – well, 13 days, actually."
+            }
+          ]
         },
         {
           "num": 12,
@@ -456,7 +510,29 @@
             "because the hotel food wasn’t good",
             "because the restaurants were too expensive"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Actually, the hotel was OK, but the food wasn’t good in the hotel so we had to eat in restaurants all the time, and that was expensive.",
+            "My parents didn’t have enough money to stay any longer."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Really? That’s not very long."
+            },
+            {
+              "speaker": "F",
+              "text": "No. We wanted to stay for three weeks but we weren’t happy so we decided to come back early."
+            },
+            {
+              "speaker": "M",
+              "text": "What was wrong? Was it the hotel?"
+            },
+            {
+              "speaker": "F",
+              "text": "Actually, the hotel was OK, but the food wasn’t good in the hotel so we had to eat in restaurants all the time, and that was expensive. My parents didn’t have enough money to stay any longer."
+            }
+          ]
         },
         {
           "num": 13,
@@ -466,7 +542,37 @@
             "a 10-minute drive from the beach",
             "a 10-minute walk from the beach"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It took about 10 minutes.",
+            "No, by car."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Was the hotel near the beach?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, the adverts said it was, but it wasn’t."
+            },
+            {
+              "speaker": "M",
+              "text": "How long did it take to get there?"
+            },
+            {
+              "speaker": "F",
+              "text": "It took about 10 minutes."
+            },
+            {
+              "speaker": "M",
+              "text": "Walking?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, by car."
+            }
+          ]
         },
         {
           "num": 14,
@@ -476,7 +582,25 @@
             "to swim in the sea.",
             "to swim in the hotel pool."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It was quite nice, but I preferred not to swim there.",
+            "The hotel had a pool, and that was OK."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "It was much too far to walk, and of course it was very hot, too."
+            },
+            {
+              "speaker": "M",
+              "text": "Was the sea warm?"
+            },
+            {
+              "speaker": "F",
+              "text": "It was quite nice, but I preferred not to swim there. The hotel had a pool, and that was OK."
+            }
+          ]
         },
         {
           "num": 15,
@@ -486,7 +610,20 @@
             "playing computer games.",
             "looking at the countryside."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "And I had my computer games and she had her music, so it wasn’t too bad."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "What was the journey like, there and back?"
+            },
+            {
+              "speaker": "F",
+              "text": "We drove, and it took a long time, so my sister and I got a bit bored at times, but some of the countryside was beautiful. And I had my computer games and she had her music, so it wasn’t too bad."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-21/part3.mp3",
@@ -585,6 +722,9 @@
             "get both parents to sign the letter"
           ],
           "answer": 0,
+          "evidence": [
+            "So please, ask your mother or your father to sign the letter this evening and bring the signed letter back to me tomorrow."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -605,6 +745,9 @@
             "It’s sunny."
           ],
           "answer": 1,
+          "evidence": [
+            "It’s warm, but it’s raining really hard."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -645,6 +788,9 @@
             "It fell on the floor."
           ],
           "answer": 2,
+          "evidence": [
+            "On the floor under your desk."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -697,6 +843,9 @@
             "He has received an email about his robots."
           ],
           "answer": 0,
+          "evidence": [
+            "I’ve just got an email to say that they are going to put the story in the magazine."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -741,6 +890,10 @@
             "put the garden chairs away"
           ],
           "answer": 1,
+          "evidence": [
+            "The washing on the line is getting wet.",
+            "Can you bring it in while I put the garden chairs in the garage?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -953,23 +1106,129 @@
       "answers": [
         {
           "person": "Hugo",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "Well, actually, Hugo is going to bring lemonade and orange juice and some other things."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Alice talking to her teacher about the class party. What will each person help with?"
+            },
+            {
+              "speaker": "F1",
+              "text": "You know that it’s our class party tomorrow, Alice?"
+            },
+            {
+              "speaker": "F2",
+              "text": "Yes, I love parties. We had a really good party last term."
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes, it was good. Let’s make this one even better!"
+            },
+            {
+              "speaker": "F2",
+              "text": "Yeah!"
+            },
+            {
+              "speaker": "F1",
+              "text": "Now, I know that you have been away for a couple of days, so there are only a few jobs left."
+            },
+            {
+              "speaker": "F2",
+              "text": "OK. So who’s doing the food?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Sam said that he will make sandwiches and snacks."
+            },
+            {
+              "speaker": "F2",
+              "text": "Great. He’s good with food. Shall I bring some drinks?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Well, actually, Hugo is going to bring lemonade and orange juice and some other things."
+            }
+          ]
         },
         {
           "person": "Holly",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "She wanted to do the music, but nobody liked the songs which she chose, so now she’s doing the flags."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Ah, OK. What’s Holly doing?"
+            },
+            {
+              "speaker": "F1",
+              "text": "She wanted to do the music, but nobody liked the songs which she chose, so now she’s doing the flags."
+            }
+          ]
         },
         {
           "person": "Ben",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Ben’s going to put together some songs."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Oh. Are we having flags? That’s nice. But she’s not very good in art class …"
+            },
+            {
+              "speaker": "F1",
+              "text": "Really? Well, I’ve agreed now. Ben’s going to put together some songs."
+            }
+          ]
         },
         {
           "person": "Charlie",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Now, Charlie is going to write some quiz questions."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Ben? Oh, right. That will be interesting …"
+            },
+            {
+              "speaker": "F1",
+              "text": "Now, Charlie is going to write some quiz questions."
+            }
+          ]
         },
         {
           "person": "Alice",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "I forgot to do anything about hats.",
+            "Could you do those?"
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "A quiz! That’s a great idea. We didn’t have a quiz last term. So what’s left?"
+            },
+            {
+              "speaker": "F1",
+              "text": "I forgot to do anything about hats. Could you do those?"
+            },
+            {
+              "speaker": "F2",
+              "text": "OK. I’ll make some in different colours. I’ve got lots of coloured paper at home."
+            },
+            {
+              "speaker": "F1",
+              "text": "That’s a good idea."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-21/part5.mp3",

@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Can you come to the bus station?",
+            "OK."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +60,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "The salads looked really good too, but I chose the pasta and it wasn't a mistake."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +100,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "She's working for a hotel, driving guests to and from the airport."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +140,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I'm not, but anyone can use the pool there."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -163,6 +176,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "He's got an appointment this morning, that's why he's wearing it."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -379,7 +395,7 @@
           "script": [
             {
               "speaker": "Woman",
-              "text": "I hope you agree. Ann is bringing a cake and I'm happy to buy the other food. Are you still OK to get the music ready? I think pop music will be better than jazz for people to dance to. I'll give you my mobile number, you might need to contact me on Saturday. It's 0-double 7-1, 2-6-5-7, 3-1-5. Please phone me if you think we need anything else."
+              "text": "I hope you agree. Ann is bringing a cake and I'm happy to buy the other food. Are you still OK to get the music ready? I think pop music will be better than jazz for people to dance to."
             }
           ]
         },
@@ -387,7 +403,16 @@
           "num": 10,
           "label": "Maria’s phone number:",
           "prefix": "",
-          "answer": "07712657315"
+          "answer": "07712657315",
+          "evidence": [
+            "It's 0-double 7-1, 2-6-5-7, 3-1-5."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I'll give you my mobile number, you might need to contact me on Saturday. It's 0-double 7-1, 2-6-5-7, 3-1-5. Please phone me if you think we need anything else."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-54/part2.mp3",
@@ -417,7 +442,37 @@
             "at a playground",
             "at a bus stop"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Well, how about the playground?",
+            "Sure, thanks."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Andy talking to his friend Sara about a walk."
+            },
+            {
+              "speaker": "Man",
+              "text": "Are you ready for our walk on Wednesday, Sara? We're starting at 9?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yeah. Shall we meet at the car park, Andy?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I'm coming by bus, but I can walk there from the bus stop."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Well, how about the playground? That's halfway between."
+            },
+            {
+              "speaker": "Man",
+              "text": "Sure, thanks."
+            }
+          ]
         },
         {
           "num": 12,
@@ -427,7 +482,21 @@
             "windy",
             "rainy"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I've heard it'll be very sunny.",
+            "And it isn't going to be windy after today."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I think the weather will be OK – no more rain, but quite windy."
+            },
+            {
+              "speaker": "Man",
+              "text": "I've heard it'll be very sunny. And it isn't going to be windy after today."
+            }
+          ]
         },
         {
           "num": 13,
@@ -437,7 +506,24 @@
             "a backpack",
             "a drink"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "And I can get some juice for us – not too much, because I don't want to carry a backpack."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Right. You've got a good map of the area, haven't you?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Sure, I'll bring that."
+            },
+            {
+              "speaker": "Woman",
+              "text": "And I can get some juice for us – not too much, because I don't want to carry a backpack."
+            }
+          ]
         },
         {
           "num": 14,
@@ -447,7 +533,16 @@
             "Its food is good.",
             "It’s easy to get to."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "You have to walk a bit from the path to get to it, but the dishes are great."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Fine. And shall we have lunch at the Bridge Café? You have to walk a bit from the path to get to it, but the dishes are great."
+            }
+          ]
         },
         {
           "num": 15,
@@ -457,7 +552,24 @@
             "interested to see the lovely views",
             "happy to spend time with her friend"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But it's great you can come – we haven't talked much in the last few weeks."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "But it's quite expensive."
+            },
+            {
+              "speaker": "Woman",
+              "text": "OK. I'm sure it'll be an amazing day. Not for the exercise, because it's very flat, without any exciting views. But it's great you can come – we haven't talked much in the last few weeks."
+            },
+            {
+              "speaker": "Man",
+              "text": "You're right. And I'd like to take some photos of the countryside."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-54/part3.mp3",
@@ -536,6 +648,10 @@
             "Cycling’s dangerous."
           ],
           "answer": 1,
+          "evidence": [
+            "I walk a lot, but it's not very interesting.",
+            "Other activities are definitely more fun!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -572,6 +688,9 @@
             "a cook"
           ],
           "answer": 0,
+          "evidence": [
+            "But I had different plans when I was a teenager and wanted to be a painter."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -592,6 +711,10 @@
             "to a film"
           ],
           "answer": 0,
+          "evidence": [
+            "I love listening to classical music, particularly pianists.",
+            "Let's look online for something with piano music."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -624,6 +747,9 @@
             "The office is near her home."
           ],
           "answer": 1,
+          "evidence": [
+            "Well, it's just temporary, so the work mightn't be very interesting, but I like the staff, so I think it'll be fun."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -660,6 +786,10 @@
             "She found a new place to live."
           ],
           "answer": 2,
+          "evidence": [
+            "I said I was looking for a flat in the area.",
+            "I went to see it, it's perfect, and I'm moving in next week!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -832,23 +962,101 @@
       "answers": [
         {
           "person": "kitchen",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Well, our old table will look great, but we need something to put our plates and cups in."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a husband and wife talking about the furniture they need for their new home. What do they need for each room?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I think we need a few things for our new apartment. Let's make a list."
+            },
+            {
+              "speaker": "Woman",
+              "text": "The dining room's a really sunny room, I'd like something comfortable to sit on and read near the window."
+            },
+            {
+              "speaker": "Man",
+              "text": "Good idea! What about the kitchen?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Well, our old table will look great, but we need something to put our plates and cups in."
+            }
+          ]
         },
         {
           "person": "living room",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "I've got a chair and some pictures for the wall, but I need something to work on and to put the computer on."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Do we need anything for the living room?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I'd like to use a corner for studying. I've got a chair and some pictures for the wall, but I need something to work on and to put the computer on."
+            }
+          ]
         },
         {
           "person": "bedroom",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "We've lots of cupboards, but I think we need more light.",
+            "It's a bit dark."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "What about the bedroom?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "We've lots of cupboards, but I think we need more light. It's a bit dark."
+            }
+          ]
         },
         {
           "person": "bathroom",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "It's a nice light room, and I think we've got most things, like a mirror, but what about putting that painting of the boat in there?"
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "OK, and the bathroom?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "It's a nice light room, and I think we've got most things, like a mirror, but what about putting that painting of the boat in there?"
+            }
+          ]
         },
         {
           "person": "garage",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "It's not very big, there isn't enough space for a cupboard, but I think we need something on the wall to put things on."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "OK, what about the garage?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "It's not very big, there isn't enough space for a cupboard, but I think we need something on the wall to put things on. I think that's everything!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-54/part5.mp3",

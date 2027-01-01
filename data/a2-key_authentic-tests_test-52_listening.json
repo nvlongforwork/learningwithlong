@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Why don't I put it in at a hundred and sixty because I think a hundred and eighty is too hot?",
+            "All right."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +56,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "No, I hit my leg with my racket when I was playing."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -89,6 +96,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Just the one of the flowers."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +132,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Anyway, this bag from my sister's the perfect size.",
+            "Just what I wanted."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -155,6 +169,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Yes, I can't find my mobile.",
+            "Is this it?",
+            "It was under my jacket when I was leaving."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -410,7 +429,24 @@
             "He was too ill.",
             "He forgot to go."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Yeah, I wanted to come, Sue, but I wasn't well last week, and I forgot I needed to finish some work."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Sue talking to her friend Peter about a restaurant she went to."
+            },
+            {
+              "speaker": "Sue",
+              "text": "It's a pity you couldn't come to the restaurant with us last night, Peter."
+            },
+            {
+              "speaker": "Peter",
+              "text": "Yeah, I wanted to come, Sue, but I wasn't well last week, and I forgot I needed to finish some work."
+            }
+          ]
         },
         {
           "num": 12,
@@ -420,7 +456,20 @@
             "two years",
             "five years"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The waiter said it's been open for five years already, and it's so popular that they had to open a new room a year ago."
+          ],
+          "script": [
+            {
+              "speaker": "Peter",
+              "text": "How was the restaurant?"
+            },
+            {
+              "speaker": "Sue",
+              "text": "Great! I'd like to go there more often. The last time I went there was two years ago. The waiter said it's been open for five years already, and it's so popular that they had to open a new room a year ago."
+            }
+          ]
         },
         {
           "num": 13,
@@ -430,7 +479,20 @@
             "pizza",
             "pasta"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The restaurant's famous for pasta, but we all chose pizza, which was delicious."
+          ],
+          "script": [
+            {
+              "speaker": "Peter",
+              "text": "Oh! What did you eat?"
+            },
+            {
+              "speaker": "Sue",
+              "text": "The restaurant's famous for pasta, but we all chose pizza, which was delicious."
+            }
+          ]
         },
         {
           "num": 14,
@@ -440,7 +502,24 @@
             "Spanish",
             "Italian"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Actually, he's from the USA."
+          ],
+          "script": [
+            {
+              "speaker": "Sue",
+              "text": "Maybe I'll get the steak next time – it looked good!"
+            },
+            {
+              "speaker": "Peter",
+              "text": "Isn't the chef from Italy?"
+            },
+            {
+              "speaker": "Sue",
+              "text": "Actually, he's from the USA."
+            }
+          ]
         },
         {
           "num": 15,
@@ -450,7 +529,20 @@
             "He’s afraid the restaurant will be too crowded.",
             "He’d like Sue’s advice about the dishes."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Come with me – I need you to tell me the best things on the menu."
+          ],
+          "script": [
+            {
+              "speaker": "Sue",
+              "text": "And our waiter was Spanish, so it's a very international place!"
+            },
+            {
+              "speaker": "Peter",
+              "text": "I have to go there! Come with me – I need you to tell me the best things on the menu. I've only got Wednesday night free next week, but I suppose it's quiet then, so I won't have to book a table."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-52/part3.mp3",
@@ -509,6 +601,10 @@
             "something to read"
           ],
           "answer": 2,
+          "evidence": [
+            "I'd like to go to the bookshop.",
+            "There's a book I want."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -545,6 +641,10 @@
             "to invite her for a meal"
           ],
           "answer": 0,
+          "evidence": [
+            "My car's not working, so I'll have to wait for it to be repaired this afternoon.",
+            "I'm going to the theatre after dinner tonight, so we'll have to meet another time."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -565,6 +665,10 @@
             "an old school friend"
           ],
           "answer": 2,
+          "evidence": [
+            "Not that Michael – the one who was in my class when I was a kid?",
+            "We were best mates."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -601,6 +705,11 @@
             "to the beach"
           ],
           "answer": 2,
+          "evidence": [
+            "How about the seaside?",
+            "It's not dangerous there, and we can watch people sailing.",
+            "Oh, OK."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -637,6 +746,10 @@
             "They are painting it."
           ],
           "answer": 0,
+          "evidence": [
+            "You'll notice some roads are closed too – that's because an important visitor's arriving today – the Queen!",
+            "She's here on holiday and is having a private tour of the museum, so we can't go in."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -781,23 +894,110 @@
       "answers": [
         {
           "person": "Daniel",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Daniel hurt his arm and can't play tennis any more, so we go fishing together instead."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Susan talking to a friend about the sports she does. Which sport does she do with each person now?"
+            },
+            {
+              "speaker": "Man",
+              "text": "You do so many different sports, Susan, with so many different people! You and your cousin Elias play golf together, don't you?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, we did last year, but now we play volleyball together."
+            },
+            {
+              "speaker": "Man",
+              "text": "And with your neighbour, Daniel, you play tennis, don't you?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Daniel hurt his arm and can't play tennis any more, so we go fishing together instead."
+            }
+          ]
         },
         {
           "person": "Amira",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Yes, we've started going to the pool every week, but she's not sure she likes it."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "And your friend Amira? Does she like sport?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, we've started going to the pool every week, but she's not sure she likes it."
+            }
+          ]
         },
         {
           "person": "Kelly",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "When she's not playing football, we go skateboarding in the park together."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "She'd like to join a badminton club soon."
+            },
+            {
+              "speaker": "Man",
+              "text": "What about Kelly?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "When she's not playing football, we go skateboarding in the park together."
+            }
+          ]
         },
         {
           "person": "Ryan",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "He plays a lot of golf, and sometimes I go too.",
+            "He's teaching me."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Do you do any sport with your brother, Ryan?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yeah. He plays a lot of golf, and sometimes I go too. He's teaching me."
+            }
+          ]
         },
         {
           "person": "Valerie",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "They were too small to be tennis rackets – you saw us with badminton rackets!",
+            "We're having lessons at the sport centre."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Maybe in the future I'll teach him to be a better swimmer!"
+            },
+            {
+              "speaker": "Man",
+              "text": "You should! And I saw you going somewhere with Valerie yesterday. Were you carrying tennis rackets?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "They were too small to be tennis rackets – you saw us with badminton rackets! We're having lessons at the sport centre. I love it!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-52/part5.mp3",

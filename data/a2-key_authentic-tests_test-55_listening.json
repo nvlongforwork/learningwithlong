@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "So I got him something to wear, look!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +59,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Yes, but he was sick, so I went swimming instead."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +99,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Could you walk up the road to the market?",
+            "I'll be there in two minutes."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +132,11 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "We also have a new diving club on Friday evenings.",
+            "Oh, that sounds good.",
+            "I like swimming, but I'd like to try something new."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -159,6 +174,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I don't remember that lamp behind the sofa.",
+            "It was in a sale.",
+            "I got it on my way home yesterday."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -312,7 +332,20 @@
           "num": 6,
           "label": "Type of animal Langate is famous for:",
           "prefix": "",
-          "answer": "monkey(s)"
+          "answer": "monkey(s)",
+          "evidence": [
+            "There are lots of interesting animals, but most people know Langate for the monkeys."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a coach driver telling tourists about their visit to an animal park."
+            },
+            {
+              "speaker": "Man",
+              "text": "We've now arrived at Langate Animal Park. You'll be here all morning, so you'll be able to see everything. It might rain, so please take your umbrellas. This is a popular place with visitors. There are lots of interesting animals, but most people know Langate for the monkeys."
+            }
+          ]
         },
         {
           "num": 7,
@@ -324,12 +357,8 @@
           ],
           "script": [
             {
-              "speaker": "Narrator",
-              "text": "You will hear a coach driver telling tourists about their visit to an animal park."
-            },
-            {
               "speaker": "Man",
-              "text": "We've now arrived at Langate Animal Park. You'll be here all morning, so you'll be able to see everything. It might rain, so please take your umbrellas. This is a popular place with visitors. There are lots of interesting animals, but most people know Langate for the monkeys. There are also over four hundred different kinds of trees from around the world. I can see you've got your cameras – lots of visitors get great pictures by the river."
+              "text": "There are also over four hundred different kinds of trees from around the world. I can see you've got your cameras – lots of visitors get great pictures by the river."
             }
           ]
         },
@@ -406,7 +435,33 @@
             "spending time outdoors",
             "becoming better friends with people"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Yeah, and it's how I've gotten close to my neighbours.",
+            "That's why it's special."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two friends, Sophie and John, talking about planning a picnic that they have every year with neighbours."
+            },
+            {
+              "speaker": "Man",
+              "text": "I can't wait for this year's picnic with our neighbours, Sophie!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "And I'm planning it this year, John."
+            },
+            {
+              "speaker": "Man",
+              "text": "That'll be easy – everyone loves eating outside."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yeah, and it's how I've gotten close to my neighbours. That's why it's special."
+            }
+          ]
         },
         {
           "num": 12,
@@ -416,7 +471,20 @@
             "a lake",
             "a garden"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "At the local park – my yard isn't large enough."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Cool. Where will we have the picnic this time?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "At the local park – my yard isn't large enough."
+            }
+          ]
         },
         {
           "num": 13,
@@ -426,7 +494,33 @@
             "Some people didn’t enjoy themselves.",
             "Some people didn’t know where to go."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But no one came until an hour after the start time!",
+            "Right, our neighbour forgot to put his house number on the invitation!"
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "You could have it at the lake?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "It's too far away."
+            },
+            {
+              "speaker": "Man",
+              "text": "Everything went well last year!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Well, it didn't rain, so that was lucky. But no one came until an hour after the start time!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Right, our neighbour forgot to put his house number on the invitation!"
+            }
+          ]
         },
         {
           "num": 14,
@@ -436,7 +530,32 @@
             "something to eat with",
             "something to barbecue"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I'll ask people to bring games."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Yeah, but it was great when we finally found his place."
+            },
+            {
+              "speaker": "Man",
+              "text": "What should everyone bring?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I've got enough burgers, and forks and stuff."
+            },
+            {
+              "speaker": "Man",
+              "text": "What about activities?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Great idea! I'll ask people to bring games."
+            }
+          ]
         },
         {
           "num": 15,
@@ -446,7 +565,36 @@
             "put signs in the area",
             "send a group email"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But I could put some posters in a few places to make sure everyone knows about it."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "How should we tell everyone about the picnic?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I've already emailed most people."
+            },
+            {
+              "speaker": "Man",
+              "text": "Then you won't need to go round and tell people about it?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Right."
+            },
+            {
+              "speaker": "Man",
+              "text": "But I could put some posters in a few places to make sure everyone knows about it."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Sure."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-55/part3.mp3",
@@ -561,6 +709,9 @@
             "painter"
           ],
           "answer": 0,
+          "evidence": [
+            "Me and my team are building a bridge at the moment – this project might help farmers who've got fields on different sides of a river."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -581,6 +732,10 @@
             "at a sports match"
           ],
           "answer": 0,
+          "evidence": [
+            "He's a colleague.",
+            "He started at the company two months ago."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -617,6 +772,11 @@
             "The car isn’t working."
           ],
           "answer": 1,
+          "evidence": [
+            "Why don't we walk instead?",
+            "We spend too much time indoors.",
+            "Let's get some fresh air."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -653,6 +813,9 @@
             "The hotel was noisy."
           ],
           "answer": 2,
+          "evidence": [
+            "Good, but I've slept better since I got back – I won't miss that loud music every night, my room was above the nightclub!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -685,6 +848,9 @@
             "the length of the lesson"
           ],
           "answer": 1,
+          "evidence": [
+            "She gave us lots of enjoyable exercises that stopped everyone from getting bored!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -849,23 +1015,120 @@
       "answers": [
         {
           "person": "Katy",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "She's got a blanket we can use."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two friends talking about a party on the beach. What will each person bring to the party?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Are you coming to my beach party on Sunday?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yeah!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Ben's bringing a football – he's got a new one, so we can have a game before our picnic."
+            },
+            {
+              "speaker": "Man",
+              "text": "Great! Is Katy bringing anything?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "She's got a blanket we can use."
+            }
+          ]
         },
         {
           "person": "Jacob",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Yes, he works for a company which makes sunglasses, so he's bringing us some – for free!"
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "At first, she wanted to bring a beach umbrella, but they already have them there."
+            },
+            {
+              "speaker": "Man",
+              "text": "Is Jacob coming?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, he works for a company which makes sunglasses, so he's bringing us some – for free!"
+            }
+          ]
         },
         {
           "person": "Suzana",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "She's got some pictures to show us at the party."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I've seen photos of them on their website!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Brilliant!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "And Suzana's just been on holiday. She got me this cool beach towel as a present. She's got some pictures to show us at the party."
+            }
+          ]
         },
         {
           "person": "Martin",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Martin's bringing some sandwiches and drinks."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "OK."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Martin's bringing some sandwiches and drinks."
+            }
+          ]
         },
         {
           "person": "Carla",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "She's got some great games on her tablet, so we can sit on the blanket and play them."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "We can keep them cold under the beach umbrella."
+            },
+            {
+              "speaker": "Man",
+              "text": "That's nice. Is Carla coming?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yeah, she never misses a trip to the beach! She's got some great games on her tablet, so we can sit on the blanket and play them."
+            },
+            {
+              "speaker": "Man",
+              "text": "I think we've got everything we need!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-55/part5.mp3",

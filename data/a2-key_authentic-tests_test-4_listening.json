@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Grandma gave me thirty-five pounds but it was only twenty pounds fifty in the sports shop in the city centre."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -26,11 +29,11 @@
             },
             {
               "speaker": "Emily",
-              "text": "Did you spend all your nga hey money on your new football shirt?"
+              "text": "Did you spend all your birthday money on your new football shirt?"
             },
             {
               "speaker": "Phil",
-              "text": "Grandma gave me thirty-five naupie but it was only twenty pounds fifty in the sports shop in the city centre."
+              "text": "Grandma gave me thirty-five pounds but it was only twenty pounds fifty in the sports shop in the city centre."
             },
             {
               "speaker": "Emily",
@@ -56,6 +59,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "That was OK, but my dad taught me how to fish, and that was really cool!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +99,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Mum wanted to stay in a hotel with a big swimming pool, but everyone else wanted to go camping.",
+            "So we did that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -126,6 +136,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Maths is the third lesson, after geography.",
+            "So chemistry before that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -163,6 +177,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "My phone always wakes me up then, but when the bus came, it didn’t stop because it was full!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -195,11 +212,11 @@
         },
         {
           "speaker": "Emily",
-          "text": "Did you spend all your nga hey money on your new football shirt?"
+          "text": "Did you spend all your birthday money on your new football shirt?"
         },
         {
           "speaker": "Phil",
-          "text": "Grandma gave me thirty-five naupie but it was only twenty pounds fifty in the sports shop in the city centre."
+          "text": "Grandma gave me thirty-five pounds but it was only twenty pounds fifty in the sports shop in the city centre."
         },
         {
           "speaker": "Emily",
@@ -372,7 +389,7 @@
           "script": [
             {
               "speaker": "Woman",
-              "text": "That’s I also found out where they’re having the competition. It’s going to be at the college; the one opposite the park. That’s easy for you to get to. And the best news is about the prizes. The winner gets a hundred and seventy-five pounds, and the person who comes second gets one hundred pounds! That’s a lot!"
+              "text": "That’s I also found out where they’re having the competition. It’s going to be at the college; the one opposite the park."
             }
           ]
         },
@@ -380,7 +397,16 @@
           "num": 10,
           "label": "First prize: £",
           "prefix": "",
-          "answer": "175"
+          "answer": "175",
+          "evidence": [
+            "The winner gets a hundred and seventy-five pounds, and the person who comes second gets one hundred pounds!"
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "That’s easy for you to get to. And the best news is about the prizes. The winner gets a hundred and seventy-five pounds, and the person who comes second gets one hundred pounds! That’s a lot!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-4/part2.mp3",
@@ -406,7 +432,25 @@
             "28th June",
             "1st July"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’m glad it’s at the end of June because I’m having my birthday party on the first of July.",
+            "And the twenty-eighth’s better than the twenty-fifth because it’s a Friday!"
+          ],
+          "script": [
+            {
+              "speaker": "Tommy",
+              "text": "Olga, you’re coming to the class party at school, aren’t you?"
+            },
+            {
+              "speaker": "Olga",
+              "text": "Yes, Tommy. I’m glad it’s at the end of June because I’m having my birthday party on the first of July."
+            },
+            {
+              "speaker": "Tommy",
+              "text": "And the twenty-eighth’s better than the twenty-fifth because it’s a Friday!"
+            }
+          ]
         },
         {
           "num": 12,
@@ -416,7 +460,24 @@
             "his blue shorts",
             "his green T-shirt"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Wear your new black T-shirt with blue shorts."
+          ],
+          "script": [
+            {
+              "speaker": "Olga",
+              "text": "What are you going to wear?"
+            },
+            {
+              "speaker": "Tommy",
+              "text": "Either my black jeans or blue shorts."
+            },
+            {
+              "speaker": "Olga",
+              "text": "Wear your new black T-shirt with blue shorts."
+            }
+          ]
         },
         {
           "num": 13,
@@ -426,7 +487,28 @@
             "playing the guitar",
             "helping tidy up"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But I’ve got to help make sure everything’s clean and tidy after the party, and that might take a long time."
+          ],
+          "script": [
+            {
+              "speaker": "Tommy",
+              "text": "OK."
+            },
+            {
+              "speaker": "Olga",
+              "text": "I’m a bit worried about the party."
+            },
+            {
+              "speaker": "Tommy",
+              "text": "Why? You’re not singing in front of everyone like in the school concert or playing the guitar like last year."
+            },
+            {
+              "speaker": "Olga",
+              "text": "But I’ve got to help make sure everything’s clean and tidy after the party, and that might take a long time."
+            }
+          ]
         },
         {
           "num": 14,
@@ -436,7 +518,25 @@
             "There aren’t many buses.",
             "He wants to play tennis first."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I want to be in the tennis match at my sports club.",
+            "I won’t have time to get the bus, but my mum will drive me to the party."
+          ],
+          "script": [
+            {
+              "speaker": "Tommy",
+              "text": "I don’t think so. Actually, I’ll probably arrive late."
+            },
+            {
+              "speaker": "Olga",
+              "text": "Why?"
+            },
+            {
+              "speaker": "Tommy",
+              "text": "I want to be in the tennis match at my sports club. I won’t have time to get the bus, but my mum will drive me to the party."
+            }
+          ]
         },
         {
           "num": 15,
@@ -446,7 +546,25 @@
             "some paper plates",
             "some food"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "And you’ve got some balloons, haven’t you?",
+            "That’s right."
+          ],
+          "script": [
+            {
+              "speaker": "Olga",
+              "text": "Oh, OK. Is your mum cooking some food for the party?"
+            },
+            {
+              "speaker": "Tommy",
+              "text": "Yes, and we'll bring some paper plates. And you’ve got some balloons, haven’t you?"
+            },
+            {
+              "speaker": "Olga",
+              "text": "That’s right."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-4/part3.mp3",
@@ -493,7 +611,7 @@
         },
         {
           "speaker": "Tommy",
-          "text": "I don’t think so. Actually, ’ll probably arrive late."
+          "text": "I don’t think so. Actually, I’ll probably arrive late."
         },
         {
           "speaker": "Olga",
@@ -533,6 +651,10 @@
             "on foot"
           ],
           "answer": 1,
+          "evidence": [
+            "Actually, there were no problems on the underground!",
+            "And the seven forty-five was on time."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -565,6 +687,10 @@
             "her folder"
           ],
           "answer": 2,
+          "evidence": [
+            "Err, I left all my school papers somewhere in a blue plastic... sort of box.",
+            "Ah, that’s where it is!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -597,6 +723,9 @@
             "by emailing his French penpal"
           ],
           "answer": 1,
+          "evidence": [
+            "That didn’t work, but finding funny films in French did."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -617,6 +746,9 @@
             "collecting toy animals"
           ],
           "answer": 0,
+          "evidence": [
+            "Whenever I have free time, I go to the riding school and I brush and feed the horses."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -628,7 +760,7 @@
             },
             {
               "speaker": "Tanya",
-              "text": "I gave them to the little boy next door. Whenever I have free time, I go to the riding school and I brush and feed the horses. For my birthday, Dad’s giving mea camera. Then, I can go to the zoo and start getting some amazing pictures."
+              "text": "I gave them to the little boy next door. Whenever I have free time, I go to the riding school and I brush and feed the horses. For my birthday, Dad’s giving me a camera. Then, I can go to the zoo and start getting some amazing pictures."
             }
           ]
         },
@@ -641,6 +773,10 @@
             "a music room"
           ],
           "answer": 0,
+          "evidence": [
+            "Second, you’ve never had somewhere nice to buy and eat lunch, but all that’s changed.",
+            "After this meeting, go and look next to the library!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -713,7 +849,7 @@
         },
         {
           "speaker": "Tanya",
-          "text": "I gave them to the little boy next door. Whenever I have free time, I go to the riding school and I brush and feed the horses. For my birthday, Dad’s giving mea camera. Then, I can go to the zoo and start getting some amazing pictures."
+          "text": "I gave them to the little boy next door. Whenever I have free time, I go to the riding school and I brush and feed the horses. For my birthday, Dad’s giving me a camera. Then, I can go to the zoo and start getting some amazing pictures."
         },
         {
           "speaker": "Narrator",
@@ -765,23 +901,108 @@
       "answers": [
         {
           "person": "Poland",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Yes, I bought this for my Aunt Steph.",
+            "She can put all the pictures she’s taken with her new camera in it."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Hi, did you have a great trip round Europe?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, and I bought this for you in Germany."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Wow! Thanks. I can fly it on the hill next to my house at the weekend. It’s going to be windy. You went to Poland, didn’t you?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, I bought this for my Aunt Steph. She can put all the pictures she’s taken with her new camera in it."
+            }
+          ]
         },
         {
           "person": "Switzerland",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Yeah, my cousin likes writing down what she’s doing on each date.",
+            "So she can put this on her kitchen wall."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I also sent her a postcard of a lake that she loved."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Then you went to Switzerland, right?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, my cousin likes writing down what she’s doing on each date. So she can put this on her kitchen wall."
+            }
+          ]
         },
         {
           "person": "Italy",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "My uncle’s studying Italian, so he can look up words in this."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "The photos look like ones in guidebooks!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Then we went to Italy. My uncle’s studying Italian, so he can look up words in this."
+            }
+          ]
         },
         {
           "person": "Spain",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "My neighbour’s always drinking tea and hasn’t got enough cups.",
+            "This has got her name written on it!"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Yeah. Did you buy any presents in Spain?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "My neighbour’s always drinking tea and hasn’t got enough cups. This has got her name written on it!"
+            }
+          ]
         },
         {
           "person": "Portugal",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "It’s actually a present for me.",
+            "I can put my school books and things in it."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Where did you get this?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "In Portugal. It’s actually a present for me. I can put my school books and things in it."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Perfect!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-4/part5.mp3",

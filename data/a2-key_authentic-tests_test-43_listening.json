@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "So I chose next Saturday instead – that's the 23rd."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +55,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I know, but we aren't playing till half past three today – our teacher can't get there till quarter past."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -89,6 +95,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I mean the other one, with the skateboard on it.",
+            "It's over there, next to the one with the moon on it, look!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +132,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Great – I'll give you the money tomorrow – 6.50, right?",
+            "That's right."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -159,6 +173,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Actually, it was his grandad."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -371,7 +388,7 @@
           "script": [
             {
               "speaker": "Man",
-              "text": "If you wear shorts or anything like that, I think you'll be too cold. We'll have a guide. His name's Dan Pilsey, and I'll spell that: P-I-L-S-E-Y, because I'd like you to read about him online before we go. He made a great film about monkeys. You won't see any of those but try to find some of the horses which live in the area. Now, any questions?"
+              "text": "If you wear shorts or anything like that, I think you'll be too cold. We'll have a guide. His name's Dan Pilsey, and I'll spell that: P-I-L-S-E-Y, because I'd like you to read about him online before we go."
             }
           ]
         },
@@ -379,7 +396,16 @@
           "num": 10,
           "label": "Animal to look for:",
           "prefix": "",
-          "answer": "horse(s)"
+          "answer": "horse(s)",
+          "evidence": [
+            "You won't see any of those but try to find some of the horses which live in the area."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "He made a great film about monkeys. You won't see any of those but try to find some of the horses which live in the area. Now, any questions?"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-43/part2.mp3",
@@ -409,7 +435,24 @@
             "He saw an advert in a magazine.",
             "A teacher gave him information about it."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "My dad saw an ad in a magazine for it and said I should join."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two friends talking about their chess club."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I'm glad our teacher told us about chess club."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I already knew about it. My dad saw an ad in a magazine for it and said I should join."
+            }
+          ]
         },
         {
           "num": 12,
@@ -419,7 +462,28 @@
             "learning from the club’s coach",
             "being with club members"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Spending time with the other players is the best thing."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "What do you like about the club?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, the coach is really good."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And being in competitions is fun."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Only if you win, and I never do. Spending time with the other players is the best thing."
+            }
+          ]
         },
         {
           "num": 13,
@@ -429,7 +493,24 @@
             "She had to visit someone.",
             "She had a headache."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I went to see grandma in hospital."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "True."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Why didn't you come last week?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I went to see grandma in hospital."
+            }
+          ]
         },
         {
           "num": 14,
@@ -439,7 +520,28 @@
             "angry because he lost a match",
             "tired because he walked there"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I wanted to take some team photos, but unfortunately I left my mobile at home."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "She had a terrible headache but she's home now. Tonight she's helping me with my history homework."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Great."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Did you have a good time last week?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I played with Alex. I lost but it was a good game. I wanted to take some team photos, but unfortunately I left my mobile at home."
+            }
+          ]
         },
         {
           "num": 15,
@@ -449,7 +551,36 @@
             "have a snack",
             "go shopping"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I have football then, but let's have a sandwich at the café in the shopping centre before that."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I missed the bus and walked home."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are you coming next week?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, and I'm going to the cinema afterwards. Would you like to come?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I have football then, but let's have a sandwich at the café in the shopping centre before that."
+            },
+            {
+              "speaker": "Girl",
+              "text": "OK."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-43/part3.mp3",
@@ -544,6 +675,9 @@
             "help her with her homework"
           ],
           "answer": 1,
+          "evidence": [
+            "I'd love some juice if you're not doing anything..."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -580,6 +714,10 @@
             "say more in class"
           ],
           "answer": 1,
+          "evidence": [
+            "But... sometimes it takes you a bit too long to finish an exercise.",
+            "OK, I'll try to do something about that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -616,6 +754,9 @@
             "for the price"
           ],
           "answer": 2,
+          "evidence": [
+            "It was the only one left and the discount was great."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -648,6 +789,10 @@
             "She doesn’t like the colour."
           ],
           "answer": 0,
+          "evidence": [
+            "That's right, I've grown since I got it.",
+            "Soon it'll look as if I've borrowed it from my little sister!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -684,6 +829,10 @@
             "using the internet"
           ],
           "answer": 1,
+          "evidence": [
+            "I drew a map and the others looked online for information.",
+            "It was fun and I felt really proud because what I did looked great."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -848,23 +997,117 @@
       "answers": [
         {
           "person": "Angela",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "She's in a band, so she practised all weekend."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a boy telling his sister about the activities his friends did at the weekend. What activity did each friend do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "All my friends were really busy this weekend!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "What did Alec do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "He finished his school history project!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Angela did something more interesting. She's in a band, so she practised all weekend."
+            }
+          ]
         },
         {
           "person": "Marvin",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "Yes, but this weekend he went away to stay with his granny and grandad, so he couldn't."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "They use a room above a shop."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh yeah, she told me. And what about Marvin – doesn't he usually go swimming at the weekend?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, but this weekend he went away to stay with his granny and grandad, so he couldn't."
+            }
+          ]
         },
         {
           "person": "Diane",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "She had to go and choose a present for her dad's birthday, so she went to a department store."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "What about Diane?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "She had to go and choose a present for her dad's birthday, so she went to a department store."
+            }
+          ]
         },
         {
           "person": "Gavin",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Gavin visited a castle."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "She wanted to get him some cooking things."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Nice!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Gavin visited a castle."
+            }
+          ]
         },
         {
           "person": "Lucy",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "She wanted to go to the swimming pool, but her grandmother wanted to play chess.",
+            "So that's what they did – the whole weekend!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "It was built in the 14th century, he said. And they were lucky, because there was a free jazz concert while they were there."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, he told me. What did Lucy do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Her grandparents were staying at her house. She wanted to go to the swimming pool, but her grandmother wanted to play chess. So that's what they did – the whole weekend!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-43/part5.mp3",

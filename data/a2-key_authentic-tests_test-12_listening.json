@@ -19,6 +19,11 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Well, when you go into the room, my bed’s along the wall on the left.",
+            "And opposite that, is my desk, with a chair of course.",
+            "I have a wardrobe for my clothes, but that’s not in my room, it’s actually in the hall outside."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +57,12 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "It’s made of special stuff, so you’ll stay completely dry, even when it’s pouring with rain.",
+            "Also, it doesn’t let light in, so it’ll still be dark inside.",
+            "You can sleep, even when it’s bright and sunny outside.",
+            "I’ll take the green one."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +96,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I’ve been skiing before, but this was my first time snowboarding."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +136,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "She’s just finished building a petrol station, and she wanted me to take some pictures of it.",
+            "You meet lots of interesting people as a photographer."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -159,6 +177,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Why not invite some friends around and watch a few music videos?",
+            "That’s a good idea."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -312,7 +334,16 @@
           "num": 6,
           "label": "Manager’s phone number:",
           "prefix": "",
-          "answer": "07302874266"
+          "answer": "07302874266",
+          "evidence": [
+            "If you need me, my number is 07302 874 266."
+          ],
+          "script": [
+            {
+              "speaker": "Mark",
+              "text": "Welcome everybody to your weekend at Longnor Activity Centre. I’m the manager; my name’s Mark. If you need me, my number is 07302 874 266."
+            }
+          ]
         },
         {
           "num": 7,
@@ -328,7 +359,7 @@
           "script": [
             {
               "speaker": "Mark",
-              "text": "Welcome everybody to your weekend at Longnor Activity Centre. I’m the manager; my name’s Mark. If you need me, my number is 07302 874 266. I’m here to help. You’ll have lunch soon, and that will finish about one thirty-five. And then you’ll need to be at reception at one forty-five, so please be quick after lunch!"
+              "text": "I’m here to help. You’ll have lunch soon, and that will finish about one thirty-five. And then you’ll need to be at reception at one forty-five, so please be quick after lunch!"
             }
           ]
         },
@@ -401,7 +432,24 @@
             "always does her homework.",
             "often answers their questions in class."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Often, when they ask a question, you’ll have something good to say, even when they’re hard questions about the homework."
+          ],
+          "script": [
+            {
+              "speaker": "Headteacher",
+              "text": "Isabel, well done this term!"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Thank you."
+            },
+            {
+              "speaker": "Headteacher",
+              "text": "Your teachers say it’s brilliant having you in class. Often, when they ask a question, you’ll have something good to say, even when they’re hard questions about the homework."
+            }
+          ]
         },
         {
           "num": 12,
@@ -411,7 +459,25 @@
             "is getting better at it.",
             "thinks the subject is interesting."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It’s interesting that my marks from the teacher have improved so much.",
+            "That’s why I like it."
+          ],
+          "script": [
+            {
+              "speaker": "Isabel",
+              "text": "Thank you."
+            },
+            {
+              "speaker": "Headteacher",
+              "text": "What’s your favourite subject?"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Physics. It’s interesting that my marks from the teacher have improved so much. That’s why I like it."
+            }
+          ]
         },
         {
           "num": 13,
@@ -421,7 +487,20 @@
             "acting in the play",
             "making clothes for the actors"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "My job was to make the actor’s costumes."
+          ],
+          "script": [
+            {
+              "speaker": "Headteacher",
+              "text": "Great. Tell me about theatre studies."
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Our class did a play this term. One group wrote it. My job was to make the actor’s costumes."
+            }
+          ]
         },
         {
           "num": 14,
@@ -431,7 +510,33 @@
             "Chemistry might help her in the future.",
             "She might do a chemistry course at university."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Well, you’ll need to know about the stuff in medicines for animals.",
+            "So, school chemistry can be useful for that."
+          ],
+          "script": [
+            {
+              "speaker": "Headteacher",
+              "text": "Brilliant! Which subject has been most difficult?"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Maybe chemistry. It’s never been my best subject."
+            },
+            {
+              "speaker": "Headteacher",
+              "text": "But you wanted to do a university course to become a vet, right?"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Yes."
+            },
+            {
+              "speaker": "Headteacher",
+              "text": "Well, you’ll need to know about the stuff in medicines for animals. So, school chemistry can be useful for that."
+            }
+          ]
         },
         {
           "num": 15,
@@ -441,7 +546,32 @@
             "surprised that she did well in the exam",
             "interested what she will learn next term"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Yes, I couldn’t believe it."
+          ],
+          "script": [
+            {
+              "speaker": "Headteacher",
+              "text": "So, do work hard on your chemistry, OK?"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "All right, thank you."
+            },
+            {
+              "speaker": "Headteacher",
+              "text": "And… you did very well in the Italian exam!"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Yes, I couldn’t believe it. It’s a shame the teacher’s leaving because she’s really nice. Will there be a new teacher?"
+            },
+            {
+              "speaker": "Headteacher",
+              "text": "Yes, he’s starting next term."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-12/part3.mp3",
@@ -532,6 +662,11 @@
             "discussing unusual email addresses"
           ],
           "answer": 2,
+          "evidence": [
+            "My brother doesn’t use his name at all – he’s banana.face@yesmail.com!",
+            "She calls herself chocolatebiscuit@zmail.com!",
+            "You should get a crazy email too – maybe bigfootballfan@something.com"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -568,6 +703,11 @@
             "why it’s important to arrive at the right time"
           ],
           "answer": 2,
+          "evidence": [
+            "You need to always be here at the correct time, so the lesson can start on time.",
+            "If one person’s late, we all have to stop.",
+            "So please, I don’t mind how you do it, but make sure you’re always on time."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -604,6 +744,9 @@
             "He borrowed it from the library."
           ],
           "answer": 0,
+          "evidence": [
+            "So in the end I just got myself one from the bookshop."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -640,6 +783,10 @@
             "why cats can be funnier than other animals"
           ],
           "answer": 1,
+          "evidence": [
+            "Oh, that wasn’t as funny as the one with the cat watching the baby rabbits.",
+            "Probably funnier than all the others we’ve seen."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -672,6 +819,11 @@
             "telling a story about a mistake that the teacher made"
           ],
           "answer": 2,
+          "evidence": [
+            "She’d given us the wrong sheet!",
+            "But then she realised and took them all back.",
+            "She was really nice about it and said ‘Oh, I’m so sorry’!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -828,23 +980,138 @@
       "answers": [
         {
           "person": "Tom",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Well, he’s going to make a place with everything it needs."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "You know we can choose different school science project? Well, Harriet’s going to watch bees and learn all about them."
+            },
+            {
+              "speaker": "Mother",
+              "text": "Oh!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "And you know Tom’s got a pet mouse."
+            },
+            {
+              "speaker": "Mother",
+              "text": "Really!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, he’s going to make a place with everything it needs."
+            }
+          ]
         },
         {
           "person": "Emma",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Well, she read an online article about a park with some unusual plants.",
+            "So, her plan’s to go and see them."
+          ],
+          "script": [
+            {
+              "speaker": "Mother",
+              "text": "What, to live in?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Exactly."
+            },
+            {
+              "speaker": "Mother",
+              "text": "What about Emma?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, she read an online article about a park with some unusual plants. So, her plan’s to go and see them."
+            }
+          ]
         },
         {
           "person": "Jack",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Actually no, he wants to do a video of himself, and explain why he wants to become a doctor."
+          ],
+          "script": [
+            {
+              "speaker": "Mother",
+              "text": "Oh, where’s that?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Near the hospital I think."
+            },
+            {
+              "speaker": "Mother",
+              "text": "And Jack – he’s probably going to make a model of something, is he?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Actually no, he wants to do a video of himself, and explain why he wants to become a doctor."
+            }
+          ]
         },
         {
           "person": "Louisa",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Yes, she wants to build one from wood."
+          ],
+          "script": [
+            {
+              "speaker": "Mother",
+              "text": "Interesting. Is Louisa doing something about aeroplanes?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, she wants to build one from wood."
+            }
+          ]
         },
         {
           "person": "Alfredo",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "And Alfredo found an article about how old railway engines work.",
+            "No, just finding out about them, I think."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Just a little one."
+            },
+            {
+              "speaker": "Mother",
+              "text": "Perhaps she can go to the park and see if it flies?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well no, it won’t fly. It’s just to show what it looks like."
+            },
+            {
+              "speaker": "Mother",
+              "text": "I see."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And Alfredo found an article about how old railway engines work."
+            },
+            {
+              "speaker": "Mother",
+              "text": "Oh, so is he making a film about that?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "No, just finding out about them, I think."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-12/part5.mp3",

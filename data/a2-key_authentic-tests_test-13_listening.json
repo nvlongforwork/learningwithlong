@@ -19,6 +19,12 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "He’s the singer, and he plays the guitar as well.",
+            "Oh, I don’t know the guy’s name, but it’s actually a keyboard, not a piano.",
+            "And there’s this other guy on another keyboard.",
+            "That’s for the drums."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +62,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "OK, we’ve got mushrooms… and a box of eggs.",
+            "Oh, there are none left.",
+            "And the milk bottle’s nearly empty too."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +104,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "And afterwards, why don’t you come all the way back on foot?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +144,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "That train goes from platform one, in seven minutes."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -167,6 +184,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "We were in the car, so maybe it fell out of my jacket pocket and is still there.",
+            "I saw it on the back seat."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -431,7 +452,20 @@
             "He received some good news.",
             "The school year has just finished."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "He did it now, not at the end of the school year, because he just heard that he was chosen for the national hockey team for his age."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "How was Jack’s party?"
+            },
+            {
+              "speaker": "Marina",
+              "text": "Brilliant! He did it now, not at the end of the school year, because he just heard that he was chosen for the national hockey team for his age."
+            }
+          ]
         },
         {
           "num": 12,
@@ -441,7 +475,25 @@
             "watching a film",
             "listening to music"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Yeah, they played songs from films.",
+            "We wanted to dance, but the room was too small!"
+          ],
+          "script": [
+            {
+              "speaker": "Marina",
+              "text": "That’s under 13s; his birthday’s August."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Cool. And your friend’s band were playing, right?"
+            },
+            {
+              "speaker": "Marina",
+              "text": "Yeah, they played songs from films. We wanted to dance, but the room was too small!"
+            }
+          ]
         },
         {
           "num": 13,
@@ -451,7 +503,20 @@
             "a meal that Jack’s parents made",
             "pizzas that they ordered"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "So Jack asked everyone to bring snacks to share."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "What about food?"
+            },
+            {
+              "speaker": "Marina",
+              "text": "Jack’s parents offered to cook, but not for so many people. So Jack asked everyone to bring snacks to share."
+            }
+          ]
         },
         {
           "num": 14,
@@ -461,7 +526,20 @@
             "angry about losing her jacket",
             "surprised it was finished already"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I couldn’t believe it was time to go home so soon!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Cheaper than ordering pizza! What time did it finish?"
+            },
+            {
+              "speaker": "Marina",
+              "text": "Eleven. I couldn’t believe it was time to go home so soon!"
+            }
+          ]
         },
         {
           "num": 15,
@@ -471,7 +549,34 @@
             "hearing some funny stories",
             "knowing that a friend was having fun"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The best thing was, well, my classmate Zara’s been really sad after her older sister moved to Australia.",
+            "She misses her a lot but the party made her feel better.",
+            "By the end, she looked so happy."
+          ],
+          "script": [
+            {
+              "speaker": "Marina",
+              "text": "On the bus home, I had to borrow a friend’s jacket, because it was cold outside."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you meet lots of new people?"
+            },
+            {
+              "speaker": "Marina",
+              "text": "Actually I already knew everyone. The best thing was, well, my classmate Zara’s been really sad after her older sister moved to Australia. She misses her a lot but the party made her feel better. By the end, she looked so happy."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Ah, I’m sure you were glad for her."
+            },
+            {
+              "speaker": "Marina",
+              "text": "Exactly, I really was."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-13/part3.mp3",
@@ -542,6 +647,9 @@
             "explain what some French words mean"
           ],
           "answer": 1,
+          "evidence": [
+            "I need someone to ask me stuff in French so I can practise."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -574,6 +682,10 @@
             "how the water temperature makes them feel"
           ],
           "answer": 2,
+          "evidence": [
+            "But swimming in cold water’s no fun.",
+            "It’s the same if it’s too hot."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -610,6 +722,9 @@
             "if one pupil copied the other one’s homework"
           ],
           "answer": 2,
+          "evidence": [
+            "Did one of you look at the other person’s work and write down the same answer?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -630,6 +745,10 @@
             "how many people came to watch"
           ],
           "answer": 0,
+          "evidence": [
+            "I had no idea, that performing is such hard work.",
+            "At the end of each show, I just wanted to sleep!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -650,6 +769,10 @@
             "which subjects are the most difficult"
           ],
           "answer": 0,
+          "evidence": [
+            "I need to start studying for them, but I always think that I might not do well.",
+            "Maybe not, but what if forget an important date in history, or write grammes instead of kilograms in physics?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -806,23 +929,128 @@
       "answers": [
         {
           "person": "Dancer",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "But not me, I was laughing so much!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "What did you do when you were ill?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I just watched lots of videos! Like Scienceguy – he knows so much!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, he does!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "He’s clever, the way he explains things."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I agree. Did you watch Dancer?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "When he started dancing, in that shop, the other people looked scared! Perhaps they thought he was strange. But not me, I was laughing so much!"
+            }
+          ]
         },
         {
           "person": "Tiger",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "I was a bit frightened.",
+            "I thought that he might wake up, so I was scared."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Have you seen Tiger?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes! I was a bit frightened. I thought that he might wake up, so I was scared."
+            }
+          ]
         },
         {
           "person": "Waterwoman",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "She explains everything very well.",
+            "That will help us with science."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Yeah. Me too. I like the old lady who does all these things with a glass of water …"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Waterwoman?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "She explains everything very well. That will help us with science."
+            }
+          ]
         },
         {
           "person": "Sleeping baby",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "But after a few seconds, I was thinking ‘OK, that’s enough!’",
+            "I wanted to say ‘Stop!’ It wasn’t interesting at all."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Which is great, because science lessons are boring."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you like Sleeping baby?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, she’s a lovely baby. But after a few seconds, I was thinking ‘OK, that’s enough!’"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah. I wanted to say ‘Stop!’ It wasn’t interesting at all."
+            }
+          ]
         },
         {
           "person": "Mirrorman",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Oh, he always looks unhappy.",
+            "And when I watched him, I felt the same!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "What about Mirrorman?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, he always looks unhappy. And when I watched him, I felt the same!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, I know what you mean!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-13/part5.mp3",

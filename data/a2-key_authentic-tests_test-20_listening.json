@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I do, which is why we’re going to the south, to a lovely hotel with a great pool."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -60,6 +63,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Well, the normal price was £50, but they were in a sale so my mother got a discount of £15."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -97,6 +103,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "The film doesn’t start until quarter to three."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -134,6 +143,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "We’re going on the train!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -167,6 +179,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "It’s the 25th, actually."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -439,7 +454,32 @@
             "a photography magazine",
             "a TV magazine"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But this is about painting, not photography."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear David talking to a friend, Vicky."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi Vicky. What are you reading? Is it about tonight’s television programmes?"
+            },
+            {
+              "speaker": "F",
+              "text": "No! It’s a magazine about my hobby."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, yes, of course. Photography. You always have your camera with you!"
+            },
+            {
+              "speaker": "F",
+              "text": "I do. But this is about painting, not photography."
+            }
+          ]
         },
         {
           "num": 12,
@@ -449,7 +489,25 @@
             "takes photographs with a camera.",
             "doesn’t take photographs with a camera."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I do.",
+            "Well, you still can’t take really good pictures with a camera phone."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I do. But this is about painting, not photography. That’s my real hobby."
+            },
+            {
+              "speaker": "M",
+              "text": "So why do you carry a camera everywhere you go?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, you still can’t take really good pictures with a camera phone."
+            }
+          ]
         },
         {
           "num": 13,
@@ -459,7 +517,28 @@
             "types of transport",
             "people"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Because I like painting rivers and trees and mountains, but getting there is difficult with paints and brushes and everything."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "So you have two hobbies – photography and painting?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, I take photographs so I can paint pictures later at home."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, I see. So why don’t you just paint the picture in the first place?"
+            },
+            {
+              "speaker": "F",
+              "text": "Because I like painting rivers and trees and mountains, but getting there is difficult with paints and brushes and everything."
+            }
+          ]
         },
         {
           "num": 14,
@@ -469,7 +548,33 @@
             "she uses many photos to make one painting.",
             "she changes things in the photograph, like the light."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Anyway, it’s not copying because I take 20 or 30 photographs of the same subject at different times of the day when the light or the weather is different.",
+            "Then I make one painting which brings all the photographs together."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "There are so many people on the buses or the trains and I have so much to carry. It’s easier to take a lot of photos and then make a painting later."
+            },
+            {
+              "speaker": "M",
+              "text": "But is that really painting? You’re just copying the photograph."
+            },
+            {
+              "speaker": "F",
+              "text": "Of course it’s really painting! If I take my painting things somewhere, I’m copying, aren’t I? I’m copying nature."
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, that’s true."
+            },
+            {
+              "speaker": "F",
+              "text": "Anyway, it’s not copying because I take 20 or 30 photographs of the same subject at different times of the day when the light or the weather is different. Then I make one painting which brings all the photographs together."
+            }
+          ]
         },
         {
           "num": 15,
@@ -479,7 +584,20 @@
             "a photograph of one of her paintings",
             "one of her paintings"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’ll show you a photograph tomorrow!"
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I see. I’d love to see some of your paintings."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. I’ll show you a photograph tomorrow! I’ve got some at home."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-20/part3.mp3",
@@ -570,6 +688,9 @@
             "for her holiday"
           ],
           "answer": 0,
+          "evidence": [
+            "My cousin is getting married while I’m there and I have to look my best."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -610,6 +731,9 @@
             "Arabic and French"
           ],
           "answer": 1,
+          "evidence": [
+            "I think for me it’s really got to be Arabic or Chinese."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -634,6 +758,9 @@
             "She is in the last three in the competition."
           ],
           "answer": 2,
+          "evidence": [
+            "The teacher just told me that they have chosen my story as one of the best three."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -654,6 +781,9 @@
             "a comedy"
           ],
           "answer": 2,
+          "evidence": [
+            "Love stories don’t make you laugh all the time, like that film."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -694,6 +824,10 @@
             "She has problems with her heart."
           ],
           "answer": 0,
+          "evidence": [
+            "It’s her stomach.",
+            "The doctors are not sure what’s wrong, but she has a lot of pain."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -858,23 +992,112 @@
       "answers": [
         {
           "person": "Tuesday",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "But on Tuesday, I’ve got French."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Sue talking to her father about the timetable for her tests. When does she have each test?"
+            },
+            {
+              "speaker": "M",
+              "text": "Your tests are next week, aren’t they?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I have tests all next week."
+            },
+            {
+              "speaker": "M",
+              "text": "What’s first?"
+            },
+            {
+              "speaker": "F",
+              "text": "On Monday, I have Maths."
+            },
+            {
+              "speaker": "M",
+              "text": "Are you OK with Maths?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I’m fine. But on Tuesday, I’ve got French."
+            }
+          ]
         },
         {
           "person": "Wednesday",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "History."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I’m worried about that."
+            },
+            {
+              "speaker": "M",
+              "text": "I’m sure you’ll be OK. What’s on Wednesday?"
+            },
+            {
+              "speaker": "F",
+              "text": "Um … History."
+            }
+          ]
         },
         {
           "person": "Thursday",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Then Geography’s on Thursday."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Then Geography’s on Thursday."
+            }
+          ]
         },
         {
           "person": "Friday morning",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Friday morning is Chemistry and Friday afternoon is Physics."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "You’re very good at Geography."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I’m not bad."
+            },
+            {
+              "speaker": "M",
+              "text": "So you’ve got one more test on Friday, have you?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, I’ve got two Science tests. Friday morning is Chemistry and Friday afternoon is Physics."
+            }
+          ]
         },
         {
           "person": "Friday afternoon",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Friday morning is Chemistry and Friday afternoon is Physics."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Friday morning is Chemistry and Friday afternoon is Physics."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-20/part5.mp3",

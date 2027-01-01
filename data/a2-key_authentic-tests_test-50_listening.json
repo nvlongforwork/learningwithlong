@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "So let's go for a game of badminton."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +59,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Actually, it looked OK, but when I was outside, I met my friend Sophie.",
+            "We decided to go for a coffee."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +100,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I was only working there until I finished my mechanics course.",
+            "I'm working at that place next to the Italian restaurant."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +141,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I'm looking for the museum.",
+            "Walk down this hill, and it's on your right."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -163,6 +178,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I'm adding the dried fruit to the bread that I'm baking."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -426,7 +444,24 @@
             "A friend of hers works there.",
             "She heard about it on the radio."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "No... actually, there was a poster about it near my work."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Phil talking to his friend Jess about a new sports centre."
+            },
+            {
+              "speaker": "Phil",
+              "text": "Hi, Jess. Did you hear about the new sports centre on the radio this morning?"
+            },
+            {
+              "speaker": "Jess",
+              "text": "The one that you and your friend Bob went to? No... actually, there was a poster about it near my work."
+            }
+          ]
         },
         {
           "num": 12,
@@ -436,7 +471,21 @@
             "It’s very expensive.",
             "It’s not big enough."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It costs a lot.",
+            "Too much."
+          ],
+          "script": [
+            {
+              "speaker": "Jess",
+              "text": "Is it good?"
+            },
+            {
+              "speaker": "Phil",
+              "text": "Yes, it's bigger than the old one and it's fun, especially with the great loud music they play! It costs a lot. Too much."
+            }
+          ]
         },
         {
           "num": 13,
@@ -446,7 +495,20 @@
             "at the weekend.",
             "during working hours."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Mornings are best because it's less busy, especially very early."
+          ],
+          "script": [
+            {
+              "speaker": "Jess",
+              "text": "Do you go every day?"
+            },
+            {
+              "speaker": "Phil",
+              "text": "If I can. Mornings are best because it's less busy, especially very early."
+            }
+          ]
         },
         {
           "num": 14,
@@ -456,7 +518,20 @@
             "There’s a competition.",
             "The water’s cold."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I'd like to enter one of their swimming competitions, but the heating for the water isn't working, so it's not open yet."
+          ],
+          "script": [
+            {
+              "speaker": "Phil",
+              "text": "Schools use it during the day, but that's fine because I'm at work then. Weekends are too crowded."
+            },
+            {
+              "speaker": "Jess",
+              "text": "The pool in the old sports centre's quite dirty, so I'd love to try this new one. I'd like to enter one of their swimming competitions, but the heating for the water isn't working, so it's not open yet."
+            }
+          ]
         },
         {
           "num": 15,
@@ -466,7 +541,28 @@
             "can get a discount in the café.",
             "needn’t pay for exercise classes."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "You can join when you get there, and we'll go to the café afterwards – it's cheaper for members."
+          ],
+          "script": [
+            {
+              "speaker": "Phil",
+              "text": "Let's go to the gym together instead!"
+            },
+            {
+              "speaker": "Jess",
+              "text": "I'm not a member and I need new trainers."
+            },
+            {
+              "speaker": "Phil",
+              "text": "That doesn't matter. You can join when you get there, and we'll go to the café afterwards – it's cheaper for members. So are the classes."
+            },
+            {
+              "speaker": "Jess",
+              "text": "OK, great."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-50/part3.mp3",
@@ -533,6 +629,9 @@
             "She couldn’t find her car keys."
           ],
           "answer": 1,
+          "evidence": [
+            "My engine stopped and I couldn't start it again."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -565,6 +664,9 @@
             "on a boat"
           ],
           "answer": 1,
+          "evidence": [
+            "I'd love to, but I'm going on a foreign business trip..."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -601,6 +703,9 @@
             "when it is"
           ],
           "answer": 1,
+          "evidence": [
+            "That's why all the stages are in the park, because the town square can no longer handle the crowds for this exciting festival."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -621,6 +726,10 @@
             "science"
           ],
           "answer": 0,
+          "evidence": [
+            "I thought learning about life in Rome centuries ago was much more interesting.",
+            "I agree."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -657,6 +766,9 @@
             "fruit"
           ],
           "answer": 2,
+          "evidence": [
+            "Grapes and pears are half price."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -797,23 +909,117 @@
       "answers": [
         {
           "person": "City Hotel",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Of course, it's not cheap."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Helena talking to her friend Steve about hotels in their city. What does Steve think about each hotel?"
+            },
+            {
+              "speaker": "Helena",
+              "text": "Steve?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "Yes, Helena."
+            },
+            {
+              "speaker": "Helena",
+              "text": "I need to book a hotel in the city for some Australian friends of mine. I've heard Plaza Hotel's good. Do you know it?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "My sister stayed there. She drove around for an hour looking for it. There are no signs to show you where it is."
+            },
+            {
+              "speaker": "Helena",
+              "text": "What about City Hotel?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "Beautiful old building, especially the dining room. Your friends would love it. Of course, it's not cheap."
+            }
+          ]
         },
         {
           "person": "The Bridge Hotel",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "There's a fantastic chef there – he's won competitions."
+          ],
+          "script": [
+            {
+              "speaker": "Helena",
+              "text": "That's no good."
+            },
+            {
+              "speaker": "Steve",
+              "text": "There's the Bridge Hotel. They often have special prices. There's a fantastic chef there – he's won competitions."
+            }
+          ]
         },
         {
           "person": "Lemontree Hotel",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Their bedrooms are much bigger than in most other hotels."
+          ],
+          "script": [
+            {
+              "speaker": "Helena",
+              "text": "Sounds nice. Do you know Lemontree Hotel?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "I've looked at their website. Their bedrooms are much bigger than in most other hotels."
+            }
+          ]
         },
         {
           "person": "Greenleaf Hotel",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "You hear the traffic when people are going to and from work."
+          ],
+          "script": [
+            {
+              "speaker": "Steve",
+              "text": "It's on a quiet street with lots of parking places."
+            },
+            {
+              "speaker": "Helena",
+              "text": "Right. How about Greenleaf Hotel?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "It's quite cheap. You hear the traffic when people are going to and from work."
+            }
+          ]
         },
         {
           "person": "The International Hotel",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "I haven't seen the bedrooms, but the receptionists are very nice.",
+            "My colleague at work said they're always happy to help."
+          ],
+          "script": [
+            {
+              "speaker": "Helena",
+              "text": "And is the International Hotel OK?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "I haven't seen the bedrooms, but the receptionists are very nice. My colleague at work said they're always happy to help."
+            },
+            {
+              "speaker": "Helena",
+              "text": "OK, thanks..."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-50/part5.mp3",

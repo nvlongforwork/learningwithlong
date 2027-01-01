@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I think I've probably got enough trousers, Mum, but my shoes are too small."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +55,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "The neck's too long – it looks more like a camel than a sheep.",
+            "Why don't you put some white wool on it?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +92,11 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "It was really windy!",
+            "It's a shame the sun didn't come out because I wanted to go swimming.",
+            "At least it didn't rain like the TV weather man said, and it was quite warm."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -118,6 +130,11 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I could make you an omelette?",
+            "There're lots of eggs.",
+            "OK, I'd prefer that to sandwiches."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -151,6 +168,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "It's great we don't have to do geography again next year."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -413,7 +433,37 @@
             "a film she watched",
             "a person she knows"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I couldn't decide between writing about my grandma's life or writing about the island I went to on holiday.",
+            "I've chosen the first one – there's so much to say!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Teresa talking to her friend Daniel about a school writing competition."
+            },
+            {
+              "speaker": "Teresa",
+              "text": "Hi, Daniel, have you done your writing for the competition yet?"
+            },
+            {
+              "speaker": "Daniel",
+              "text": "Hi, Teresa, I finished it yesterday."
+            },
+            {
+              "speaker": "Teresa",
+              "text": "Wow! What did you write about?"
+            },
+            {
+              "speaker": "Daniel",
+              "text": "That movie we saw last week. What about you?"
+            },
+            {
+              "speaker": "Teresa",
+              "text": "That film was great! I couldn't decide between writing about my grandma's life or writing about the island I went to on holiday. I've chosen the first one – there's so much to say!"
+            }
+          ]
         },
         {
           "num": 12,
@@ -423,7 +473,24 @@
             "between 500 and 1000",
             "as many as they want"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It's five hundred at the most, actually."
+          ],
+          "script": [
+            {
+              "speaker": "Daniel",
+              "text": "You can't write as many words as you want."
+            },
+            {
+              "speaker": "Teresa",
+              "text": "It's from five hundred to a thousand, isn't it?"
+            },
+            {
+              "speaker": "Daniel",
+              "text": "It's five hundred at the most, actually."
+            }
+          ]
         },
         {
           "num": 13,
@@ -433,7 +500,20 @@
             "excited",
             "tired"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I wasn't tired, just worried people might say it's really bad, because I don't think what I've written is very exciting!"
+          ],
+          "script": [
+            {
+              "speaker": "Teresa",
+              "text": "And how did you feel after you finished?"
+            },
+            {
+              "speaker": "Daniel",
+              "text": "I wasn't tired, just worried people might say it's really bad, because I don't think what I've written is very exciting!"
+            }
+          ]
         },
         {
           "num": 14,
@@ -443,7 +523,20 @@
             "a tablet",
             "some books"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "If you win, what will you use the tablet for?"
+          ],
+          "script": [
+            {
+              "speaker": "Teresa",
+              "text": "It'll be fine."
+            },
+            {
+              "speaker": "Daniel",
+              "text": "If you win, what will you use the tablet for?"
+            }
+          ]
         },
         {
           "num": 15,
@@ -453,7 +546,25 @@
             "writing stories.",
             "describing places."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "You have a good chance of winning, you're great at writing stories.",
+            "Well, I'm better at that than just describing places."
+          ],
+          "script": [
+            {
+              "speaker": "Teresa",
+              "text": "Everything I use a laptop for, and I'll be able to read books on it."
+            },
+            {
+              "speaker": "Daniel",
+              "text": "You have a good chance of winning, you're great at writing stories."
+            },
+            {
+              "speaker": "Teresa",
+              "text": "Well, I'm better at that than just describing places. But I'm not sure my spelling's good enough."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-41/part3.mp3",
@@ -540,6 +651,10 @@
             "his cousin"
           ],
           "answer": 2,
+          "evidence": [
+            "I'm sure you did, he's my uncle's son!",
+            "Oh, why didn't you just say he's your cousin?!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -572,6 +687,10 @@
             "how kind her teachers were"
           ],
           "answer": 0,
+          "evidence": [
+            "It's November, and it's still about twenty degrees.",
+            "I mean, you could just wear a T-shirt today!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -604,6 +723,10 @@
             "give someone a message"
           ],
           "answer": 1,
+          "evidence": [
+            "In maths today, when the teacher was giving us our homework, I wasn't really sure what she meant.",
+            "Could you tell me what we have to do?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -624,6 +747,10 @@
             "cycling"
           ],
           "answer": 2,
+          "evidence": [
+            "Please stay on the cycle path.",
+            "Ride past them slowly and carefully please."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -644,6 +771,10 @@
             "The actors didn’t speak clearly enough."
           ],
           "answer": 0,
+          "evidence": [
+            "Yes, but in the scene in the castle, you could hear the music more easily than the actors' conversations!",
+            "It really needed to be quieter."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -788,23 +919,96 @@
       "answers": [
         {
           "person": "Vicky",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "She spends all her time at the pool now – she's entering a competition soon."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Adam talking with a friend about the sports their friends do. What sport does each friend do now?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "What sort of sport do you like doing now Adam?"
+            },
+            {
+              "speaker": "Adam",
+              "text": "I go cycling every day. Lots of our friends do different sports, don't they?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, isn't Vicky really good at hockey? I saw her play in a match at school – she was brilliant!"
+            },
+            {
+              "speaker": "Adam",
+              "text": "Not any more. She spends all her time at the pool now – she's entering a competition soon."
+            }
+          ]
         },
         {
           "person": "Oliver",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "And Oliver's been on a trip with his sports club – all his family loves sports, his mum's in the national tennis team, but he played golf on the sports club trip."
+          ],
+          "script": [
+            {
+              "speaker": "Adam",
+              "text": "She's really fast! I think she'll win."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Fantastic. And Oliver's been on a trip with his sports club – all his family loves sports, his mum's in the national tennis team, but he played golf on the sports club trip."
+            }
+          ]
         },
         {
           "person": "Karen",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "She wants to learn how to swim, but she spends all her time practising volleyball, so she doesn't have time."
+          ],
+          "script": [
+            {
+              "speaker": "Adam",
+              "text": "And you know our friend Karen? She wants to learn how to swim, but she spends all her time practising volleyball, so she doesn't have time."
+            }
+          ]
         },
         {
           "person": "Mike",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "I never see him now, he's always on the tennis court!"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "What about Mike? I never see him now, he's always on the tennis court!"
+            }
+          ]
         },
         {
           "person": "Ellie",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "She's started snowboarding at that centre and she's already forgotten about basketball!"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "His teacher wants him to think about joining the hockey team – he's such a fast runner!"
+            },
+            {
+              "speaker": "Adam",
+              "text": "And Ellie's busy, too. She's started snowboarding at that centre and she's already forgotten about basketball!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Really?"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-41/part5.mp3",

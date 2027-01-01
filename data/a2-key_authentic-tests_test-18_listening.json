@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Today we’re taking her some clothes.",
+            "She needs clean clothes to sleep in."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -76,6 +80,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "There were lots of animals and birds and insects on the island.",
+            "Didn’t I say that we went to an island?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -121,6 +129,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Well, actually, it’s nearly nineteen pounds – £18.80."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -170,6 +181,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "She took my purple coat and my blue scarf and went to a party.",
+            "Well, I don’t mind her taking them, but she lost my scarf."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -227,6 +242,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "We stop at South Town at … um, 3.35, and then Central Station at 3.45.",
+            "And after Central Station it’s only ten minutes to North Town."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -583,7 +602,32 @@
             "on Friday and Saturday next week",
             "on Saturday next week"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We do the play on Saturday for people to watch."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Sarah talking to her friend Oliver about the school play."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi, Sarah. Do you want to go to the cinema next week?"
+            },
+            {
+              "speaker": "F",
+              "text": "I can’t. I’m in the school play next week."
+            },
+            {
+              "speaker": "M",
+              "text": "But the play is only on on Saturday!"
+            },
+            {
+              "speaker": "F",
+              "text": "We do the play on Saturday for people to watch."
+            }
+          ]
         },
         {
           "num": 12,
@@ -593,7 +637,24 @@
             "in every scene in the play.",
             "the biggest part."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The king has more words, and maybe the king is more important for the story, but I’m on stage all the time."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "But on Friday we do it with all our special clothes on to check everything. And I have to go to the hall on Monday to Thursday to go through different scenes."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, I see. Have you got a big part in the play, then?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I play the queen. It’s one of the biggest parts. The king has more words, and maybe the king is more important for the story, but I’m on stage all the time."
+            }
+          ]
         },
         {
           "num": 13,
@@ -603,7 +664,20 @@
             "He wants his daughter to marry Hugo.",
             "He doesn’t want his daughter to marry anyone."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The king wants the princess, our daughter, to marry a rich prince called Hugo, but I want her to marry the man who she loves."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Gosh! What’s it about?"
+            },
+            {
+              "speaker": "F",
+              "text": "The king wants the princess, our daughter, to marry a rich prince called Hugo, but I want her to marry the man who she loves."
+            }
+          ]
         },
         {
           "num": 14,
@@ -613,7 +687,36 @@
             "a gardener.",
             "a frog."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "He’s a rich prince, too."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "And who’s that?"
+            },
+            {
+              "speaker": "F",
+              "text": "Fred, the gardener."
+            },
+            {
+              "speaker": "M",
+              "text": "He’s a gardener!?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, but of course, it’s a fairy tale so he isn’t really a gardener."
+            },
+            {
+              "speaker": "M",
+              "text": "What is he really? A frog?"
+            },
+            {
+              "speaker": "F",
+              "text": "No! He’s a rich prince, too."
+            }
+          ]
         },
         {
           "num": 15,
@@ -623,7 +726,33 @@
             "Acting is fun.",
             "The queen is silly."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I don’t really like the play because it’s silly, but I like the person who I’m playing, the queen, and, of course, I love acting!",
+            "It’s fun."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "But he’s a nice, rich prince, called Robert."
+            },
+            {
+              "speaker": "M",
+              "text": "So does it all end happily?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, well, for everyone except Hugo."
+            },
+            {
+              "speaker": "M",
+              "text": "Do you like the play?"
+            },
+            {
+              "speaker": "F",
+              "text": "I don’t really like the play because it’s silly, but I like the person who I’m playing, the queen, and, of course, I love acting! It’s fun."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-18/part3.mp3",
@@ -722,6 +851,10 @@
             "Exercises 1 to 5 on page 14 and page 15"
           ],
           "answer": 2,
+          "evidence": [
+            "Can you all look at pages 14 and 15 in your Maths book?",
+            "I’d like you to do Exercises 1 to 5 on that page."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -742,6 +875,10 @@
             "He has cleaned his bedroom."
           ],
           "answer": 1,
+          "evidence": [
+            "I’ve put the cleaning things in there.",
+            "I’ve put all the clean sheets in there."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -790,6 +927,9 @@
             "She got to the bus stop late."
           ],
           "answer": 2,
+          "evidence": [
+            "I got to the bus stop too late."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -850,6 +990,9 @@
             "It will be sunny and hot."
           ],
           "answer": 0,
+          "evidence": [
+            "OK, well the newspaper says, ‘Sunny with light rain later.’"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -898,6 +1041,9 @@
             "put the washing in the bathroom"
           ],
           "answer": 0,
+          "evidence": [
+            "Just help me bring it in."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -1154,23 +1300,142 @@
       "answers": [
         {
           "person": "father",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Oh, you mean burgers?",
+            "He’ll do them on the barbecue if it isn’t raining."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Daisy talking to her mother about her birthday party. What food will each person make?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Mum, what’s everybody making for my birthday party? Have you sorted it out yet?"
+            },
+            {
+              "speaker": "F2",
+              "text": "I think so. I’m going to make strawberry ice cream …"
+            },
+            {
+              "speaker": "F1",
+              "text": "My favourite!"
+            },
+            {
+              "speaker": "F2",
+              "text": "That’s why I’m making it, of course."
+            },
+            {
+              "speaker": "F1",
+              "text": "Is Dad doing his special meal?"
+            },
+            {
+              "speaker": "F2",
+              "text": "What’s his special? Oh, you mean burgers?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes."
+            },
+            {
+              "speaker": "F2",
+              "text": "Of course. He’ll do them on the barbecue if it isn’t raining."
+            }
+          ]
         },
         {
           "person": "uncle",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "No, so he’s making a big salad with fresh vegetables from his garden."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "What about Uncle. I don’t think he can cook, can he?"
+            },
+            {
+              "speaker": "F2",
+              "text": "No, so he’s making a big salad with fresh vegetables from his garden."
+            }
+          ]
         },
         {
           "person": "aunt",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "And your aunt is making the sandwiches."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "And your aunt is making the sandwiches."
+            }
+          ]
         },
         {
           "person": "grandma",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "I’m sure that Grandma is making pasta.",
+            "She always makes pasta."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Cheese and tomato, I think."
+            },
+            {
+              "speaker": "F1",
+              "text": "I don’t like cheese and tomato!"
+            },
+            {
+              "speaker": "F2",
+              "text": "No, but other people in the family do."
+            },
+            {
+              "speaker": "F1",
+              "text": "I’m sure that Grandma is making pasta. She always makes pasta."
+            }
+          ]
         },
         {
           "person": "cousin",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Could she make little pizzas?"
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "But you like it!"
+            },
+            {
+              "speaker": "F1",
+              "text": "I love it. It’s just funny!"
+            },
+            {
+              "speaker": "F2",
+              "text": "So what’s left!"
+            },
+            {
+              "speaker": "F1",
+              "text": "Well, my cousin."
+            },
+            {
+              "speaker": "F2",
+              "text": "Oh, yes. We need to tell her what to make."
+            },
+            {
+              "speaker": "F1",
+              "text": "Could she make little pizzas? She did that once before and they were delicious."
+            },
+            {
+              "speaker": "F2",
+              "text": "That’s a good idea! I’ll tell her."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-18/part5.mp3",

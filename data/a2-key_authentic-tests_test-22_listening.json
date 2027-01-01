@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I’m going to do Physics and Chemistry.",
+            "I’m not very interested in Biology."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -60,6 +64,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "No, they usually start the matches at 3.30, but this time it starts at four."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -97,6 +104,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "But my father took me up into the mountains and we fished in a beautiful lake."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +140,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "No, we had a quiz in class.",
+            "We usually come second, but this time my team came first."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -175,6 +189,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I’ve put all the clean washing on the line."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -405,7 +422,16 @@
           "num": 8,
           "label": "Students from: Year",
           "prefix": "",
-          "answer": "4"
+          "answer": "4",
+          "evidence": [
+            "Now, this trip is only for students from Year 4."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Now, this trip is only for students from Year 4."
+            }
+          ]
         },
         {
           "num": 9,
@@ -418,7 +444,7 @@
           "script": [
             {
               "speaker": "M",
-              "text": "Now, this trip is only for students from Year 4. So, Year 4, tell your parents. I understand that there are 12 rides at the fair."
+              "text": "So, Year 4, tell your parents. I understand that there are 12 rides at the fair."
             }
           ]
         },
@@ -465,7 +491,32 @@
             "two weeks",
             "a month"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I’ve only been there a week, so …"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Kim talking to her friend Ben about her new school."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi, Kim! How are you?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hi, Ben. I’m fine."
+            },
+            {
+              "speaker": "M",
+              "text": "So how is your new school?"
+            },
+            {
+              "speaker": "F",
+              "text": "It’s good. I’ve only been there a week, so …"
+            }
+          ]
         },
         {
           "num": 12,
@@ -475,7 +526,28 @@
             "the teachers are better.",
             "the classrooms are better."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It’s got four fields for playing sport."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "But you started at the beginning of the month, didn’t you, like our school, so two weeks …?"
+            },
+            {
+              "speaker": "F",
+              "text": "No. My new school has a different start date."
+            },
+            {
+              "speaker": "M",
+              "text": "OK! Is it a big school?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, it’s a lot bigger than our old school. It’s got four fields for playing sport."
+            }
+          ]
         },
         {
           "num": 13,
@@ -485,7 +557,44 @@
             "White Road",
             "East Road"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The school is actually in East Road, which is a turning off North Road."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "But is it better? The teachers? The classrooms?"
+            },
+            {
+              "speaker": "F",
+              "text": "I don’t know about those things yet."
+            },
+            {
+              "speaker": "M",
+              "text": "I forgot. You love sport, don’t you?"
+            },
+            {
+              "speaker": "F",
+              "text": "I do."
+            },
+            {
+              "speaker": "M",
+              "text": "Where is the school? I don’t know that part of the town very well."
+            },
+            {
+              "speaker": "F",
+              "text": "Do you know North Road?"
+            },
+            {
+              "speaker": "M",
+              "text": "Is that one of the roads off White Road?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. You go past the library in White Road and turn right. The school is actually in East Road, which is a turning off North Road."
+            }
+          ]
         },
         {
           "num": 14,
@@ -495,7 +604,20 @@
             "She goes in her mother’s car.",
             "She goes by bus."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Yes, I can."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "So can you walk to school now?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I can."
+            }
+          ]
         },
         {
           "num": 15,
@@ -505,7 +627,40 @@
             "is playing at Ben’s school.",
             "is playing against a team from Ben’s school."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We’re playing football against your school."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "But I hate it because I have to take my little brother with me. He’s silly all the way to school. It was better going by bus to the old school. Or going in my mother’s car."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. Well, I’ll see you again soon."
+            },
+            {
+              "speaker": "F",
+              "text": "Next week."
+            },
+            {
+              "speaker": "M",
+              "text": "Sorry?"
+            },
+            {
+              "speaker": "F",
+              "text": "You’re coming to my school next week. We’re playing football against your school."
+            },
+            {
+              "speaker": "M",
+              "text": "Ah. I’m not in the football team, so I won’t be there."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Well, see you."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-22/part3.mp3",
@@ -628,6 +783,9 @@
             "draw a map of the changes to a local place"
           ],
           "answer": 0,
+          "evidence": [
+            "As you can see, you have to choose a local place to write about."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -648,6 +806,9 @@
             "It will be cold."
           ],
           "answer": 2,
+          "evidence": [
+            "I love barbecues on a warm, sunny afternoon, but the newspaper says it will be really cold on Saturday."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -684,6 +845,10 @@
             "She didn’t know which page to do."
           ],
           "answer": 1,
+          "evidence": [
+            "I just couldn’t do it.",
+            "I didn’t understand the questions."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -740,6 +905,10 @@
             "He has been to the hospital."
           ],
           "answer": 1,
+          "evidence": [
+            "No, it wasn’t me.",
+            "It was my friend, Bill."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -796,6 +965,9 @@
             "help him wrap a present"
           ],
           "answer": 2,
+          "evidence": [
+            "I’m wrapping this present for Mum and I haven’t got enough hands."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -1052,23 +1224,130 @@
       "answers": [
         {
           "person": "Jill",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Jill is playing guitar."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Anna talking to her teacher about a school concert. What will each student do for the concert?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Anna. Can you help with the school concert next week?"
+            },
+            {
+              "speaker": "F2",
+              "text": "Of course, Miss Brown. What do you want me to do?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Well, let’s see. Sue is doing the lights."
+            },
+            {
+              "speaker": "F2",
+              "text": "That’s good. She’s great with those!"
+            },
+            {
+              "speaker": "F1",
+              "text": "Jill is playing guitar."
+            }
+          ]
         },
         {
           "person": "Eva",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "We’ve got Eva on the drums."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "Oh, right. I didn’t know she was a guitarist."
+            },
+            {
+              "speaker": "F1",
+              "text": "We’ve got Eva on the drums."
+            }
+          ]
         },
         {
           "person": "Dan",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "That’s Dan."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "It seems she has played since she was five."
+            },
+            {
+              "speaker": "F2",
+              "text": "She must be good then. Have you got someone on the piano?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes. That’s Dan."
+            }
+          ]
         },
         {
           "person": "Emma",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "Emma is singing."
+          ],
+          "script": [
+            {
+              "speaker": "F2",
+              "text": "I thought he played guitar."
+            },
+            {
+              "speaker": "F1",
+              "text": "Guitar and piano."
+            },
+            {
+              "speaker": "F2",
+              "text": "OK. Well, I can’t play an instrument, but I can sing."
+            },
+            {
+              "speaker": "F1",
+              "text": "I’m sorry. Emma is singing."
+            }
+          ]
         },
         {
           "person": "Anna",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "We really need some good adverts so that everyone knows about the concert.",
+            "I’d love to do the adverts.",
+            "That’s your job then."
+          ],
+          "script": [
+            {
+              "speaker": "F1",
+              "text": "She sings with her own band."
+            },
+            {
+              "speaker": "F2",
+              "text": "So is there anything left?"
+            },
+            {
+              "speaker": "F1",
+              "text": "Yes. We really need some good adverts so that everyone knows about the concert."
+            },
+            {
+              "speaker": "F2",
+              "text": "I’d love to do the adverts."
+            },
+            {
+              "speaker": "F1",
+              "text": "That’s your job then. Thank you, Anna."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-22/part5.mp3",

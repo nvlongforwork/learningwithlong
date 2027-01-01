@@ -19,6 +19,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "No – my sister's got black hair too, but it's a lot shorter than that.",
+            "Look – there's my sister!",
+            "She's standing next to the girl with blonde hair."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +57,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Well, my mum was giving me a lift to school when the engine suddenly stopped.",
+            "And it didn't start again!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +94,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I know, but Suzy's mum's taking us for a burger in town and then she's giving us a lift to the cinema."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -118,6 +130,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Then how about that new one, where people have to bake cakes and stuff?",
+            "Oh, that's an even better idea than watching the music channel."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -151,6 +167,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Yeah, tomorrow's the last day I'll be able to collect the different types of leaves for my biology homework."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -356,7 +375,7 @@
           "script": [
             {
               "speaker": "Girl",
-              "text": "We might get bored. I know it's raining at the moment, but I saw on TV that it's going to be cloudy while we're there. The battery is very low on my phone, so if you want to call me back now, ring my sister's phone: it's 0-double 7-6, 3-2-1-4. See you soon!"
+              "text": "We might get bored. I know it's raining at the moment, but I saw on TV that it's going to be cloudy while we're there."
             }
           ]
         },
@@ -364,7 +383,16 @@
           "num": 10,
           "label": "Sophia’s sister’s phone number:",
           "prefix": "",
-          "answer": "0776 3214"
+          "answer": "0776 3214",
+          "evidence": [
+            "The battery is very low on my phone, so if you want to call me back now, ring my sister's phone: it's 0-double 7-6, 3-2-1-4."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "The battery is very low on my phone, so if you want to call me back now, ring my sister's phone: it's 0-double 7-6, 3-2-1-4. See you soon!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-42/part2.mp3",
@@ -394,7 +422,24 @@
             "on Monday.",
             "on Tuesday."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I went on a school trip to the Science Museum yesterday."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Maria talking to her friend Alex about visiting a science museum."
+            },
+            {
+              "speaker": "Alex",
+              "text": "Hi, Maria, I haven't seen you since Tom's party on Sunday."
+            },
+            {
+              "speaker": "Maria",
+              "text": "Hi, Alex, it's only Tuesday today! I went on a school trip to the Science Museum yesterday."
+            }
+          ]
         },
         {
           "num": 12,
@@ -404,7 +449,16 @@
             "friends.",
             "family."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I've already been there a few times with my aunt and uncle, it's not far from my house."
+          ],
+          "script": [
+            {
+              "speaker": "Alex",
+              "text": "I didn't know it was open on Monday! I've already been there a few times with my aunt and uncle, it's not far from my house."
+            }
+          ]
         },
         {
           "num": 13,
@@ -414,7 +468,32 @@
             "by bus.",
             "on foot."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "We usually cycle there – it's good exercise."
+          ],
+          "script": [
+            {
+              "speaker": "Alex",
+              "text": "But I'd really like to go with my class or a group of friends."
+            },
+            {
+              "speaker": "Maria",
+              "text": "Oh... right."
+            },
+            {
+              "speaker": "Alex",
+              "text": "How did you get there? It's a bit far to walk from school, isn't it?"
+            },
+            {
+              "speaker": "Maria",
+              "text": "We went by coach."
+            },
+            {
+              "speaker": "Alex",
+              "text": "Lucky you! We usually cycle there – it's good exercise."
+            }
+          ]
         },
         {
           "num": 14,
@@ -424,7 +503,20 @@
             "watching a video",
             "making a model"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The museum guide showed us a model of the moon, but it wasn't as good as the film that we saw about space travel."
+          ],
+          "script": [
+            {
+              "speaker": "Alex",
+              "text": "What did you like best at the museum?"
+            },
+            {
+              "speaker": "Maria",
+              "text": "The museum guide showed us a model of the moon, but it wasn't as good as the film that we saw about space travel."
+            }
+          ]
         },
         {
           "num": 15,
@@ -434,7 +526,20 @@
             "an ice cream.",
             "a drink."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I know, I thought their cakes and ice creams looked great, but we had to hurry, so I just had a glass of juice."
+          ],
+          "script": [
+            {
+              "speaker": "Alex",
+              "text": "Did you go to the café? They do great chocolate cake!"
+            },
+            {
+              "speaker": "Maria",
+              "text": "I know, I thought their cakes and ice creams looked great, but we had to hurry, so I just had a glass of juice. I'd really like to go there again."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-42/part3.mp3",
@@ -501,6 +606,9 @@
             "They’ve got more time to study."
           ],
           "answer": 2,
+          "evidence": [
+            "So, we'll have a maths test this term as usual, but I'll give you longer to prepare for it."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -521,6 +629,11 @@
             "deciding what they’re going to eat"
           ],
           "answer": 2,
+          "evidence": [
+            "Let's see what we have in the cupboard.",
+            "Erm ... there're eggs and flour, oil, six tomatoes.",
+            "I'll make pasta with tomato sauce."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -549,6 +662,9 @@
             "She’s a shop assistant."
           ],
           "answer": 0,
+          "evidence": [
+            "Yeah... she started working in the gift shop a couple of months ago, but now she shows people round the museum."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -581,6 +697,11 @@
             "buy some stamps"
           ],
           "answer": 2,
+          "evidence": [
+            "Have you got any stamps so I can send her a card?",
+            "No, but that's a great idea.",
+            "Let's get some now."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -613,6 +734,10 @@
             "have a meal"
           ],
           "answer": 1,
+          "evidence": [
+            "I've never been in a little boat like that before!",
+            "I'm glad we could practise together before we took part in the race."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -765,23 +890,109 @@
       "answers": [
         {
           "person": "mum",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "But this time she got me this.",
+            "We're going to go camping in the summer and it's big enough for two people to sleep in."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Zara telling her friend about the presents she got for her birthday. What present did she get from each person?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi, Zara. Did you get a lot of presents for your birthday?"
+            },
+            {
+              "speaker": "Zara",
+              "text": "Yes, lots of great things. Dad gave me this amazing tablet!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Awesome! What did your mum give you?"
+            },
+            {
+              "speaker": "Zara",
+              "text": "Well, she usually gives me a book. But this time she got me this. Look. We're going to go camping in the summer and it's big enough for two people to sleep in."
+            }
+          ]
         },
         {
           "person": "brother",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "He got me something to put on my bedroom wall.",
+            "It's got my favourite basketball player on it."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Great. And what did your brother give you?"
+            },
+            {
+              "speaker": "Zara",
+              "text": "He got me something to put on my bedroom wall. It's got my favourite basketball player on it."
+            }
+          ]
         },
         {
           "person": "grandma",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Yes, and this year she gave me something very useful.",
+            "I can put my school books in it, it's really easy to carry!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Didn't your grandma give you a bracelet last year?"
+            },
+            {
+              "speaker": "Zara",
+              "text": "Yes, and this year she gave me something very useful. Here it is! I can put my school books in it, it's really easy to carry!"
+            }
+          ]
         },
         {
           "person": "sister",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "She gave me this.",
+            "It'll keep me warm in winter."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Right. And what about your sister?"
+            },
+            {
+              "speaker": "Zara",
+              "text": "She gave me this. It'll keep me warm in winter."
+            }
+          ]
         },
         {
           "person": "uncle",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "I also got this from my uncle.",
+            "It's exactly the right size for my arm."
+          ],
+          "script": [
+            {
+              "speaker": "Zara",
+              "text": "It's black and purple – the colours of my favourite basketball team."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Is that all?"
+            },
+            {
+              "speaker": "Zara",
+              "text": "No. I also got this from my uncle. It's exactly the right size for my arm. He's just come back from America and he got it there."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-42/part5.mp3",

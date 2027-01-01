@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Well, actually it was quite cloudy, but at least it wasn't wet."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +59,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Yes, but I'm a bit bored of running.",
+            "Actually, I'm on my way to buy a bike now, so you'll see me out on that next time."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -89,6 +96,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "But there was so much traffic that it took longer than normal to get here."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +132,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Yes, you cook the onions and the meat together in a pan, then put in the tomatoes.",
+            "How long do you have to cook the pasta for?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -155,6 +169,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "The gloves kept my hands really warm, but look what's happened to these.",
+            "I only went walking in the mountains in them once."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -352,6 +370,15 @@
           "answer": "E29",
           "altAnswers": [
             "E-29"
+          ],
+          "evidence": [
+            "The beginners' class, which is the one you need, is in E-twenty-nine."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "There's a class for advanced students in room D-thirty-four, so don't go in there. The beginners' class, which is the one you need, is in E-twenty-nine."
+            }
           ]
         },
         {
@@ -365,7 +392,7 @@
           "script": [
             {
               "speaker": "Man",
-              "text": "There's a class for advanced students in room D-thirty-four, so don't go in there. The beginners' class, which is the one you need, is in E-twenty-nine. Your classes will be with a very good teacher called Mrs Halliday, that's spelled H-A-double L-I-D-A-Y."
+              "text": "Your classes will be with a very good teacher called Mrs Halliday, that's spelled H-A-double L-I-D-A-Y."
             }
           ]
         },
@@ -412,7 +439,24 @@
             "two weeks ago",
             "two months ago"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Actually, I've only been there for two weeks, and finished painting it two days ago."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a man, Ben, and a woman, Emma, talking about Ben’s new flat."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hi, Ben. You went to live in your new flat two months ago, didn't you?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Actually, I've only been there for two weeks, and finished painting it two days ago."
+            }
+          ]
         },
         {
           "num": 12,
@@ -422,7 +466,20 @@
             "It has better views.",
             "It is larger."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But I love that it only takes five minutes to walk to work."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Is it very different from your old place?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Well, it isn't bigger and it isn't on the top floor, so the views aren't as good. But I love that it only takes five minutes to walk to work."
+            }
+          ]
         },
         {
           "num": 13,
@@ -432,7 +489,20 @@
             "the living room",
             "the bedroom"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But my favourite room's where I read, watch TV or talk to friends."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Fantastic. And the rooms?"
+            },
+            {
+              "speaker": "Man",
+              "text": "There's a great shower. And lots of wardrobes in my bedroom, which I like. But my favourite room's where I read, watch TV or talk to friends."
+            }
+          ]
         },
         {
           "num": 14,
@@ -442,7 +512,24 @@
             "carpets",
             "curtains"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Did you find somewhere to put those shelves I gave you?"
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Have you got everything you need for your new flat?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I think so!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "It's lucky the people who lived there before left their carpets. Did you find somewhere to put those shelves I gave you?"
+            }
+          ]
         },
         {
           "num": 15,
@@ -452,7 +539,29 @@
             "a journalist",
             "a police officer"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "He writes articles for newspapers.",
+            "He lives next door."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "They'll look good with the curtains from your mum!"
+            },
+            {
+              "speaker": "Man",
+              "text": "They will, thanks!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I know someone who lives in the same building. He writes articles for newspapers."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, yes. He lives next door. There's a policeman above me. And I've also met someone from another building who repairs cars."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-51/part3.mp3",
@@ -527,6 +636,10 @@
             "The screen isn’t bright enough."
           ],
           "answer": 2,
+          "evidence": [
+            "It seems to be working – I can click on websites and type documents and messages, but it's really difficult to read what I've written on the screen.",
+            "It's too dark."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -547,6 +660,10 @@
             "at their home"
           ],
           "answer": 1,
+          "evidence": [
+            "He lands at ten and the trains aren't very frequent in the evenings.",
+            "So let's go and get him."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -579,6 +696,9 @@
             "an island"
           ],
           "answer": 0,
+          "evidence": [
+            "It's a long time since I crossed it on foot – it was harder than climbing Mount Everest, which I did not long ago."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -599,6 +719,10 @@
             "because it has a good camera"
           ],
           "answer": 2,
+          "evidence": [
+            "It's really slow at taking pictures.",
+            "And the ones I do take aren't clear enough."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -635,6 +759,9 @@
             "tired"
           ],
           "answer": 0,
+          "evidence": [
+            "I mean, our hours are actually going up, so we'll earn more."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -783,23 +910,92 @@
       "answers": [
         {
           "person": "Anthea",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "I think Anthea's giving her a bracelet, which she made herself."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Larry talking to Cara about a friend’s birthday. What present will each person give?"
+            },
+            {
+              "speaker": "Larry",
+              "text": "It's Sandy's birthday party next week, Cara. Have you got her a present?"
+            },
+            {
+              "speaker": "Cara",
+              "text": "Yes. I've been talking to some of the other people to make sure we don't choose the same thing. I decided to get her some paints and brushes."
+            },
+            {
+              "speaker": "Larry",
+              "text": "Great idea. I think Anthea's giving her a bracelet, which she made herself."
+            }
+          ]
         },
         {
           "person": "Larry",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "Well, I know Sandy loves going to concerts, so I'm getting her a photo of that band she likes: you know the one – Soloko."
+          ],
+          "script": [
+            {
+              "speaker": "Cara",
+              "text": "Lovely – Anthea's very artistic. And what about you, Larry?"
+            },
+            {
+              "speaker": "Larry",
+              "text": "Well, I know Sandy loves going to concerts, so I'm getting her a photo of that band she likes: you know the one – Soloko."
+            }
+          ]
         },
         {
           "person": "Kerry",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Kerry had almost the same idea – she's buying the story that the lead singer wrote about how he became a musician."
+          ],
+          "script": [
+            {
+              "speaker": "Cara",
+              "text": "She'll love that. Kerry had almost the same idea – she's buying the story that the lead singer wrote about how he became a musician."
+            }
+          ]
         },
         {
           "person": "Tony",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "He said he wanted to get her some perfume, but he doesn't have much money, so he decided to get her something sweet to eat."
+          ],
+          "script": [
+            {
+              "speaker": "Larry",
+              "text": "How about Tony – what's he getting her?"
+            },
+            {
+              "speaker": "Cara",
+              "text": "He said he wanted to get her some perfume, but he doesn't have much money, so he decided to get her something sweet to eat."
+            }
+          ]
         },
         {
           "person": "Hannah",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "She's got her a beautiful leather handbag and showed me a picture of it."
+          ],
+          "script": [
+            {
+              "speaker": "Larry",
+              "text": "Is Hannah going to the party?"
+            },
+            {
+              "speaker": "Cara",
+              "text": "Of course – she's Sandy's best friend! She's got her a beautiful leather handbag and showed me a picture of it. It looks really expensive."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-51/part5.mp3",

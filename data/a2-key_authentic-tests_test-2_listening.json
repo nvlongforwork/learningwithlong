@@ -19,6 +19,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "There’s some pizza left...",
+            "We didn’t eat it all last night.",
+            "I’m fine with the same as last night."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +61,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "There’s the grandma, she’s really friendly, and two children, about my age, I think.",
+            "Just girls."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +102,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I’m helping my dad move the furniture in my bedroom."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +142,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I was when I missed the sports day at school, but I missed the party because we were driving back from holiday."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -141,7 +156,11 @@
             },
             {
               "speaker": "Niesha",
-              "text": "I was when I missed the sports day at school, but I missed the party because we were driving back from holiday. ’ Boy: Did you visit your aunt – the one who’s a chef?"
+              "text": "I was when I missed the sports day at school, but I missed the party because we were driving back from holiday."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you visit your aunt – the one who’s a chef?"
             },
             {
               "speaker": "Niesha",
@@ -159,6 +178,11 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I’ve used it since then... did I put it on the desk afterwards?",
+            "Ah, I was right.",
+            "Look – I couldn’t see it because of the books."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -271,7 +295,11 @@
         },
         {
           "speaker": "Niesha",
-          "text": "I was when I missed the sports day at school, but I missed the party because we were driving back from holiday. ’ Boy: Did you visit your aunt – the one who’s a chef?"
+          "text": "I was when I missed the sports day at school, but I missed the party because we were driving back from holiday."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Did you visit your aunt – the one who’s a chef?"
         },
         {
           "speaker": "Niesha",
@@ -418,7 +446,20 @@
             "in the river",
             "in the lake"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It was too windy to swim in the sea, but the lake was great anyway."
+          ],
+          "script": [
+            {
+              "speaker": "Jasmine",
+              "text": "Thank you for taking me camping with you last weekend, Aunt Lizzie."
+            },
+            {
+              "speaker": "Lizzie",
+              "text": "It was great, wasn’t it, Jasmine? Especially when we went swimming. It was too windy to swim in the sea, but the lake was great anyway."
+            }
+          ]
         },
         {
           "num": 12,
@@ -428,7 +469,20 @@
             "afraid",
             "unhappy"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I was worried about it on the first night, but I soon found out how exciting it is!"
+          ],
+          "script": [
+            {
+              "speaker": "Lizzie",
+              "text": "Perhaps next time we can try the river."
+            },
+            {
+              "speaker": "Jasmine",
+              "text": "Sleeping in a tent was new for me. I was worried about it on the first night, but I soon found out how exciting it is!"
+            }
+          ]
         },
         {
           "num": 13,
@@ -438,7 +492,20 @@
             "steak",
             "pasta"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "It was difficult to cook the omelette, but I loved grilling the steak on a barbecue."
+          ],
+          "script": [
+            {
+              "speaker": "Jasmine",
+              "text": "My brother was very unhappy that he couldn’t come with us."
+            },
+            {
+              "speaker": "Lizzie",
+              "text": "Cooking was fun. Well, sometimes. It was difficult to cook the omelette, but I loved grilling the steak on a barbecue."
+            }
+          ]
         },
         {
           "num": 14,
@@ -448,7 +515,24 @@
             "had good showers.",
             "was too small."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "The campsite was quite big, but it’s a pity they didn’t have anywhere to buy food and things."
+          ],
+          "script": [
+            {
+              "speaker": "Lizzie",
+              "text": "Did you like the pasta I made?"
+            },
+            {
+              "speaker": "Jasmine",
+              "text": "Yes, I was really hungry that day."
+            },
+            {
+              "speaker": "Lizzie",
+              "text": "The campsite was quite big, but it’s a pity they didn’t have anywhere to buy food and things."
+            }
+          ]
         },
         {
           "num": 15,
@@ -458,7 +542,24 @@
             "fishing",
             "running"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But fishing was amazing, even more fun than cycling!"
+          ],
+          "script": [
+            {
+              "speaker": "Lizzie",
+              "text": "And the showers were a bit dirty, but OK. Which activity did you like best?"
+            },
+            {
+              "speaker": "Jasmine",
+              "text": "Well, running in the forest was OK, but hard. But fishing was amazing, even more fun than cycling!"
+            },
+            {
+              "speaker": "Lizzie",
+              "text": "I’m glad you had a good time."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-2/part3.mp3",
@@ -513,6 +614,9 @@
             "a teacher"
           ],
           "answer": 1,
+          "evidence": [
+            "My aunt’s picking me up today because we’re going into the centre to buy some birthday presents."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -524,7 +628,11 @@
             },
             {
               "speaker": "Teresa",
-              "text": "My aunt’s picking me up today because we’re going into the centre to buy some birthday presents. Steve; Do you think she’d take my brother? She knows him. He’s in your class. He’s talking to Mr Harrison, the new sports coach, over there."
+              "text": "My aunt’s picking me up today because we’re going into the centre to buy some birthday presents."
+            },
+            {
+              "speaker": "Steve",
+              "text": "Do you think she’d take my brother? She knows him. He’s in your class. He’s talking to Mr Harrison, the new sports coach, over there."
             },
             {
               "speaker": "Teresa",
@@ -541,6 +649,9 @@
             "to say sorry for something"
           ],
           "answer": 0,
+          "evidence": [
+            "If it’s OK with you, I’d like to go to Frank’s house after school because we want to work on our science project together."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -561,6 +672,10 @@
             "They’ll look at a poster."
           ],
           "answer": 2,
+          "evidence": [
+            "Isn’t there a big notice about it on the wall in the library?",
+            "You’re right, let’s go and read it."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -593,6 +708,10 @@
             "They know the guide."
           ],
           "answer": 2,
+          "evidence": [
+            "Uncle Pablo works for the tour company and he’s telling tourists about the history of the town when they’re on the boat today!",
+            "I'd love to hear him!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -629,6 +748,9 @@
             "help another student"
           ],
           "answer": 1,
+          "evidence": [
+            "Thank you, but actually, Mrs Spencer, who works in the office, needs a pupil to take some boxes to the computer room."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -669,7 +791,11 @@
         },
         {
           "speaker": "Teresa",
-          "text": "My aunt’s picking me up today because we’re going into the centre to buy some birthday presents. Steve; Do you think she’d take my brother? She knows him. He’s in your class. He’s talking to Mr Harrison, the new sports coach, over there."
+          "text": "My aunt’s picking me up today because we’re going into the centre to buy some birthday presents."
+        },
+        {
+          "speaker": "Steve",
+          "text": "Do you think she’d take my brother? She knows him. He’s in your class. He’s talking to Mr Harrison, the new sports coach, over there."
         },
         {
           "speaker": "Teresa",
@@ -793,23 +919,113 @@
       "answers": [
         {
           "person": "Hannah",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "She plays the guitar in a rock group."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Mum, you know Mateo?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes."
+            },
+            {
+              "speaker": "Girl",
+              "text": "He’s got a new hobby. He’s really interested in horror films and he wants to see every one that was made in the last ten years!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Wow! And what’s your best friend Hannah’s hobby?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "She plays the guitar in a rock group."
+            }
+          ]
         },
         {
           "person": "Christopher",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "He went on a climbing holiday in Spain, so he’s studying Spanish now.",
+            "And he’s having conversation classes in Arabic, too!"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "I took some photos of them last week."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Let’s see.... Great! What about Christopher, what does he do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "He’s so clever. He went on a climbing holiday in Spain, so he’s studying Spanish now. And he’s having conversation classes in Arabic, too!"
+            }
+          ]
         },
         {
           "person": "Samantha",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "She goes to a special club at the swimming pool and now she can use the board that’s two metres high!"
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "And Samantha? Is she still interested in building model planes?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "She gave them all to her little brother. She goes to a special club at the swimming pool and now she can use the board that’s two metres high!"
+            }
+          ]
         },
         {
           "person": "Andrew",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "He’s always in a play at school."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Fantastic! What about Andrew?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "He’s always in a play at school."
+            }
+          ]
         },
         {
           "person": "Grace",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Yes, you can see an exhibition of her pictures in the school hall next week."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "He likes playing a bad guy."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Really? Has Grace got a hobby?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, you can see an exhibition of her pictures in the school hall next week. I think her best one’s of her dad climbing a mountain."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Great!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-2/part5.mp3",

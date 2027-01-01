@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "No, my French teacher hasn’t got a beard, but he wears glasses – really small ones."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +55,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Oh Mum, sorry, can you wait a minute?",
+            "I haven’t got my racket."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +92,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "The front one was much bigger than the back one.",
+            "And the seat is above it!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +133,12 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "This dinosaur’s the bad guy.",
+            "I have to catch him.",
+            "Then we can become friends.",
+            "And I can ride him like a horse and we race across the island."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -155,6 +172,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Or maybe we should just walk actually.",
+            "OK, that sounds alright."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -342,7 +363,16 @@
           "num": 8,
           "label": "Phone number for Jemima’s mother:",
           "prefix": "",
-          "answer": "07905965433"
+          "answer": "07905965433",
+          "evidence": [
+            "I’ll give you her phone number: it’s 0 7 9 0 5 9 6 5 4 double 3."
+          ],
+          "script": [
+            {
+              "speaker": "Jemima",
+              "text": "My mum’ll pick us up. I’ll give you her phone number: it’s 0 7 9 0 5 9 6 5 4 double 3."
+            }
+          ]
         },
         {
           "num": 9,
@@ -355,7 +385,7 @@
           "script": [
             {
               "speaker": "Jemima",
-              "text": "My mum’ll pick us up. I’ll give you her phone number: it’s 0 7 9 0 5 9 6 5 4 double 3. You can call her if you need to. What else? Oh – don’t forget your toothbrush this time."
+              "text": "You can call her if you need to. What else? Oh – don’t forget your toothbrush this time."
             }
           ]
         },
@@ -398,7 +428,28 @@
             "November 3",
             "November 4"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "No, that’s a Saturday, that means the third is a Sunday, so it’s on the fourth."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "Olivia, I had an email about your class visit."
+            },
+            {
+              "speaker": "Olivia",
+              "text": "Yeah, to a car factory."
+            },
+            {
+              "speaker": "Dad",
+              "text": "In November, the second, I think."
+            },
+            {
+              "speaker": "Olivia",
+              "text": "No, that’s a Saturday, that means the third is a Sunday, so it’s on the fourth."
+            }
+          ]
         },
         {
           "num": 12,
@@ -408,7 +459,28 @@
             "how long the visit lasts",
             "which car factory they are visiting"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But the email didn’t say if we pay for it or not."
+          ],
+          "script": [
+            {
+              "speaker": "Olivia",
+              "text": "That’s a school day."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh that’s right."
+            },
+            {
+              "speaker": "Olivia",
+              "text": "Yeah."
+            },
+            {
+              "speaker": "Dad",
+              "text": "But the email didn’t say if we pay for it or not."
+            }
+          ]
         },
         {
           "num": 13,
@@ -418,7 +490,24 @@
             "because the school usually only takes pupils to museums.",
             "because cars are not this term’s subject."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I mean, the teacher loves museums, that’s where we normally go on trips."
+          ],
+          "script": [
+            {
+              "speaker": "Olivia",
+              "text": "Oh."
+            },
+            {
+              "speaker": "Dad",
+              "text": "… although they did include the factory’s address, with start and finish times. Don’t worry, I’ll find out."
+            },
+            {
+              "speaker": "Olivia",
+              "text": "OK. I was surprised that we’re visiting a factory. I mean, the teacher loves museums, that’s where we normally go on trips."
+            }
+          ]
         },
         {
           "num": 14,
@@ -428,7 +517,24 @@
             "the most modern cars",
             "a car that was used in a film"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "But me, I can’t wait to see one that was in that action movie we saw."
+          ],
+          "script": [
+            {
+              "speaker": "Olivia",
+              "text": "A factory trip is unusual for us, but this term’s topic is cars."
+            },
+            {
+              "speaker": "Dad",
+              "text": "It’ll be fun, seeing the latest cars!"
+            },
+            {
+              "speaker": "Olivia",
+              "text": "Well maybe for some people. But me, I can’t wait to see one that was in that action movie we saw."
+            }
+          ]
         },
         {
           "num": 15,
@@ -438,7 +544,24 @@
             "take photos",
             "listen quietly"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "If they say ‘Does anyone have any questions?’, do ask something!"
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "Oh yes, when it was racing against a motorbike."
+            },
+            {
+              "speaker": "Olivia",
+              "text": "Exactly!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "I’m sure they’ll tell you if you can use your camera in the factory. If they say ‘Does anyone have any questions?’, do ask something! It’s not very good if no one says anything!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-10/part3.mp3",
@@ -521,6 +644,11 @@
             "when they last saw the film"
           ],
           "answer": 0,
+          "evidence": [
+            "If we have seen it, we’ll probably remember soon.",
+            "I certainly recognise the main actor.",
+            "That’s Mark Smith."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -553,10 +681,13 @@
             "check when the teacher wants it"
           ],
           "answer": 1,
+          "evidence": [
+            "Well, if you know which homework you need to hand in to the teacher first, why don’t you complete that immediately?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
-              "text": "17 You will hear a boy talking to his mother about his homework. What does she think he should so?"
+              "text": "17 You will hear a boy talking to his mother about his homework. What does she think he should do?"
             },
             {
               "speaker": "Boy",
@@ -585,6 +716,10 @@
             "She cooked the cake for too long."
           ],
           "answer": 2,
+          "evidence": [
+            "Then I put it in the oven to bake, but the thing is I didn’t take it out soon enough.",
+            "So, it looked a tiny bit burnt."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -605,6 +740,9 @@
             "how clearly he explained things"
           ],
           "answer": 1,
+          "evidence": [
+            "Not really, but I had no idea I was talking so quickly."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -637,6 +775,11 @@
             "He doesn’t have enough time."
           ],
           "answer": 0,
+          "evidence": [
+            "It’s just that all my friends are into different stuff.",
+            "None of them’ll be in it.",
+            "That’s why I decided not to."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -685,7 +828,7 @@
         },
         {
           "speaker": "Narrator",
-          "text": "17 You will hear a boy talking to his mother about his homework. What does she think he should so?"
+          "text": "17 You will hear a boy talking to his mother about his homework. What does she think he should do?"
         },
         {
           "speaker": "Boy",
@@ -793,23 +936,131 @@
       "answers": [
         {
           "person": "Geography",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "You know how rivers don’t stay exactly the same all the time.",
+            "They get wider.",
+            "Or deeper.",
+            "We have to find out how that happens."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "Have you got any homework, Katie?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Lots. For history, I need to remember some dates for a test."
+            },
+            {
+              "speaker": "Dad",
+              "text": "OK. Any geography to do?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Yeah. You know how rivers don’t stay exactly the same all the time. They get wider. Or deeper."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh!"
+            },
+            {
+              "speaker": "Katie",
+              "text": "We have to find out how that happens."
+            }
+          ]
         },
         {
           "person": "Maths",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "We need to do the ones that we didn’t complete in class."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "Sounds interesting."
+            },
+            {
+              "speaker": "Katie",
+              "text": "Yeah, I guess. And maths – the teacher’s just emailed us about that."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Yeah?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "In class, we started doing ten maths questions from a sheet. We need to do the ones that we didn’t complete in class."
+            }
+          ]
         },
         {
           "person": "Spanish",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "The Spanish teacher has asked us to email her in Spanish about a famous place."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "Oh, I see."
+            },
+            {
+              "speaker": "Katie",
+              "text": "The Spanish teacher has asked us to email her in Spanish about a famous place."
+            }
+          ]
         },
         {
           "person": "Biology",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "And we need to draw the inside of one."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "What, like somewhere you’ve visited?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Exactly."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Do you have any biology homework?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Yeah. We’ve finished studying trees, and now we’re doing flowers. And we need to draw the inside of one."
+            }
+          ]
         },
         {
           "person": "Art",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "There’s a famous artist that we have to find out about."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "Showing lots of detail?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Yeah. And for art …"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Let me guess – draw a picture of something?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Actually it’s different. There’s a famous artist that we have to find out about. And next term, there’s a class trip to a museum to look at her paintings."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-10/part5.mp3",

@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I didn't see any I liked, but I got this cool dress."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +59,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "It doesn't look good at the moment but it's going to stay dry.",
+            "Well, it's going to be really windy, so maybe not."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +100,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Dad wasn't very happy about that, so we booked a guest house with a nice garden instead."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +140,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I started geography, but got bored, so did all the history exercise and I've almost finished the maths."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -167,6 +180,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I won a game of badminton that I played with my sister!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -392,6 +408,15 @@
           "altAnswers": [
             "note-book(s)",
             "note book(s)"
+          ],
+          "evidence": [
+            "There's no need to take lunch – we'll have it there in the cafeteria, but please bring your notebooks and remember to leave your phones at home for the day."
+          ],
+          "script": [
+            {
+              "speaker": "Teacher",
+              "text": "We hope to arrive at the factory around nine forty-five. There's no need to take lunch – we'll have it there in the cafeteria, but please bring your notebooks and remember to leave your phones at home for the day."
+            }
           ]
         },
         {
@@ -405,7 +430,7 @@
           "script": [
             {
               "speaker": "Teacher",
-              "text": "We hope to arrive at the factory around nine forty-five. There's no need to take lunch – we'll have it there in the cafeteria, but please bring your notebooks and remember to leave your phones at home for the day. You can't take them into the factory. For more information contact the new art teacher, Mr Stapely, who's planning everything. That's spelled S-T-A-P-E-L-Y, if you want to find him on the school website."
+              "text": "You can't take them into the factory. For more information contact the new art teacher, Mr Stapely, who's planning everything. That's spelled S-T-A-P-E-L-Y, if you want to find him on the school website."
             }
           ]
         }
@@ -437,7 +462,24 @@
             "by car",
             "by train"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I'm glad Mum could drive us there."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a brother and sister, Mark and Jessica, talking about a music festival they went to for the weekend."
+            },
+            {
+              "speaker": "Jessica",
+              "text": "The music festival was great, wasn't it, Mark?"
+            },
+            {
+              "speaker": "Mark",
+              "text": "It really was, Jessica. I'm glad Mum could drive us there."
+            }
+          ]
         },
         {
           "num": 12,
@@ -447,7 +489,30 @@
             "in a small hotel",
             "in a family member’s home"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I liked it at Uncle Jim's flat.",
+            "You're right.",
+            "It was nice – and better than a hotel."
+          ],
+          "script": [
+            {
+              "speaker": "Jessica",
+              "text": "Yes, it was a long way from a railway station and buses are very slow."
+            },
+            {
+              "speaker": "Mark",
+              "text": "Next time let's take a tent and camp at the festival."
+            },
+            {
+              "speaker": "Jessica",
+              "text": "Really? I liked it at Uncle Jim's flat."
+            },
+            {
+              "speaker": "Mark",
+              "text": "You're right. It was nice – and better than a hotel."
+            }
+          ]
         },
         {
           "num": 13,
@@ -457,7 +522,20 @@
             "It was very expensive.",
             "The weather was bad."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It was just too crowded for me."
+          ],
+          "script": [
+            {
+              "speaker": "Jessica",
+              "text": "Did you enjoy everything at the festival? We were lucky with the weather."
+            },
+            {
+              "speaker": "Mark",
+              "text": "I know. And it was cheaper than most festivals. It was just too crowded for me."
+            }
+          ]
         },
         {
           "num": 14,
@@ -467,7 +545,25 @@
             "She looked wonderful.",
             "She was their favourite musician."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "She was so pretty and I loved her songs.",
+            "Yes, she was beautiful and sang well."
+          ],
+          "script": [
+            {
+              "speaker": "Jessica",
+              "text": "Oh? I enjoyed being with lots of people. What did you think of the singer called Amelia?"
+            },
+            {
+              "speaker": "Mark",
+              "text": "She was so pretty and I loved her songs. And she played the piano so well."
+            },
+            {
+              "speaker": "Jessica",
+              "text": "Yes, she was beautiful and sang well."
+            }
+          ]
         },
         {
           "num": 15,
@@ -477,7 +573,33 @@
             "something to read",
             "something to wear"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "And a scarf for me.",
+            "I got one of those too."
+          ],
+          "script": [
+            {
+              "speaker": "Jessica",
+              "text": "I think I liked her best."
+            },
+            {
+              "speaker": "Mark",
+              "text": "Oh I think that last band we saw was the best."
+            },
+            {
+              "speaker": "Jessica",
+              "text": "Did you buy that book about them at the festival shop?"
+            },
+            {
+              "speaker": "Mark",
+              "text": "No. But I got chocolates for Mum. And a scarf for me."
+            },
+            {
+              "speaker": "Jessica",
+              "text": "I got one of those too."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-44/part3.mp3",
@@ -564,6 +686,9 @@
             "a photographer"
           ],
           "answer": 0,
+          "evidence": [
+            "But he meets so many different people and shows them round really interesting places."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -600,6 +725,9 @@
             "an exciting journey"
           ],
           "answer": 2,
+          "evidence": [
+            "The story's about a teenage girl who travelled across Africa on a motorbike."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -632,6 +760,11 @@
             "get ready to go home"
           ],
           "answer": 0,
+          "evidence": [
+            "Frank, could you collect the books and put them on the shelf near the coats.",
+            "And Milo, those pens should be on my desk.",
+            "Everyone else, if you notice any bits of paper on the floor, put them in the bin."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -652,6 +785,9 @@
             "sure that her teacher will like it"
           ],
           "answer": 0,
+          "evidence": [
+            "Yeah, I found out some things that I'm hoping Mrs Williams will enjoy."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -688,6 +824,10 @@
             "The writer is someone they probably know."
           ],
           "answer": 2,
+          "evidence": [
+            "Mrs Lam was a teacher here, remember?",
+            "Well, now she's an author."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -828,23 +968,113 @@
       "answers": [
         {
           "person": "Sophie’s bedroom",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Well, Sophie's different from me – she puts all her books on the shelves and her clothes in the cupboard."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Anna talking to her mother about her friend Sophie’s house. What does Anna think of each place in Sophie’s house?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Hi, Anna. Did you have fun with Sophie? What's her family's new house like? Does it have a big garden?"
+            },
+            {
+              "speaker": "Anna",
+              "text": "The garden's lovely, Mum, but it's quite small. It's got lots of pretty flowers."
+            },
+            {
+              "speaker": "Mum",
+              "text": "What did you think of Sophie's bedroom?"
+            },
+            {
+              "speaker": "Anna",
+              "text": "Well, Sophie's different from me – she puts all her books on the shelves and her clothes in the cupboard."
+            }
+          ]
         },
         {
           "person": "Leo’s bedroom",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "He's got lots of space, but I didn't think his room was very comfortable."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "Not like you at all! Did you see her brother Leo's bedroom?"
+            },
+            {
+              "speaker": "Anna",
+              "text": "Yeah. He's got lots of space, but I didn't think his room was very comfortable."
+            }
+          ]
         },
         {
           "person": "kitchen",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "We didn't stay in there long, because it wasn't very warm."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "And what about the kitchen?"
+            },
+            {
+              "speaker": "Anna",
+              "text": "We didn't stay in there long, because it wasn't very warm."
+            }
+          ]
         },
         {
           "person": "living room",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "I thought the chairs were really nice to sit in, and the carpet's soft."
+          ],
+          "script": [
+            {
+              "speaker": "Anna",
+              "text": "Sophie's mum says they're going to change it. She wants a more modern kitchen."
+            },
+            {
+              "speaker": "Mum",
+              "text": "What's the living room like?"
+            },
+            {
+              "speaker": "Anna",
+              "text": "I thought the chairs were really nice to sit in, and the carpet's soft."
+            }
+          ]
         },
         {
           "person": "bathroom",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "I've never seen one like that before.",
+            "The colours are so strange."
+          ],
+          "script": [
+            {
+              "speaker": "Anna",
+              "text": "In their old house, the living room was dark, but this one isn't."
+            },
+            {
+              "speaker": "Mum",
+              "text": "That's good."
+            },
+            {
+              "speaker": "Anna",
+              "text": "And just before I left, I saw the bathroom. I've never seen one like that before. The colours are so strange."
+            },
+            {
+              "speaker": "Mum",
+              "text": "It sounds like you saw the whole house!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-44/part5.mp3",

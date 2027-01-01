@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "We've already bought some school shoes so I just need a coat.",
+            "Let's get that here."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +60,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I usually play football in the park on Saturday mornings, but my friends were doing other things this week so I decided to go to the pool instead."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -93,6 +100,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "You got the length right but it's actually quite dark.",
+            "I've never seen her wearing glasses."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -130,6 +141,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "How about putting all the knives and forks and things on the table?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -167,6 +181,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "We often go to this little village by the sea where there's a nice beach, but we all wanted a change, so we went up into the mountains instead."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -437,7 +454,24 @@
             "bored",
             "hungry"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Except I woke up late and didn't have time for breakfast – I couldn't stop thinking about food!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Johnny talking to his friend Lily about a school trip to a museum that they went on."
+            },
+            {
+              "speaker": "Johnny",
+              "text": "Hi Lily, did you enjoy the school trip?"
+            },
+            {
+              "speaker": "Lily",
+              "text": "Hi Johnny. I thought the science museum might not be interesting, but it was OK. Except I woke up late and didn't have time for breakfast – I couldn't stop thinking about food!"
+            }
+          ]
         },
         {
           "num": 12,
@@ -447,7 +481,16 @@
             "by train",
             "on foot"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I'm glad our teacher decided to book a bus for the trip."
+          ],
+          "script": [
+            {
+              "speaker": "Johnny",
+              "text": "I'm glad our teacher decided to book a bus for the trip."
+            }
+          ]
         },
         {
           "num": 13,
@@ -457,7 +500,20 @@
             "electricity",
             "health"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "The information about the moon and stars was interesting, but my favourite was finding out why people get ill and how doctors help them."
+          ],
+          "script": [
+            {
+              "speaker": "Johnny",
+              "text": "My sister's class had to walk all the way from the train station. What did you enjoy most?"
+            },
+            {
+              "speaker": "Lily",
+              "text": "The information about the moon and stars was interesting, but my favourite was finding out why people get ill and how doctors help them."
+            }
+          ]
         },
         {
           "num": 14,
@@ -467,7 +523,28 @@
             "a game",
             "a picture"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I decided to get a game because I enjoy those more."
+          ],
+          "script": [
+            {
+              "speaker": "Lily",
+              "text": "I knew that stuff about electricity already."
+            },
+            {
+              "speaker": "Johnny",
+              "text": "The museum shop had some great pictures, but I didn't have enough money."
+            },
+            {
+              "speaker": "Lily",
+              "text": "Did you get that book you were looking at?"
+            },
+            {
+              "speaker": "Johnny",
+              "text": "I decided to get a game because I enjoy those more."
+            }
+          ]
         },
         {
           "num": 15,
@@ -477,7 +554,24 @@
             "a castle",
             "a farm"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I hope we go to the countryside to find out how our food's grown and how the animals are looked after."
+          ],
+          "script": [
+            {
+              "speaker": "Lily",
+              "text": "I can't wait for the next trip. I hope we go to the countryside to find out how our food's grown and how the animals are looked after. It's more interesting than visiting an old castle or something."
+            },
+            {
+              "speaker": "Johnny",
+              "text": "I'd prefer to see some famous paintings."
+            },
+            {
+              "speaker": "Lily",
+              "text": "Art's not for me."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-47/part3.mp3",
@@ -544,6 +638,10 @@
             "She has forgotten her sports kit."
           ],
           "answer": 0,
+          "evidence": [
+            "After seeing the dentist, when I was getting out of my mum's car my hockey stick fell out of my sports bag and hit my foot.",
+            "It's really painful and I can't run."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -580,6 +678,9 @@
             "He acted in a play."
           ],
           "answer": 1,
+          "evidence": [
+            "I won a prize last week, for a 500-word story I did in English."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -612,6 +713,10 @@
             "It has nice things to eat."
           ],
           "answer": 2,
+          "evidence": [
+            "And the cookies are the best.",
+            "And the cakes."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -644,6 +749,9 @@
             "It was cold and sunny."
           ],
           "answer": 2,
+          "evidence": [
+            "It was so bright all week that I had to wear sunglasses whenever I went outside."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -676,6 +784,10 @@
             "how to get home afterwards"
           ],
           "answer": 0,
+          "evidence": [
+            "My bus arrives just before then.",
+            "So see you at quarter past."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -848,23 +960,109 @@
       "answers": [
         {
           "person": "Alex",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Last year he was in a rugby team, but today they needed someone for the football team, so he'll do that because he's a good runner."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two friends talking about a school sports day. What sport will each person do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It's great that our classmates are doing so many different sports today!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, Anne's done a lot of swimming this term. Is she doing that today?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Actually, she's playing volleyball today."
+            },
+            {
+              "speaker": "Boy",
+              "text": "And what's Alex doing?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Last year he was in a rugby team, but today they needed someone for the football team, so he'll do that because he's a good runner."
+            }
+          ]
         },
         {
           "person": "John",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "He wanted to do tennis, but there were too many people, so he's playing hockey instead."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Do you know what John's doing?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "He wanted to do tennis, but there were too many people, so he's playing hockey instead."
+            }
+          ]
         },
         {
           "person": "Sally",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "We will see her in the pool!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "What about Sally?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "We will see her in the pool!"
+            }
+          ]
         },
         {
           "person": "Ben",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "He was, but he started running at the beginning of the year.",
+            "He's doing the 100 metres."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "That's at two o'clock, just after the football. Is Ben playing baseball? He was really good last year."
+            },
+            {
+              "speaker": "Boy",
+              "text": "He was, but he started running at the beginning of the year. He's doing the 100 metres."
+            }
+          ]
         },
         {
           "person": "Mary",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "I've just got a new racket, so I'm excited to use it for the first time."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "What about you, Mary?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I've just got a new racket, so I'm excited to use it for the first time. I'm glad about that because I didn't want to do hockey again!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It's going to be great!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-47/part5.mp3",

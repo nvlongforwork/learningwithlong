@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Mum asked us to get some fish, didn’t she?",
+            "Oh yes, that’s right."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +60,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "The guy had the ball, but then suddenly he fell!",
+            "I think he’s really hurt himself."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -63,7 +71,7 @@
             },
             {
               "speaker": "Boy",
-              "text": "Ooh! Did you see that? They guy had the ball, but then suddenly he fell!"
+              "text": "Ooh! Did you see that? The guy had the ball, but then suddenly he fell!"
             },
             {
               "speaker": "Man",
@@ -89,6 +97,11 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Yes, it has.",
+            "It also has black and white stripes.",
+            "No, nothing like that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -126,6 +139,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "I’ll just have the tea."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -163,6 +179,11 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Yeah, I loved it too, but I was watching the dancers all the time.",
+            "I’m glad there was no singing today.",
+            "The dancers moved so beautifully!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -223,7 +244,7 @@
         },
         {
           "speaker": "Boy",
-          "text": "Ooh! Did you see that? They guy had the ball, but then suddenly he fell!"
+          "text": "Ooh! Did you see that? The guy had the ball, but then suddenly he fell!"
         },
         {
           "speaker": "Man",
@@ -423,7 +444,24 @@
             "his girlfriend",
             "his sister"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It was my brother."
+          ],
+          "script": [
+            {
+              "speaker": "Ben",
+              "text": "You know there’s a new skate park in town?"
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Yeah. Did your sister tell you, Ben?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "She never tells me anything, Gabby! It was my brother."
+            }
+          ]
         },
         {
           "num": 12,
@@ -433,7 +471,29 @@
             "pleased that it is so big",
             "surprised that it is already open"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Skate parks are usually just in big places, so it’s brilliant that our little town has one, too.",
+            "And it’s close to our flat!"
+          ],
+          "script": [
+            {
+              "speaker": "Ben",
+              "text": "His girlfriend’s been there."
+            },
+            {
+              "speaker": "Gabby",
+              "text": "I found out some time ago."
+            },
+            {
+              "speaker": "Ben",
+              "text": "Oh!"
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Skate parks are usually just in big places, so it’s brilliant that our little town has one, too. And it’s close to our flat!"
+            }
+          ]
         },
         {
           "num": 13,
@@ -443,7 +503,29 @@
             "tomorrow",
             "at the weekend"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Why don’t you go at the weekend?",
+            "That’s our plan."
+          ],
+          "script": [
+            {
+              "speaker": "Gabby",
+              "text": "Now it’s open I can’t wait to try it!"
+            },
+            {
+              "speaker": "Ben",
+              "text": "Me too. Some friends invited me today actually. But I’m busy after school. I’m free tomorrow, but they’re not."
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Why don’t you go at the weekend?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "That’s our plan."
+            }
+          ]
         },
         {
           "num": 14,
@@ -453,7 +535,33 @@
             "skateboarding videos are made there.",
             "skateboards are available to rent there."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I think they should film themselves at the park and share that.",
+            "More people will want to go when they see that."
+          ],
+          "script": [
+            {
+              "speaker": "Gabby",
+              "text": "Do you think it’ll be popular?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "Probably. Everyone I know has already learnt to skate."
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Yeah. Most of my friends have skateboards, or borrow a friend’s."
+            },
+            {
+              "speaker": "Ben",
+              "text": "I think they should film themselves at the park and share that."
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Good idea. More people will want to go when they see that."
+            }
+          ]
         },
         {
           "num": 15,
@@ -463,7 +571,28 @@
             "climbing",
             "tennis"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But I think they should build a climbing wall."
+          ],
+          "script": [
+            {
+              "speaker": "Ben",
+              "text": "I hope they’ll offer more activities at the park."
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Well, there’s already tennis."
+            },
+            {
+              "speaker": "Ben",
+              "text": "Yeah. I mean, I know there’s not room for golf or anything like that. But I think they should build a climbing wall. Wouldn’t that be cool?"
+            },
+            {
+              "speaker": "Gabby",
+              "text": "Yeah, I’d like that!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-7/part3.mp3",
@@ -558,6 +687,10 @@
             "The story was hard to understand."
           ],
           "answer": 2,
+          "evidence": [
+            "Half the time, I was thinking ‘What’s actually happening?’",
+            "Yeah, it wasn’t always clear."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -590,6 +723,9 @@
             "ways to learn more about nature"
           ],
           "answer": 1,
+          "evidence": [
+            "But my subject today is ways that nature can be good for us, ways it helps us relax."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -610,6 +746,10 @@
             "She asked some interesting questions."
           ],
           "answer": 0,
+          "evidence": [
+            "I was thinking ‘Is there anything she can’t answer?’",
+            "She definitely knows her stuff!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -646,6 +786,10 @@
             "which day she can play"
           ],
           "answer": 0,
+          "evidence": [
+            "I want to check if any of them are joining first.",
+            "If they are, I will."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -678,6 +822,11 @@
             "how to get to the beach"
           ],
           "answer": 0,
+          "evidence": [
+            "I was thinking that the bit of the beach where we had a picnic last time … nearest the train station, isn’t great for our volleyball game.",
+            "Why don’t we go to the area by the large car park?",
+            "There’s more space over there."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -838,23 +987,128 @@
       "answers": [
         {
           "person": "Katherine",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "She chose hockey instead."
+          ],
+          "script": [
+            {
+              "speaker": "Daughter",
+              "text": "Hi Dad. The school activities day was brilliant!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Good. What did your friends do?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Ellie wasn’t sure what to choose but then did baseball, and loved it."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh! What about Katherine?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "She wanted to do golf, but didn’t get a place. She chose hockey instead."
+            }
+          ]
         },
         {
           "person": "Ruben",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "But he’s never tried golf, so that’s what he did."
+          ],
+          "script": [
+            {
+              "speaker": "Daughter",
+              "text": "She also thought about going cycling, but then decided not to."
+            },
+            {
+              "speaker": "Dad",
+              "text": "I see. I guess Ruben did surfboarding did he?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "That was for beginners, and he’s done surfboarding a lot, so he’s too good. But he’s never tried golf, so that’s what he did."
+            }
+          ]
         },
         {
           "person": "Elsa",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "And Elsa went for the bike ride."
+          ],
+          "script": [
+            {
+              "speaker": "Daughter",
+              "text": "He wanted something with no swimming!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh right!"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "And Elsa went for the bike ride."
+            }
+          ]
         },
         {
           "person": "Celia",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "But then when she saw a picture of the animals, she knew she just had to ride one!"
+          ],
+          "script": [
+            {
+              "speaker": "Daughter",
+              "text": "It wasn’t what she most wanted. That was sailing, but it was too expensive."
+            },
+            {
+              "speaker": "Dad",
+              "text": "What did Celia choose? Riding horses?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "She didn’t know if she wanted to do that or tennis. But then when she saw a picture of the animals, she knew she just had to ride one!"
+            }
+          ]
         },
         {
           "person": "Andy",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "So he went to the pool instead."
+          ],
+          "script": [
+            {
+              "speaker": "Dad",
+              "text": "I see!"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "Guess what Andy did!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Maybe hockey?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "He was told no places were available. So he went to the pool instead."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Great!"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "But he wants to do surfboarding next time."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-7/part5.mp3",

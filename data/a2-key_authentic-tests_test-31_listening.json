@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "It's my scarf."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +55,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Oh, well, I can't see it from my bedroom – that just has a view of a big car park."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -89,6 +95,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Well, I really like the salads, but why don't we share a pizza today?",
+            "OK, great idea!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +132,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Last time I spoke to him, he wanted to have a barbecue in his garden.",
+            "Oh, yes, you're right!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -155,6 +169,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Why don't I meet you at your tram stop when you get off, instead?",
+            "The stop's just round the corner from the library."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -419,7 +437,20 @@
             "the sea",
             "a lake"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I think this year's school trip to the lake was much better than last year's to the sea, Martha."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a girl, Martha, talking to her friend, Dan, about a class trip they have been on."
+            },
+            {
+              "speaker": "Dan",
+              "text": "I think this year's school trip to the lake was much better than last year's to the sea, Martha."
+            }
+          ]
         },
         {
           "num": 12,
@@ -429,7 +460,24 @@
             "horse riding",
             "windsurfing"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I especially liked riding our bikes on those paths."
+          ],
+          "script": [
+            {
+              "speaker": "Martha",
+              "text": "Yeah Dan, the other class only went to the river."
+            },
+            {
+              "speaker": "Dan",
+              "text": "We did so many activities. I loved horse riding. It was fun."
+            },
+            {
+              "speaker": "Martha",
+              "text": "Oh? I especially liked riding our bikes on those paths."
+            }
+          ]
         },
         {
           "num": 13,
@@ -439,7 +487,28 @@
             "working with his classmates",
             "understanding the teacher"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "There was a lot to learn and I kept forgetting what to do next."
+          ],
+          "script": [
+            {
+              "speaker": "Martha",
+              "text": "I'd really like to learn windsurfing some time."
+            },
+            {
+              "speaker": "Dan",
+              "text": "Me too."
+            },
+            {
+              "speaker": "Martha",
+              "text": "What was sailing like, Dan?"
+            },
+            {
+              "speaker": "Dan",
+              "text": "Well, the teacher explained everything clearly. There was a lot to learn and I kept forgetting what to do next."
+            }
+          ]
         },
         {
           "num": 14,
@@ -449,7 +518,28 @@
             "The weather wasn’t warm enough.",
             "She didn’t take a swimsuit with her."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I did, but it was such a cold day."
+          ],
+          "script": [
+            {
+              "speaker": "Dan",
+              "text": "But, everyone helped each other."
+            },
+            {
+              "speaker": "Martha",
+              "text": "That's nice."
+            },
+            {
+              "speaker": "Dan",
+              "text": "You didn't go swimming, Martha. Didn't you take your swimming things?"
+            },
+            {
+              "speaker": "Martha",
+              "text": "I did, but it was such a cold day."
+            }
+          ]
         },
         {
           "num": 15,
@@ -459,7 +549,37 @@
             "It finished too soon.",
             "It was quite boring."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But we had to leave so early.",
+            "And people weren't bored... everyone was having such a great time."
+          ],
+          "script": [
+            {
+              "speaker": "Dan",
+              "text": "It was fine when I was in the water. But it was deep."
+            },
+            {
+              "speaker": "Martha",
+              "text": "Oh, that's never a problem for me. I loved having the barbecue by the water."
+            },
+            {
+              "speaker": "Dan",
+              "text": "I thought it was a bit dirty there actually."
+            },
+            {
+              "speaker": "Martha",
+              "text": "Really? I didn't. But we had to leave so early."
+            },
+            {
+              "speaker": "Dan",
+              "text": "I know. And people weren't bored... everyone was having such a great time."
+            },
+            {
+              "speaker": "Martha",
+              "text": "Yeah."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-31/part3.mp3",
@@ -550,6 +670,9 @@
             "jewellery"
           ],
           "answer": 2,
+          "evidence": [
+            "It's funny, I was going to buy those too, but I saw some earrings at that new market and I'm going to get them tomorrow."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -570,6 +693,10 @@
             "return something"
           ],
           "answer": 2,
+          "evidence": [
+            "My bike's got a flat tyre and I must get my books back to the city library before 5:30.",
+            "Could you possibly do it for me?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -590,6 +717,10 @@
             "playing music"
           ],
           "answer": 0,
+          "evidence": [
+            "At lunchtime we had a table-tennis competition.",
+            "That was the best bit of the day."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -622,6 +753,10 @@
             "a music club"
           ],
           "answer": 0,
+          "evidence": [
+            "I go to basketball then.",
+            "I do that on Wednesdays."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -658,6 +793,9 @@
             "the way it ended"
           ],
           "answer": 1,
+          "evidence": [
+            "The main actor was no good."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -814,23 +952,121 @@
       "answers": [
         {
           "person": "Jake",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "Well, I wanted to help with selling tickets but there're lots of people already doing that, so I'm going to clean the room after everyone's finished.",
+            "Make sure everything's in the right place."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Alice talking to her friend Jake about what some people in their class will do to help with the school play. What will each person do to help with the play?"
+            },
+            {
+              "speaker": "Jake",
+              "text": "Hi, Alice. Are you ready for the school play next week?"
+            },
+            {
+              "speaker": "Alice",
+              "text": "Yeah, I'm going to help give people tea and juice during the break, like I did last year."
+            },
+            {
+              "speaker": "Jake",
+              "text": "Cool."
+            },
+            {
+              "speaker": "Alice",
+              "text": "What about you, Jake?"
+            },
+            {
+              "speaker": "Jake",
+              "text": "Well, I wanted to help with selling tickets but there're lots of people already doing that, so I'm going to clean the room after everyone's finished. Make sure everything's in the right place."
+            }
+          ]
         },
         {
           "person": "Suzy",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "I know, but she's decided to help with the make-up instead."
+          ],
+          "script": [
+            {
+              "speaker": "Alice",
+              "text": "That's a lot of work."
+            },
+            {
+              "speaker": "Jake",
+              "text": "I don't mind."
+            },
+            {
+              "speaker": "Alice",
+              "text": "Do you know if Suzy's taking the photos? She's really good at art."
+            },
+            {
+              "speaker": "Jake",
+              "text": "I know, but she's decided to help with the make-up instead."
+            }
+          ]
         },
         {
           "person": "Dan",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Yeah, he loves that."
+          ],
+          "script": [
+            {
+              "speaker": "Alice",
+              "text": "So will Dan take the pictures?"
+            },
+            {
+              "speaker": "Jake",
+              "text": "Yeah, he loves that."
+            }
+          ]
         },
         {
           "person": "Lauren",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "But this time she's doing the posters to put up round the school."
+          ],
+          "script": [
+            {
+              "speaker": "Jake",
+              "text": "He says it's easier than tidying up!"
+            },
+            {
+              "speaker": "Alice",
+              "text": "So what's Lauren doing?"
+            },
+            {
+              "speaker": "Jake",
+              "text": "She usually makes the clothes. But this time she's doing the posters to put up round the school."
+            }
+          ]
         },
         {
           "person": "George",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "He's getting the room ready for the play."
+          ],
+          "script": [
+            {
+              "speaker": "Alice",
+              "text": "What will George do?"
+            },
+            {
+              "speaker": "Jake",
+              "text": "He's getting the room ready for the play. He doesn't like doing stuff like selling tickets."
+            },
+            {
+              "speaker": "Alice",
+              "text": "OK."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-31/part5.mp3",

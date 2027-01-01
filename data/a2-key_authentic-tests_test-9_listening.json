@@ -19,6 +19,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Why don't we have a barbecue this time?",
+            "Your idea sounds good."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -56,6 +60,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "But my teacher's put my name on the list for hockey, and I'm not sure I'll like it."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -89,6 +96,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "OK, Matt, but before that I've got to collect my new glasses from the shop.",
+            "That's no problem – because then we can go to that café next door."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +133,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "So I've started leaving home early and walking there."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -155,6 +169,10 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "I saw some nice silver earrings at the market.",
+            "Let's get what you suggested."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -414,7 +432,24 @@
             "in a lesson",
             "in the lunch break"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I'm so happy we sat next to each other in our first class, Aisha."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear two friends, Ned and Aisha, talking about their first week at a new school."
+            },
+            {
+              "speaker": "Aisha",
+              "text": "So, Ned. What did you think of our first week at the new school?"
+            },
+            {
+              "speaker": "Ned",
+              "text": "OK. I'm so happy we sat next to each other in our first class, Aisha."
+            }
+          ]
         },
         {
           "num": 12,
@@ -424,7 +459,28 @@
             "excited",
             "lucky"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I felt excited actually."
+          ],
+          "script": [
+            {
+              "speaker": "Ned",
+              "text": "We live in the same street so I'm surprised we haven't met before."
+            },
+            {
+              "speaker": "Aisha",
+              "text": "Yes, and lunchtime was fun."
+            },
+            {
+              "speaker": "Ned",
+              "text": "Did you feel a bit worried before you started at the new school?"
+            },
+            {
+              "speaker": "Aisha",
+              "text": "I felt excited actually."
+            }
+          ]
         },
         {
           "num": 13,
@@ -434,7 +490,29 @@
             "their classmates are all very nice.",
             "the school building is very attractive."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But I like all our teachers.",
+            "They do lots to help us."
+          ],
+          "script": [
+            {
+              "speaker": "Ned",
+              "text": "Me too. Not scared at all. My brother says we're lucky because it's an awesome school."
+            },
+            {
+              "speaker": "Aisha",
+              "text": "Well, the building doesn't look great."
+            },
+            {
+              "speaker": "Ned",
+              "text": "I know, but all the kids in our class are lovely."
+            },
+            {
+              "speaker": "Aisha",
+              "text": "Most are but not everyone. But I like all our teachers. They do lots to help us."
+            }
+          ]
         },
         {
           "num": 14,
@@ -444,7 +522,20 @@
             "maths",
             "history"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "History's the only subject I don't enjoy much."
+          ],
+          "script": [
+            {
+              "speaker": "Ned",
+              "text": "That's true. Which subject do you like best?"
+            },
+            {
+              "speaker": "Aisha",
+              "text": "In my old school it was maths but geography's my favourite now. History's the only subject I don't enjoy much."
+            }
+          ]
         },
         {
           "num": 15,
@@ -454,7 +545,29 @@
             "It takes a long time to do.",
             "Some of it is quite easy."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Well, we didn't get so much in my old school.",
+            "We got very little at mine as well."
+          ],
+          "script": [
+            {
+              "speaker": "Ned",
+              "text": "The only thing I don't like is homework. It takes at least two hours every evening."
+            },
+            {
+              "speaker": "Aisha",
+              "text": "Really? I only spend an hour. It's not usually very difficult."
+            },
+            {
+              "speaker": "Ned",
+              "text": "Well, we didn't get so much in my old school."
+            },
+            {
+              "speaker": "Aisha",
+              "text": "We got very little at mine as well."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-9/part3.mp3",
@@ -541,6 +654,10 @@
             "He bought it in a shop."
           ],
           "answer": 1,
+          "evidence": [
+            "So I was really pleased when it was given to me as a prize yesterday.",
+            "I was first in the running race!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -573,6 +690,10 @@
             "a dance lesson"
           ],
           "answer": 0,
+          "evidence": [
+            "Well, the way you hold an instrument is important, isn't it?",
+            "And you can make lots of different sounds, depending on where you put your fingers."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -605,6 +726,9 @@
             "in a tent"
           ],
           "answer": 2,
+          "evidence": [
+            "Yeah, but there are so many of us visiting her this summer that I'll have to camp in her garden."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -641,6 +765,9 @@
             "check an exercise in pairs"
           ],
           "answer": 2,
+          "evidence": [
+            "I'd like you to work with a partner and compare what you wrote."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -661,6 +788,11 @@
             "go for a walk"
           ],
           "answer": 2,
+          "evidence": [
+            "We're going to have a walk in the forest with my mum.",
+            "Would you like to join us for that on Saturday?",
+            "Brilliant, I'll cycle over to yours after breakfast on Saturday."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -821,23 +953,118 @@
       "answers": [
         {
           "person": "Sally",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "Well, she loves history – she's going to show people our town and tell them about it."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a boy telling his mum about the jobs his friends would like to do. Which job would each friend like to do?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "How was your day?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Interesting, we talked about what we want to do after we leave school."
+            },
+            {
+              "speaker": "Mum",
+              "text": "I know Alex's dad is a teacher. Is that what he wants to be?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "That's what everyone in our class thought, but he goes to the theatre a lot – and wants to be in plays."
+            },
+            {
+              "speaker": "Mum",
+              "text": "And Sally?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, she loves history – she's going to show people our town and tell them about it."
+            }
+          ]
         },
         {
           "person": "Peter",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "Is he going to help his dad look after all their animals?",
+            "That's right – I hope he still has time for cooking – he loves it!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "The visitors will learn lots!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "What about Peter? Is he going to help his dad look after all their animals?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "That's right – I hope he still has time for cooking – he loves it!"
+            }
+          ]
         },
         {
           "person": "Amy",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "I know, but she really wants to help children learn how to dance."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "And Amy's so good at playing the guitar."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I know, but she really wants to help children learn how to dance."
+            }
+          ]
         },
         {
           "person": "Tom",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Yes, and loves being in the kitchen.",
+            "He hopes to make the meals in a hotel."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "What about Tom? He plays the piano really well."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, and loves being in the kitchen. He hopes to make the meals in a hotel."
+            }
+          ]
         },
         {
           "person": "Jane",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Actually, she'd like to spend all day looking at people's teeth!"
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "And what about, Jane? She likes helping people. Does she want to be a doctor?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Actually, she'd like to spend all day looking at people's teeth!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Great!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-9/part5.mp3",

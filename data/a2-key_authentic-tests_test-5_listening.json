@@ -19,6 +19,11 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "Luciana, are you going to email your friends to invite them to your birthday party?",
+            "Your first idea’s best.",
+            "I’ll do that."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +57,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Actually, I need some sunglasses... and you’ve got two pairs."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -89,6 +97,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "OK, I’ll walk there with Tessa.",
+            "Don’t worry, it’s not far."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -126,6 +138,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Let’s watch that next weekend when our cousins come.",
+            "And the competition one now?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -149,7 +165,7 @@
             },
             {
               "speaker": "Aidan",
-              "text": "Yeah, I think they’ll enjoy Zuta. PE tests"
+              "text": "Yeah, I think they’ll enjoy Zuta."
             }
           ]
         },
@@ -163,6 +179,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "But look at this website."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -279,7 +298,7 @@
         },
         {
           "speaker": "Aidan",
-          "text": "Yeah, I think they’ll enjoy Zuta. PE tests"
+          "text": "Yeah, I think they’ll enjoy Zuta."
         },
         {
           "speaker": "Narrator",
@@ -415,7 +434,24 @@
             "popular.",
             "light."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I know they aren’t always cheap, but all my friends have plastic ones."
+          ],
+          "script": [
+            {
+              "speaker": "Dan",
+              "text": "Can you help me? I'd like to find out about buying a skateboard."
+            },
+            {
+              "speaker": "Man",
+              "text": "Do you want one made of wood or plastic?"
+            },
+            {
+              "speaker": "Dan",
+              "text": "Plastic. I know they aren’t always cheap, but all my friends have plastic ones."
+            }
+          ]
         },
         {
           "num": 12,
@@ -425,7 +461,24 @@
             "yellow",
             "grey"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Those purple ones look great and the yellows are fun, but grey’s a better colour for me."
+          ],
+          "script": [
+            {
+              "speaker": "Dan",
+              "text": "My brother’s plastic board has strong, heavy wheels."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK. What colour would you like?"
+            },
+            {
+              "speaker": "Dan",
+              "text": "Those purple ones look great and the yellows are fun, but grey’s a better colour for me."
+            }
+          ]
         },
         {
           "num": 13,
@@ -435,7 +488,24 @@
             "18 cm wide.",
             "20 cm wide."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Then there’s eighteen centimetre ones, but for people who are new to the sport sixteen’s good."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Good. Now let’s think about how wide your skateboard should be. It’s actually in centimetres. Are you a beginner?"
+            },
+            {
+              "speaker": "Dan",
+              "text": "Yes."
+            },
+            {
+              "speaker": "Man",
+              "text": "The widest ones, twenty centimetres, are best for advanced skateboarders. Then there’s eighteen centimetre ones, but for people who are new to the sport sixteen’s good."
+            }
+          ]
         },
         {
           "num": 14,
@@ -445,7 +515,20 @@
             "some gloves",
             "a scarf"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Yes, we can give you a pair of gloves."
+          ],
+          "script": [
+            {
+              "speaker": "Dan",
+              "text": "OK. On the poster on the wall, it says there’s a free gift this month. What is it?"
+            },
+            {
+              "speaker": "Man",
+              "text": "The poster next to the backpacks? Yes, we can give you a pair of gloves."
+            }
+          ]
         },
         {
           "num": 15,
@@ -455,7 +538,29 @@
             "on Friday",
             "on Saturday"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Remember the store isn’t open on a Wednesday.",
+            "I think my dad’s busy on Saturday, so we’ll come on Friday."
+          ],
+          "script": [
+            {
+              "speaker": "Dan",
+              "text": "I like those scarves, too. I’ll have to come with my dad to buy my skateboard."
+            },
+            {
+              "speaker": "Man",
+              "text": "Good idea. Remember the store isn’t open on a Wednesday."
+            },
+            {
+              "speaker": "Dan",
+              "text": "I think my dad’s busy on Saturday, so we’ll come on Friday."
+            },
+            {
+              "speaker": "Man",
+              "text": "Fine."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-5/part3.mp3",
@@ -482,7 +587,7 @@
         },
         {
           "speaker": "Man",
-          "text": "Good. Now let’s think about how wide your skateboard should be. It’s actually in centremetres. Are you a beginner?"
+          "text": "Good. Now let’s think about how wide your skateboard should be. It’s actually in centimetres. Are you a beginner?"
         },
         {
           "speaker": "Dan",
@@ -534,6 +639,9 @@
             "They’ve just listened to a talk about it."
           ],
           "answer": 2,
+          "evidence": [
+            "I like fried food, but when that doctor came into our biology lesson and explained about our hearts, I decided to eat more salads."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -570,6 +678,9 @@
             "a teacher he knows"
           ],
           "answer": 0,
+          "evidence": [
+            "I asked the group leader loads of questions, and I found out everything I wanted to know!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -590,6 +701,9 @@
             "to play a new sport"
           ],
           "answer": 2,
+          "evidence": [
+            "I’d really like to do that as a hobby, but I need some gloves."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -610,6 +724,9 @@
             "in the cafeteria"
           ],
           "answer": 1,
+          "evidence": [
+            "You won’t be able to have your volleyball match inside today because there’s water all over the court."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -630,6 +747,10 @@
             "giving them food"
           ],
           "answer": 1,
+          "evidence": [
+            "Yeah, she does that when I’m getting the dirt out of her fur.",
+            "It’s horrible."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -766,23 +887,104 @@
       "answers": [
         {
           "person": "Tuesday",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "I’ve got to remember to take fifty-five pounds to school to pay for the weekend trip."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Hi, are you doing anything special this week?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, on Monday, my cousin will be fifteen and he’s having his party then. I bought him a T-shirt as a present."
+            },
+            {
+              "speaker": "Girl",
+              "text": "That’s a good way to start the week. What are you doing on Tuesday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’ve got to remember to take fifty-five pounds to school to pay for the weekend trip."
+            }
+          ]
         },
         {
           "person": "weekend",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "I’ve got to remember to take fifty-five pounds to school to pay for the weekend trip."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I’ve got to remember to take fifty-five pounds to school to pay for the weekend trip."
+            }
+          ]
         },
         {
           "person": "Wednesday",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "I’ve got all the information I need for my project on dinosaurs, and I’m going to do the rest of it at home on Wednesday."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Did you get an email about that?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes. It’ll be great. Are you going to the city library on Wednesday? You did last week."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I don’t need to. I’ve got all the information I need for my project on dinosaurs, and I’m going to do the rest of it at home on Wednesday."
+            }
+          ]
         },
         {
           "person": "Thursday",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Yes, Mrs Brown, who lives next door, wants me to do some work in her garden."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Is Thursday busy?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, Mrs Brown, who lives next door, wants me to do some work in her garden."
+            }
+          ]
         },
         {
           "person": "Friday",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "And on Friday, I’m going to cook supper for me and Mum."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I love that! She grows lots of fruit and vegetables."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, yes, you did some shopping for her once."
+            },
+            {
+              "speaker": "Boy",
+              "text": "And on Friday, I’m going to cook supper for me and Mum. Dad’s playing tennis with another neighbour, and then they’re going to a meeting or something."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-5/part5.mp3",
@@ -829,7 +1031,7 @@
         },
         {
           "speaker": "Girl",
-          "text": "Oh! Test"
+          "text": "Oh!"
         }
       ]
     }

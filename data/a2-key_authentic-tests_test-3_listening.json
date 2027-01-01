@@ -19,6 +19,9 @@
             "Hình C"
           ],
           "answer": 1,
+          "evidence": [
+            "Oh, it’s on just after the six-thirty sports programme, so ten past seven actually."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -52,6 +55,9 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "She’s asking her friend Sarah, you know, our neighbour’s daughter, about some maths homework."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -85,6 +91,9 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "On that little table next to my bed would be great."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -122,6 +131,10 @@
             "Hình C"
           ],
           "answer": 2,
+          "evidence": [
+            "I walked all the way home because the bus was late.",
+            "It took an hour!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -159,6 +172,10 @@
             "Hình C"
           ],
           "answer": 0,
+          "evidence": [
+            "Isn’t it going to be cloudy on Sunday?",
+            "That doesn’t matter because it’ll be about 25 degrees."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -327,7 +344,16 @@
           "num": 7,
           "label": "Bus number:",
           "prefix": "",
-          "answer": "395"
+          "answer": "395",
+          "evidence": [
+            "Bus number two-seven-four only goes every thirty minutes, so it’s better for us to get the three-nine-five, which is every ten minutes."
+          ],
+          "script": [
+            {
+              "speaker": "Emin",
+              "text": "That’s B-R-I-D-G-E. You know, near the river! Can you come to my house at half past two? Then we can go to the match together by bus. Bus number two-seven-four only goes every thirty minutes, so it’s better for us to get the three-nine-five, which is every ten minutes."
+            }
+          ]
         },
         {
           "num": 8,
@@ -340,7 +366,7 @@
           "script": [
             {
               "speaker": "Emin",
-              "text": "That’s B-R-I-D-G-E. You know, near the river! Can you come to my house at half past two? Then we can go to the match together by bus. Bus number two-seven-four only goes every thirty minutes, so it’s better for us to get the three-nine-five, which is every ten minutes. The tickets are usually ten pounds, but because my dad’s a member of the football club, we only pay four fifty each."
+              "text": "The tickets are usually ten pounds, but because my dad’s a member of the football club, we only pay four fifty each."
             }
           ]
         },
@@ -398,7 +424,24 @@
             "her family",
             "her neighbours"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "I went with the family who live next door to us."
+          ],
+          "script": [
+            {
+              "speaker": "Hitomi",
+              "text": "Hi, Freddie. I went to Hardin Castle on Saturday."
+            },
+            {
+              "speaker": "Freddie",
+              "text": "Did you go with your family or was it a class trip, Hitomi?"
+            },
+            {
+              "speaker": "Hitomi",
+              "text": "My class visited a factory. I went with the family who live next door to us."
+            }
+          ]
         },
         {
           "num": 12,
@@ -408,7 +451,20 @@
             "wet",
             "windy"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Yeah, it rained, but I didn’t mind."
+          ],
+          "script": [
+            {
+              "speaker": "Freddie",
+              "text": "But the weather wasn’t good on Saturday..."
+            },
+            {
+              "speaker": "Hitomi",
+              "text": "Yeah, it rained, but I didn’t mind."
+            }
+          ]
         },
         {
           "num": 13,
@@ -418,7 +474,25 @@
             "the yellow bedroom",
             "the dining room"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I saw the dining room... but I liked upstairs better, especially the Queen’s bathroom.",
+            "Me too!"
+          ],
+          "script": [
+            {
+              "speaker": "Hitomi",
+              "text": "It wasn’t cold and windy like today. Today’s worse!"
+            },
+            {
+              "speaker": "Freddie",
+              "text": "I went to Hardin Castle last year. I saw the dining room... but I liked upstairs better, especially the Queen’s bathroom."
+            },
+            {
+              "speaker": "Hitomi",
+              "text": "Me too!"
+            }
+          ]
         },
         {
           "num": 14,
@@ -428,7 +502,20 @@
             "to take photos.",
             "to find out about birds."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "To get some information about wild birds."
+          ],
+          "script": [
+            {
+              "speaker": "Hitomi",
+              "text": "I thought the yellow bedroom was strange. Why did you go to the castle? Was it to take photos? I know that’s your hobby."
+            },
+            {
+              "speaker": "Freddie",
+              "text": "To get some information about wild birds."
+            }
+          ]
         },
         {
           "num": 15,
@@ -438,7 +525,32 @@
             "an exhibition of old cars",
             "a painting course"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Then, next month, you can see some cars that are over fifty years old!"
+          ],
+          "script": [
+            {
+              "speaker": "Freddie",
+              "text": "And I saw my history teacher when I was there!"
+            },
+            {
+              "speaker": "Hitomi",
+              "text": "Did you talk to him?"
+            },
+            {
+              "speaker": "Freddie",
+              "text": "Yes. There are lots of interesting things to do at the castle. Next week, there’s a race. You have to run five kilometres. Then, next month, you can see some cars that are over fifty years old!"
+            },
+            {
+              "speaker": "Hitomi",
+              "text": "Do they do painting courses?"
+            },
+            {
+              "speaker": "Freddie",
+              "text": "The next one’s next summer!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-3/part3.mp3",
@@ -509,6 +621,10 @@
             "the end"
           ],
           "answer": 1,
+          "evidence": [
+            "The next bit was difficult though.",
+            "I needed my mum to explain it to me!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -516,7 +632,7 @@
             },
             {
               "speaker": "Millie",
-              "text": "I liked that film about animals that live in the Amazon Forest. It started by showing the different places different animals like to live in, and all that bit was Clear. The next bit was difficult though. I needed my mum to explain it to me! Then the last part was good and I didn’t have any problems understanding it."
+              "text": "I liked that film about animals that live in the Amazon Forest. It started by showing the different places different animals like to live in, and all that bit was clear. The next bit was difficult though. I needed my mum to explain it to me! Then the last part was good and I didn’t have any problems understanding it."
             }
           ]
         },
@@ -529,6 +645,9 @@
             "It was unusual."
           ],
           "answer": 2,
+          "evidence": [
+            "I think they played well, but I’ve never heard music like that before or seen some of those instruments before."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -561,6 +680,9 @@
             "to watch something"
           ],
           "answer": 0,
+          "evidence": [
+            "Shall I phone Mum now to say we'll be at the café in the main square in 30 minutes?"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -597,6 +719,9 @@
             "They’re going to have a longer lesson."
           ],
           "answer": 1,
+          "evidence": [
+            "Because you still need some photos to add to your geography project, we’re allowed to go to the park today!"
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -617,6 +742,9 @@
             "a cook"
           ],
           "answer": 1,
+          "evidence": [
+            "Her husband travels a lot in his job, showing tourists round different cities."
+          ],
           "script": [
             {
               "speaker": "Narrator",
@@ -637,7 +765,7 @@
         },
         {
           "speaker": "Millie",
-          "text": "I liked that film about animals that live in the Amazon Forest. It started by showing the different places different animals like to live in, and all that bit was Clear. The next bit was difficult though. I needed my mum to explain it to me! Then the last part was good and I didn’t have any problems understanding it."
+          "text": "I liked that film about animals that live in the Amazon Forest. It started by showing the different places different animals like to live in, and all that bit was clear. The next bit was difficult though. I needed my mum to explain it to me! Then the last part was good and I didn’t have any problems understanding it."
         },
         {
           "speaker": "Narrator",
@@ -741,23 +869,105 @@
       "answers": [
         {
           "person": "cafeteria",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "Well, you could always hear the traffic in the street outside or the crowds of people waiting for the buses."
+          ],
+          "script": [
+            {
+              "speaker": "Angela",
+              "text": "Uncle Edward, we’re moving into our new school next month. They’ve built it next to the old one."
+            },
+            {
+              "speaker": "Edward",
+              "text": "Fantastic! There were some problems with your old one, weren’t there?"
+            },
+            {
+              "speaker": "Angela",
+              "text": "Yes, like, the hall was a long way from the rest of the school!"
+            },
+            {
+              "speaker": "Edward",
+              "text": "But what was wrong with the cafeteria?"
+            },
+            {
+              "speaker": "Angela",
+              "text": "Well, you could always hear the traffic in the street outside or the crowds of people waiting for the buses."
+            }
+          ]
         },
         {
           "person": "library",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "It wasn’t too small or anything like that, just... dirty and not warm enough!"
+          ],
+          "script": [
+            {
+              "speaker": "Edward",
+              "text": "Oh, OK. And your library?"
+            },
+            {
+              "speaker": "Angela",
+              "text": "It wasn’t too small or anything like that, just... dirty and not warm enough!"
+            }
+          ]
         },
         {
           "person": "classrooms",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Yeah..., my class used the ones on the second floor, but they didn’t have the latest equipment."
+          ],
+          "script": [
+            {
+              "speaker": "Edward",
+              "text": "But were the classrooms OK?"
+            },
+            {
+              "speaker": "Angela",
+              "text": "Yeah..., my class used the ones on the second floor, but they didn’t have the latest equipment."
+            }
+          ]
         },
         {
           "person": "lift",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "They were so slow, you could walk faster!",
+            "I don’t know why we had them!"
+          ],
+          "script": [
+            {
+              "speaker": "Edward",
+              "text": "That’s a pity. Was there a lift?"
+            },
+            {
+              "speaker": "Angela",
+              "text": "They were so slow, you could walk faster! I don’t know why we had them!"
+            }
+          ]
         },
         {
           "person": "office",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "There wasn’t enough space for two desks and the bookshelves."
+          ],
+          "script": [
+            {
+              "speaker": "Edward",
+              "text": "I went to the your school office once."
+            },
+            {
+              "speaker": "Angela",
+              "text": "There wasn’t enough space for two desks and the bookshelves. But the secretary liked it and said the shelves were quite useful."
+            },
+            {
+              "speaker": "Edward",
+              "text": "Oh."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-3/part5.mp3",
@@ -816,7 +1026,7 @@
         },
         {
           "speaker": "Edward",
-          "text": "Oh. Test"
+          "text": "Oh."
         }
       ]
     }
