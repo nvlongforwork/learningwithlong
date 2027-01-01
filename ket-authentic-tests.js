@@ -108,6 +108,8 @@
     }
 
     function startSelected(entries, customName) {
+        // app.js: this run gets the Cambridge grade (Excel conversion) and the grade-based review
+        window.ketAuthenticPending = true;
         const reading = entries.filter(item => item.skill === 'reading' || item.skill === 'writing' || item.skill === 'speaking').map(item =>
             ({ ...item.part, title: itemLabel(item) }));
         const listening = entries.filter(item => item.skill === 'listening').map(item =>

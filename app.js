@@ -703,6 +703,7 @@ function handleRouting() {
         }
     }
     const hash = window.location.hash || '#/';
+    window.ketAuthenticPending = false;
 
     // Học sinh: không được mở thư mục cha của link đã được giao
     if (!checkStudentScope(hash, window.location.search, true)) {
@@ -946,34 +947,50 @@ function isMultipleChoiceOnlyTest(data) {
         data.parts.every(part => choiceTypes.has(part.type));
 }
 
-function sendResultToSlides({ skill, score = null, total = null, listeningCorrect = null, listeningTotal = null, readingCorrect = null, readingTotal = null, durationSeconds, testTitle, eventType = 'result' }) {
-    const examNames = { 'a1-movers': 'MOVERS', 'a2-flyers': 'FLYERS', 'a2-key': 'KET' };
+// Every Reading / Listening / Full Test result goes to the online-exercises Apps Script (same URL as
+// MOET, Listening Dictation, Vocabulary): Reading → Sheet 1 "READING", Listening → Sheet 2 "LISTENING",
+// a Full Test → one row in each. Writing and Speaking answers go to Sheets 3 / 4 (sendWritingToSheet).
+const partsForSheet = list => (list || []).filter(p => p && p.total > 0).map(p => ({
+    title: String(p.title || '').replace(/<[^>]*>/g, '').replace(/\u2011/g, '-').replace(/\s*\(Q[^)]*\)\s*$/, '').trim(),
+    correct: p.correct != null ? p.correct : p.score, total: p.total
+}));
+function sendResultToSlides({ skill, score = null, total = null, listeningCorrect = null, listeningTotal = null, readingCorrect = null, readingTotal = null, durationSeconds, testTitle, eventType = 'result', lisParts = null, readParts = null, grade = '', scaleScore = '', lisGrade = null, readGrade = null }) {
+    const examNames = { 'pre-a1-starters': 'STARTERS', 'a1-movers': 'MOVERS', 'a2-flyers': 'FLYERS', 'a2-key': 'KET' };
     const examName = examNames[currentMaterialId];
     if (!currentStudent || isTeacherMode || !examName) return;
     if (isGapFillingTest()) { if (eventType === 'result') sendGapFillingResult({ score, total, durationSeconds, testTitle }); return; }
-
+    if (eventType !== 'result') return;
+    const sk = String(skill || '').toLowerCase();
+    if (sk !== 'full test' && sk !== 'listening' && !readParts) readParts = lastReadingPartScores;
+    const gradeOf = c => c == null ? null : (typeof c === 'object' ? { label: c.label, scale: c.scale } : null);
     // text/plain avoids a CORS preflight; Apps Script receives the JSON in e.postData.contents.
-    fetch(RESULTS_WEB_APP_URL, {
+    fetch(ONLINE_RESULTS_URL, {
         method: 'POST',
         mode: 'no-cors',
         keepalive: true,
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        // No "category": the script routes by examName + skill, so the old script (v5) still takes the
+        // row until the new one (v6, 8 tabs) is deployed; v6 puts it in READING / LISTENING / both.
         body: JSON.stringify({
-            name: currentStudent.name,
-            className: currentStudent.class,
             examName,
             skill,
-            score,
-            total,
-            listeningCorrect,
-            listeningTotal,
-            readingCorrect,
-            readingTotal,
-            durationSeconds,
+            kind: sk === 'quiz' ? 'Trắc nghiệm' : sk === 'full test' ? 'Full Test' : (skill || ''),
+            authentic: !!authenticGrading,
+            name: currentStudent.name,
+            englishName: currentStudent.englishName || '',
+            className: currentStudent.class,
+            studentCode: currentStudent.code || '',
             testTitle,
+            score, total,
+            listeningCorrect, listeningTotal, readingCorrect, readingTotal,
+            lisParts: partsForSheet(lisParts), readParts: partsForSheet(readParts),
+            grade, scaleScore,
+            lisGrade: gradeOf(lisGrade), readGrade: gradeOf(readGrade),
+            durationSeconds,
             eventType,
             violationCount: tabSwitchCount >= MAX_TAB_SWITCHES ? tabSwitchCount : 0,
-            autoSubmitted: eventType === 'result' && forceAutoSubmit
+            autoSubmitted: !!forceAutoSubmit,
+            cheat: cheatReport()
         })
     }).catch(error => console.error('Không gửi được kết quả:', error));
 }
@@ -988,6 +1005,7 @@ function partScoresForSheet() {
     }));
 }
 const GAP_FILLING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyk58e4CJ3Ktiq8i4DdJUUrWQGv8ez1VDCGwcX1elGjgWyq5_EnfvNaxQF5BSgUOLctcg/exec';
+const ONLINE_RESULTS_URL = GAP_FILLING_WEB_APP_URL;   // the one online-exercises script (all 8 result tabs)
 function isGapFillingTest() {
     return currentMaterialId === 'a2-key' && !!readingData && Array.isArray(readingData.parts) && readingData.parts.some(p => p.type === 'listening-gap');
 }
@@ -1019,88 +1037,52 @@ function sendGapFillingResult({ score, total, durationSeconds, testTitle }) {
     }).catch(error => console.error('Không gửi được kết quả Listening Dictation:', error));
 }
 
+// Old separate Writing / Speaking scripts (no longer used: Writing and Speaking now go to Sheets 3 / 4 of ONLINE_RESULTS_URL)
 const WRITING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxUH3zZS1eTTQiMzRYCkNP4hGKv5d-yl_mCzvYJolFe1S_iBTBg0_tWAgfzmGzU1Mh-yQ/exec';
 const SPEAKING_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyxfUjomAK4MXX5SwTzP8vf0-edZSQXrvdzI24prOjLr0wOpYNlxEt7BhNoSBQgBVO6lQ/exec';
 
-function sendSpeakingToSheet(testTitle, parts, answers, timeStr) {
-    if (!SPEAKING_WEB_APP_URL || !currentStudent) return;
-    const speakingAnswers = [];
-    const speakingQuestions = [];
-    parts.forEach((part, i) => {
-        if (part.type !== 'free-writing' || !part.items || !/speaking/i.test(part.title || '')) return;
-        const ans = answers[i];
-        part.items.forEach((item, j) => {
-            speakingQuestions.push(item.question || '');
-            speakingAnswers.push((Array.isArray(ans) ? ans[j] : '') || '');
-        });
-    });
-    if (!speakingAnswers.length) return;
-
-    const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
-    const now = new Date();
-    const submitTime = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0') + ' ' + String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0') + ':' + String(now.getSeconds()).padStart(2,'0');
-    const payload = JSON.stringify({
-        studentCode: currentStudent.code || '',
-        studentName: currentStudent.name || '',
-        exerciseName: materialName + ' - ' + testTitle,
-        submitTime: submitTime,
-        duration: timeStr || '',
-        answers: speakingAnswers,
-        questions: speakingQuestions
-    });
-    const encoded = encodeURIComponent(payload);
-    if (encoded.length < 7000) {
-        const img = new Image();
-        img.src = SPEAKING_WEB_APP_URL + '?payload=' + encoded;
-    }
+// Writing → Sheet 3 "WRITING", Speaking → Sheet 4 "SPEAKING" of the online-exercises script
+// (one row per Part: the text the student wrote / the answer to each speaking question).
+// Speaking Parts are free-writing Parts whose title says "Speaking"; every other free-writing /
+// picture-story-write Part is Writing.
+const isSpeakingPart = part => part && part.type === 'free-writing' && /speaking/i.test(part.title || '');
+function postWritingSpeaking(category, testTitle, entries, timeStr) {
+    if (!currentStudent || isTeacherMode || !entries.length) return;
+    const examNames = { 'pre-a1-starters': 'STARTERS', 'a1-movers': 'MOVERS', 'a2-flyers': 'FLYERS', 'a2-key': 'KET', 'moet': 'MOET' };
+    fetch(ONLINE_RESULTS_URL, {
+        method: 'POST', mode: 'no-cors', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+            category,
+            examName: examNames[currentMaterialId] || String(currentMaterialId || '').toUpperCase(),
+            name: currentStudent.name, englishName: currentStudent.englishName || '',
+            className: currentStudent.class, studentCode: currentStudent.code || '',
+            testTitle, duration: timeStr || '',
+            entries,
+            cheat: cheatReport(), autoSubmitted: !!forceAutoSubmit
+        })
+    }).catch(error => console.error('Không gửi được bài ' + category + ':', error));
 }
-
-function sendWritingToSheet(testTitle, parts, answers, timeStr) {
-    if (!currentStudent) return;
-    const writings = [];
+const wordCount = t => String(t || '').split(/\s+/).filter(Boolean).length;
+function sendSpeakingToSheet(testTitle, parts, answers, timeStr) {
+    const entries = [];
     parts.forEach((part, i) => {
-        if (part.type === 'picture-story-write') {
-            writings.push(Array.isArray(answers[i]) ? answers[i].join('\n\n') : (answers[i] || ''));
-        } else if (part.type === 'free-writing') {
-            const ans = answers[i];
-            if (Array.isArray(ans)) {
-                ans.forEach(a => { if (typeof a === 'string' && a.trim()) writings.push(a); });
-            }
-        }
+        if (!isSpeakingPart(part) || !part.items) return;
+        const ans = Array.isArray(answers[i]) ? answers[i] : [];
+        const qa = part.items.map((item, j) => ({ question: item.question || '', answer: String(ans[j] || '').trim() }));
+        entries.push({ part: String(part.title || '').replace(/<[^>]*>/g, ''), answered: qa.filter(x => x.answer).length, total: qa.length, qa });
     });
-    if (!writings.length) return;
-
-    const materialName = (materialsData.find(m => m.id === currentMaterialId) || {}).name || currentMaterialId;
-    const now = new Date();
-    const submitTime = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0') + ' ' + String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0') + ':' + String(now.getSeconds()).padStart(2,'0');
-    const payload = JSON.stringify({
-        studentCode: currentStudent.code || '',
-        studentName: currentStudent.name || '',
-        exerciseName: materialName + ' - ' + testTitle,
-        submitTime: submitTime,
-        duration: timeStr || '',
-        writings: writings
+    postWritingSpeaking('SPEAKING', testTitle, entries, timeStr);
+}
+function sendWritingToSheet(testTitle, parts, answers, timeStr) {
+    const entries = [];
+    parts.forEach((part, i) => {
+        if (part.type !== 'picture-story-write' && (part.type !== 'free-writing' || isSpeakingPart(part))) return;
+        const ans = answers[i];
+        const text = (Array.isArray(ans) ? ans.filter(a => typeof a === 'string' && a.trim()).join('\n\n') : String(ans || '')).trim();
+        entries.push({ part: String(part.title || '').replace(/<[^>]*>/g, ''), words: wordCount(text), minWords: Number(part.minWords) || '', text });
     });
-
-    const encoded = encodeURIComponent(payload);
-    if (encoded.length < 7000) {
-        const img = new Image();
-        img.src = WRITING_WEB_APP_URL + '?payload=' + encoded;
-    } else {
-        const chunks = [];
-        for (let i = 0; i < writings.length; i++) {
-            const chunkPayload = JSON.stringify({
-                studentCode: currentStudent.code || '',
-                studentName: currentStudent.name || '',
-                exerciseName: materialName + ' - ' + testTitle,
-                writings: [writings[i]],
-                chunkIndex: i + 1,
-                totalChunks: writings.length
-            });
-            const img = new Image();
-            img.src = WRITING_WEB_APP_URL + '?payload=' + encodeURIComponent(chunkPayload);
-        }
-    }
+    postWritingSpeaking('WRITING', testTitle, entries, timeStr);
 }
 
 const shieldThresholds = {
@@ -1147,7 +1129,9 @@ function getMaterialColor() {
     return m ? m.color : '#20a1a0';
 }
 
-function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalMax, pct, shields, studentName, studentEng, studentClass, timeStr, reviewBtnId, saveBtnId, writingBtnId }) {
+function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalMax, pct, shields, studentName, studentEng, studentClass, timeStr, reviewBtnId, saveBtnId, writingBtnId, ketGrade }) {
+    // KET Authentic Tests: the grade decides the review (none / own answers / answers + audio script)
+    const reviewLocked = ketGrade ? (!isTeacherMode && ketGrade.review === 'none') : (!isTeacherMode && pct < 80);
     const matName = getMaterialDisplayName();
     const matColor = getMaterialColor();
     const totalColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#eab308' : '#ef4444';
@@ -1198,6 +1182,7 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
                 <i class="fa-solid fa-clock" style="margin-right:4px"></i>${timeStr}
             </div>
         </div>
+        ${ketGrade ? buildKetGradeBanner(ketGrade) : ''}
         <div class="rc-body" style="display:flex;gap:24px;align-items:${splitTable || compactRows ? 'flex-start' : 'center'}">
             <div class="rc-ring-col" style="flex:0 0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 12px">
                 <svg class="rc-ring" width="160" height="160" viewBox="0 0 130 130" style="display:inline-block">
@@ -1216,9 +1201,10 @@ function buildResultCard({ testTitle, skillLabel, partScores, totalScore, totalM
                 ${tablesHtml}
             </div>
         </div>
-        ${(!isTeacherMode && pct < 80) ? `<div style="text-align:center;margin-top:10px;padding:10px 16px;background:#fef2f2;border:1px solid #fecaca;border-radius:12px;color:#dc2626;font-size:20px;font-weight:600"><i class="fa-solid fa-lock" style="margin-right:6px"></i>Đạt từ 80% trở lên để xem đáp án</div>` : ''}
+        ${ketGrade ? ketReviewNote(ketGrade.review) : ''}
+        ${(!ketGrade && !isTeacherMode && pct < 80) ? `<div style="text-align:center;margin-top:10px;padding:10px 16px;background:#fef2f2;border:1px solid #fecaca;border-radius:12px;color:#dc2626;font-size:20px;font-weight:600"><i class="fa-solid fa-lock" style="margin-right:6px"></i>Đạt từ 80% trở lên để xem đáp án</div>` : ''}
         <div class="rc-buttons" style="display:flex;gap:12px;justify-content:center;margin-top:14px;flex-wrap:wrap">
-            <button id="${reviewBtnId}" ${(!isTeacherMode && pct < 80) ? 'disabled' : ''} style="padding:12px 24px;background:${(!isTeacherMode && pct < 80) ? '#94a3b8' : `linear-gradient(135deg,${matColor},${matColor}cc)`};color:white;border:none;border-radius:14px;font-weight:700;cursor:${(!isTeacherMode && pct < 80) ? 'not-allowed' : 'pointer'};font-size:20px;box-shadow:0 4px 12px ${(!isTeacherMode && pct < 80) ? 'rgba(0,0,0,0.1)' : `${matColor}40`};opacity:${(!isTeacherMode && pct < 80) ? '0.6' : '1'}"><i class="fa-solid fa-${(!isTeacherMode && pct < 80) ? 'lock' : 'eye'}" style="margin-right:8px"></i>Xem lại bài làm</button>
+            <button id="${reviewBtnId}" ${reviewLocked ? 'disabled' : ''} style="padding:12px 24px;background:${reviewLocked ? '#94a3b8' : `linear-gradient(135deg,${matColor},${matColor}cc)`};color:white;border:none;border-radius:14px;font-weight:700;cursor:${reviewLocked ? 'not-allowed' : 'pointer'};font-size:20px;box-shadow:0 4px 12px ${reviewLocked ? 'rgba(0,0,0,0.1)' : `${matColor}40`};opacity:${reviewLocked ? '0.6' : '1'}"><i class="fa-solid fa-${reviewLocked ? 'lock' : 'eye'}" style="margin-right:8px"></i>${ketGrade && ketGrade.review === 'full' ? 'Xem lại bài làm & đáp án' : 'Xem lại bài làm'}</button>
             <button id="${saveBtnId}" style="padding:12px 24px;background:linear-gradient(135deg,#6366f1,#818cf8);color:white;border:none;border-radius:14px;font-weight:700;cursor:pointer;font-size:20px;box-shadow:0 4px 12px rgba(99,102,241,0.3)"><i class="fa-solid fa-download" style="margin-right:8px"></i>Lưu kết quả</button>
             ${writingBtnId ? `<button id="${writingBtnId}" style="padding:12px 24px;background:linear-gradient(135deg,#f59e0b,#f97316);color:white;border:none;border-radius:14px;font-weight:700;cursor:pointer;font-size:20px;box-shadow:0 4px 12px rgba(245,158,11,0.3)"><i class="fa-solid fa-file-word" style="margin-right:8px"></i>Tải bài viết</button>` : ''}
         </div>
@@ -2577,6 +2563,8 @@ let listeningAnswers = {};
 let activePart = 0;
 let listeningSubmitted = false;
 let listeningCanReview = false;
+// KET Authentic Tests run (set by ket-authentic-tests.js before the student code): grade + grade-based review
+let authenticGrading = false;
 let selectedBank = null;
 let currentStudent = null;
 let studentsData = null;
@@ -2797,6 +2785,7 @@ async function askStudentCode(data, title, testType) {
 
 function openListeningTest(data, title) {
     toggleAntiCopy(true);
+    authenticGrading = !!window.ketAuthenticPending && currentMaterialId === 'a2-key';
     listeningData = data;
     listeningAnswers = {};
     activePart = 0;
@@ -2966,7 +2955,27 @@ function clickLetterSlot(rowIdx) {
     reRenderListening();
 }
 
+// Audio script of a listening Part, shown only in full review. Two formats: audioScript (one text per
+// question) or script [{speaker, text}] (KET Authentic Tests: the whole Part, speaker by speaker).
+function renderScriptLines(lines) {
+    const esc = t => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const colors = ['#0f766e', '#7c3aed', '#c2410c', '#1d4ed8', '#be185d'];
+    const who = [];
+    let html = `<div class="mt-4 bg-amber-50 border border-amber-200 rounded-2xl p-4">
+        <h4 class="font-bold text-amber-700 mb-3" style="font-size:22px"><i class="fa-solid fa-headphones mr-1"></i> Audio Script</h4>
+        <div class="bg-white rounded-xl p-4 border border-amber-100" style="display:grid;grid-template-columns:max-content 1fr;gap:10px 14px;align-items:baseline">`;
+    lines.forEach(l => {
+        const sp = l.speaker || '';
+        const nar = /^narrator$/i.test(sp);
+        if (!nar && who.indexOf(sp) < 0) who.push(sp);
+        const c = nar ? '#64748b' : colors[who.indexOf(sp) % colors.length];
+        html += `<div style="font-size:20px;font-weight:800;color:${c};white-space:nowrap">${nar ? '' : esc(sp) + ':'}</div>
+            <div style="font-size:20px;color:${nar ? '#64748b' : '#1e293b'};${nar ? 'font-style:italic' : ''}">${esc(l.text)}</div>`;
+    });
+    return html + '</div></div>';
+}
 function renderAudioScripts(part) {
+    if (listeningCanReview && Array.isArray(part.script) && part.script.length && typeof part.script[0] === 'object') return renderScriptLines(part.script);
     if (!listeningCanReview || !part.audioScript || part.audioScript.length === 0) return '';
     let html = `<div class="mt-4 bg-amber-50 border border-amber-200 rounded-2xl p-4">
         <h4 class="font-bold text-amber-700 mb-3"><i class="fa-solid fa-headphones mr-1"></i> Audio Script</h4>
@@ -3514,7 +3523,9 @@ function submitListeningTest() {
         }).join('');
 
         const listeningShieldsCount = shieldThresholds[currentMaterialId] ? getShields(currentMaterialId, 'listening', score) : null;
+        const lisGrade = authenticGrading && !fullTestMode ? ketAuthenticGrade({ lisCorrect: score, lisTotal: totalQuestions }) : null;
         const resultHtml = buildResultCard({
+            ketGrade: lisGrade,
             testTitle: listeningData.title,
             skillLabel: 'Listening',
             partScores,
@@ -3548,10 +3559,13 @@ function submitListeningTest() {
         sendResultToSlides({
             skill: 'Listening', score, total: totalQuestions,
             listeningCorrect: score, listeningTotal: totalQuestions,
-            durationSeconds: elapsed, testTitle: listeningData.title
+            durationSeconds: elapsed, testTitle: listeningData.title, lisParts: partScores,
+            grade: lisGrade ? lisGrade.label : '', scaleScore: lisGrade ? lisGrade.scale : ''
         });
 
-        listeningCanReview = isTeacherMode || pct >= 80;
+        // KET Authentic Tests: Grade B+ → answers + audio script; Grade C → own answers only (review button
+        // opens the test read-only, no answers shown); lower → no review. Other tests: 80% rule.
+        listeningCanReview = isTeacherMode || (lisGrade ? lisGrade.review === 'full' : pct >= 80);
         let listeningReviewClicked = false;
         Swal.fire({
             title: 'Nộp bài thành công!',
@@ -3765,6 +3779,7 @@ let readingStartTime = null;
 
 function openReadingTest(data, title) {
     toggleAntiCopy(true);
+    if (!fullTestMode) authenticGrading = !!window.ketAuthenticPending && currentMaterialId === 'a2-key';
     readingData = data;
     readingSubmitted = false;
     readingCanReview = false;
@@ -5583,7 +5598,8 @@ function doSubmitReading() {
             listeningCorrect: ls.score, listeningTotal: ls.totalQuestions,
             readingCorrect: totalCorrect, readingTotal: totalQuestions,
             durationSeconds: Math.floor((Date.now() - listeningStartTime) / 1000),
-            testTitle: readingData.title.replace(/ - .*/, '')
+            testTitle: readingData.title.replace(/ - .*/, ''),
+            lisParts: ls.partScores, readParts: partScores
         });
 
         const allParts = [
@@ -5681,12 +5697,16 @@ function doSubmitReading() {
             skill: quizOnly ? 'Quiz' : (readingData.skillLabel || 'Reading'), score: totalCorrect, total: totalQuestions,
             readingCorrect: quizOnly ? null : totalCorrect,
             readingTotal: quizOnly ? null : totalQuestions,
-            durationSeconds: elapsed, testTitle: readingData.title
+            durationSeconds: elapsed, testTitle: readingData.title,
+            grade: authenticGrading && !quizOnly && totalQuestions > 0 ? ketAuthenticGrade({ readCorrect: totalCorrect, readTotal: totalQuestions }).label : '',
+            scaleScore: authenticGrading && !quizOnly && totalQuestions > 0 ? ketAuthenticGrade({ readCorrect: totalCorrect, readTotal: totalQuestions }).scale : ''
         });
 
         const readingShieldsCount = shieldThresholds[currentMaterialId] ? readingShields : null;
         const hasWritingParts = readingData.parts.some(p => p.type === 'picture-story-write' || p.type === 'free-writing');
+        const readGrade = authenticGrading && !quizOnly && totalQuestions > 0 ? ketAuthenticGrade({ readCorrect: totalCorrect, readTotal: totalQuestions }) : null;
         const resultHtml = buildResultCard({
+            ketGrade: readGrade,
             testTitle: readingData.title,
             skillLabel: readingData.skillLabel || 'Reading',
             partScores,
@@ -5700,7 +5720,7 @@ function doSubmitReading() {
             writingBtnId: hasWritingParts ? 'btn-writing-reading' : null
         });
 
-        readingCanReview = isTeacherMode || pct >= 80;
+        readingCanReview = isTeacherMode || (readGrade ? readGrade.review === 'full' : pct >= 80);
         let readingReviewClicked = false;
         Swal.fire({
             title: 'Nộp bài thành công!',
@@ -6031,6 +6051,7 @@ function setupExamAudioRestriction(audioEl, partIdx) {
 
 function openFullTest(lisData, readData, title) {
     toggleAntiCopy(true);
+    authenticGrading = !!window.ketAuthenticPending && currentMaterialId === 'a2-key';
     ftListeningData = lisData;
     ftReadingData = readData;
     ftActiveSkill = 'listening';
@@ -6482,19 +6503,64 @@ const KET_LISTENING_SCALE = [
     { raw: 11, scale: 100, grade: null, level: 'A1' }
 ];
 
-function getKetCefrResult(rawScore, scaleTable) {
-    const entry = scaleTable.find(e => rawScore >= e.raw);
-    if (!entry) return { scale: rawScore < 1 ? 50 : Math.round(55 + (rawScore - 1) * 4), grade: null, level: null, label: 'Không đạt', color: '#ef4444', bgColor: '#fef2f2', borderColor: '#fecaca', icon: 'fa-circle-xmark' };
-    const gradeColors = {
-        'Grade A': { color: '#15803d', bgColor: '#f0fdf4', borderColor: '#bbf7d0', icon: 'fa-trophy' },
-        'Grade B': { color: '#2563eb', bgColor: '#eff6ff', borderColor: '#bfdbfe', icon: 'fa-medal' },
-        'Grade C': { color: '#7c3aed', bgColor: '#faf5ff', borderColor: '#ddd6fe', icon: 'fa-award' }
-    };
-    if (entry.grade) {
-        const gc = gradeColors[entry.grade];
-        return { scale: entry.scale, grade: entry.grade, level: entry.level, label: `${entry.grade} (Level ${entry.level})`, ...gc };
+// Cambridge A2 Key scale score from the raw score — formulas of the teacher's Excel
+// "A2_Key_Reading_Listening_Quy_doi.xlsx" (Reading /30, Listening /25). Below 7 (Reading) / 6 (Listening): "Dưới 82".
+function ketScaleScore(skill, raw) {
+    if (skill === 'reading') {
+        if (raw < 7) return null;
+        return Math.round(raw >= 28 ? 140 + (raw - 28) * 5 : raw >= 20 ? 120 + (raw - 20) * 20 / 8 : raw >= 13 ? 100 + (raw - 13) * 20 / 7 : 82 + (raw - 7) * 3);
     }
-    return { scale: entry.scale, grade: null, level: entry.level, label: `Level ${entry.level}`, color: '#d97706', bgColor: '#fffbeb', borderColor: '#fde68a', icon: 'fa-certificate' };
+    if (raw < 6) return null;
+    return Math.round(raw >= 23 ? 140 + (raw - 23) * 5 : raw >= 17 ? 120 + (raw - 17) * 20 / 6 : raw >= 11 ? 100 + (raw - 11) * 20 / 6 : 82 + (raw - 6) * 18 / 5);
+}
+// Grade from a scale score: A 140+ (B1), B 133–139, C 120–132 (A2), Level A1 100–119, below 100 no level
+function ketGradeOf(scale) {
+    if (scale != null && scale >= 140) return { grade: 'Grade A', letter: 'A', level: 'B1', label: 'Grade A (Level B1)', color: '#15803d', bgColor: '#f0fdf4', borderColor: '#bbf7d0', icon: 'fa-trophy' };
+    if (scale != null && scale >= 133) return { grade: 'Grade B', letter: 'B', level: 'A2', label: 'Grade B (Level A2)', color: '#2563eb', bgColor: '#eff6ff', borderColor: '#bfdbfe', icon: 'fa-medal' };
+    if (scale != null && scale >= 120) return { grade: 'Grade C', letter: 'C', level: 'A2', label: 'Grade C (Level A2)', color: '#7c3aed', bgColor: '#faf5ff', borderColor: '#ddd6fe', icon: 'fa-award' };
+    if (scale != null && scale >= 100) return { grade: null, letter: 'A1', level: 'A1', label: 'Level A1', color: '#d97706', bgColor: '#fffbeb', borderColor: '#fde68a', icon: 'fa-certificate' };
+    return { grade: null, letter: '—', level: null, label: 'Chưa đạt A1', color: '#ef4444', bgColor: '#fef2f2', borderColor: '#fecaca', icon: 'fa-circle-xmark' };
+}
+function getKetCefrResult(rawScore, scaleTable) {
+    const skill = scaleTable === KET_READING_SCALE ? 'reading' : 'listening';
+    const scale = ketScaleScore(skill, rawScore);
+    return { scale: scale == null ? 'Dưới 82' : scale, scaleNum: scale, ...ketGradeOf(scale) };
+}
+// KET Authentic Tests: grade of this attempt. A selection with fewer Parts than the full paper is
+// scaled to the full paper (Reading /30, Listening /25) before the Excel conversion.
+function ketAuthenticGrade({ lisCorrect = 0, lisTotal = 0, readCorrect = 0, readTotal = 0 }) {
+    const rawOf = (c, t, full) => t <= 0 ? null : (t === full ? c : Math.round(c / t * full));
+    const lisRaw = rawOf(lisCorrect, lisTotal, 25), readRaw = rawOf(readCorrect, readTotal, 30);
+    const lisScale = lisRaw == null ? undefined : ketScaleScore('listening', lisRaw);
+    const readScale = readRaw == null ? undefined : ketScaleScore('reading', readRaw);
+    const used = [lisScale, readScale].filter(v => v !== undefined).map(v => v == null ? 81 : v);
+    const overall = used.length ? Math.round(used.reduce((a, b) => a + b, 0) / used.length) : null;
+    const g = ketGradeOf(overall);
+    // Grade B or higher: answers + audio script; Grade C: own answers only; lower: no review
+    const review = g.letter === 'A' || g.letter === 'B' ? 'full' : g.letter === 'C' ? 'own' : 'none';
+    const partial = (lisTotal > 0 && lisTotal !== 25) || (readTotal > 0 && readTotal !== 30);
+    return { ...g, scale: overall == null || overall < 82 ? 'Dưới 82' : overall, lisRaw, readRaw, lisScale, readScale, review, partial };
+}
+// Big grade banner for the result popup
+function buildKetGradeBanner(g) {
+    const sub = [g.readRaw != null ? `Reading ${g.readRaw}/30` : '', g.lisRaw != null ? `Listening ${g.lisRaw}/25` : ''].filter(Boolean).join(' · ');
+    return `<div class="ket-grade-banner" style="margin:6px auto 10px;max-width:640px;padding:12px 18px;background:${g.bgColor};border:3px solid ${g.borderColor};border-radius:20px;text-align:center">
+        <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap">
+            <div style="font-size:64px;line-height:1;font-weight:900;color:${g.color}"><i class="fa-solid ${g.icon}" style="font-size:40px;margin-right:10px"></i>${g.grade ? g.grade.toUpperCase() : g.label.toUpperCase()}</div>
+            <div style="text-align:left">
+                <div style="font-size:22px;font-weight:800;color:${g.color}">${g.grade ? 'Level ' + g.level : 'Chưa đạt Grade C'}</div>
+                <div style="font-size:20px;color:#475569">Cambridge Scale: <b style="color:${g.color}">${g.scale}</b></div>
+            </div>
+        </div>
+        ${sub ? `<div style="font-size:20px;color:#64748b;margin-top:6px">${sub}${g.partial ? ' (quy đổi theo tỉ lệ bài đầy đủ)' : ''}</div>` : ''}
+    </div>`;
+}
+// Message + button label for the review rule of KET Authentic Tests
+function ketReviewNote(review) {
+    if (isTeacherMode) return '';
+    if (review === 'none') return `<div style="text-align:center;margin-top:10px;padding:10px 16px;background:#fef2f2;border:1px solid #fecaca;border-radius:12px;color:#dc2626;font-size:20px;font-weight:600"><i class="fa-solid fa-lock" style="margin-right:6px"></i>Cần đạt Grade C trở lên để xem lại bài làm</div>`;
+    if (review === 'own') return `<div style="text-align:center;margin-top:10px;padding:10px 16px;background:#faf5ff;border:1px solid #ddd6fe;border-radius:12px;color:#6d28d9;font-size:20px;font-weight:600"><i class="fa-solid fa-eye" style="margin-right:6px"></i>Grade C: chỉ xem lại bài làm của em. Đạt Grade B trở lên để xem đáp án và audio script.</div>`;
+    return '';
 }
 
 function buildCefrBadge(cefrResult, compact) {
@@ -6590,12 +6656,21 @@ function doSubmitFullTest() {
     const grandMax = lisMax + readMax;
     const grandPct = Math.round((grandTotal / grandMax) * 100);
 
+    const ftGradeForSheet = authenticGrading ? ketAuthenticGrade({ lisCorrect: lisScore, lisTotal: lisMax, readCorrect: readScore, readTotal: readMax }) : null;
     sendResultToSlides({
         skill: 'Full Test', score: grandTotal, total: grandMax,
         listeningCorrect: lisScore, listeningTotal: lisMax,
         readingCorrect: readScore, readingTotal: readMax,
-        durationSeconds: elapsed, testTitle: ftReadingData.title.replace(/ - .*/, '')
+        durationSeconds: elapsed, testTitle: ftReadingData.title.replace(/ - .*/, ''),
+        lisParts: lisPartScores, readParts: readPartScores,
+        grade: ftGradeForSheet ? ftGradeForSheet.label : '', scaleScore: ftGradeForSheet ? ftGradeForSheet.scale : '',
+        lisGrade: ftGradeForSheet && lisMax > 0 ? ketAuthenticGrade({ lisCorrect: lisScore, lisTotal: lisMax }) : null,
+        readGrade: ftGradeForSheet && readMax > 0 ? ketAuthenticGrade({ readCorrect: readScore, readTotal: readMax }) : null
     });
+    if (ftReadingData.parts.some(p => p.type === 'picture-story-write' || p.type === 'free-writing')) {
+        sendWritingToSheet(ftReadingData.title.replace(/ - .*/, ''), ftReadingData.parts, readingAnswers, timeStr);
+        sendSpeakingToSheet(ftReadingData.title.replace(/ - .*/, ''), ftReadingData.parts, readingAnswers, timeStr);
+    }
 
     const listeningShieldsCount = shieldThresholds[currentMaterialId] ? getShields(currentMaterialId, 'listening', lisScore) : null;
     const readingShieldsCount = shieldThresholds[currentMaterialId] ? getShields(currentMaterialId, 'reading', readScore) : null;
@@ -6613,10 +6688,13 @@ function doSubmitFullTest() {
     const offset = circumference - (ringPct / 100) * circumference;
 
     const isKet = currentMaterialId === 'a2-key';
-    const ketLisCefr = isKet ? getKetCefrResult(lisScore, KET_LISTENING_SCALE) : null;
-    const ketReadCefr = isKet ? getKetCefrResult(readScore, KET_READING_SCALE) : null;
-    const ketOverallCefr = isKet ? getKetOverallCefr(ketLisCefr.scale, ketReadCefr.scale) : null;
-    const cefrBadgeHtml = isKet ? buildCefrBadge(ketOverallCefr) : '';
+    // KET Authentic Tests: grade from the Excel conversion (a partial selection is scaled to the full paper)
+    const ftGrade = authenticGrading ? ketAuthenticGrade({ lisCorrect: lisScore, lisTotal: lisMax, readCorrect: readScore, readTotal: readMax }) : null;
+    const ketLisCefr = isKet ? getKetCefrResult(ftGrade && ftGrade.lisRaw != null ? ftGrade.lisRaw : lisScore, KET_LISTENING_SCALE) : null;
+    const ketReadCefr = isKet ? getKetCefrResult(ftGrade && ftGrade.readRaw != null ? ftGrade.readRaw : readScore, KET_READING_SCALE) : null;
+    const ketOverallCefr = isKet ? getKetOverallCefr(ketLisCefr.scaleNum == null ? 81 : ketLisCefr.scaleNum, ketReadCefr.scaleNum == null ? 81 : ketReadCefr.scaleNum) : null;
+    const cefrBadgeHtml = isKet && !ftGrade ? buildCefrBadge(ketOverallCefr) : '';
+    const ftLocked = ftGrade ? (!isTeacherMode && ftGrade.review === 'none') : (!isTeacherMode && grandPct < 80);
     const lisCefrHtml = isKet ? buildCefrBadge(ketLisCefr, true) : '';
     const readCefrHtml = isKet ? buildCefrBadge(ketReadCefr, true) : '';
 
@@ -6652,6 +6730,7 @@ function doSubmitFullTest() {
                 <i class="fa-solid fa-clock" style="margin-right:4px"></i>${timeStr}
             </div>
         </div>
+        ${ftGrade ? buildKetGradeBanner(ftGrade) : ''}
         <div class="rc-body" style="display:flex;gap:16px;align-items:flex-start;margin:8px 0">
             <div class="rc-ring-col" style="flex:0 0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 8px">
                 <svg width="140" height="140" viewBox="0 0 130 130" style="display:inline-block">
@@ -6688,15 +6767,16 @@ function doSubmitFullTest() {
                 </div>
             </div>
         </div>
-        ${(!isTeacherMode && grandPct < 80) ? `<div style="text-align:center;margin-top:8px;padding:10px 16px;background:#fef2f2;border:1px solid #fecaca;border-radius:12px;color:#dc2626;font-size:20px;font-weight:600"><i class="fa-solid fa-lock" style="margin-right:6px"></i>Đạt từ 80% trở lên để xem đáp án</div>` : ''}
+        ${ftGrade ? ketReviewNote(ftGrade.review) : ''}
+        ${(!ftGrade && !isTeacherMode && grandPct < 80) ? `<div style="text-align:center;margin-top:8px;padding:10px 16px;background:#fef2f2;border:1px solid #fecaca;border-radius:12px;color:#dc2626;font-size:20px;font-weight:600"><i class="fa-solid fa-lock" style="margin-right:6px"></i>Đạt từ 80% trở lên để xem đáp án</div>` : ''}
         <div class="rc-buttons" style="display:flex;gap:12px;justify-content:center;margin-top:12px;flex-wrap:wrap">
-            <button id="btn-review-fulltest" ${(!isTeacherMode && grandPct < 80) ? 'disabled' : ''} style="padding:12px 24px;background:${(!isTeacherMode && grandPct < 80) ? '#94a3b8' : `linear-gradient(135deg,${matColor},${matColor}cc)`};color:white;border:none;border-radius:14px;font-weight:700;cursor:${(!isTeacherMode && grandPct < 80) ? 'not-allowed' : 'pointer'};font-size:20px;box-shadow:0 4px 12px ${(!isTeacherMode && grandPct < 80) ? 'rgba(0,0,0,0.1)' : `${matColor}40`};opacity:${(!isTeacherMode && grandPct < 80) ? '0.6' : '1'}"><i class="fa-solid fa-${(!isTeacherMode && grandPct < 80) ? 'lock' : 'eye'}" style="margin-right:8px"></i>Xem lại bài làm</button>
+            <button id="btn-review-fulltest" ${ftLocked ? 'disabled' : ''} style="padding:12px 24px;background:${ftLocked ? '#94a3b8' : `linear-gradient(135deg,${matColor},${matColor}cc)`};color:white;border:none;border-radius:14px;font-weight:700;cursor:${ftLocked ? 'not-allowed' : 'pointer'};font-size:20px;box-shadow:0 4px 12px ${ftLocked ? 'rgba(0,0,0,0.1)' : `${matColor}40`};opacity:${ftLocked ? '0.6' : '1'}"><i class="fa-solid fa-${ftLocked ? 'lock' : 'eye'}" style="margin-right:8px"></i>${ftGrade && ftGrade.review === 'full' ? 'Xem lại bài làm & đáp án' : 'Xem lại bài làm'}</button>
             <button id="btn-save-fulltest" style="padding:12px 24px;background:linear-gradient(135deg,#6366f1,#818cf8);color:white;border:none;border-radius:14px;font-weight:700;cursor:pointer;font-size:20px;box-shadow:0 4px 12px rgba(99,102,241,0.3)"><i class="fa-solid fa-download" style="margin-right:8px"></i>Lưu kết quả</button>
             ${ftReadingData.parts.some(p => p.type === 'picture-story-write' || p.type === 'free-writing') ? `<button id="btn-writing-fulltest" style="padding:12px 24px;background:linear-gradient(135deg,#f59e0b,#f97316);color:white;border:none;border-radius:14px;font-weight:700;cursor:pointer;font-size:20px;box-shadow:0 4px 12px rgba(245,158,11,0.3)"><i class="fa-solid fa-file-word" style="margin-right:8px"></i>Tải bài viết</button>` : ''}
         </div>
     </div>`;
 
-    ftCanReview = isTeacherMode || grandPct >= 80;
+    ftCanReview = isTeacherMode || (ftGrade ? ftGrade.review === 'full' : grandPct >= 80);
     listeningCanReview = ftCanReview;
     readingCanReview = ftCanReview;
     let reviewClicked = false;

@@ -1,66 +1,83 @@
 // =====================================================================
-// LEARNING WITH LONG – KẾT QUẢ BÀI TẬP ONLINE
-//   Sheet 1 (tab thứ nhất, gid=0): kết quả MOET
-//                                  (+ MOVERS/FLYERS/KET như code cũ, nếu có gửi tới đây)
-//   Sheet 2 (tab thứ hai)          : kết quả KET – Listening Dictation
-//   Sheet 3 (tab thứ ba)           : kết quả KET – Vocabulary for Reading
-//   Sheet 4 (tab thứ tư)           : kết quả KET – Vocabulary for Listening
-//   Sheet 5 (tab thứ năm)          : kết quả module VOCABULARY (Quiz, Matching, Anagram,
-//                                    Type the Answer, True/False – mọi cấp độ)
-//   Sheet 4 và 5 được tìm theo TÊN tab ("KET-VOCAB FOR LISTENING", "VOCABULARY") và tự xếp
-//   đúng thứ tự 4 → 5; tab nào chưa có sẽ tự được tạo. Dữ liệu cũ không bị di chuyển.
+// LEARNING WITH LONG – KẾT QUẢ BÀI TẬP ONLINE  (v6, 2027-01-01)
+//   Sheet 1 "READING"                 : mọi bài Reading trong app (Movers, Flyers, KET, Compact,
+//                                       Authentic Tests…) – kể cả phần Reading của Full Test
+//   Sheet 2 "LISTENING"               : mọi bài Listening – kể cả phần Listening của Full Test
+//   Sheet 3 "WRITING"                 : mọi bài Writing (mỗi Part một dòng, có bài viết + số từ)
+//   Sheet 4 "SPEAKING"                : mọi bài Speaking (mỗi Part một dòng, câu hỏi + câu trả lời)
+//   Sheet 5 "KET-VOCAB FOR READING"
+//   Sheet 6 "KET-VOCAB FOR LISTENING"
+//   Sheet 7 "KET-LISTENING DICTATION"
+//   Sheet 8 "MOET"
+//   Sheet 9 "VOCABULARY"              : module Vocabulary (Quiz, Matching, Anagram, …) – giữ như cũ
+// Các tab được tìm theo TÊN; tab nào chưa có sẽ tự được tạo và xếp đúng thứ tự 1 → 9.
+// Tab cũ (Sheet 1 cũ chứa MOET + Reading/Listening trước đây) KHÔNG bị xoá hay sửa: nó chỉ
+// được dời ra sau 9 tab mới.
+// Mọi tab đều có các cột gian lận như cũ.
 //
-// Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script,
-// bấm Lưu, rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
-// → Phiên bản: "Phiên bản mới" → Triển khai.
-// Làm như vậy thì đường link /exec GIỮ NGUYÊN, không phải sửa app.
+// Cách dùng: dán TOÀN BỘ file này thay cho code cũ trong Apps Script, bấm Lưu,
+// rồi Triển khai → Quản lý các bản triển khai → (bút chì) Chỉnh sửa
+// → Phiên bản: "Phiên bản mới" → Triển khai.  Link /exec GIỮ NGUYÊN, không phải sửa app.
+// Sau đó mở link /exec một lần trên trình duyệt: script tạo và xếp đủ 9 tab.
 // =====================================================================
 
-// ID file Google Sheets (đoạn giữa /d/ và /edit trong đường link của Sheets).
-// Đây là file mà code cũ đang ghi vào. Để trống '' nếu muốn dùng file chứa script.
 const SPREADSHEET_ID = '1w4Wn6B9SPEVziTepnkNaXFkc9QQ25rAnmKy2l31k1jc';
-
 const TIME_ZONE = 'Asia/Ho_Chi_Minh';
-const SCRIPT_VERSION = 'online-exercises-v5-listening-sheet4-vocabulary-sheet5-2026-12-29';
+const SCRIPT_VERSION = 'online-exercises-v6-8-sheets-2027-01-01';
 
-// Tiêu đề mặc định – chỉ được ghi khi tab còn trống.
-// Nếu tab đã có tiêu đề, script đọc tiêu đề có sẵn và điền đúng cột theo tên,
-// nên các dòng cũ không bị lệch.
-const MOET_HEADERS = [
-  'STT', 'TÊN BÀI THI', 'TÊN HỌC SINH', 'LỚP', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
-  'ĐIỂM (THANG 10)', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+const READING_HEADERS = [
+  'STT', 'KỲ THI', 'TÊN BÀI', 'LOẠI BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
+  'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU', 'TỈ LỆ ĐÚNG', 'CAMBRIDGE SCALE', 'GRADE',
+  'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
 ];
-const GAP_HEADERS = [
-  'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
-  'TỈ LỆ ĐÚNG', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+const LISTENING_HEADERS = READING_HEADERS;
+const WRITING_HEADERS = [
+  'STT', 'KỲ THI', 'TÊN BÀI', 'PHẦN', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
+  'SỐ TỪ', 'SỐ TỪ TỐI THIỂU', 'ĐỦ SỐ TỪ', 'BÀI VIẾT', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
-// Điểm từng phần: mỗi phần một cột, tên cột = tên phần (vd. "I. Choose the best answer", "Q6-10").
-// Cột của phần nào chưa có sẽ tự được thêm vào cuối bảng. Ô ghi số câu đúng/tổng số câu, vd. 7/10.
-const GAP_SHEET_NAME = 'KET-LISTENING DICTATION';
+const SPEAKING_HEADERS = [
+  'STT', 'KỲ THI', 'TÊN BÀI', 'PHẦN', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH',
+  'SỐ CÂU ĐÃ TRẢ LỜI', 'CÂU HỎI VÀ CÂU TRẢ LỜI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+];
 const VOCAB_HEADERS = [
   'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
   'TỈ LỆ ĐÚNG', 'KẾT QUẢ', 'SỐ LẦN NỐI SAI (BÀI 1)', 'SỐ LẦN BỊ KHOÁ VÌ CHỌN BỪA',
   'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
-const VOCAB_SHEET_NAME = 'KET-VOCAB FOR READING';
-const GAMES_HEADERS = [
-  'STT', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'CẤP ĐỘ', 'CHỦ ĐỀ', 'DẠNG BÀI',
-  'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU', 'SỐ CÂU SAI', 'SỐ CÂU CHƯA LÀM', 'TỈ LỆ ĐÚNG', 'KẾT QUẢ',
-  'TRẠNG THÁI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
-];
-const GAMES_SHEET_NAME = 'VOCABULARY';
 const LISTEN_HEADERS = [
   'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
   'TỈ LỆ ĐÚNG', 'KẾT QUẢ', 'SỐ LẦN NỐI SAI (BÀI 1 + BÀI 6)', 'SỐ LẦN BỊ KHOÁ VÌ CHỌN BỪA',
   'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
 ];
-const LISTEN_SHEET_NAME = 'KET-VOCAB FOR LISTENING';
-
-// Cột gian lận (thêm vào cả 2 tab; tab cũ chưa có thì tự thêm vào cuối).
-// App đếm cả những thao tác đã bị chặn (copy, dán, chuột phải, chụp màn hình, mở công cụ dev).
+const GAP_HEADERS = [
+  'STT', 'TÊN BÀI', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
+  'TỈ LỆ ĐÚNG', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+];
+const MOET_HEADERS = [
+  'STT', 'TÊN BÀI THI', 'TÊN HỌC SINH', 'LỚP', 'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU',
+  'ĐIỂM (THANG 10)', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI', 'GHI CHÚ'
+];
+const GAMES_HEADERS = [
+  'STT', 'TÊN HỌC SINH', 'LỚP', 'MÃ HỌC SINH', 'CẤP ĐỘ', 'CHỦ ĐỀ', 'DẠNG BÀI',
+  'SỐ CÂU ĐÚNG/ TỔNG SỐ CÂU', 'SỐ CÂU SAI', 'SỐ CÂU CHƯA LÀM', 'TỈ LỆ ĐÚNG', 'KẾT QUẢ',
+  'TRẠNG THÁI', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
+];
 const CHEAT_HEADERS = [
   'SỐ LẦN CHUYỂN TAB/ THOÁT APP', 'SỐ LẦN COPY', 'SỐ LẦN DÁN', 'SỐ LẦN CHUỘT PHẢI',
   'SỐ LẦN CHỤP MÀN HÌNH', 'SỐ LẦN MỞ CÔNG CỤ DEV', 'TỰ ĐỘNG NỘP', 'ĐÁNH GIÁ GIAN LẬN'
+];
+
+// Thứ tự tab. "old" = tên cũ của tab đó (được đổi sang tên mới, giữ nguyên dữ liệu).
+const TABS = [
+  { key: 'READING', name: 'READING', headers: READING_HEADERS },
+  { key: 'LISTENING', name: 'LISTENING', headers: LISTENING_HEADERS },
+  { key: 'WRITING', name: 'WRITING', headers: WRITING_HEADERS },
+  { key: 'SPEAKING', name: 'SPEAKING', headers: SPEAKING_HEADERS },
+  { key: 'VOCAB_READING', name: 'KET-VOCAB FOR READING', headers: VOCAB_HEADERS },
+  { key: 'VOCAB_LISTENING', name: 'KET-VOCAB FOR LISTENING', headers: LISTEN_HEADERS },
+  { key: 'GAP_FILLING', name: 'KET-LISTENING DICTATION', headers: GAP_HEADERS, old: /gap\s*-?\s*filling/i },
+  { key: 'MOET', name: 'MOET', headers: MOET_HEADERS },
+  { key: 'VOCABULARY', name: 'VOCABULARY', headers: GAMES_HEADERS }
 ];
 
 // ---------------------------------------------------------------------
@@ -69,79 +86,50 @@ function json_(value) {
   return ContentService.createTextOutput(JSON.stringify(value))
     .setMimeType(ContentService.MimeType.JSON);
 }
-
 function spreadsheet_() {
-  const ss = SPREADSHEET_ID ? SpreadsheetApp.openById(SPREADSHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
-  if (!ss) throw new Error('Không mở được file Sheets. Hãy điền SPREADSHEET_ID ở đầu file.');
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  if (!ss) throw new Error('Không mở được file Sheets. Hãy kiểm tra SPREADSHEET_ID.');
   return ss;
 }
 
-// Sheet 1 = tab gid=0 (tab code cũ vẫn ghi), Sheet 2 = tab kế tiếp (tự tạo nếu chưa có).
-function moetSheet_() {
+// Tìm tab theo tên (hoặc tên cũ); chưa có thì tạo. Khi có tab mới, xếp lại cả 9 tab.
+function tab_(key) {
   const ss = spreadsheet_();
-  return ss.getSheetById(0) || ss.getSheets()[0];
+  const def = TABS.filter(t => t.key === key)[0];
+  let sh = findTab_(ss, def);
+  if (!sh) { sh = ss.insertSheet(def.name, Math.min(TABS.indexOf(def), ss.getSheets().length)); arrangeTabs_(); }
+  return sh;
 }
-function gapSheet_() {
-  const ss = spreadsheet_();
-  const first = moetSheet_();
-  const other = ss.getSheets().filter(sh => sh.getSheetId() !== first.getSheetId());
-  if (other.length) {
-    // "Gap Filling" is now called "Listening Dictation": rename an old tab name once.
-    const sh = other[0], nm = sh.getName();
-    if (/gap\s*-?\s*filling/i.test(nm)) sh.setName(nm.replace(/gap\s*-?\s*filling/i, 'LISTENING DICTATION'));
-    return sh;
-  }
-  return ss.insertSheet(GAP_SHEET_NAME, 1);
-}
-// Sheet 3 = the tab after Sheet 2 (created if missing).
-function vocabSheet_() {
-  const ss = spreadsheet_();
-  const first = moetSheet_(), second = gapSheet_();
-  const other = ss.getSheets().filter(sh => sh.getSheetId() !== first.getSheetId() && sh.getSheetId() !== second.getSheetId());
-  if (other.length) return other[0];
-  return ss.insertSheet(VOCAB_SHEET_NAME, 2);
-}
-
-// Sheet 4 = Vocabulary for Listening, Sheet 5 = VOCABULARY (module Vocabulary).
-// Found by tab name (or by their header row if a tab was renamed), then kept in that order.
-function findTab_(name, headerMark) {
-  const ss = spreadsheet_();
+function findTab_(ss, def) {
   const sheets = ss.getSheets();
-  const byName = sheets.find(sh => normHeader_(sh.getName()) === normHeader_(name));
-  if (byName) return byName;
-  return sheets.slice(3).find(sh => {
-    const width = Math.max(sh.getLastColumn(), 1);
-    const row = sh.getRange(1, 1, 1, width).getValues()[0].map(normHeader_);
-    return headerMark.every(h => row.indexOf(h) >= 0);
-  }) || null;
-}
-function placeTab_(sheet, position) {   // position: 1-based tab number
-  const ss = spreadsheet_();
-  const idx = ss.getSheets().map(sh => sh.getSheetId()).indexOf(sheet.getSheetId());
-  if (idx !== position - 1 && ss.getSheets().length >= position) {
-    ss.setActiveSheet(sheet);
-    ss.moveActiveSheet(position);
+  let sh = sheets.filter(s => normHeader_(s.getName()) === normHeader_(def.name))[0];
+  if (!sh && def.old) {
+    sh = sheets.filter(s => def.old.test(s.getName()))[0];
+    if (sh) sh.setName(def.name);
   }
-  return sheet;
+  return sh || null;
 }
-function listenSheet_() {
-  vocabSheet_();   // make sure Sheets 1-3 exist first
-  let sh = findTab_(LISTEN_SHEET_NAME, ['SỐ LẦN NỐI SAI (BÀI 1 + BÀI 6)']);
-  if (!sh) sh = spreadsheet_().insertSheet(LISTEN_SHEET_NAME, 3);
-  return placeTab_(sh, 4);
-}
-function gamesSheet_() {
-  const listen = listenSheet_();
-  let sh = findTab_(GAMES_SHEET_NAME, ['CẤP ĐỘ', 'CHỦ ĐỀ', 'DẠNG BÀI']);
-  if (!sh || sh.getSheetId() === listen.getSheetId()) sh = spreadsheet_().insertSheet(GAMES_SHEET_NAME, 4);
-  return placeTab_(sh, 5);
+// Tạo tab còn thiếu và xếp 9 tab về đúng vị trí 1 → 9 (tab khác nằm sau).
+function arrangeTabs_() {
+  const ss = spreadsheet_();
+  TABS.forEach((def, i) => {
+    let sh = findTab_(ss, def);
+    if (!sh) sh = ss.insertSheet(def.name, Math.min(i, ss.getSheets().length));
+    headersOf_(sh, def.headers);
+  });
+  TABS.forEach((def, i) => {
+    const sh = findTab_(ss, def);
+    const idx = ss.getSheets().map(s => s.getSheetId()).indexOf(sh.getSheetId());
+    if (idx !== i) { ss.setActiveSheet(sh); ss.moveActiveSheet(i + 1); }
+  });
 }
 
-// Mở link /exec trên trình duyệt để kiểm tra (không ghi dữ liệu).
+// Mở link /exec trên trình duyệt để kiểm tra (tạo + xếp tab, không ghi dòng nào).
 function doGet() {
   try {
-    const m = moetSheet_(), g = gapSheet_(), v = vocabSheet_(), l = listenSheet_(), w = gamesSheet_();
-    return json_({ ok: true, version: SCRIPT_VERSION, sheet1: m.getName(), sheet2: g.getName(), sheet3: v.getName(), sheet4: l.getName(), sheet5: w.getName() });
+    arrangeTabs_();
+    const names = spreadsheet_().getSheets().map(s => s.getName());
+    return json_({ ok: true, version: SCRIPT_VERSION, tabs: names });
   } catch (error) {
     return json_({ ok: false, version: SCRIPT_VERSION, error: String(error.message || error) });
   }
@@ -150,15 +138,24 @@ function doGet() {
 function doPost(e) {
   try {
     const data = JSON.parse(e.postData.contents);
-    const category = String(data.category || '').trim().toUpperCase();
+    let category = String(data.category || '').trim().toUpperCase();
     const examName = String(data.examName || '').trim().toUpperCase();
+    // App cũ (chưa tải lại trang) gửi Movers/Flyers/KET không có category: chia theo kỹ năng
+    if (!category && ['STARTERS', 'MOVERS', 'FLYERS', 'KET'].indexOf(examName) >= 0) {
+      const skill = String(data.skill || '').trim().toUpperCase();
+      category = skill === 'FULL TEST' ? 'FULL_TEST' : skill === 'LISTENING' ? 'LISTENING' : 'READING';
+    }
     let stt;
-    if (category === 'GAP_FILLING') stt = addGapFilling_(data);
-    else if (category === 'VOCAB_READING') stt = addVocabReading_(data);
+    if (category === 'READING') stt = addSkill_(data, 'READING');
+    else if (category === 'LISTENING') stt = addSkill_(data, 'LISTENING');
+    else if (category === 'FULL_TEST') stt = addFullTest_(data);
+    else if (category === 'WRITING') stt = addWriting_(data);
+    else if (category === 'SPEAKING') stt = addSpeaking_(data);
+    else if (category === 'GAP_FILLING') stt = addGapFilling_(data);
+    else if (category === 'VOCAB_READING') stt = addVocabReading_(data, tab_('VOCAB_READING'), VOCAB_HEADERS, 'VOCABULARY FOR READING');
+    else if (category === 'VOCAB_LISTENING') stt = addVocabReading_(data, tab_('VOCAB_LISTENING'), LISTEN_HEADERS, 'VOCABULARY FOR LISTENING');
     else if (category === 'VOCABULARY') stt = addVocabGame_(data);
-    else if (category === 'VOCAB_LISTENING') stt = addVocabReading_(data, listenSheet_(), LISTEN_HEADERS, 'VOCABULARY FOR LISTENING');
     else if (examName === 'MOET') stt = addMoet_(data);
-    else if (['MOVERS', 'FLYERS', 'KET'].includes(examName)) stt = addLegacyResult_(data);
     else throw new Error('Không rõ loại bài: ' + (category || examName || '(trống)'));
     if (stt === null) return json_({ ok: true, ignored: true });
     return json_({ ok: true, stt: stt });
@@ -218,6 +215,18 @@ function headersOf_(sheet, defaults) {
 function pick_(header, f) {
   const h = header;
   const c = f.cheat;
+  // v6 columns (checked first: "LOẠI BÀI", "BÀI VIẾT", "SỐ CÂU ĐÃ TRẢ LỜI" would match the general rules)
+  if (h === 'KỲ THI') return f.exam || '';
+  if (h === 'LOẠI BÀI') return f.kind || '';
+  if (h === 'GRADE') return f.grade || '';
+  if (h === 'CAMBRIDGE SCALE') return f.scale != null ? f.scale : '';
+  if (h === 'PHẦN') return f.part || '';
+  if (h === 'SỐ TỪ') return f.words != null ? f.words : '';
+  if (h === 'SỐ TỪ TỐI THIỂU') return f.minWords != null ? f.minWords : '';
+  if (h === 'ĐỦ SỐ TỪ') return f.enough || '';
+  if (h === 'BÀI VIẾT') return f.text || '';
+  if (h === 'SỐ CÂU ĐÃ TRẢ LỜI') return f.answeredText || '';
+  if (h === 'CÂU HỎI VÀ CÂU TRẢ LỜI') return f.qa || '';
   // Sheet 4 (module Vocabulary) – checked first: "DẠNG BÀI", "SỐ CÂU SAI" would match the general rules below
   if (h === 'CẤP ĐỘ') return f.level || '';
   if (h === 'CHỦ ĐỀ') return f.topic || '';
@@ -367,6 +376,102 @@ function requireStudent_(data) {
   return { name: name, className: className };
 }
 
+
+// ------------------------- READING / LISTENING -------------------------
+// App gửi: category 'READING' | 'LISTENING', examName, kind (Reading / Listening / Trắc nghiệm),
+//          name, englishName, className, studentCode, testTitle, score, total,
+//          readParts / lisParts [{title, correct, total}], grade, scaleScore (KET Authentic Tests),
+//          durationSeconds, violationCount, autoSubmitted, cheat{...}
+function skillRow_(data, key, correct, total, parts, grade, scale, kind, note) {
+  const st = requireStudent_(data);
+  const englishName = String(data.englishName || '').trim();
+  const pct = Math.round(Number(correct) / Number(total) * 100);
+  return appendRow_(tab_(key), key === 'READING' ? READING_HEADERS : LISTENING_HEADERS, {
+    exam: String(data.examName || '').trim().toUpperCase(),
+    testTitle: String(data.testTitle || '').trim().slice(0, 160),
+    kind: kind,
+    skill: kind,
+    name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+    englishName: englishName,
+    className: st.className,
+    code: String(data.studentCode || '').trim(),
+    scoreText: scoreText_(correct, total),
+    percent: pct + '%',
+    grade: grade || '',
+    scale: scale != null ? scale : '',
+    duration: durationText_(data.durationSeconds),
+    submittedAt: now_(),
+    note: [note, noteText_(data)].filter(String).join(' · '),
+    cheat: cheat_(data)
+  }, parts);
+}
+function addSkill_(data, key) {
+  if ((data.eventType || 'result') !== 'result') return null;
+  const isRead = key === 'READING';
+  const correct = data.score != null ? data.score : (isRead ? data.readingCorrect : data.listeningCorrect);
+  const total = data.total != null ? data.total : (isRead ? data.readingTotal : data.listeningTotal);
+  if (!Number(total)) return null;   // chỉ có Writing/Speaking: không có câu chấm điểm
+  return skillRow_(data, key, correct, total, isRead ? data.readParts : data.lisParts,
+    data.grade, data.scaleScore, String(data.kind || (isRead ? 'Reading' : 'Listening')), data.authentic ? 'Authentic Tests' : '');
+}
+// Full Test: một dòng ở READING (phần Reading) và một dòng ở LISTENING (phần Listening)
+function addFullTest_(data) {
+  if ((data.eventType || 'result') !== 'result') return null;
+  const overall = data.grade ? 'Full Test: ' + data.grade + (data.scaleScore !== '' && data.scaleScore != null ? ' (' + data.scaleScore + ')' : '') : '';
+  const note = [data.authentic ? 'Authentic Tests' : '', overall, 'Tổng ' + scoreText_(data.score, data.total)].filter(String).join(' · ');
+  let stt = null;
+  const rg = data.readGrade || {}, lg = data.lisGrade || {};
+  if (Number(data.readingTotal) > 0) stt = skillRow_(data, 'READING', data.readingCorrect, data.readingTotal, data.readParts, rg.label, rg.scale, 'Full Test', note);
+  if (Number(data.listeningTotal) > 0) stt = skillRow_(data, 'LISTENING', data.listeningCorrect, data.listeningTotal, data.lisParts, lg.label, lg.scale, 'Full Test', note);
+  return stt;
+}
+
+// ----------------------------- WRITING -----------------------------
+// App gửi: category 'WRITING', examName, name, englishName, className, studentCode, testTitle,
+//          duration (chữ, vd. "12 phút 05 giây"), entries[{part, words, minWords, text}], cheat{...}
+function addWriting_(data) {
+  const st = requireStudent_(data);
+  const englishName = String(data.englishName || '').trim();
+  let stt = null;
+  (data.entries || []).forEach(en => {
+    const words = Number(en.words) || 0, min = Number(en.minWords) || 0;
+    stt = appendRow_(tab_('WRITING'), WRITING_HEADERS, {
+      exam: String(data.examName || '').trim().toUpperCase(),
+      testTitle: String(data.testTitle || '').trim().slice(0, 160),
+      part: String(en.part || '').slice(0, 60),
+      name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+      englishName: englishName, className: st.className, code: String(data.studentCode || '').trim(),
+      words: words, minWords: min || '', enough: min ? (words >= min ? 'ĐỦ' : 'CHƯA ĐỦ') : '',
+      text: String(en.text || '').slice(0, 45000) || '(chưa viết)',
+      duration: String(data.duration || ''), submittedAt: now_(),
+      cheat: cheat_(data)
+    }, null);
+  });
+  return stt;
+}
+
+// ----------------------------- SPEAKING -----------------------------
+// App gửi: category 'SPEAKING', …, entries[{part, answered, total, qa[{question, answer}]}]
+function addSpeaking_(data) {
+  const st = requireStudent_(data);
+  const englishName = String(data.englishName || '').trim();
+  let stt = null;
+  (data.entries || []).forEach(en => {
+    const qa = (en.qa || []).map((x, i) => (i + 1) + '. ' + String(x.question || '') + '\n→ ' + (String(x.answer || '').trim() || '(chưa trả lời)')).join('\n\n');
+    stt = appendRow_(tab_('SPEAKING'), SPEAKING_HEADERS, {
+      exam: String(data.examName || '').trim().toUpperCase(),
+      testTitle: String(data.testTitle || '').trim().slice(0, 160),
+      part: String(en.part || '').slice(0, 60),
+      name: englishName ? st.name + ' (' + englishName + ')' : st.name,
+      englishName: englishName, className: st.className, code: String(data.studentCode || '').trim(),
+      answeredText: "'" + (Number(en.answered) || 0) + '/' + (Number(en.total) || 0),
+      qa: qa.slice(0, 45000),
+      duration: String(data.duration || ''), submittedAt: now_(),
+      cheat: cheat_(data)
+    }, null);
+  });
+  return stt;
+}
 // ------------------------------- MOET --------------------------------
 // App gửi: name, className, examName 'MOET', skill, score, total,
 //          durationSeconds, testTitle, eventType, violationCount, autoSubmitted
@@ -378,7 +483,7 @@ function addMoet_(data) {
   if (!testTitle) throw new Error('Thiếu tên đề MOET.');
   const scoreText = scoreText_(data.score, data.total);
   const score10 = Math.round(Number(data.score) / Number(data.total) * 100) / 10;
-  return appendRow_(moetSheet_(), MOET_HEADERS, {
+  return appendRow_(tab_('MOET'), MOET_HEADERS, {
     testTitle: 'MOET - ' + testTitle,
     skill: 'KẾT QUẢ CUỐI',
     name: st.name,
@@ -404,7 +509,7 @@ function addGapFilling_(data) {
   const testTitle = String(data.testTitle || '').trim().slice(0, 120) || 'Listening Dictation';
   const scoreText = scoreText_(data.score, data.total);
   const englishName = String(data.englishName || '').trim();
-  return appendRow_(gapSheet_(), GAP_HEADERS, {
+  return appendRow_(tab_('GAP_FILLING'), GAP_HEADERS, {
     testTitle: testTitle,
     skill: 'LISTENING DICTATION',
     name: englishName ? st.name + ' (' + englishName + ')' : st.name,
@@ -433,7 +538,7 @@ function addVocabReading_(data, sheet, headers, skill) {
   const pct = Math.round(Number(data.score) / Number(data.total) * 100);
   const englishName = String(data.englishName || '').trim();
   const n = v => { const x = Number(v); return Number.isFinite(x) && x >= 0 ? Math.floor(x) : ''; };
-  return appendRow_(sheet || vocabSheet_(), headers || VOCAB_HEADERS, {
+  return appendRow_(sheet || tab_('VOCAB_READING'), headers || VOCAB_HEADERS, {
     testTitle: testTitle,
     skill: skill || 'VOCABULARY FOR READING',
     name: englishName ? st.name + ' (' + englishName + ')' : st.name,
@@ -468,7 +573,7 @@ function addVocabGame_(data) {
   const pct = Math.round(correct / total * 100);
   const englishName = String(data.englishName || '').trim();
   const auto = !!data.autoSubmitted;
-  return appendRow_(gamesSheet_(), GAMES_HEADERS, {
+  return appendRow_(tab_('VOCABULARY'), GAMES_HEADERS, {
     name: englishName ? st.name + ' (' + englishName + ')' : st.name,
     englishName: englishName,
     className: st.className,
@@ -489,95 +594,15 @@ function addVocabGame_(data) {
   }, null, false);
 }
 
-// Chạy hàm này một lần trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu vào Sheet 2.
-function testGapFilling() {
-  const r = addGapFilling_({
-    category: 'GAP_FILLING', name: 'Học sinh thử', englishName: 'Test', className: 'Lớp thử', studentCode: '0000',
-    testTitle: 'KFS - Test 1', score: 90, total: 94, durationSeconds: 754,
-    parts: [{ title: 'Q1', correct: 5, total: 5 }, { title: 'Q2', correct: 3, total: 4 }]
-  });
-  Logger.log('Đã ghi dòng STT ' + r);
+
+// Chạy các hàm dưới đây trong trình soạn thảo (nút ▶ Chạy) để thử ghi 1 dòng mẫu.
+function testArrangeTabs() { arrangeTabs_(); }
+function testReading() {
+  Logger.log(addSkill_({ category: 'READING', examName: 'KET', kind: 'Reading', name: 'Học sinh thử', englishName: 'Test', className: 'Lớp thử', studentCode: '0000',
+    testTitle: 'AUTHENTIC TESTS · Test 1 R1 + Test 1 R2', score: 9, total: 11, readParts: [{ title: 'Part 1', correct: 5, total: 6 }, { title: 'Part 2', correct: 4, total: 5 }],
+    grade: 'Grade B (Level A2)', scaleScore: 135, authentic: true, durationSeconds: 300, cheat: { tabSwitch: 0 } }, 'READING'));
 }
-
-// ---------------- MOVERS / FLYERS / KET (giữ nguyên như code cũ) ----------------
-// Phần này y hệt code cũ (bản results-sheets-moet-final-score-2026-12-11), ghi vào Sheet 1,
-// để các bài thi khác đang gửi tới link này vẫn được lưu như trước.
-
-const LEGACY_HEADERS = [
-  'STT', 'TÊN BÀI THI', 'KỸ NĂNG', 'TÊN HỌC SINH', 'LỚP',
-  'SỐ CÂU ĐÚNG LISTENING/ TỔNG SỐ CÂU', 'SỐ CÂU ĐÚNG READING/ TỔNG SỐ CÂU',
-  'TỔNG ĐIỂM', 'THỜI GIAN LÀM BÀI', 'NGÀY GIỜ LÀM BÀI'
-];
-
-function legacyScoreText_(correct, total, required) {
-  if (correct === null || correct === undefined || total === null || total === undefined) {
-    if (required) throw new Error('Thiếu điểm của một kỹ năng.');
-    return '';
-  }
-  return scoreText_(correct, total);
-}
-
-function legacyEnsureHeaders_(sheet) {
-  const missing = LEGACY_HEADERS.length - sheet.getMaxColumns();
-  if (missing > 0) sheet.insertColumnsAfter(sheet.getMaxColumns(), missing);
-  const existing = sheet.getRange(1, 1, 1, LEGACY_HEADERS.length).getValues()[0];
-  const isBlank = existing.every(v => v === '');
-  const isHeader = String(existing[0]).trim().toUpperCase() === 'STT';
-  if (!isBlank && !isHeader) sheet.insertRowBefore(1);
-  if (isBlank) {
-    sheet.getRange(1, 1, 1, LEGACY_HEADERS.length).setValues([LEGACY_HEADERS]).setFontWeight('bold');
-    sheet.setFrozenRows(1);
-  }
-}
-
-function addLegacyResult_(data) {
-  const examName = String(data.examName || '').trim().toUpperCase();
-  const skill = String(data.skill || '').trim().toUpperCase();
-  const studentName = String(data.name || '').trim();
-  const className = String(data.className || '').trim();
-  const seconds = Number(data.durationSeconds);
-  const eventType = data.eventType || 'result';
-  const violationCount = Number(data.violationCount || 0);
-  if (!studentName || !className ||
-      !['LISTENING', 'READING', 'FULL TEST', 'QUIZ'].includes(skill) ||
-      !['result', 'violation'].includes(eventType) ||
-      !Number.isFinite(seconds) || seconds < 0 ||
-      !Number.isInteger(violationCount) || violationCount < 0 ||
-      (eventType === 'violation' && violationCount === 0)) {
-    throw new Error('Thiếu hoặc sai thông tin bài làm.');
-  }
-  if (eventType === 'violation' && violationCount < 3) return null;
-
-  const isViolation = eventType === 'violation';
-  const listening = isViolation ? '' : legacyScoreText_(data.listeningCorrect, data.listeningTotal, skill === 'LISTENING' || skill === 'FULL TEST');
-  const reading = isViolation ? '' : legacyScoreText_(data.readingCorrect, data.readingTotal, skill === 'READING' || skill === 'FULL TEST');
-  const total = !isViolation && (skill === 'FULL TEST' || skill === 'QUIZ') ? scoreText_(data.score, data.total) : '';
-  let skillLabel = skill === 'QUIZ' ? 'TRẮC NGHIỆM' : skill;
-  if (violationCount >= 3) {
-    skillLabel += ' - VI PHẠM ' + violationCount + '/3';
-    if (data.autoSubmitted) skillLabel += ' (TỰ NỘP)';
-  }
-  const text = v => (typeof v === 'string' && /^\d+\/\d+$/.test(v) ? "'" + v : v);
-
-  const lock = LockService.getScriptLock();
-  lock.waitLock(30000);
-  try {
-    const sheet = moetSheet_();
-    legacyEnsureHeaders_(sheet);
-    const lastRow = sheet.getLastRow();
-    let nextStt = 1;
-    if (lastRow > 1) {
-      sheet.getRange(2, 1, lastRow - 1, 1).getValues().forEach(row => {
-        const n = Number(row[0]);
-        if (Number.isInteger(n) && n >= nextStt) nextStt = n + 1;
-      });
-    }
-    const values = [nextStt, examName, skillLabel, studentName, className,
-      text(listening), text(reading), text(total), durationText_(seconds), now_()];
-    sheet.getRange(lastRow + 1, 1, 1, values.length).setValues([values]);
-    SpreadsheetApp.flush();
-    return nextStt;
-  } finally {
-    lock.releaseLock();
-  }
+function testWriting() {
+  Logger.log(addWriting_({ category: 'WRITING', examName: 'KET', name: 'Học sinh thử', className: 'Lớp thử', testTitle: 'Test 1', duration: '10 phút 00 giây',
+    entries: [{ part: 'Part 6', words: 28, minWords: 25, text: 'Hi Pat, ...' }], cheat: { tabSwitch: 0 } }));
 }
