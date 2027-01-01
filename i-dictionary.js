@@ -4704,7 +4704,12 @@ function resultPopup(correct, total, onRetry, info) {
         allowEscapeKey: false,
         customClass: { popup: 'rounded-3xl dr-popup' }
     }).then(function(r) {
-        if (r.isConfirmed && onRetry) { onRetry(); return; }
+        if (r.isConfirmed && onRetry) {
+            // "Làm lại": back to full screen like the first start (the click still allows it)
+            if (typeof enterFullscreen === 'function') enterFullscreen();
+            onRetry();
+            return;
+        }
         // Remove the finished exercise so it cannot be continued (a tab opened from a link has no page to go back to)
         if (dictContent) dictContent.innerHTML = ketBar('', { noStudent: true })
             + '<div class="ket-panel" style="text-align:center"><div style="font-size:64px;color:#22c55e"><i class="fa-solid fa-circle-check"></i></div>'
