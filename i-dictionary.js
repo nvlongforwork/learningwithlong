@@ -4638,56 +4638,71 @@ function resultPopup(correct, total, onRetry, info) {
     var barColor = pct >= 80 ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
     var stars = pct >= 80 ? '\u2B50\u2B50\u2B50' : pct >= 50 ? '\u2B50\u2B50' : '\u2B50';
     if (pct >= 80) playSfx('correct');
+    // Landscape 4:3 card (teacher's request): score ring on the left, details on the right
+    var answeredN = info.answered != null ? Math.min(info.answered, total) : total;
+    var wrongN = answeredN - correct, notDone = total - answeredN;
+    var passed = pct >= 90;
     var studentHtml = '';
     if (dictStudent) {
         var eng = dictStudent.englishName ? ' (' + esc(dictStudent.englishName) + ')' : '';
-        studentHtml = '<div style="display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 20px;background:#f8fafc;border-radius:14px;border:2px solid #e2e8f0;margin-bottom:20px;font-size:22px">'
-            + '<i class="fa-solid fa-user" style="color:#64748b"></i>'
+        studentHtml = '<div class="dr-student"><i class="fa-solid fa-user" style="color:#64748b"></i>'
             + '<span style="font-weight:700;color:#1e293b">' + esc(dictStudent.name) + eng + '</span>'
             + (dictStudent['class'] ? '<span style="color:#94a3b8">|</span><span style="color:#64748b">' + esc(dictStudent['class']) + '</span>' : '')
             + '</div>';
     }
-    // Level, topic and exercise type of this attempt
-    var infoRows = [
+    var rows = [
         ['fa-layer-group', 'C\u1EA5p \u0111\u1ED9', dictCurrentLevel],
         ['fa-tag', 'Topic', dictCurrentTopic],
         ['fa-puzzle-piece', 'D\u1EA1ng b\u00E0i', dictCurrentActivity]
-    ].filter(function(r) { return r[2]; });
-    var infoHtml = infoRows.length ? '<div class="dict-result-info" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:20px">'
-        + infoRows.map(function(r) {
-            return '<div style="display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:12px;background:' + color + '14;border:2px solid ' + color + '40;font-size:20px">'
-                + '<i class="fa-solid ' + r[0] + '" style="color:' + color + '"></i>'
-                + '<span style="color:#64748b">' + r[1] + ':</span>'
-                + '<span style="font-weight:700;color:#1e293b">' + esc(r[2]) + '</span></div>';
-        }).join('') + '</div>' : '';
-    // Pass mark 90%
-    var passed = pct >= 90;
-    var passHtml = '<div class="dict-result-verdict" style="display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding:12px 32px;border-radius:999px;font-size:36px;font-weight:800;'
-        + (passed ? 'background:#dcfce7;color:#15803d;border:3px solid #86efac' : 'background:#ffedd5;color:#c2410c;border:3px solid #fdba74') + '">'
+    ].filter(function(r) { return r[2]; }).map(function(r) {
+        return '<div class="dr-row"><span class="dr-k"><i class="fa-solid ' + r[0] + '" style="color:' + color + ';width:26px"></i>' + r[1] + '</span><span class="dr-v">' + esc(r[2]) + '</span></div>';
+    });
+    rows.push('<div class="dr-row"><span class="dr-k"><i class="fa-solid fa-check" style="color:#16a34a;width:26px"></i>\u0110\u00FAng</span><span class="dr-v" style="color:#16a34a">' + correct + '</span></div>');
+    rows.push('<div class="dr-row"><span class="dr-k"><i class="fa-solid fa-xmark" style="color:#dc2626;width:26px"></i>Sai</span><span class="dr-v" style="color:#dc2626">' + wrongN + '</span></div>');
+    if (notDone > 0) rows.push('<div class="dr-row"><span class="dr-k"><i class="fa-regular fa-circle" style="color:#94a3b8;width:26px"></i>Ch\u01B0a l\u00E0m</span><span class="dr-v">' + notDone + '</span></div>');
+    rows.push('<div class="dr-row"><span class="dr-k"><i class="fa-solid fa-clock" style="color:#64748b;width:26px"></i>Th\u1EDDi gian</span><span class="dr-v">' + timeStr + '</span></div>');
+    var R = 80, C = 2 * Math.PI * R;
+    var ring = '<svg class="dr-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="' + R + '" fill="none" stroke="#e2e8f0" stroke-width="18"/>'
+        + '<circle cx="100" cy="100" r="' + R + '" fill="none" stroke="' + barColor + '" stroke-width="18" stroke-linecap="round" stroke-dasharray="' + (C * pct / 100).toFixed(1) + ' ' + C.toFixed(1) + '" transform="rotate(-90 100 100)"/>'
+        + '<text x="100" y="96" text-anchor="middle" font-size="' + (pct >= 100 ? 40 : 46) + '" font-weight="800" fill="' + barColor + '">' + pct + '%</text>'
+        + '<text x="100" y="132" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">' + correct + ' / ' + total + '</text></svg>';
+    var passHtml = '<div class="dict-result-verdict dr-verdict" style="' + (passed ? 'background:#dcfce7;color:#15803d;border:3px solid #86efac' : 'background:#ffedd5;color:#c2410c;border:3px solid #fdba74') + '">'
         + '<i class="fa-solid ' + (passed ? 'fa-circle-check' : 'fa-rotate-right') + '"></i>' + (passed ? 'You Passed' : 'Try Again') + '</div>';
+    var autoHtml = info.auto ? '<div class="dr-auto"><i class="fa-solid fa-triangle-exclamation mr-2"></i>B\u00E0i b\u1ECB t\u1EF1 n\u1ED9p do vi ph\u1EA1m \u2014 m\u1EDBi l\u00E0m ' + Math.min(info.answered || 0, total) + '/' + total + ' c\u00E2u</div>' : '';
+    if (!document.getElementById('dr-style')) {
+        var st = document.createElement('style'); st.id = 'dr-style';
+        st.textContent = '.dr-popup{width:min(960px,94vw,calc((92vh - 90px) * 4 / 3))!important;padding:0!important;overflow:hidden}'
+            + '.dr-popup .swal2-html-container{margin:0!important;padding:0!important;overflow:hidden!important}'
+            + '.dr-popup .swal2-actions{margin:0!important;padding:0 24px 20px!important}'
+            + '.dr-card{width:100%;aspect-ratio:4/3;display:flex;flex-direction:column;text-align:left}'
+            + '.dr-head{padding:14px 24px;color:white;font-size:26px;font-weight:800;display:flex;align-items:center;gap:12px}'
+            + '.dr-body{flex:1;min-height:0;display:flex;gap:28px;align-items:center;padding:clamp(8px,2vh,18px) 28px}'
+            + '.dr-left{flex:0 0 40%;display:flex;flex-direction:column;align-items:center;gap:clamp(4px,1vh,8px)}'
+            + '.dr-ring{width:100%;max-width:280px;max-height:32vh;height:auto}'
+            + '.dr-stars{font-size:clamp(28px,5vh,38px);line-height:1}'
+            + '.dr-verdict{display:inline-flex;align-items:center;gap:10px;padding:6px 20px;border-radius:999px;font-size:clamp(22px,3.6vh,28px);font-weight:800;white-space:nowrap}'
+            + '.dr-right{flex:1;min-width:0;max-height:100%;overflow-y:auto;display:flex;flex-direction:column;gap:6px}'
+            + '.dr-student{display:flex;align-items:center;gap:10px;padding:6px 14px;background:#f8fafc;border-radius:12px;border:2px solid #e2e8f0;font-size:clamp(20px,3vh,22px);white-space:nowrap;overflow:hidden}.dr-student span{overflow:hidden;text-overflow:ellipsis}'
+            + '.dr-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(3px,0.8vh,8px) 4px;border-bottom:1px solid #eef2f7;font-size:clamp(20px,3.1vh,24px)}'
+            + '.dr-k{color:#64748b;white-space:nowrap}.dr-v{font-weight:800;color:#1e293b;text-align:right;overflow-wrap:anywhere}'
+            + '.dr-auto{text-align:center;padding:6px 10px;border-radius:12px;background:#fef2f2;border:2px solid #fecaca;color:#b91c1c;font-size:20px;font-weight:700}'
+            + '@media (max-width:768px){.dr-card{aspect-ratio:auto;max-height:none}.dr-body{flex-direction:column;gap:10px;padding:12px 16px}.dr-left{flex:none;width:100%}.dr-ring{max-width:170px}.dr-head{font-size:22px;padding:10px 16px}.dr-row,.dr-student{font-size:20px}.dr-verdict{font-size:24px}}';
+        document.head.appendChild(st);
+    }
     Swal.fire({
-        html: '<div style="text-align:center;padding:36px 0">'
-            + studentHtml
-            + infoHtml
-            + '<div style="font-size:120px;margin-bottom:12px">' + emoji + '</div>'
-            + '<div style="font-size:54px;margin-bottom:18px">' + stars + '</div>'
-            + '<div style="font-size:60px;font-weight:800;color:#1e293b">' + correct + ' / ' + total + '</div>'
-            + '<div style="font-size:52px;font-weight:800;color:' + barColor + ';margin-top:12px">' + pct + '%</div>'
-            + passHtml
-            + (info.auto ? '<div style="margin-top:14px;padding:10px 16px;border-radius:12px;background:#fef2f2;border:2px solid #fecaca;color:#b91c1c;font-size:22px;font-weight:700"><i class="fa-solid fa-triangle-exclamation mr-2"></i>B\u00E0i b\u1ECB t\u1EF1 n\u1ED9p do vi ph\u1EA1m \u2014 m\u1EDBi l\u00E0m ' + Math.min(info.answered || 0, total) + '/' + total + ' c\u00E2u</div>' : '')
-            + '<div style="font-size:28px;color:#94a3b8;margin-top:4px">\u0110\u00FAng ' + correct + ' / Sai ' + ((info.answered != null ? Math.min(info.answered, total) : total) - correct) + (info.answered != null && info.answered < total ? ' / Ch\u01B0a l\u00E0m ' + (total - info.answered) : '') + '</div>'
-            + '<div style="font-size:30px;color:#94a3b8;margin-top:8px"><i class="fa-solid fa-clock mr-2"></i>' + timeStr + '</div>'
-            + '<div style="width:100%;height:24px;background:#e2e8f0;border-radius:99px;margin-top:30px;overflow:hidden">'
-            + '<div style="width:' + pct + '%;height:100%;background:' + barColor + ';border-radius:99px;transition:width 0.6s"></div>'
+        html: '<div class="dr-card">'
+            + '<div class="dr-head" style="background:linear-gradient(135deg,' + color + ',' + color + 'cc)"><span style="font-size:32px">' + emoji + '</span>K\u1EBFt qu\u1EA3</div>'
+            + '<div class="dr-body">'
+            + '<div class="dr-left">' + ring + '<div class="dr-stars">' + stars + '</div>' + passHtml + autoHtml + '</div>'
+            + '<div class="dr-right">' + studentHtml + rows.join('') + '</div>'
             + '</div></div>',
         confirmButtonText: '<i class="fa-solid fa-rotate-right mr-2"></i>L\u00E0m l\u1EA1i',
         confirmButtonColor: color,
         showCancelButton: true,
         cancelButtonText: 'Quay l\u1EA1i',
-        width: 690,
         allowOutsideClick: false,
         allowEscapeKey: false,
-        customClass: { popup: 'rounded-3xl' }
+        customClass: { popup: 'rounded-3xl dr-popup' }
     }).then(function(r) {
         if (r.isConfirmed && onRetry) { onRetry(); return; }
         // Remove the finished exercise so it cannot be continued (a tab opened from a link has no page to go back to)
