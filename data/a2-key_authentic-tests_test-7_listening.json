@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1 What do they still need to buy in the shop?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "OK, Dad, have we got everything we need?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes, I think so. We’ve got mushrooms and quite a lot of other vegetables. And we don’t need any carrots."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, I’ve just remembered! Mum asked us to get some fish, didn’t she?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh yes, that’s right. I’ll go and get some."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Good idea. I’ll wait here."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 What has just happened?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Ooh! Did you see that? They guy had the ball, but then suddenly he fell!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yeah, it was strange, because there was no one near him. He was trying to get a goal."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Look at him, he’s still lying on the grass. I think he’s really hurt himself."
+            },
+            {
+              "speaker": "Man",
+              "text": "Yeah, he needs help."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +88,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3 Which is the woman’s suitcase?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hey, I just got off the flight from Chicago. My luggage is lost. It’s my suitcase."
+            },
+            {
+              "speaker": "Man",
+              "text": "Right. We’ll try and help. I’ll show you some pictures of suitcases. Has it got wheels?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, it has. It also has black and white stripes."
+            },
+            {
+              "speaker": "Man",
+              "text": "Anything else on it? Any pictures or faces on the suitcase, like some people have?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "No, nothing like that."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +125,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 What is the girl going to have?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Hello, how can I help?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Can I have a tea… and, have you got any cakes? Like lemon cake, that was really nice last time."
+            },
+            {
+              "speaker": "Man",
+              "text": "I’ve just sold the last one, I’m afraid. But I’ve got ice creams, they’re good. Would you like one?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "No, thank you. It’s OK. I’ll just have the tea. I’ve already had one ice cream today!"
+            },
+            {
+              "speaker": "Man",
+              "text": "OK, no problem! Just a drink, then."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +162,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5 What have they just watched?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "That was brilliant! I loved the violins!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, I loved it too, but I was watching the dancers all the time. How can they stand on their toes like that?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "They wear special shoes, I think. I came to an opera here once, but I didn’t like it."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Right. I’m glad there was no singing today. The dancers moved so beautifully!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, they did."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-7/part1.mp3",
@@ -202,31 +328,76 @@
           "num": 6,
           "label": "Where Bristol’s best street art is: next to a",
           "prefix": "",
-          "answer": "motorway"
+          "answer": "motorway",
+          "evidence": [
+            "And in fact, probably the finest examples in the city are by a motorway!"
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Hello everyone, on our tours of Bristol, your guide will show you the city’s amazing street art. Street art means pictures that are painted outside, on the street. And in fact, probably the finest examples in the city are by a motorway!"
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Bristol’s biggest piece of street art: a picture of a",
           "prefix": "",
-          "answer": "baby"
+          "answer": "baby",
+          "evidence": [
+            "You’ll see brilliant paintings of different subjects – animals, water, and one of a baby, which is the largest example of street art in the city."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "They’ll show you art in other places as well, from a bridge to a roundabout. You’ll see brilliant paintings of different subjects – animals, water, and one of a baby, which is the largest example of street art in the city."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Artist whose art you’ll see:",
           "prefix": "",
-          "answer": "Inkie"
+          "answer": "Inkie",
+          "evidence": [
+            "He’s called Inkie, that’s I-N-K-I-E, so you can look online and see some of the things he’s done."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "You’ll also see the work of a fantastic street artist who has lived all his life in Bristol. He’s called Inkie, that’s I-N-K-I-E, so you can look online and see some of the things he’s done."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Date of next available tour:",
           "prefix": "",
-          "answer": "April 25"
+          "answer": "April 25",
+          "evidence": [
+            "Our next tour, on April the twenty-fourth is already full, but there are spaces on April the twenty-fifth."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Our next tour, on April the twenty-fourth is already full, but there are spaces on April the twenty-fifth."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "What visitors usually enjoy: the guide’s",
           "prefix": "",
-          "answer": "stories"
+          "answer": "stories",
+          "evidence": [
+            "I’m sure you’ll love it – customers always say how much they like the guides and the stories they tell."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "But remember that places do get booked very quickly. I’m sure you’ll love it – customers always say how much they like the guides and the stories they tell."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-7/part2.mp3",
@@ -386,7 +557,29 @@
             "The music was terrible.",
             "The story was hard to understand."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16 You will hear two friends talking about a film. What was the problem with the film?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I wanted to see that film, because the main bad guy – he’s my favourite actor."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh he was such a horrible character! It wasn’t a great film though. Half the time, I was thinking ‘What’s actually happening?’"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, it wasn’t always clear. And the music was strange!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, it was. When something bad happened, we had happy music! I didn’t mind that though."
+            }
+          ]
         },
         {
           "num": 17,
@@ -396,7 +589,17 @@
             "how nature can make people feel",
             "ways to learn more about nature"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17 You will hear the beginning of a talk for school pupils about nature. What is the woman going to talk about?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hello everyone. We’re used to hearing why it’s important for us to protect nature. But my subject today is ways that nature can be good for us, ways it helps us relax. Being in beautiful places like forests – you don’t need to learn the names of all the trees – just being there can make people stop worrying about things."
+            }
+          ]
         },
         {
           "num": 18,
@@ -406,7 +609,33 @@
             "She was very funny.",
             "She asked some interesting questions."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear two classmates talking about the guide on a school trip to the countryside. What do they say about the guide?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "The guide was great wasn’t she?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, sometimes the guides on school trips think they’re funny, even when they’re not!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah! She was asked some hard questions by those girls who were really interested in wildlife."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know! I was thinking ‘Is there anything she can’t answer?’"
+            },
+            {
+              "speaker": "Boy",
+              "text": "She definitely knows her stuff! And she obviously finds plants interesting."
+            }
+          ]
         },
         {
           "num": 19,
@@ -416,7 +645,29 @@
             "how long the game will be",
             "which day she can play"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You will hear a man talking to his daughter about playing tennis after school. What does the girl want to know?"
+            },
+            {
+              "speaker": "Father",
+              "text": "I hear there’s an after-school tennis club starting. Do you like the sound of that?"
+            },
+            {
+              "speaker": "Daughter",
+              "text": "That might be fun. I think I’m free any day, so it doesn’t particularly matter when exactly."
+            },
+            {
+              "speaker": "Father",
+              "text": "You could have a game with your classmates and call me whenever you finish, I’d pick you up."
+            },
+            {
+              "speaker": "Daughter",
+              "text": "I want to check if any of them are joining first. If they are, I will."
+            }
+          ]
         },
         {
           "num": 20,
@@ -426,7 +677,29 @@
             "what to do on the beach",
             "how to get to the beach"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20 You will hear two friends planning a trip to the beach. What are they trying to decide?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I was thinking that the bit of the beach where we had a picnic last time … nearest the train station, isn’t great for our volleyball game. It’s too crowded."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Why don’t we go to the area by the large car park?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "You mean where they do the surfing training?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "In that direction, yes, but further away. There’s more space over there."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-7/part4.mp3",

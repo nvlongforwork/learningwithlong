@@ -18,7 +18,38 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(1) Hi, Tom!",
+            "(1) It didn’t rain, did it?",
+            "(1) No, and I did go sailing in the morning, but after a couple of hours it was too hot and sunny, so I had to go back home."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What was the weather like on Sunday?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(1) Hi, Tom! Did you go sailing on Sunday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes and no."
+            },
+            {
+              "speaker": "Girl",
+              "text": "What do you mean? (1) It didn’t rain, did it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(1) No, and I did go sailing in the morning, but after a couple of hours it was too hot and sunny, so I had to go back home."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, that’s a shame. Never mind, you can go again when it’s windy and not so hot."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +60,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(2) What about going to the beach?",
+            "(2) Ok, good idea."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What will they do at the weekend?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Shall we go to the skateboard park at the weekend?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I love going there but it’s going to be 40 degrees this weekend; and the skateboard park is outdoors."
+            },
+            {
+              "speaker": "Boy",
+              "text": "We could play basketball in the sports centre."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I still think it will be too hot. (2) What about going to the beach?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(2) Ok, good idea. I’ll borrow my brother’s surfboard."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +101,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(3) Were these shorts on sale?",
+            "(3) Yes."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. How much did the boy’s shorts cost?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(3) Were these shorts on sale?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(3) Yes. Everything on that shelf was nine pounds ninety-five."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great. Was this T-shirt the same price?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "No. That was fifteen pounds fifty, and I bought it with the shorts. So I paid twenty five pounds forty-five in total."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +138,34 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(4) Shall we go to the park and ride our bikes there on Saturday, Tina?",
+            "‘Tina: (4) Well, it’s a holiday on Monday, so our school is closed.",
+            "(4) Of course it is!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What will they do on Monday?"
+            },
+            {
+              "speaker": "Alex",
+              "text": "(4) Shall we go to the park and ride our bikes there on Saturday, Tina?"
+            },
+            {
+              "speaker": "Tina",
+              "text": "I’m busy on Saturday as I'll go for a picnic with my cousins."
+            },
+            {
+              "speaker": "Alex",
+              "text": "Oh, what a pity. ‘Tina: (4) Well, it’s a holiday on Monday, so our school is closed. Let’ go then."
+            },
+            {
+              "speaker": "Alex",
+              "text": "(4) Of course it is! OK, that would be perfect. We can do our ‘homework on Sunday."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +176,38 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(5) Can I speak to your father, please?",
+            "(5) I_can call you back at six o'clock.",
+            "(5) Oh, he’ll be meeting my school teacher at six."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What time will the girl’s father meet her teacher?"
+            },
+            {
+              "speaker": "Man",
+              "text": "(5) Can I speak to your father, please?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "He’s not at home now. Should I ask him to call you back at half past five, when he returns?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I’m meeting a customer then. (5) I_can call you back at six o'clock."
+            },
+            {
+              "speaker": "Girl",
+              "text": "(5) Oh, he’ll be meeting my school teacher at six. Can you please call at half past six?"
+            },
+            {
+              "speaker": "Man",
+              "text": "OK, that’s fine."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-37/part1.mp3",
@@ -198,31 +343,80 @@
           "num": 6,
           "label": "Time to leave museum: (am)",
           "prefix": "",
-          "answer": "11"
+          "answer": "11",
+          "evidence": [
+            "(6) Don’t forget that your coach leaves at 11am, so you have 3 hours, in total, for your visit."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a museum guide talking to a group of students."
+            },
+            {
+              "speaker": "Man",
+              "text": "Welcome to the Museum of the Natural World. I know most of you are interested in the new dinosaur exhibition, so I will take you there first. The tour will take 1 hour. Afterwards, you can look at the rainforest and countryside exhibitions by yourselves. (6) Don’t forget that your coach leaves at 11am, so you have 3 hours, in total, for your visit."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Available at information desk:",
           "prefix": "",
-          "answer": "guidebooks"
+          "answer": "guidebooks",
+          "evidence": [
+            "(7) There are guidebooks for sale at the information desk."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "(7) There are guidebooks for sale at the information desk."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Don’t take:",
           "prefix": "",
-          "answer": "photographs"
+          "answer": "photographs",
+          "evidence": [
+            "(8) Please remember, you cannot take photographs in the /museum."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "(8) Please remember, you cannot take photographs in the /museum."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Holidays start:",
           "prefix": "",
-          "answer": "20th April"
+          "answer": "20th April",
+          "evidence": [
+            "We were hoping to have it ready by March 13\", Unfortunately, it will now open a month later, on April 12\", (9) a week before the school holidays, which start on April 20\"."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Of course, you may write down information in your note-books if you like. Next year we will have a new exhibition on technology and the natural world. We were hoping to have it ready by March 13\", Unfortunately, it will now open a month later, on April 12\", (9) a week before the school holidays, which start on April 20\"."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Don’t forget your:",
           "prefix": "",
-          "answer": "coat(s)"
+          "answer": "coat(s)",
+          "evidence": [
+            "When you leave the museum today, I(10) please remember to collect your coats from the entrance hall."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "We hope you can visit us again, then! When you leave the museum today, I(10) please remember to collect your coats from the entrance hall. Enjoy your visit!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-37/part2.mp3",
@@ -252,7 +446,38 @@
             "He didn’t do his job well.",
             "He helped Alan to improve his grades."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(11) We’ve got a new teacher for Maths, mum!",
+            "(11) I hope he’ll be better than the last one!",
+            "(11) I’m not surprised."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "11-15 now. You have 20 seconds."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Alan talking to his mum about a new teacher at school."
+            },
+            {
+              "speaker": "Alan",
+              "text": "(11) We’ve got a new teacher for Maths, mum!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "(11) I hope he’ll be better than the last one!"
+            },
+            {
+              "speaker": "Alan",
+              "text": "But mum, he was so popular!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "(11) I’m not surprised."
+            }
+          ]
         },
         {
           "num": 12,
@@ -262,7 +487,54 @@
             "The maths is too difficult this term.",
             "His teacher isn’t very nice."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Anyway, (12) do you like your new teacher?",
+            "(12) But I don’t always understand when he explains things in class.",
+            "(12) He spends a lot of time explaining things."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "Teachers who forget to ask their students to do their homework are always popular!"
+            },
+            {
+              "speaker": "Alan",
+              "text": "But my grades were good, last term!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "That’s because you always study hard."
+            },
+            {
+              "speaker": "Alan",
+              "text": "I suppose so."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Anyway, (12) do you like your new teacher?"
+            },
+            {
+              "speaker": "Alan",
+              "text": "He seems nice. (12) But I don’t always understand when he explains things in class."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Maybe maths is more difficult this term?"
+            },
+            {
+              "speaker": "Alan",
+              "text": "Yes, it is. But I think our teacher is the problem."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Why?"
+            },
+            {
+              "speaker": "Alan",
+              "text": "(12) He spends a lot of time explaining things."
+            }
+          ]
         },
         {
           "num": 13,
@@ -272,7 +544,20 @@
             "no-one has spoken to his teacher.",
             "his teacher speaks too slow."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(13) Why doesn’t someone tell him that?"
+          ],
+          "script": [
+            {
+              "speaker": "Alan",
+              "text": "But he just speaks too fast."
+            },
+            {
+              "speaker": "Mum",
+              "text": "(13) Why doesn’t someone tell him that?"
+            }
+          ]
         },
         {
           "num": 14,
@@ -282,7 +567,29 @@
             "the maths teacher",
             "the other students"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(14) If you like, I can say something.",
+            "(14) To the headteacher."
+          ],
+          "script": [
+            {
+              "speaker": "Alan",
+              "text": "He’s new and the other students are afraid to say anything."
+            },
+            {
+              "speaker": "Mum",
+              "text": "(14) If you like, I can say something."
+            },
+            {
+              "speaker": "Alan",
+              "text": "But not to him, right?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "No. (14) To the headteacher."
+            }
+          ]
         },
         {
           "num": 15,
@@ -292,7 +599,46 @@
             "his mum’s idea is a very good one.",
             "his mum should never talk to the headteacher."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(15) Do you really think that’s a good idea?",
+            "(15) Why don’t we leave it a week or two?",
+            "(15) Maybe he is afraid because he is still new."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "5?"
+            },
+            {
+              "speaker": "Alan",
+              "text": "(15) Do you really think that’s a good idea?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Yes. That way he’ll know there’s a problem."
+            },
+            {
+              "speaker": "Alan",
+              "text": "(15) Why don’t we leave it a week or two?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "How will that help?"
+            },
+            {
+              "speaker": "Alan",
+              "text": "(15) Maybe he is afraid because he is still new. That could ex-plain why he speaks so fast."
+            },
+            {
+              "speaker": "Mum",
+              "text": "You may be right. If things don’t improve after two weeks, I’ll go and talk to the headteacher."
+            },
+            {
+              "speaker": "Alan",
+              "text": "OK then, mum. [sighing]"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-37/part3.mp3",
@@ -339,7 +685,11 @@
         },
         {
           "speaker": "Alan",
-          "text": "He seems nice. (12) But I don’t always understand when he explains things in class. /Mum: Maybe maths is more difficult this term?"
+          "text": "He seems nice. (12) But I don’t always understand when he explains things in class."
+        },
+        {
+          "speaker": "Mum",
+          "text": "Maybe maths is more difficult this term?"
         },
         {
           "speaker": "Alan",
@@ -351,7 +701,11 @@
         },
         {
           "speaker": "Alan",
-          "text": "(12) He spends a lot of time explaining things. But he just speaks too fast. /Mum: (13) Why doesn’t someone tell him that?"
+          "text": "(12) He spends a lot of time explaining things. But he just speaks too fast."
+        },
+        {
+          "speaker": "Mum",
+          "text": "(13) Why doesn’t someone tell him that?"
         },
         {
           "speaker": "Alan",
@@ -414,7 +768,41 @@
             "at home",
             "at a supermarket"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(16) Have you got everything you need, from the supermarket, Gary?",
+            "(16) Yes mum."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a mum talking to her son. Where were they a few minutes ago?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "(16) Have you got everything you need, from the supermarket, Gary?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(16) Yes mum. I didn’t get the chocolate cake, however."
+            },
+            {
+              "speaker": "Mum",
+              "text": "It’s too expensive, isn’t it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, but it’s still popular. There was none left on the shelf!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Never mind. I’m sure you have some at home. We just left the place. We haven’t got time now to go somewhere else."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, I know. You need to collect my sister from school!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -424,7 +812,41 @@
             "to play computer games",
             "to study"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(17) Where are you going?",
+            "(17) To Bob’s house."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking. Why is the boy going to Bob’s house?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Are you going to football practice, Harry?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "No. I can’t today."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Why? Are you busy doing the new school project?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "You know me! I only study when I have to!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "So? (17) Where are you going?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(17) To Bob’s house. I think I left my sports kit there. So I have to find it first. If I don’t, at least we’ll play some computer games at the internet cafe."
+            }
+          ]
         },
         {
           "num": 18,
@@ -434,7 +856,51 @@
             "She thinks she’ll lose it.",
             "She likes necklaces better."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(18) What a beautiful ring!",
+            "(18) I'll buy it for you, Mary!",
+            "(18) But I don’t think it’s a good idea.",
+            "But (18) I’m afraid that way Ill lose it."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a husband and wife talking. Why doesn’t the woman want the ring?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "(18) What a beautiful ring! But I’m sure it is expensive, Bob."
+            },
+            {
+              "speaker": "Man",
+              "text": "(18) I'll buy it for you, Mary!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Thank you. (18) But I don’t think it’s a good idea."
+            },
+            {
+              "speaker": "Man",
+              "text": "Why not?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I do a lot of washing up every day."
+            },
+            {
+              "speaker": "Man",
+              "text": "Take off your ring before you put on your washing up gloves. That way it will always be nice."
+            },
+            {
+              "speaker": "Woman",
+              "text": "But (18) I’m afraid that way Ill lose it."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK, then. How about a necklace?"
+            }
+          ]
         },
         {
           "num": 19,
@@ -444,7 +910,21 @@
             "She has an early flight the next morning.",
             "She has to get up early the next day."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Sorry Abdul, but (19) I can’t come to the school party next month.",
+            "I know that we don’t need to go to school because the holiday starts then, but (19) my parents have booked a flight to Paris for the whole family."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl talking about her plans for the next month. Why can’t she go to the school party?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Sorry Abdul, but (19) I can’t come to the school party next month. I know it’ll be fun, but if I have a late night, I won’t be able to wake up early the next day. I know that we don’t need to go to school because the holiday starts then, but (19) my parents have booked a flight to Paris for the whole family. It isn’t an early flight, but the bus to the airport leaves really early."
+            }
+          ]
         },
         {
           "num": 20,
@@ -454,7 +934,41 @@
             "The post office lost their letters.",
             "No other neighbour has the same problem."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(20) Here are your letters.",
+            "(20) I don’t understand why this is happening."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two neighbours talking. Why are they upset?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(20) Here are your letters. Are these mine?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes. I really think we should phone the post office."
+            },
+            {
+              "speaker": "Boy",
+              "text": "My parents have tried a few times. Every time they say they'll do something about it."
+            },
+            {
+              "speaker": "Girl",
+              "text": "(20) I don’t understand why this is happening. The addresses /are clearly written on the envelopes."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Do you think this is happening to other people, as well?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Probably!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-37/part4.mp3",
@@ -629,23 +1143,135 @@
       "answers": [
         {
           "person": "Maggie",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "(21) My dad collects things, too.",
+            "(21) Can you bring it, Maggie?",
+            "(21) Yes."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Maggie talking to Bill about a Show and Tell class. What things will each student bring to the class?"
+            },
+            {
+              "speaker": "Maggie",
+              "text": "Hi Bill! What are you bringing to the Show and Tell class?"
+            },
+            {
+              "speaker": "Bill",
+              "text": "We have to show and talk about something from the past, don’t we?"
+            },
+            {
+              "speaker": "Maggie",
+              "text": "That’s right. You could bring that interesting camera that your dad has. It has a printer with it, doesn’t it? 'Bill: No, the camera itself prints the photos."
+            },
+            {
+              "speaker": "Maggie",
+              "text": "Wow!"
+            },
+            {
+              "speaker": "Bill",
+              "text": "OK. I'll bring it."
+            },
+            {
+              "speaker": "Maggie",
+              "text": "(21) My dad collects things, too. He’s got part of a dinosaur:"
+            },
+            {
+              "speaker": "Bill",
+              "text": "(21) Can you bring it, Maggie?"
+            },
+            {
+              "speaker": "Maggie",
+              "text": "(21) Yes."
+            }
+          ]
         },
         {
           "person": "Ann",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "(22) What’s Ann bringing then?",
+            "(22) A newspaper printed the year she was born."
+          ],
+          "script": [
+            {
+              "speaker": "Maggie",
+              "text": "If I wear gloves when I show it."
+            },
+            {
+              "speaker": "Bill",
+              "text": "Great! (22) What’s Ann bringing then?"
+            },
+            {
+              "speaker": "Maggie",
+              "text": "(22) A newspaper printed the year she was born."
+            }
+          ]
         },
         {
           "person": "Jane",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "That’s nice but (23) I prefer Jane’s idea.",
+            "(23) Everyone writes a diary!",
+            "(23) It’s more interesting, as her mum wrote it at school."
+          ],
+          "script": [
+            {
+              "speaker": "Bill",
+              "text": "That’s nice but (23) I prefer Jane’s idea."
+            },
+            {
+              "speaker": "Maggie",
+              "text": "(23) Everyone writes a diary!"
+            },
+            {
+              "speaker": "Bill",
+              "text": "(23) It’s more interesting, as her mum wrote it at school."
+            }
+          ]
         },
         {
           "person": "Tania",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "(24) What about Tania?",
+            "(24) She’ll bring an old comic book."
+          ],
+          "script": [
+            {
+              "speaker": "Maggie",
+              "text": "OK then. (24) What about Tania?"
+            },
+            {
+              "speaker": "Bill",
+              "text": "(24) She’ll bring an old comic book."
+            }
+          ]
         },
         {
           "person": "Ian",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "(25) Did you see the funny cartoon on the cover of lan’s record album?",
+            "(25) I'll just have to wait and see it in class."
+          ],
+          "script": [
+            {
+              "speaker": "Bill",
+              "text": "Jane’s mum has seen it and she liked it a lot."
+            },
+            {
+              "speaker": "Maggie",
+              "text": "Nice! (25) Did you see the funny cartoon on the cover of lan’s record album?"
+            },
+            {
+              "speaker": "Bill",
+              "text": "No. (25) I'll just have to wait and see it in class. You have 1 more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-37/part5.mp3",

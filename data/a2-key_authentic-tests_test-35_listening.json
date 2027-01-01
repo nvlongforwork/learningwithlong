@@ -18,7 +18,34 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(1) Shall we have lunch at the new restaurant tonight?",
+            "(1) No, we aren’t.",
+            "(1) Let’s go on Sunday, then."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. When are they going to have lunch at the restaurant?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(1) Shall we have lunch at the new restaurant tonight? I like eating out on Fridays."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I have dance lessons until late every Friday. Why don’t we go on Saturday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "We’ve got theatre tickets for that day. Are we doing anything the next day?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(1) No, we aren’t. (1) Let’s go on Sunday, then."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +56,45 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(2) What time shall we go to the museum tomorrow, Bahar?",
+            "(2) OK, we can go at ten, then."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What time will they get the train?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "(2) What time shall we go to the museum tomorrow, Bahar?"
+            },
+            {
+              "speaker": "Bahar",
+              "text": "I think we should go early as there are lots of things to see. Why don’t we get a train at 8 o’clock?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "That’s the busiest time of day; the tickets will be expensive."
+            },
+            {
+              "speaker": "Bahar",
+              "text": "You’re right, I didn’t think about that. What about 10 o’clock?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "Let’s go at 11 and then we won't have to get up too early."
+            },
+            {
+              "speaker": "Bahar",
+              "text": "No, that’s too late for me."
+            },
+            {
+              "speaker": "Mike",
+              "text": "(2) OK, we can go at ten, then."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +105,36 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(3) My new kit was only thirty pounds fifty in the new department store."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. How much did Daniel’s basketball kit cost?"
+            },
+            {
+              "speaker": "Sofia",
+              "text": "Did you spend all your money on your new basketball kit, Daniel?"
+            },
+            {
+              "speaker": "Daniel",
+              "text": "My uncle gave me forty five pounds for my birthday. (3) My new kit was only thirty pounds fifty in the new department store. I"
+            },
+            {
+              "speaker": "Sofia",
+              "text": "I still think that’s too expensive. My new tennis kit was only twelve sixty-five."
+            },
+            {
+              "speaker": "Daniel",
+              "text": "Yes, but you buy sports clothes all the time. I only buy some-thing when I need to."
+            },
+            {
+              "speaker": "Sofia",
+              "text": "OK. You’re right."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +145,38 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(4) I’d love some pizza.",
+            "(4) Oh, look!",
+            "(4) I do, but I’ve changed my mind about the pizza because the burgers look delicious."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What will Raul eat at the cafe?"
+            },
+            {
+              "speaker": "Leticia",
+              "text": "Before we see the rest of the exhibition, Raul, shall we get some lunch because I’m very hungry?"
+            },
+            {
+              "speaker": "Raul",
+              "text": "Good idea Leticia. (4) I’d love some pizza."
+            },
+            {
+              "speaker": "Leticia",
+              "text": "I had pizza yesterday. (4) Oh, look! They have fish and chips today. You love fish and chips, don’t you?"
+            },
+            {
+              "speaker": "Raul",
+              "text": "(4) I do, but I’ve changed my mind about the pizza because the burgers look delicious."
+            },
+            {
+              "speaker": "Leticia",
+              "text": "Well, actually I’m going to have the fish because it looks re-ally nice, too."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +187,36 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(5) I’m going to the cinema this evening to see a new horror film."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What will Jane wear?"
+            },
+            {
+              "speaker": "Jane",
+              "text": "Hi, Fred. (5) I’m going to the cinema this evening to see a new horror film. I’m going to wear my jeans."
+            },
+            {
+              "speaker": "Fred",
+              "text": "Why don’t you wear your new skirt?"
+            },
+            {
+              "speaker": "Jane",
+              "text": "I'd like to but it’s too cold to wear a skirt today."
+            },
+            {
+              "speaker": "Fred",
+              "text": "You could take your coat with you."
+            },
+            {
+              "speaker": "Jane",
+              "text": "No, I don’t think that’s a good idea. Part 2 I"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-35/part1.mp3",
@@ -210,31 +364,84 @@
           "num": 6,
           "label": "His age:",
           "prefix": "",
-          "answer": "60"
+          "answer": "60",
+          "evidence": [
+            "(6) He is now 60 years old and he would like to stop teaching before he is 65."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "For each question, write the correct answer in the gap. Write one word"
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to a group of students about a leaving present for another teacher."
+            },
+            {
+              "speaker": "Man",
+              "text": "As you all know, Mr. Snow is leaving next month, at the end of the spring term. Unfortunately he decided not to stay until next year. (6) He is now 60 years old and he would like to stop teaching before he is 65."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Money still needed: £",
           "prefix": "",
-          "answer": "40"
+          "answer": "40",
+          "evidence": [
+            "(7) We have already collected £60 but we need at least £40 more to make a total of £100."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "We know that he is popular with our students and we would like to buy him a leaving present. If we collect enough money, we can buy him something really nice. (7) We have already collected £60 but we need at least £40 more to make a total of £100."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "The present: DVD",
           "prefix": "",
-          "answer": "player"
+          "answer": "player",
+          "evidence": [
+            "But (8) we decided to buy him a nice DVD player instead, because he loves watching films!"
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Someone suggested buying a clock, and someone else suggested a watch. But (8) we decided to buy him a nice DVD player instead, because he loves watching films!"
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Day of party:",
           "prefix": "",
-          "answer": "Saturday"
+          "answer": "Saturday",
+          "evidence": [
+            "(9) On Saturday 16\" we will meet at school at around 5.30 pm to prepare for the party."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Your teachers will collect money for Mr. Snow in the school cafeteria after lessons, next Friday. We finish lessons at midday, on Friday 15\" April. (9) On Saturday 16\" we will meet at school at around 5.30 pm to prepare for the party."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Party’s time: (pm)",
           "prefix": "",
-          "answer": "7"
+          "answer": "7",
+          "evidence": [
+            "(10) The party starts at 7 in the evening."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "(10) The party starts at 7 in the evening. Then a student will give him the present. I hope all our teachers and some parents will Ibe there and of course, all of you!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-35/part2.mp3",
@@ -268,7 +475,29 @@
             "online.",
             "at an Arts event."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(11) Have you heard about the arts festival?",
+            "But (11) a friend was telling me about it."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Mike talking to his friend, Zoe, about an Arts Festival."
+            },
+            {
+              "speaker": "Mike",
+              "text": "Hi Zoe! (11) Have you heard about the arts festival? It starts next week,"
+            },
+            {
+              "speaker": "Zoe",
+              "text": "No, but I’m not too interested in painting and drawing."
+            },
+            {
+              "speaker": "Mike",
+              "text": "Well, I’m not so interested, either! But (11) a friend was telling me about it."
+            }
+          ]
         },
         {
           "num": 12,
@@ -278,7 +507,21 @@
             "There are music events.",
             "He likes painting and drawing."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(12) There are some good concerts on, that we could go to!",
+            "(12) Really?"
+          ],
+          "script": [
+            {
+              "speaker": "Mike",
+              "text": "He goes to lots of arts events. He told me to look: online. (12) There are some good concerts on, that we could go to!"
+            },
+            {
+              "speaker": "Zoe",
+              "text": "(12) Really?"
+            }
+          ]
         },
         {
           "num": 13,
@@ -288,7 +531,16 @@
             "rock music",
             "all kinds of music"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(13) Are there any rock concerts that I would like?"
+          ],
+          "script": [
+            {
+              "speaker": "Zoe",
+              "text": "That sounds interesting. (13) Are there any rock concerts that I would like?"
+            }
+          ]
         },
         {
           "num": 14,
@@ -298,7 +550,38 @@
             "in an old cinema.",
             "in a stadium."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(14) Is someone famous playing?",
+            "(14) Yes, Bob Wood.",
+            "But (14) he’s so popular, that they’ve changed their plans."
+          ],
+          "script": [
+            {
+              "speaker": "Zoe",
+              "text": "Or, is it classical music only?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "Most of it is classical. However, I think you’d like one of these concerts."
+            },
+            {
+              "speaker": "Zoe",
+              "text": "Oh, why? (14) Is someone famous playing?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "(14) Yes, Bob Wood. You know, the one who plays the guitar."
+            },
+            {
+              "speaker": "Zoe",
+              "text": "That sounds nice. Where’s the event?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "It was going to be in the old cinema, near the stadium. But (14) he’s so popular, that they’ve changed their plans."
+            }
+          ]
         },
         {
           "num": 15,
@@ -308,7 +591,41 @@
             "She has to go to a party.",
             "It’s too expensive."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(15) Oh no.",
+            "That’s why (15) she’s asked me to do the music at her party!"
+          ],
+          "script": [
+            {
+              "speaker": "Mike",
+              "text": "Now it’s going: to be in the big exhibition centre."
+            },
+            {
+              "speaker": "Zoe",
+              "text": "I suppose I should get a ticket now. What date is it?"
+            },
+            {
+              "speaker": "Mike",
+              "text": "Wednesday the 17\"."
+            },
+            {
+              "speaker": "Zoe",
+              "text": "(15) Oh no. I can’t come! It’s my sister’s birthday."
+            },
+            {
+              "speaker": "Mike",
+              "text": "Can’t she come too? Or doesn’t she like music?"
+            },
+            {
+              "speaker": "Zoe",
+              "text": "She does! That’s why (15) she’s asked me to do the music at her party!"
+            },
+            {
+              "speaker": "Mike",
+              "text": "That’s a pity!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-35/part3.mp3",
@@ -394,7 +711,40 @@
             "looking at a photo",
             "doing their homework"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(16) Do you see anyone you know in this photo?"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking together. What are they doing?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(16) Do you see anyone you know in this photo?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh yes! That’s Jane. Doesn’t she look pretty?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, she does! Oh, there’s Mrs. Lake."
+            },
+            {
+              "speaker": "Girl",
+              "text": "She isn’t a very nice person, is she? And who’s the man sheis I standing next to?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I think that’s Mr. Stone. He’s very popular, isn’t he?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, but he always makes us study very hard."
+            }
+          ]
         },
         {
           "num": 17,
@@ -404,7 +754,22 @@
             "He missed his train.",
             "He had to pay a lot of money."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(17) I’m very upset.",
+            "But (17) I didn’t have time to get a ticket on the platorm.",
+            "The man collecting tickets didn’t believe me, (17) so I had to pay £80 to the railway company!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boy talking about a journey. What was his problem?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(17) I’m very upset. Yesterday I nearly missed my train. I ran to get the train and I got on, just as the doors were closing. But (17) I didn’t have time to get a ticket on the platorm. The man collecting tickets didn’t believe me, (17) so I had to pay £80 to the railway company!"
+            }
+          ]
         },
         {
           "num": 18,
@@ -414,7 +779,37 @@
             "working in her garden",
             "planting flowers"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(18) But what’s she doing now?",
+            "(18) Look!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two neighbours talking about Mrs. Day. What’s Mrs. Day doing now?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Can you see Mrs. Day in her garden?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, yes. She likes to work in her garden."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I know she likes to plant flowers. (18) But what’s she doing now?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "She’s forgotten to take her key with her again! (18) Look! She’s now climbing through the window to enter her house."
+            },
+            {
+              "speaker": "Boy",
+              "text": "She’s lucky that she left a window open!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -424,7 +819,44 @@
             "He sent a card with no stamp.",
             "He sent a card to the wrong address."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "So, (19) I forgot to put a stamp on the birthday card."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear two friends talking. What did the boy do wrong?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi Tracy. How are you?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great. I’ve just got back from holiday!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It’s a pity you missed my party. Did you get my birthday card?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Only a postcard, actually."
+            },
+            {
+              "speaker": "Boy",
+              "text": "But I posted it with your postcard to the same address."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, there was an extra stamp on the postcard, so..."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, no! So, (19) I forgot to put a stamp on the birthday card. I must be more careful in future!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -434,14 +866,48 @@
             "She lost her job last month.",
             "She has to work to help her parents."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(20) Mandy isn’t doing so well in most of her studies, is she?",
+            "(20) No, I think she’s started working in a cafe to help her family because her father lost his job last month."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two teachers talking about a student. What are they saying about Mandy?"
+            },
+            {
+              "speaker": "Man",
+              "text": "(20) Mandy isn’t doing so well in most of her studies, is she?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "That’s not very unusual."
+            },
+            {
+              "speaker": "Man",
+              "text": "I suppose she’s a bit busy at the moment."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Not studying, I think! [laughing]"
+            },
+            {
+              "speaker": "Man",
+              "text": "(20) No, I think she’s started working in a cafe to help her family because her father lost his job last month."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Oh, no! Sorry, I didn’t know that. What a pitty!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-35/part4.mp3",
       "script": [
         {
           "speaker": "Narrator",
-          "text": "/16 You will hear two friends talking together. What are they doing?"
+          "text": "16. You will hear two friends talking together. What are they doing?"
         },
         {
           "speaker": "Boy",
@@ -601,23 +1067,138 @@
       "answers": [
         {
           "person": "Tania",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "(21) Do you have a nice costume as you’re the star of the show?",
+            "(21) Tania hasn’t finished it yet."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Ben talking to his friend Vicky about a school play. Who will do what for the play?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "You must be excited, Vicky!"
+            },
+            {
+              "speaker": "Vicky",
+              "text": "Yes, Ben. I didn’t think I would be in the play!"
+            },
+            {
+              "speaker": "Ben",
+              "text": "(21) Do you have a nice costume as you’re the star of the show?"
+            },
+            {
+              "speaker": "Vicky",
+              "text": "I don’t know. (21) Tania hasn’t finished it yet."
+            }
+          ]
         },
         {
           "person": "Frances",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Oh, and (22) Frances, too!",
+            "But, (22) she can’t act!",
+            "(22) That’s why she’s going to sing a song and (23) her friend Jill is going to dance."
+          ],
+          "script": [
+            {
+              "speaker": "Ben",
+              "text": "Oh, I thought she’d do the make-up. Anyway, she’s going to be busy!"
+            },
+            {
+              "speaker": "Vicky",
+              "text": "Well, there are only four other actors. Oh, and (22) Frances, too!"
+            },
+            {
+              "speaker": "Ben",
+              "text": "But, (22) she can’t act!"
+            },
+            {
+              "speaker": "Vicky",
+              "text": "Exactly! (22) That’s why she’s going to sing a song and (23) her friend Jill is going to dance."
+            }
+          ]
         },
         {
           "person": "Jill",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "(22) That’s why she’s going to sing a song and (23) her friend Jill is going to dance."
+          ],
+          "script": [
+            {
+              "speaker": "Vicky",
+              "text": "(22) That’s why she’s going to sing a song and (23) her friend Jill is going to dance."
+            }
+          ]
         },
         {
           "person": "Ben",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "(24) What about you, Ben?",
+            "That’s why (24) I'll be BEHIND the stage, not ON it!",
+            "(24) Making sure that the actors have what they need."
+          ],
+          "script": [
+            {
+              "speaker": "Ben",
+              "text": "Let’s hope they’re better at singing and dancing than they are at acting!"
+            },
+            {
+              "speaker": "Vicky",
+              "text": "(24) What about you, Ben? You can’t sing, dance or act!"
+            },
+            {
+              "speaker": "Ben",
+              "text": "That’s why (24) I'll be BEHIND the stage, not ON it!"
+            },
+            {
+              "speaker": "Vicky",
+              "text": "Doing what?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "(24) Making sure that the actors have what they need."
+            }
+          ]
         },
         {
           "person": "Dave",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "(25) What’s Dave going to do?",
+            "(25) He’s actually going to MAKE the stage!"
+          ],
+          "script": [
+            {
+              "speaker": "Vicky",
+              "text": "You’Il be good at that!"
+            },
+            {
+              "speaker": "Ben",
+              "text": "[doubtfully] Thanks."
+            },
+            {
+              "speaker": "Vicky",
+              "text": "(25) What’s Dave going to do?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "Like me, he doesn’t want to be on the stage. (25) He’s actually going to MAKE the stage! He’s good at building things."
+            },
+            {
+              "speaker": "Vicky",
+              "text": "Really? Oh, I forgot to ask. Is anyone selling ice cream before the show?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "No. That’s a good idea. No-one’s thought of that! You have one more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-35/part5.mp3",

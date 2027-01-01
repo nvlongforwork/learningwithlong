@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where did Mary go last Saturday?"
+            },
+            {
+              "speaker": "M",
+              "text": "What did you do at the weekend, Mary? Did you spend the day at the mall as usual?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, actually, I didn’t. My parents suddenly said, ‘Let’s go somewhere,’ so we got in the car and we just drove."
+            },
+            {
+              "speaker": "M",
+              "text": "Where? The beach? It was a bit cold for the beach, wasn’t it?"
+            },
+            {
+              "speaker": "F",
+              "text": "It was even colder where we went. We drove right up into the mountains."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,41 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. How much are the train tickets?"
+            },
+            {
+              "speaker": "M",
+              "text": "Have you got the tickets?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, I haven’t bought them yet. We can get them from this machine."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, yes. So we put in the station which we’re going to … two tickets … return."
+            },
+            {
+              "speaker": "F",
+              "text": "How much is it?"
+            },
+            {
+              "speaker": "M",
+              "text": "£15.50."
+            },
+            {
+              "speaker": "F",
+              "text": "Fifty pounds?!"
+            },
+            {
+              "speaker": "M",
+              "text": "No, £15.50!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +96,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Who is Helen going to play tennis with?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m going to the sports centre this afternoon with my family. Do you want to come?"
+            },
+            {
+              "speaker": "M",
+              "text": "Maybe. Are you going to play tennis there with your sister?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, she doesn’t like tennis. My mother doesn’t like tennis, either."
+            },
+            {
+              "speaker": "M",
+              "text": "So who are you going to play tennis with?"
+            },
+            {
+              "speaker": "F",
+              "text": "My grandmother. She’s much better at tennis than me."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +133,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What kind of film have they just seen?"
+            },
+            {
+              "speaker": "M",
+              "text": "That was great!"
+            },
+            {
+              "speaker": "F",
+              "text": "It was. I don’t usually like that kind of film, but it was really good."
+            },
+            {
+              "speaker": "M",
+              "text": "I loved the robots. And the end was very exciting."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. The spaceship nearly hit that ship, but everyone was safe in the end."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +166,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. How does George get to school each day?"
+            },
+            {
+              "speaker": "F",
+              "text": "Do you live near your school, George?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, it’s about 10 kilometres."
+            },
+            {
+              "speaker": "F",
+              "text": "Ah, so you can’t cycle to school then?"
+            },
+            {
+              "speaker": "M",
+              "text": "Not really. I can go by train or bus, but I prefer the train. It’s much quicker."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-14/part1.mp3",
@@ -202,31 +328,80 @@
           "num": 6,
           "label": "Place: Town",
           "prefix": "",
-          "answer": "Stadium"
+          "answer": "Stadium",
+          "evidence": [
+            "Now, remember that this year, for the first time, we’re using the Town Stadium for sports day."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "We’ve got the date now – it will be Friday 10th June. That’s the 10th. Now, remember that this year, for the first time, we’re using the Town Stadium for sports day."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Starts at: (for parents)",
           "prefix": "",
-          "answer": "10.30"
+          "answer": "10.30",
+          "evidence": [
+            "Again, for your parents, the races and other things begin at 10.30 – half past ten."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "We’ve got so many competitions this year that we can’t use the school field. So tell your parents – don’t come to the school, go to the Town Stadium. Again, for your parents, the races and other things begin at 10.30 – half past ten."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Travel for students: by school",
           "prefix": "",
-          "answer": "buses"
+          "answer": "buses",
+          "evidence": [
+            "We need to give you lots of instructions, so come to school for 8.30 and you will all go to the stadium in the school buses."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Tell them to get there early to get a good seat. Now, this is very important. All of you must come to the school in the usual way. Don’t go to the stadium with your parents. We need to give you lots of instructions, so come to school for 8.30 and you will all go to the stadium in the school buses."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Bring:",
           "prefix": "",
-          "answer": "lunch"
+          "answer": "lunch",
+          "evidence": [
+            "Now, there is no food or drink at the stadium on that day, so bring something for lunch."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Now, there is no food or drink at the stadium on that day, so bring something for lunch. When all the races are over, you must come back to the school on the buses and go home in the normal way."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Go home from:",
           "prefix": "",
-          "answer": "school"
+          "answer": "school",
+          "evidence": [
+            "I’ve got some information for you all about the school sports day in a few weeks."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling students about the school sports day."
+            },
+            {
+              "speaker": "M",
+              "text": "Good afternoon, everyone. I’ve got some information for you all about the school sports day in a few weeks."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-14/part2.mp3",
@@ -378,7 +553,17 @@
             "pay for the trip",
             "give in a copy of his or her passport"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to her class. What must each student do Jrst?"
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Now, as you know, it’s the school trip to France next month. We now have all the information about the trip, including the price. You will need to have a passport and I will need to see a copy. And of course, your parents will have to pay. But first of all, you need to get your parents to send me a letter which says you want to go and they will pay."
+            }
+          ]
         },
         {
           "num": 17,
@@ -388,7 +573,37 @@
             "It’s raining.",
             "It’s windy."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a grandfather talking to his granddaughter, Betty, on the phone. What’s the weather like in Betty’s town?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hello, Betty. How are you?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m fine. Nice to talk to you, Grandad."
+            },
+            {
+              "speaker": "M",
+              "text": "Are you having a nice birthday, dear?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, it’s lovely. All my friends are coming for a party this afternoon."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, I hope the weather is good."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, we can’t have the party outside. The rain is terrible."
+            }
+          ]
         },
         {
           "num": 18,
@@ -398,7 +613,29 @@
             "She left her homework book at school.",
             "She was ill."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a teacher talking to one of his students called Lucy. Why didn’t Lucy do her homework?"
+            },
+            {
+              "speaker": "M",
+              "text": "You haven’t given me your homework yet."
+            },
+            {
+              "speaker": "F",
+              "text": "I’m sorry, Mr Black. I couldn’t do it last night."
+            },
+            {
+              "speaker": "M",
+              "text": "Why not? Did you forget to take your homework book home?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, I knew what I had to do. But Mum sent me to bed early because I wasn’t feeling well."
+            }
+          ]
         },
         {
           "num": 19,
@@ -408,7 +645,37 @@
             "He has won a competition.",
             "He has drawn a picture."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a boy, Oliver, talking about his hobby. What has he just done?"
+            },
+            {
+              "speaker": "F",
+              "text": "I just heard about your success. Congratulations!"
+            },
+            {
+              "speaker": "M",
+              "text": "Thank you! I’m really surprised."
+            },
+            {
+              "speaker": "F",
+              "text": "So what happened exactly? You built a robot and …"
+            },
+            {
+              "speaker": "M",
+              "text": "No, I haven’t built the robot yet. I sent in the competition form with the drawing and all the information, and …"
+            },
+            {
+              "speaker": "F",
+              "text": "And?"
+            },
+            {
+              "speaker": "M",
+              "text": "And I’ve won the competition. They said it was the best idea for a robot."
+            }
+          ]
         },
         {
           "num": 20,
@@ -418,7 +685,37 @@
             "look after her sister",
             "do the washing-up"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a man talking to his daughter, Julia. What does he want her to do?"
+            },
+            {
+              "speaker": "M",
+              "text": "Can you do something for me, Julia?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m doing my homework, Dad!"
+            },
+            {
+              "speaker": "M",
+              "text": "I know. But I’ve got to go out for half an hour. Can you look after your sister?"
+            },
+            {
+              "speaker": "F",
+              "text": "OK."
+            },
+            {
+              "speaker": "M",
+              "text": "I’ll do the washing-up when I get back."
+            },
+            {
+              "speaker": "F",
+              "text": "Fine."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-14/part4.mp3",

@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1 Which is the girl’s mother?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh look, my mum’s over there. Can you see her?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’ve never met your mum. Is she the one with the raincoat and the striped scarf?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, she’s got a coat and a scarf, but it’s not striped, it’s got flowers on. And she usually wears glasses, but she doesn’t have them on today."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh yes, I can see her!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 What is in the girl’s pencil case?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Have you got everything in your pencil case?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, everything I need. A pen of course. And the teacher doesn’t like it if we don’t have a ruler, so I’ve always got one. And I never forget my pencil!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "But not a rubber? I can get you one if you like."
+            },
+            {
+              "speaker": "Girl",
+              "text": "It’s OK, I don’t need one. I never make mistakes!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +84,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3 What job does the boy’s father do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "So, does your dad travel a lot in his job?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, sort of, but not very far. He often takes people to the airport, or picks them up from the stadium after matches."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Does he like chatting to his passengers then?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Of course! Once he even had a famous footballer in his car, who had his own plane!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +117,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 What was the problem in the bathroom?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "We’ve got a problem in our bathroom at home."
+            },
+            {
+              "speaker": "Girl",
+              "text": "What happened?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, our washing machine is in the bathroom. Yesterday, water started coming out of it and going onto the floor. I thought about using toilet paper to clean up the water, but I didn’t want to use it all. So I used a towel instead. But I couldn’t stop the water and it went down through the floor and into the kitchen below."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh no!"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +150,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5 Where are the people?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "What would you like us to get for supper tonight?"
+            },
+            {
+              "speaker": "Son",
+              "text": "I’d like steak and chips, like we had in that restaurant last week."
+            },
+            {
+              "speaker": "Mum",
+              "text": "All right. Could you help me?"
+            },
+            {
+              "speaker": "Son",
+              "text": "Sure. Let’s get potatoes, and make our own chips."
+            },
+            {
+              "speaker": "Mum",
+              "text": "OK. You stay here by the vegetables and find some. I’ll get the meat from over there. I’ll be two minutes. And it’ll be better than that restaurant!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-11/part1.mp3",
@@ -190,13 +304,31 @@
           "num": 6,
           "label": "Name of hotel: the",
           "prefix": "",
-          "answer": "Yeovil"
+          "answer": "Yeovil",
+          "evidence": [
+            "It’s at a hotel called the Yeovil, I’ll spell that, it’s Y-E-O-V-I-L."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "Hi, it’s mum. Look, today is grandad’s birthday, April the thirtieth. I’m so sorry, I forgot to tell you this morning. Your uncle is giving a surprise party for him. It’s at a hotel called the Yeovil, I’ll spell that, it’s Y-E-O-V-I-L."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Address of hotel: 57 (Road)",
           "prefix": "",
-          "answer": "Airport"
+          "answer": "Airport",
+          "evidence": [
+            "It’s number fifty-seven Airport Road."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "I don’t think you’ve ever been there, so I’ll give you the address. It’s number fifty-seven Airport Road."
+            }
+          ]
         },
         {
           "num": 8,
@@ -205,13 +337,31 @@
           "answer": "4.15",
           "altAnswers": [
             "quarter past four"
+          ],
+          "evidence": [
+            "You finish today at three-thirty don’t you? so can you get to the hotel at quarter past four."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "It’s just before the roundabout where Forest Road joins. Can you come straight from school to the party please? You finish today at three-thirty don’t you? so can you get to the hotel at quarter past four."
+            }
           ]
         },
         {
           "num": 9,
           "label": "Which bus to get:",
           "prefix": "",
-          "answer": "84"
+          "answer": "84",
+          "evidence": [
+            "It’s the 84, make sure you get that one, not the 85."
+          ],
+          "script": [
+            {
+              "speaker": "Mum",
+              "text": "You’ll have enough time. I’ve checked online and there’s a bus that takes you from just by your school straight there. It’s the 84, make sure you get that one, not the 85. The 85 goes the other way, so don’t get that one. And I forgot to bring my mobile today, so call me at work if you need to. The number is 0 double 1 7 2 3 8 7 9 double 2. Thanks love, Grandad will be so pleased to see you!"
+            }
+          ]
         },
         {
           "num": 10,
@@ -357,7 +507,33 @@
             "how much sugar is in the drink",
             "why the boy likes it so much"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16 You will hear a boy and his mother talking about a drink. What does the boy’s mother want to know?"
+            },
+            {
+              "speaker": "Mother",
+              "text": "Are you drinking another can of lemonade? You must really like it!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, but I don’t drink the unhealthy stuff. This can’s low in sugar."
+            },
+            {
+              "speaker": "Mother",
+              "text": "Oh, I’m pleased to hear that. How many grammes in a hundred milliliters of lemonade? Can I see the can?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Here you are."
+            },
+            {
+              "speaker": "Mother",
+              "text": "Thanks … Yeah, you were right. It’s not so high!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -367,7 +543,33 @@
             "how short Maria’s hair is at the moment",
             "why Maria changes her hair so often"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17 You will hear two classmates discussing a friend called Maria. What are they discussing?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Have you seen Maria? She’s got a new haircut."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Again? She only went to the hairdresser’s about a week ago! Perhaps she wasn’t happy with it?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Maybe, but her hairdresser doesn’t charge her much, so she can afford to go a lot."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, she really loves changing her hair all the time. Either getting it cut shorter or trying a new style."
+            },
+            {
+              "speaker": "Girl",
+              "text": "She looks amazing!"
+            }
+          ]
         },
         {
           "num": 18,
@@ -377,7 +579,17 @@
             "His favourite exercise machine is too popular.",
             "Some exercise machines are more useful than others."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a boy talking about the gym he goes to. What does he say about it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, I use the gym. It’s often quite busy, but hardly anyone’s ever on the machine I use most, so that’s cool! But time goes really slowly. I mean, I sit there, look at myself in the mirror, doing the same thing again and again. So I stop after 5 minutes. It’s the same with the other machines. It’s a bit boring but it’s good to do exercise."
+            }
+          ]
         },
         {
           "num": 19,
@@ -387,7 +599,29 @@
             "She got lost at the beach.",
             "Someone was ill during the journey."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You will hear a girl telling her father about a school trip. What was the problem on the trip?"
+            },
+            {
+              "speaker": "Father",
+              "text": "How was your class trip to the coast?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Brilliant! Except Rosana felt really sick on the way, so the coach had to stop for her for a few minutes."
+            },
+            {
+              "speaker": "Father",
+              "text": "Oh. How was the beach?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great. We went for a walk. Our map stopped us getting lost, but there wasn’t much time before we had to go back to the coach."
+            }
+          ]
         },
         {
           "num": 20,
@@ -397,7 +631,17 @@
             "history",
             "geography"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20 You will hear a school teacher talking to her class. What subject is the lesson?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "Istanbul is Europe’s largest city, and in fact, it used to be the largest in the world, in the seventeenth century. It had about seven hundred thousand people. But now, it has fifteen million. Although most of them live in Europe, about one third live in Asia, because the city is actually in two continents, Europe and Asia."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-11/part4.mp3",

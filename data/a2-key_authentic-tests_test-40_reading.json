@@ -17,7 +17,10 @@
             "If you want to bring something back to this shop, you need a receipt.",
             "Someone will check your receipt when you go out of the shop."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "you cannot return anything without it"
+          ]
         },
         {
           "num": 2,
@@ -27,7 +30,10 @@
             "which homework she needs to complete.",
             "when she will be available to see a movie."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "It sounds fun, but I’m afraid I’ve got too much homework."
+          ]
         },
         {
           "num": 3,
@@ -37,7 +43,10 @@
             "Jessica wants someone from her science class to bring her textbook to her.",
             "Jessica is hoping someone in her science class has found her textbook."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Did anyone pick up my biology textbook by mistake after our science lesson in the library?"
+          ]
         },
         {
           "num": 4,
@@ -47,7 +56,11 @@
             "to tell Laila he won’t be able to complete the project on his own",
             "to ask Laila if she’s able to meet him earlier than they planned"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Laila, I’m visiting my grandparents this weekend so I can’t meet you to finish our art project.",
+            "Are you free this Thursday instead?"
+          ]
         },
         {
           "num": 5,
@@ -57,7 +70,10 @@
             "The cost of each song is £1.99 after you buy more than ten songs.",
             "Some popular songs that cost £1.99 aren’t included in the sale."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Download any 10 songs for 99p Then £1.99 per song as usual"
+          ]
         },
         {
           "num": 6,
@@ -67,7 +83,11 @@
             "Stella can’t say exactly when she will be able to return Aaron’s bike.",
             "Stella wants to know if she can borrow Aaron’s bike until next weekend."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I’ll bring it back as soon as mine is repaired.",
+            "It might be ready by next weekend."
+          ]
         }
       ]
     },
@@ -98,37 +118,65 @@
         {
           "num": 7,
           "question": "Who travels to different countries every year to play his music?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "For the past three years, he’s spent his summers going around the world playing dance music at festivals."
+          ]
         },
         {
           "num": 8,
           "question": "Who comes from a family of musicians?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "This Russian DJ grew up travelling with his parents who were in a rock band."
+          ]
         },
         {
           "num": 9,
           "question": "Who was paid to make music as a teenager?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "Later that year, he started playing music at local dance parties to make some extra money, and the parties just got bigger and bigger."
+          ]
         },
         {
           "num": 10,
           "question": "Who knows how to play more than one musical instrument?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "He started learning piano at four, and drums at twelve."
+          ]
         },
         {
           "num": 11,
           "question": "Who works for a radio station?",
-          "answer": "B"
+          "answer": "B",
+          "evidenceIn": "B",
+          "evidence": [
+            "He’snow 20 and has his own show on national radio."
+          ]
         },
         {
           "num": 12,
           "question": "Who writes music for other musicians?",
-          "answer": "A"
+          "answer": "A",
+          "evidenceIn": "A",
+          "evidence": [
+            "Then, at 20, a music company started paying him to write songs for pop bands – and some have been on the radio."
+          ]
         },
         {
           "num": 13,
           "question": "Who wanted to play in a band when he was younger?",
-          "answer": "C"
+          "answer": "C",
+          "evidenceIn": "C",
+          "evidence": [
+            "He said that as a child his dream was to play the electric guitar for a rock group, but he wasn’t good enough!"
+          ]
         }
       ]
     },
@@ -148,7 +196,12 @@
             "explaining the history of the Great Trail",
             "giving walkers advice about walking in Canada"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "At 24,000 km, it is the longest trail in the world.",
+            "The Great Trail project began in 1992 and took 25 years to complete.",
+            "It opened in 2017, exactly 150 years after Canada became one country."
+          ]
         },
         {
           "num": 15,
@@ -158,7 +211,10 @@
             "You need a boat for parts of the path.",
             "Bikes and horses share the same path."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "And there are others where the trail is part of the highway, which doesn’t sound very safe to me."
+          ]
         },
         {
           "num": 16,
@@ -168,7 +224,10 @@
             "It was on the path.",
             "It walked near her."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "It was moving through the trees, quite close to us, and I felt a little afraid ."
+          ]
         },
         {
           "num": 17,
@@ -178,7 +237,10 @@
             "People will go into the countryside more because of it.",
             "People from Canada will use it to see other parts of their country."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "But it will bring us tourists from around the world, which is important."
+          ]
         },
         {
           "num": 18,
@@ -188,7 +250,11 @@
             "Some parts of the trail should close.",
             "There should be more signs along the trail."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "We saw nothing to tell us we were on the Great Trail, which is a shame.",
+            "They need to add some signs, I think."
+          ]
         }
       ]
     },
@@ -207,7 +273,8 @@
             "showing",
             "looking"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"an advertisement inviting women to join\" = quảng cáo mời phụ nữ tham gia (invite sb to do sth). \"showing\" và \"looking\" không đi với \"women to join\"."
         },
         {
           "num": 20,
@@ -216,7 +283,8 @@
             "decided",
             "chosen"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"were chosen to become astronauts\" = được chọn để trở thành phi hành gia (bị động: be + V3). \"thought\" và \"decided\" không dùng như vậy."
         },
         {
           "num": 21,
@@ -225,7 +293,8 @@
             "returned",
             "arrived"
           ],
-          "answer": 1
+          "answer": 1,
+          "hint": "\"returned to Earth\" = trở về Trái Đất (return to + nơi chốn). \"arrived\" đi với at/in, \"completed\" không đi với \"to\"."
         },
         {
           "num": 22,
@@ -234,7 +303,8 @@
             "closed",
             "stopped"
           ],
-          "answer": 2
+          "answer": 2,
+          "hint": "\"stopped working\" = ngừng làm việc (stop + V-ing). \"ended\" và \"closed\" không dùng cho người ngừng làm một việc."
         },
         {
           "num": 23,
@@ -243,7 +313,8 @@
             "exactly",
             "clearly"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"more people, especially girls\" = nhiều người hơn, đặc biệt là các bạn gái. \"exactly\" và \"clearly\" không dùng để nhấn mạnh một nhóm."
         },
         {
           "num": 24,
@@ -252,7 +323,8 @@
             "going",
             "travelling"
           ],
-          "answer": 0
+          "answer": 0,
+          "hint": "\"books about exploring space\" = sách về việc khám phá vũ trụ (explore + tân ngữ trực tiếp). \"going\" và \"travelling\" phải có \"to/in\" trước \"space\"."
         }
       ]
     },
@@ -270,27 +342,33 @@
       "items": [
         {
           "num": 25,
-          "answer": "not"
+          "answer": "not",
+          "hint": "\"he's not free that day\" = anh ấy không rảnh hôm đó, nên thừa một vé."
         },
         {
           "num": 26,
-          "answer": "want"
+          "answer": "want",
+          "hint": "\"Do you want to come?\" = Bạn có muốn đi không? (want to + V)."
         },
         {
           "num": 27,
-          "answer": "as"
+          "answer": "as",
+          "hint": "\"as soon as possible\" = càng sớm càng tốt (cụm cố định as … as possible)."
         },
         {
           "num": 28,
-          "answer": "of"
+          "answer": "of",
+          "hint": "\"That's really kind of you\" = Bạn thật tốt bụng (kind of + người)."
         },
         {
           "num": 29,
-          "answer": "than"
+          "answer": "than",
+          "hint": "\"a bit later than you\" = muộn hơn bạn một chút (so sánh hơn + than)."
         },
         {
           "num": 30,
-          "answer": "to"
+          "answer": "to",
+          "hint": "\"anything I need to bring\" = có cần mang gì không (need to + V)."
         }
       ]
     },

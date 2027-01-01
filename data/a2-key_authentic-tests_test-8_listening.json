@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1 Where are the boy’s jeans now?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mum, where are my jeans? I left them in my bedroom."
+            },
+            {
+              "speaker": "Mum",
+              "text": "I know – they were on the floor! Please can you keep them in the wardrobe, not on the floor? I’m washing them now, they were dirty."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh. If they’re still in the washing machine, I can’t wear them."
+            },
+            {
+              "speaker": "Mum",
+              "text": "That’s right – just choose something else from your wardrobe."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 Where’s the girl’s phone?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Dad? Have you seen my phone?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Did you leave it in the bathroom again when you went to the toilet?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I’ve already checked there. And I’ve looked under the sofa… Oh! It’s OK. You can stop looking now!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh good, where was it?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Next to the window, but it was behind the curtain, so I couldn’t see it."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3 What did the boy do for his neighbour?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I was helping my neighbour in her garden yesterday. And she paid me!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Cool! What were you doing? Looking after flowers?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "No, she does all that. There’s an old gate. She wanted someone to paint it, so she asked me."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Couldn’t she do it herself?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Usually she does, but she hurt her back when she was cutting the grass."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 What did the girl break?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I broke something while I was playing football at home yesterday."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you kick the ball and hit a window?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, nearly. My mum left some plates on the table in the garden. But when I kicked the ball and it hit the table, they all fell and broke."
+            },
+            {
+              "speaker": "Boy",
+              "text": "At least that’s not as expensive as breaking a window!"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +162,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5 What will be the pupils’ first lesson tomorrow?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Have we got geography tomorrow morning?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, we have. It’s the second lesson of the day, after chemistry."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, are you sure? I thought maths was our first lesson."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That’s on Thursday. But tomorrow’s Friday."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh that’s good. I don’t really like starting the day with maths!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-8/part1.mp3",
@@ -202,25 +328,61 @@
           "num": 6,
           "label": "Time to meet:",
           "prefix": "",
-          "answer": "10.30"
+          "answer": "10.30",
+          "evidence": [
+            "We don’t need to start too early, so not nine o’clock like on school days, so what about ten-thirty instead?"
+          ],
+          "script": [
+            {
+              "speaker": "Rosie",
+              "text": "Hi, it’s Rosie. Look, would you like to go for a bike ride? We could do it on 28th June. School finishes on June 27th, so it’ll be our first day of holidays! We don’t need to start too early, so not nine o’clock like on school days, so what about ten-thirty instead?"
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Where we’ll cycle to: the (and then back)",
           "prefix": "",
-          "answer": "lake"
+          "answer": "lake",
+          "evidence": [
+            "We can cycle along the river, and go all the way to the lake."
+          ],
+          "script": [
+            {
+              "speaker": "Rosie",
+              "text": "We can cycle along the river, and go all the way to the lake."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Where to meet: in the park on (Street)",
           "prefix": "",
-          "answer": "Henrietta"
+          "answer": "Henrietta",
+          "evidence": [
+            "Why don’t we start at Henrietta Park?"
+          ],
+          "script": [
+            {
+              "speaker": "Rosie",
+              "text": "Then we can turn round and come back the same way. There won’t be any traffic if we go that way, just other bikes. Why don’t we start at Henrietta Park?"
+            }
+          ]
         },
         {
           "num": 9,
           "label": "What Rosie wants to take photos of:",
           "prefix": "",
-          "answer": "bees"
+          "answer": "bees",
+          "evidence": [
+            "And another thing – you know there’ll be lots of wild flowers at this time of year, well, I want to take pictures of the bees that visit them."
+          ],
+          "script": [
+            {
+              "speaker": "Rosie",
+              "text": "That’s H-E-N-R-I-E double-T-A. And another thing – you know there’ll be lots of wild flowers at this time of year, well, I want to take pictures of the bees that visit them. We can use our phones to take photos. Oh, and I have a new phone number – it’s 07 double 6 823901. See you soon!"
+            }
+          ]
         },
         {
           "num": 10,
@@ -390,7 +552,17 @@
             "He is going to arrive late.",
             "He gave her some wrong information."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16 You will hear a boy leaving a message for his sister. Why does he say he’s sorry?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi, it’s me. Look, I’m really sorry, but I told you the film starts at 6.30. Well, I got that wrong I’m afraid, it’s 7:30. My mistake. Hopefully you can still meet me like we said, but look, if that’s too late, and we need to cancel, then that’s OK, I understand."
+            }
+          ]
         },
         {
           "num": 17,
@@ -400,7 +572,33 @@
             "to say that she wants to return the clock",
             "to ask if she paid the correct price for the clock"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17 You will hear a woman phoning a department store. Why is she phoning?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Customer service. How can I help?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hello, I bought an alarm clock. It was 35 euros, reduced from 90, I think, but I’m sure you can check that. Anyway, I’m not happy with it."
+            },
+            {
+              "speaker": "Man",
+              "text": "Is there anything wrong with it?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "That’s not the point. I have 28 days to send it back if I want, right? I’d like to do that."
+            },
+            {
+              "speaker": "Man",
+              "text": "That’s fine."
+            }
+          ]
         },
         {
           "num": 18,
@@ -410,7 +608,29 @@
             "give him a better price for the jacket",
             "tell him what she thinks about the jacket"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a boy in a clothes shop. What does he want the shop assistant to do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Excuse me, I can’t see a label on this jacket. I think it’s large– is that right?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Shall I check for you? Oh – it’s extra large. It’s our largest size."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Cool, that’s my size. I do like it… but it is a lot of money. Could you let me have a discount, do you think?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I’ll have to ask the manager."
+            }
+          ]
         },
         {
           "num": 19,
@@ -420,7 +640,17 @@
             "how much she enjoyed it",
             "how good the music was"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You will hear a girl talking about a party she went to. What is she surprised about?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I went to a party at my classmate Rick’s house. He’s a lovely guy, but really shy. He had such a lot of guests there, I was amazed. I had a brilliant time, but then I always do at parties. Nothing new there. Everyone said the band was awesome. I don’t understand why – their songs were quite annoying actually!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -430,7 +660,33 @@
             "The heating doesn’t work.",
             "His room isn’t quiet enough."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20 You will hear a hotel guest phoning the receptionist. What is the problem?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Reception. How may I help?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Hello, I’m in room 425. It’s hard to sleep in the room because I can hear water coming through my heater all the time."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Is it too warm?"
+            },
+            {
+              "speaker": "Man",
+              "text": "It’s not that, it’s all the noise the water heater makes. It’s keeping me awake. Could I have a different room? Even with a smaller bed, a single room."
+            },
+            {
+              "speaker": "Woman",
+              "text": "OK."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-8/part4.mp3",

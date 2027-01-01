@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. How did the girl get to school this morning?"
+            },
+            {
+              "speaker": "Man",
+              "text": "You were a bit late for class! Was the bus late?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know that's the usual problem, but I woke up late."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh no!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "But my brother gave me a lift on his motorbike. I asked Mum to drive me, but our car didn't start so I went with my brother. It was quite scary but fun!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Lucky you!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What time will the friends meet tomorrow?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It's great that we can play tennis together tomorrow."
+            },
+            {
+              "speaker": "Girl",
+              "text": "You said you're free to meet after the last class?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, how about just after – at ten past one? I have to get the bus at five past three but that gives us nearly two hours."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Perfect for me."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Great – see you tomorrow!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What did the boy enjoy most at the meal last night?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "How was your meal at your cousins' place last night?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, my uncle's a great cook."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I remember, you told me that he makes amazing bread, doesn't he?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Unfortunately, we didn't have any last night, but he made some lovely pizza. One of my cousins made dessert but it was a bit too sweet for me."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +125,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What does the girl need to buy?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Are you ready for the camping trip tomorrow? You forgot your toothbrush last time."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I've already packed it, Dad. But I haven't got enough soap – I've just checked."
+            },
+            {
+              "speaker": "Man",
+              "text": "Didn't you get some when you went to the chemist's?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I went to buy a comb and forgot – don't worry, I'll go again."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK, that's alright then."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +162,25 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Where’s the girl now?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Millie, where are you? I've come to pick you up from school and you're not here!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Dad! Are you in the car? I tried to phone you. School finished early. I walked to the bus stop with my friends and then got on the bus with them. It's OK. I know where to get off."
+            },
+            {
+              "speaker": "Man",
+              "text": "Well next time, leave me a message!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-46/part1.mp3",
@@ -197,31 +315,80 @@
           "answer": "7:45",
           "altAnswers": [
             "seven forty-five"
+          ],
+          "evidence": [
+            "Please be here at 7:45 so we can put all your bags on the bus."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to students about a walking trip in a National Park."
+            },
+            {
+              "speaker": "Man",
+              "text": "We're going on our walking trip this week. The weather will probably be too wet on Tuesday, so we're going on Thursday instead. The bus will leave school at 8:15. Please be here at 7:45 so we can put all your bags on the bus."
+            }
           ]
         },
         {
           "num": 7,
           "label": "Bring:",
           "prefix": "",
-          "answer": "sandwiches"
+          "answer": "sandwiches",
+          "evidence": [
+            "There's nowhere to buy anything to eat, so have sandwiches with you."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "There is water on the bus, so you don't need to bring any. There's nowhere to buy anything to eat, so have sandwiches with you."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "At the National Park, students receive:",
           "prefix": "",
-          "answer": "map"
+          "answer": "map",
+          "evidence": [
+            "When we get to the National Park, I'll give you all a map."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "The journey to the mountains isn't very long. I know there's a game you all play on your phones, but please don't bring them because it'll be very noisy. When we get to the National Park, I'll give you all a map."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Should wear:",
           "prefix": "",
-          "answer": "T-shirt"
+          "answer": "T-shirt",
+          "evidence": [
+            "A T-shirt is a good idea for our walk."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "It's going to be warm, so you won't need to wear a coat. A T-shirt is a good idea for our walk."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Total cost:",
           "prefix": "",
-          "answer": "6.30"
+          "answer": "6.30",
+          "evidence": [
+            "We need to pay for the bus, too, so for the whole day it's 6.30."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "It will cost 3.50 each to get into the Park. We need to pay for the bus, too, so for the whole day it's 6.30. Please bring this to school tomorrow."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-46/part2.mp3",
@@ -369,7 +536,17 @@
             "telling them about a school trip",
             "asking them to do a classroom activity"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to her students. What’s she doing?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "So, I can see everyone's got the information you collected during our museum visit last week. And well done if you've brought photos. Today I'd like you to work in pairs and make a poster about the museum. We don't have lots of time so please start immediately – it shouldn't be necessary for you to finish this at home."
+            }
+          ]
         },
         {
           "num": 17,
@@ -379,7 +556,33 @@
             "It’s long.",
             "It’s useful."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking about reading. What does the boy say about the book he’s just read?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "What books have you read recently?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I've just read one about a boy who starts a school band. It's not got too many pages."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Would I like it? I didn't like the book you lent me about a clown."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Haha, I know you like stories based on facts, and this one teaches you a lot about music. Would you like to borrow it?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, please."
+            }
+          ]
         },
         {
           "num": 18,
@@ -389,7 +592,33 @@
             "the length of the holiday",
             "the noise on the campsite"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two friends talking about holidays. What was the worst problem with the boy’s holiday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Have you been on holiday this summer?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Not yet, we're going camping next week. Do you like camping?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, but last time we went it rained constantly."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh no, you were unlucky! Was the campsite noisy?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sometimes, but that didn't matter. What I hated most was having to go home early because I'd hurt my foot!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -399,7 +628,29 @@
             "He slept a lot.",
             "He practised a lot."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a boy talking after a tennis match. How did he prepare for the match?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well done! You played really well."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Thanks, I was lucky to win – that was one of the hardest tennis matches I've ever played. I'm glad I went to bed early every night last week – I needed lots of energy!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, what you eat is important too."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I didn't worry about that, and I didn't even practise more than usual!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -409,7 +660,33 @@
             "She wasn’t feeling well.",
             "She didn’t know about the game."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear Louisa talking to her friend about a football game. Why did Louisa miss the game?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi Louisa. Why didn't you come to the football game? I texted you about it. Were you ill or something?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh sorry, my phone battery ran out. So when I saw your message, it was already too late to go."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, right."
+            },
+            {
+              "speaker": "Girl",
+              "text": "So, tell me earlier next time. And if I feel like it, I'll come!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Cool!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-46/part4.mp3",

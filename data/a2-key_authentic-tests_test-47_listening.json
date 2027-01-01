@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What do they want to buy in the department store?"
+            },
+            {
+              "speaker": "Man",
+              "text": "This looks like a good shop. We could get that maths book you need for school here."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I'm sure it'll be cheaper on the internet, Dad."
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes, you're right. So have we got everything then?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "We've already bought some school shoes so I just need a coat. Let's get that here."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Where did the boy go this morning?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hi, where have you been? You look tired."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I usually play football in the park on Saturday mornings, but my friends were doing other things this week so I decided to go to the pool instead."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Are you going home now?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, for lunch. Then I'm meeting a group of friends at the cinema later on. Why don't you come too?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Thanks!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Who is the girl going to meet?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are you going out?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I'm meeting my friend Amelia – she's just started at our school."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, is she the girl with glasses and long blonde hair?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "You got the length right but it's actually quite dark. I've never seen her wearing glasses."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh yes, I know who she is now. Well, have a good time."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. How will the boy help his mum?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Is dinner nearly ready, Mum?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "No, and I need to go to the supermarket because we haven't got any milk."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh no. Well why don't I cut some vegetables while you go there?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "That's really kind of you, but I've already done it. How about putting all the knives and forks and things on the table?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK, no problem."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +166,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Where did the girl spend the day with her family?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you have a good day yesterday?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I went out with my family. It was great to spend some time away from the city!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sounds nice."
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was. We often go to this little village by the sea where there's a nice beach, but we all wanted a change, so we went up into the mountains instead."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-47/part1.mp3",
@@ -202,7 +328,20 @@
           "num": 6,
           "label": "Get library cards from:",
           "prefix": "",
-          "answer": "front"
+          "answer": "front",
+          "evidence": [
+            "You will need a new library card, which is available at the front desk, which you'll see when you enter the library."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling her class about some changes to the school library."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Good morning everyone. I'd like to tell you about some changes to the school library. You can now borrow books not for two weeks, but for three. You will need a new library card, which is available at the front desk, which you'll see when you enter the library."
+            }
+          ]
         },
         {
           "num": 7,
@@ -211,13 +350,31 @@
           "answer": "7:45",
           "altAnswers": [
             "seven forty-five"
+          ],
+          "evidence": [
+            "The library will be open from 8 a.m. to 6 p.m. every day and until 7:45 on Tuesdays and Thursdays."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "It's opposite the information desk. The library will be open from 8 a.m. to 6 p.m. every day and until 7:45 on Tuesdays and Thursdays."
+            }
           ]
         },
         {
           "num": 8,
           "label": "Name of library manager: Mrs",
           "prefix": "",
-          "answer": "Carter"
+          "answer": "Carter",
+          "evidence": [
+            "We have a new manager working in the library, Mrs Carter."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "We have a new manager working in the library, Mrs Carter."
+            }
+          ]
         },
         {
           "num": 9,
@@ -226,13 +383,31 @@
           "answer": "tablet",
           "altAnswers": [
             "tablets"
+          ],
+          "evidence": [
+            "Please remember you can't use phones anywhere in the school, but you can bring your tablet to do project work in the library."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I'll spell her name for you. C-A-R-T-E-R. You might need to email her for advice. There are quiet areas where you can do your homework. Please remember you can't use phones anywhere in the school, but you can bring your tablet to do project work in the library."
+            }
           ]
         },
         {
           "num": 10,
           "label": "Subject of first exhibition:",
           "prefix": "",
-          "answer": "fashion"
+          "answer": "fashion",
+          "evidence": [
+            "And we'll start with a really interesting one about fashion."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "There will be a different exhibition in the library every month, on subjects such as history. And we'll start with a really interesting one about fashion. Has anybody got any questions?"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-47/part2.mp3",
@@ -368,7 +543,33 @@
             "She has a dentist’s appointment.",
             "She has forgotten her sports kit."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to a student called Gemma. Why can’t Gemma play hockey today?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Ah Gemma, you're back from the dentist's. I hope you're playing in this afternoon's hockey match."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I'm really sorry I can't. After seeing the dentist, when I was getting out of my mum's car my hockey stick fell out of my sports bag and hit my foot."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh dear."
+            },
+            {
+              "speaker": "Girl",
+              "text": "It's really painful and I can't run."
+            },
+            {
+              "speaker": "Man",
+              "text": "I'm sorry to hear that."
+            }
+          ]
         },
         {
           "num": 17,
@@ -378,7 +579,29 @@
             "He wrote a story.",
             "He acted in a play."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boy talking to his aunt about school. What did he do at school last week?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "How's school, Sam?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It's great! I won a prize last week, for a 500-word story I did in English. It was about coming first in a running race. It wasn't true. I don't even like sport!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Wow! Have you ever considered getting a part in the school play?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "No. But I might try."
+            }
+          ]
         },
         {
           "num": 18,
@@ -388,7 +611,29 @@
             "The prices are low.",
             "It has nice things to eat."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two friends talking about a café. Why do they like going there?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I really like going to Toni's Café."
+            },
+            {
+              "speaker": "Girl",
+              "text": "So do I. It's a good place to do homework after school. You can always get a table. And the cookies are the best."
+            },
+            {
+              "speaker": "Boy",
+              "text": "True. And the cakes. I'm surprised that not many other people from school hang out there."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I guess it's a bit expensive."
+            }
+          ]
         },
         {
           "num": 19,
@@ -398,7 +643,29 @@
             "It was cloudy most of the time.",
             "It was cold and sunny."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl telling a friend about her holiday. What was the weather like on her holiday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "How was your skiing trip?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Fantastic! It was so bright all week that I had to wear sunglasses whenever I went outside. It's hard being back here – grey clouds, day after day."
+            },
+            {
+              "speaker": "Boy",
+              "text": "But it's warmer here."
+            },
+            {
+              "speaker": "Girl",
+              "text": "True. I don't need so many clothes! There wasn't much snow when we got there. Then the last two nights, nearly a metre fell."
+            }
+          ]
         },
         {
           "num": 20,
@@ -408,7 +675,29 @@
             "which shops to visit",
             "how to get home afterwards"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about going shopping. What are they deciding?"
+            },
+            {
+              "speaker": "Girl 1",
+              "text": "You know we're meeting outside the cinema to go shopping tomorrow?"
+            },
+            {
+              "speaker": "Girl 2",
+              "text": "Yes. I'm looking forward to going to that new clothes shop opposite the department store. I'm still getting a lift with Mum – she's fetching my brother from the train station at midday."
+            },
+            {
+              "speaker": "Girl 1",
+              "text": "Perfect. My bus arrives just before then. So see you at quarter past."
+            },
+            {
+              "speaker": "Girl 2",
+              "text": "Sure."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-47/part4.mp3",

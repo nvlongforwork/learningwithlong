@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What will they have for lunch?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are we having sandwiches for our family lunch on the beach, Mum?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "We usually do that, I know. Why don't we have a barbecue this time?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Or perhaps some fish and chips at the café there? They always smell fantastic."
+            },
+            {
+              "speaker": "Mum",
+              "text": "You're right, but that'll be quite expensive for eight of us."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK. Your idea sounds good."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Which sport is the girl going to play this term?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "This term I'm doing volleyball for the first time. How about you?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I really enjoy volleyball – you will too. But my teacher's put my name on the list for hockey, and I'm not sure I'll like it."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Maybe not, I think basketball's a good sport for you. You're tall and run really fast."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, perhaps I can do that another term!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +88,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Where will the friends go first?"
+            },
+            {
+              "speaker": "Matt",
+              "text": "Shall we work on our project together at the city library this afternoon, Bella?"
+            },
+            {
+              "speaker": "Bella",
+              "text": "OK, Matt, but before that I've got to collect my new glasses from the shop."
+            },
+            {
+              "speaker": "Matt",
+              "text": "That's no problem – because then we can go to that café next door. They sell great cakes."
+            },
+            {
+              "speaker": "Bella",
+              "text": "Good idea. And it's only ten minutes to walk to the library from there."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +121,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. How does the girl get to school now?"
+            },
+            {
+              "speaker": "Uncle Jack",
+              "text": "You're looking well, Amy! Are you still riding your bike to school?"
+            },
+            {
+              "speaker": "Amy",
+              "text": "Well, it's really good exercise for me, Uncle Jack, I know, but it's hard in winter. So I've started leaving home early and walking there. I caught the bus once, but it was so noisy!"
+            },
+            {
+              "speaker": "Uncle Jack",
+              "text": "The bus is much faster."
+            },
+            {
+              "speaker": "Amy",
+              "text": "But slower than by bike actually."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +154,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What do they decide to buy for their mother?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "What shall we get Mum for her birthday this year?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, she loved the necklace we got her last year. How about some other jewellery? I saw some nice silver earrings at the market."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mm. That's not a bad idea. Or we could buy a bracelet?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "She doesn't often wear those."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK, then. Let's get what you suggested."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-9/part1.mp3",
@@ -194,19 +312,46 @@
           "num": 6,
           "label": "Take:",
           "prefix": "",
-          "answer": "kite"
+          "answer": "kite",
+          "evidence": [
+            "I wanted to take my guitar but Mum says no – so bring your kite instead please."
+          ],
+          "script": [
+            {
+              "speaker": "Mandy",
+              "text": "Hi! I'm ringing about going to the beach on Sunday. There's no train that day, but there's a bus which stops outside the beach café, so we're getting that. I wanted to take my guitar but Mum says no – so bring your kite instead please."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Place for lunch:",
           "prefix": "",
-          "answer": "park"
+          "answer": "park",
+          "evidence": [
+            "My mum doesn't like eating on the beach but there's a park."
+          ],
+          "script": [
+            {
+              "speaker": "Mandy",
+              "text": "For lunch, we're going to have a picnic. My mum doesn't like eating on the beach but there's a park."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Sport we’ll play:",
           "prefix": "",
-          "answer": "volleyball"
+          "answer": "volleyball",
+          "evidence": [
+            "This time I've booked for us to play volleyball!"
+          ],
+          "script": [
+            {
+              "speaker": "Mandy",
+              "text": "We'll eat there and perhaps go to the shopping centre afterwards for half an hour. Last time we were at the beach, we had a football match, remember? This time I've booked for us to play volleyball!"
+            }
+          ]
         },
         {
           "num": 9,
@@ -215,6 +360,15 @@
           "answer": "3.75",
           "altAnswers": [
             "three pounds seventy-five"
+          ],
+          "evidence": [
+            "A ticket is usually 4.50, but there's a discount on Sunday and it's only 3.75."
+          ],
+          "script": [
+            {
+              "speaker": "Mandy",
+              "text": "It'll be fun. We can go on a boat trip too. A ticket is usually 4.50, but there's a discount on Sunday and it's only 3.75."
+            }
           ]
         },
         {
@@ -225,6 +379,15 @@
           "altAnswers": [
             "18.30",
             "six thirty"
+          ],
+          "evidence": [
+            "Then we'll be back at my place at six thirty which is great because my family usually eat at quarter to seven."
+          ],
+          "script": [
+            {
+              "speaker": "Mandy",
+              "text": "That's nearly a pound cheaper. You're invited to dinner at my house. We'll leave the beach at quarter past five. Then we'll be back at my place at six thirty which is great because my family usually eat at quarter to seven. Bye!"
+            }
           ]
         }
       ],
@@ -377,7 +540,29 @@
             "He won it in a sports event.",
             "He bought it in a shop."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about a book. How did the boy get the book?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, I've read that book. It's really good."
+            },
+            {
+              "speaker": "Boy",
+              "text": "It's strange – I was looking at it in a bookshop a few days ago, but didn't have enough money to get it. So I was really pleased when it was given to me as a prize yesterday. I was first in the running race!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Fantastic!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'll lend it to my cousin after I've read it."
+            }
+          ]
         },
         {
           "num": 17,
@@ -387,7 +572,29 @@
             "a tennis lesson",
             "a dance lesson"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a girl talking to her father about a lesson. What type of lesson did she have?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "How was your first lesson?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was OK, Dad, but the teacher spent ages talking about our hands, and where we have to put them."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Well, the way you hold an instrument is important, isn't it?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah. And you can make lots of different sounds, depending on where you put your fingers. But playing is difficult. My fingers really hurt afterwards!"
+            }
+          ]
         },
         {
           "num": 18,
@@ -397,7 +604,33 @@
             "in a hotel",
             "in a tent"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a boy telling his friend about his next holiday. Where will the boy stay on holiday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'm really looking forward to my holiday. We're going to France again."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Your grandmother has a house there, hasn't she?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, but there are so many of us visiting her this summer that I'll have to camp in her garden."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, it's fun to sleep outside. If her house is so popular, she should turn it into a hotel!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "That's what she says!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -407,7 +640,17 @@
             "talk about their new textbook",
             "check an exercise in pairs"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a teacher talking to his class. What does he want his class to do now?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "OK, you've now each prepared answers to the maths questions. I'd like you to work with a partner and compare what you wrote. If you haven't got the same answers, look at your work carefully together and decide who's right. Then we'll discuss things as a class before starting the next section in your book – that's all about shapes."
+            }
+          ]
         },
         {
           "num": 20,
@@ -417,7 +660,29 @@
             "cook some special food",
             "go for a walk"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about their plans for Saturday. What are they going to do together on Saturday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "My cousin's visiting my family this weekend. We're going to have a walk in the forest with my mum. Would you like to join us for that on Saturday?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Brilliant, I'll cycle over to yours after breakfast on Saturday. The forest is lovely in autumn and it's the perfect time for collecting mushrooms."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Then stay and have dinner with us."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Thanks."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-9/part4.mp3",

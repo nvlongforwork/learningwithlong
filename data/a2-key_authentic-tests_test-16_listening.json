@@ -18,7 +18,49 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What language is Lily going to start learning next year?"
+            },
+            {
+              "speaker": "M",
+              "text": "What languages do you study at school?"
+            },
+            {
+              "speaker": "F",
+              "text": "In my year, we only learn one foreign language. I’m doing Spanish."
+            },
+            {
+              "speaker": "M",
+              "text": "Do you like it?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I love it. I learnt some French at primary school, but I think Spanish is a nicer language."
+            },
+            {
+              "speaker": "M",
+              "text": "Great!"
+            },
+            {
+              "speaker": "F",
+              "text": "But next year we can take another foreign language if we want to."
+            },
+            {
+              "speaker": "M",
+              "text": "Are you going to do that?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. I’ve chosen Chinese."
+            },
+            {
+              "speaker": "M",
+              "text": "Cool!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +71,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. When does the film start?"
+            },
+            {
+              "speaker": "M",
+              "text": "When do we need to get to the cinema?"
+            },
+            {
+              "speaker": "F",
+              "text": "I think half past seven would be fine."
+            },
+            {
+              "speaker": "M",
+              "text": "I thought the film started at 7.30. We need some time to buy popcorn and cola."
+            },
+            {
+              "speaker": "F",
+              "text": "The programme starts at 7.30, but there are lots of adverts before the film."
+            },
+            {
+              "speaker": "M",
+              "text": "So the film will start at quarter to eight?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, about that time."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +112,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Where did Mark meet his friends on Saturday?"
+            },
+            {
+              "speaker": "F",
+              "text": "What did you do at the weekend, Mark?"
+            },
+            {
+              "speaker": "M",
+              "text": "I spent Saturday with my friends."
+            },
+            {
+              "speaker": "F",
+              "text": "That’s nice. What did you do?"
+            },
+            {
+              "speaker": "M",
+              "text": "We went swimming."
+            },
+            {
+              "speaker": "F",
+              "text": "Did you go to the beach?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, we met in the park and then we went to the park swimming pool."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +153,49 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Why is Anna feeling sad?"
+            },
+            {
+              "speaker": "M",
+              "text": "What’s the matter, Anna? You look sad."
+            },
+            {
+              "speaker": "F",
+              "text": "I am."
+            },
+            {
+              "speaker": "M",
+              "text": "Why. Is that book a sad one?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, it’s not the book. The book’s actually quite funny."
+            },
+            {
+              "speaker": "M",
+              "text": "What is it then?"
+            },
+            {
+              "speaker": "F",
+              "text": "I went to my friend’s house yesterday evening to watch television."
+            },
+            {
+              "speaker": "M",
+              "text": "So you saw a sad programme?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, yes, but I’m sad because we had a big argument."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, dear. I’m sure you’ll make it up soon."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +206,45 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What is Matt going to play this afternoon?"
+            },
+            {
+              "speaker": "F",
+              "text": "Do you want to come to the sports centre this afternoon?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, sure. What are you going to play?"
+            },
+            {
+              "speaker": "F",
+              "text": "They’ve got everything – tennis, basketball, volleyball …"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m not very good at basketball. I’m too short."
+            },
+            {
+              "speaker": "F",
+              "text": "I’m hopeless, too. I don’t play it anymore."
+            },
+            {
+              "speaker": "M",
+              "text": "So what are you going to play?"
+            },
+            {
+              "speaker": "F",
+              "text": "My friend Eva has booked a tennis court. We can take it in turns to play against her."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. Sounds good!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-16/part1.mp3",
@@ -258,13 +440,35 @@
           "num": 6,
           "label": "Place: (Pool)",
           "prefix": "",
-          "answer": "North"
+          "answer": "North",
+          "evidence": [
+            "The competition will be at North Pool, like last year, but this time it’s in the afternoon."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling students about the school swimming competition."
+            },
+            {
+              "speaker": "M",
+              "text": "Hello? Can you listen for a few minutes? I’ve got some important information about the swimming competition. We’ve had to change the date. It’s now going to be on Tuesday 21st May – the 21st. So make a note in your diary. The competition will be at North Pool, like last year, but this time it’s in the afternoon."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Starts at:",
           "prefix": "",
-          "answer": "2.30"
+          "answer": "2.30",
+          "evidence": [
+            "We start with the first race at 2.30 … that’s half past two, so we will leave the school about half an hour before that time."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "We start with the first race at 2.30 … that’s half past two, so we will leave the school about half an hour before that time."
+            }
+          ]
         },
         {
           "num": 8,
@@ -276,13 +480,31 @@
           "num": 9,
           "label": "Number of events:",
           "prefix": "",
-          "answer": "15"
+          "answer": "15",
+          "evidence": [
+            "14 events … no sorry, 15 events, so we won’t finish until about 4.30."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "As you know, this competition is only for students from Year 5. All the other years will have their normal lessons. There are … um … two, four, six … 14 events … no sorry, 15 events, so we won’t finish until about 4.30."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Bring:",
           "prefix": "",
-          "answer": "towel"
+          "answer": "towel",
+          "evidence": [
+            "You must bring a towel."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "OK. Finally, very important. You must bring a towel. The North Pool does not provide towels, so bring one. OK. Thank you for listening."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-16/part2.mp3",
@@ -450,7 +672,17 @@
             "research the history of a local place",
             "choose a local building to research"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to her class. What must the students do at the weekend?"
+            },
+            {
+              "speaker": "F",
+              "text": "Right, so your history homework for this evening is on page 12. You’ve got to write the events on a timeline. I’ll take that in tomorrow morning. But I want you to start thinking about your project for the weekend. You must choose a local place, a building or the park or the river, and you must do some research into the history of the place. And on Monday, you can tell the class three things which you have found out about your place. Is that clear?"
+            }
+          ]
         },
         {
           "num": 17,
@@ -460,7 +692,41 @@
             "It will be sunny and hot.",
             "It will be windy and cold."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a father talking to his daughter, Betty. What will the weather be like on Sunday?"
+            },
+            {
+              "speaker": "M",
+              "text": "What do you want to do on Sunday, Betty?"
+            },
+            {
+              "speaker": "F",
+              "text": "Can we go and have a picnic?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m not sure. They say it will be very cold on Sunday."
+            },
+            {
+              "speaker": "F",
+              "text": "Great. So we can go to the park and build a snowman?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, I don’t think it’s going to snow."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh!"
+            },
+            {
+              "speaker": "M",
+              "text": "It will be sunny but there will be a strong wind."
+            }
+          ]
         },
         {
           "num": 18,
@@ -470,7 +736,53 @@
             "She couldn’t get a lift to school.",
             "Her mother was in hospital."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a teacher talking to one of his students called Julia. Why didn’t Julia come to school yesterday?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hello, Julia. Are you OK?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, Sir."
+            },
+            {
+              "speaker": "M",
+              "text": "Where were you yesterday?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’ve brought you a letter from my father."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. Thanks."
+            },
+            {
+              "speaker": "F",
+              "text": "My grandmother was ill and my mother had to go to the hospital."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, dear! Is she OK?"
+            },
+            {
+              "speaker": "F",
+              "text": "She’s all right. She fell down and hurt her leg. But my mother couldn’t bring me to school."
+            },
+            {
+              "speaker": "M",
+              "text": "I see. OK. Well, I hope your grandmother gets better soon."
+            },
+            {
+              "speaker": "F",
+              "text": "Thank you."
+            }
+          ]
         },
         {
           "num": 19,
@@ -480,7 +792,57 @@
             "He has broken a glass.",
             "He has dried the glasses."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a boy, Michael, talking to his mother. What has he just done?"
+            },
+            {
+              "speaker": "F",
+              "text": "What’s the matter, Michael?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m really sorry, Mum."
+            },
+            {
+              "speaker": "F",
+              "text": "Why? What’s happened?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’ve had an accident."
+            },
+            {
+              "speaker": "F",
+              "text": "What do you mean? Were you on your skateboard?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, I was in the kitchen. I was drying the glasses and … I dropped one on the floor."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, dear! Did it break?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, there’s glass all over the kitchen floor."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Don’t go back into the kitchen. Stay here. I’ll clear it up."
+            },
+            {
+              "speaker": "M",
+              "text": "I’m sorry."
+            },
+            {
+              "speaker": "F",
+              "text": "Don’t be silly. You were trying to be helpful."
+            }
+          ]
         },
         {
           "num": 20,
@@ -490,7 +852,65 @@
             "put the washing on the line",
             "take the dirty clothes to the kitchen"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a man talking to his daughter, Jane. What does he want her to do?"
+            },
+            {
+              "speaker": "M",
+              "text": "Can you give me a hand, Jane?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m watching this programme."
+            },
+            {
+              "speaker": "M",
+              "text": "It will only take a minute."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, Dad! It’s just got to the best bit."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. But I want to get the washing done this afternoon while it’s sunny."
+            },
+            {
+              "speaker": "F",
+              "text": "OK."
+            },
+            {
+              "speaker": "M",
+              "text": "So when your programme finishes, can you collect up all the dirty washing?"
+            },
+            {
+              "speaker": "F",
+              "text": "OK."
+            },
+            {
+              "speaker": "M",
+              "text": "Get the clothes from all the bedrooms, not just your room."
+            },
+            {
+              "speaker": "F",
+              "text": "OK!"
+            },
+            {
+              "speaker": "M",
+              "text": "And put them all in the kitchen next to the washing machine."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. OK!"
+            },
+            {
+              "speaker": "M",
+              "text": "Thank you!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-16/part4.mp3",

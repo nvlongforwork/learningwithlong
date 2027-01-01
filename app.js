@@ -2874,7 +2874,8 @@ function renderListeningPart() {
         if (audio.getAttribute('src') !== part.audio) { audio.src = part.audio; audio.load(); }
     }
 
-    if (part.type === 'drag-match') renderDragMatch(part);
+    if (listeningCanReview && hasAuthReview(part) && ['multiple-choice-abc', 'fill-blank', 'drag-match-letters'].includes(part.type)) renderAuthListeningReview(part);
+    else if (part.type === 'drag-match') renderDragMatch(part);
     else if (part.type === 'fill-blank') renderFillBlank(part);
     else if (part.type === 'drag-match-letters') renderDragLetters(part);
     else if (part.type === 'multiple-choice-abc') renderMultipleChoiceABC(part);
@@ -2905,6 +2906,149 @@ function renderListeningPart() {
             }
         }
     }
+}
+
+// ===== KET Authentic Tests – answer review with a script and a Hint for every question =====
+// Used only in the full review (answers shown: Grade B+ or teacher) of parts that carry per-question data:
+//   listening items / rows / answers: script [{speaker,text}] (that question's part of the recording) + evidence [strings]
+//   reading Parts 1–3: evidence [strings] in the text; Parts 4–5: hint (short Vietnamese explanation)
+// Left = the student's work, right = that question's script (hidden until "Script"); "Hint" marks the reason.
+const rvEsc = t => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function rvMark(text, evidence, q) {
+    let html = rvEsc(text);
+    (evidence || []).forEach(ev => {
+        const e = rvEsc(ev).trim(); if (!e) return;
+        const i = html.indexOf(e); if (i < 0) return;
+        html = html.slice(0, i) + `<span class="rv-ev" data-q="${q}">` + e + '</span>' + html.slice(i + e.length);
+    });
+    return html;
+}
+function rvStyle() {
+    if (document.getElementById('rv-style')) return;
+    const st = document.createElement('style'); st.id = 'rv-style';
+    st.textContent = `.rv-row{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.rv-left{flex:1 1 50%;min-width:0}.rv-right{flex:1 1 50%;min-width:0}
+.rv-btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.rv-btn{padding:6px 16px;border-radius:12px;border:2px solid #cbd5e1;background:#fff;font-weight:700;font-size:20px;cursor:pointer;color:#334155}
+.rv-btn.on{background:#0f766e;border-color:#0f766e;color:#fff}.rv-btn.hint.on{background:#f59e0b;border-color:#f59e0b}
+.rv-script{display:none;background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:10px 12px;font-size:20px;line-height:1.5}
+.rv-script.open{display:block}.rv-script p{margin:4px 0}.rv-sp{font-weight:800;color:#0f766e;margin-right:6px}.rv-nar{color:#64748b;font-style:italic}
+.rv-hint-on .rv-ev,.rv-ev.on{font-weight:800;background:#fde047;border-radius:4px;padding:0 2px;color:#111827}
+.rv-explain{display:none;margin-top:8px;padding:8px 12px;border-radius:12px;background:#fef9c3;border:1px solid #fde047;font-size:20px;color:#713f12}
+.rv-explain.open{display:block}
+.rv-opt{padding:6px 12px;border-radius:10px;margin:4px 0;font-size:20px;border:1px solid #e2e8f0;background:#f8fafc}
+.rv-opt.ok{background:#22c55e;color:#fff;border-color:#22c55e}.rv-opt.bad{background:#f87171;color:#fff;border-color:#f87171}
+.rv-q{font-weight:700;font-size:20px;color:#1e293b;margin-bottom:6px;white-space:pre-line}
+.rv-text{white-space:pre-line;font-size:20px;line-height:1.6;color:#1e293b}
+.rv-passage{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px;white-space:pre-line;font-size:20px;line-height:1.7}
+.rv-gap{font-weight:800;padding:0 6px;border-radius:6px}.rv-gap.ok{background:#dcfce7;color:#15803d}.rv-gap.bad{background:#fee2e2;color:#b91c1c}
+@media (max-width:768px){.rv-row{flex-direction:column}.rv-left,.rv-right{flex:1 1 auto;width:100%}}`;
+    document.head.appendChild(st);
+}
+// buttons: Script (show / hide the script box) and Hint (mark the reason; opens the script too)
+window.rvToggle = function (btn, kind) {
+    const row = btn.closest('.rv-row, .rv-item'); if (!row) return;
+    const on = !btn.classList.contains('on'); btn.classList.toggle('on', on);
+    const box = row.querySelector('.rv-script'), ex = row.querySelector('.rv-explain');
+    if (kind === 'script') { if (box) box.classList.toggle('open', on); return; }
+    if (box && on) { box.classList.add('open'); const sb = row.querySelector('.rv-btn.script'); if (sb) sb.classList.add('on'); }
+    if (ex) ex.classList.toggle('open', on);
+    const q = row.getAttribute('data-q');
+    row.classList.toggle('rv-hint-on', on);
+    // reading: the reason is in the shared passage
+    document.querySelectorAll(`.rv-passage .rv-ev[data-q="${q}"], .rv-texts .rv-ev[data-q="${q}"]`).forEach((el, k) => { el.classList.toggle('on', on); if (on && k === 0) el.scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+};
+function rvButtons(hasScript, hasHint) {
+    return `<div class="rv-btns">${hasScript ? '<button type="button" class="rv-btn script" onclick="rvToggle(this,\'script\')"><i class="fa-solid fa-scroll mr-1"></i>Script</button>' : ''}${hasHint ? '<button type="button" class="rv-btn hint" onclick="rvToggle(this,\'hint\')"><i class="fa-solid fa-lightbulb mr-1"></i>Hint</button>' : ''}</div>`;
+}
+function rvScriptBox(lines, evidence, q) {
+    return `<div class="rv-script">${(lines || []).map(l => /^narrator$/i.test(l.speaker || '') ? `<p class="rv-nar">${rvMark(l.text, evidence, q)}</p>` : `<p><span class="rv-sp">${rvEsc(l.speaker)}:</span>${rvMark(l.text, evidence, q)}</p>`).join('')}</div>`;
+}
+function hasAuthReview(part) {
+    const list = part.items || part.rows || part.answers || [];
+    return list.some(x => x && (x.script || x.evidence || x.hint));
+}
+function renderAuthListeningReview(part) {
+    rvStyle();
+    const content = document.getElementById('listening-content');
+    const answers = listeningAnswers[activePart] || [];
+    const letters = ['A', 'B', 'C', 'D'];
+    let html = `<div class="writing-container mx-auto" style="${getListeningWidth()}min-width:320px;">`;
+    if (part.instructions) html += `<p class="mb-3 text-slate-600" style="font-size:20px"><i class="fa-solid fa-circle-info mr-1"></i>${rvEsc(part.instructions)}</p>`;
+    if (part.type === 'drag-match-letters' && part.optionLabels) html += `<div class="rv-row" style="display:block"><b style="font-size:20px">Options:</b> <span style="font-size:20px">${Object.entries(part.optionLabels).map(([k, v]) => `<b>${k}</b> ${rvEsc(v)}`).join(' · ')}</span></div>`;
+    const list = part.type === 'fill-blank' ? part.rows : part.type === 'drag-match-letters' ? part.answers : part.items;
+    list.forEach((it, i) => {
+        const num = it.num || (part.type === 'drag-match-letters' ? 21 + i : i + 1);
+        let left = '';
+        if (part.type === 'multiple-choice-abc') {
+            left += `<div class="rv-q">${num}. ${rvEsc(it.question)}</div>`;
+            if (it.image) left += `<img src="${it.image}" alt="" style="width:100%;max-height:260px;object-fit:contain;border-radius:12px;border:1px solid #e2e8f0;margin-bottom:6px">`;
+            it.options.forEach((o, j) => { const cls = j === it.answer ? 'ok' : (answers[i] === j ? 'bad' : ''); left += `<div class="rv-opt ${cls}"><b>${letters[j]}</b>. ${rvEsc(o)}${answers[i] === j ? ' <i class="fa-solid fa-user-check" title="Em chọn"></i>' : ''}</div>`; });
+        } else if (part.type === 'fill-blank') {
+            const all = [it.answer, ...(it.altAnswers || [])];
+            const ok = matchAnswerList(answers[i] || '', all);
+            left += `<div class="rv-q">${num}. ${rvEsc(it.label)} ${rvEsc(it.prefix || '')}</div>
+                <div class="rv-opt ${ok ? 'ok' : 'bad'}">Em viết: <b>${rvEsc(answers[i] || '—')}</b></div>${ok ? '' : `<div class="rv-opt ok">Đáp án: <b>${rvEsc(it.answer)}</b></div>`}`;
+        } else {
+            const lab = k => k ? `${k}${part.optionLabels && part.optionLabels[k] ? ' – ' + rvEsc(part.optionLabels[k]) : ''}` : '—';
+            const ok = answers[i] === it.answer;
+            left += `<div class="rv-q">${num}. ${rvEsc(it.person)}</div><div class="rv-opt ${ok ? 'ok' : 'bad'}">Em chọn: <b>${lab(answers[i])}</b></div>${ok ? '' : `<div class="rv-opt ok">Đáp án: <b>${lab(it.answer)}</b></div>`}`;
+        }
+        const lines = it.script || part.script || [];
+        html += `<div class="rv-row" data-q="${num}"><div class="rv-left">${left}</div><div class="rv-right">${rvButtons(lines.length > 0, (it.evidence || []).length > 0)}${rvScriptBox(lines, it.evidence, num)}</div></div>`;
+    });
+    content.innerHTML = html + '</div>';
+}
+function renderAuthReadingReview(part) {
+    rvStyle();
+    const content = document.getElementById('reading-content');
+    const ans = readingAnswers[activeReadingPart] || [];
+    const letters = ['A', 'B', 'C', 'D'];
+    const optList = (it, i) => it.options.map((o, j) => `<div class="rv-opt ${j === it.answer ? 'ok' : (ans[i] === j ? 'bad' : '')}"><b>${letters[j]}</b>. ${rvEsc(o)}${ans[i] === j ? ' <i class="fa-solid fa-user-check" title="Em chọn"></i>' : ''}</div>`).join('');
+    let html = `<div class="mx-auto" style="max-width:1200px">`;
+    if (part.instructions) html += `<p class="mb-3 text-slate-600" style="font-size:20px"><i class="fa-solid fa-circle-info mr-1"></i>${rvEsc(part.instructions)}</p>`;
+    if (part.type === 'multiple-choice-abc' && !part.passage) {
+        // Part 1: each question has its own short text
+        part.items.forEach((it, i) => {
+            html += `<div class="rv-row rv-item" data-q="${it.num}"><div class="rv-left"><div class="rv-text"><b>${it.num}.</b> ${rvMark(it.question, it.evidence, it.num)}</div></div>
+                <div class="rv-right">${rvButtons(false, (it.evidence || []).length > 0)}${optList(it, i)}</div></div>`;
+        });
+    } else if (part.type === 'multiple-choice-abc' || part.type === 'reading-match-persons') {
+        const ev = {}; (part.items || []).forEach(it => (it.evidence || []).forEach(e => { (ev[it.num] = ev[it.num] || []).push(e); }));
+        let left;
+        if (part.type === 'reading-match-persons') {
+            left = `<div class="rv-texts">${part.persons.map(pp => { let t = rvEsc(pp.text); part.items.forEach(it => (it.evidence || []).forEach(e => { const x = rvEsc(e).trim(); const k = t.indexOf(x); if (x && k >= 0 && (!it.evidenceIn || it.evidenceIn === pp.letter)) t = t.slice(0, k) + `<span class="rv-ev" data-q="${it.num}">` + x + '</span>' + t.slice(k + x.length); })); return `<div class="rv-passage" style="margin-bottom:10px"><b>${pp.letter}. ${rvEsc(pp.name)}</b>\n${t}</div>`; }).join('')}</div>`;
+        } else {
+            let t = rvEsc(part.passage);
+            part.items.forEach(it => (it.evidence || []).forEach(e => { const x = rvEsc(e).trim(); const k = t.indexOf(x); if (x && k >= 0) t = t.slice(0, k) + `<span class="rv-ev" data-q="${it.num}">` + x + '</span>' + t.slice(k + x.length); }));
+            left = `<div class="rv-passage">${t}</div>`;
+        }
+        html += `<div class="resp-row" style="display:flex;gap:16px;align-items:flex-start"><div class="resp-col" style="width:50%"><div class="sticky top-4" style="max-height:85vh;overflow:auto">${left}</div></div><div class="resp-col" style="width:50%">`;
+        part.items.forEach((it, i) => {
+            const body = part.type === 'reading-match-persons'
+                ? `<div class="rv-opt ${String(ans[i]).toUpperCase() === it.answer ? 'ok' : 'bad'}">Em chọn: <b>${rvEsc(ans[i] || '—')}</b></div>${String(ans[i]).toUpperCase() === it.answer ? '' : `<div class="rv-opt ok">Đáp án: <b>${rvEsc(it.answer)}</b></div>`}`
+                : optList(it, i);
+            html += `<div class="rv-row rv-item" data-q="${it.num}" style="display:block"><div class="rv-q">${it.num}. ${rvEsc(it.question)}</div>${body}${rvButtons(false, (it.evidence || []).length > 0)}</div>`;
+        });
+        html += `</div></div>`;
+    } else {
+        // Parts 4–5: passage with the answers, then each question with its explanation
+        let gi = 0;
+        const passage = rvEsc(part.passage).replace(/\.{4,}([A-Za-z]+)\.{4,}/g, (m, w) => `<u><b>${w}</b></u>`).replace(/(?:\(\d+\)\s*)?\.{4,}/g, () => {
+            const it = part.items[gi], i = gi++; if (!it) return '……';
+            const ok = part.type === 'grammar-cloze' ? ans[i] === it.answer : matchAnswer(ans[i] || '', it.answer);
+            const stud = part.type === 'grammar-cloze' ? (ans[i] != null && ans[i] !== '' ? it.options[ans[i]] : '—') : (ans[i] || '—');
+            const right = part.type === 'grammar-cloze' ? it.options[it.answer] : it.answer;
+            return `<b>(${it.num})</b> <span class="rv-gap ${ok ? 'ok' : 'bad'}">${rvEsc(stud)}</span>${ok ? '' : ` <span class="rv-gap ok">${rvEsc(right)}</span>`}`;
+        });
+        html += `<div class="rv-passage" style="margin-bottom:14px">${passage}</div>`;
+        part.items.forEach((it, i) => {
+            const right = part.type === 'grammar-cloze' ? it.options[it.answer] : it.answer;
+            const body = part.type === 'grammar-cloze' ? optList(it, i) : `<div class="rv-opt ${matchAnswer(ans[i] || '', it.answer) ? 'ok' : 'bad'}">Em viết: <b>${rvEsc(ans[i] || '—')}</b></div>${matchAnswer(ans[i] || '', it.answer) ? '' : `<div class="rv-opt ok">Đáp án: <b>${rvEsc(right)}</b></div>`}`;
+            html += `<div class="rv-row rv-item" data-q="${it.num}" style="display:block"><div class="rv-q">${it.num}.</div>${body}${rvButtons(false, !!it.hint)}${it.hint ? `<div class="rv-explain"><i class="fa-solid fa-lightbulb mr-1"></i>${rvEsc(it.hint)}</div>` : ''}</div>`;
+        });
+    }
+    content.innerHTML = html + '</div>';
 }
 
 function selectChip(value, bankType, el) {
@@ -3925,7 +4069,8 @@ function renderReadingPart() {
         audioBox.style.display = 'none';
     }
 
-    if (part.type === 'definition-match') renderDefinitionMatch(part);
+    if (readingCanReview && hasAuthReview(part) && ['multiple-choice-abc', 'reading-match-persons', 'grammar-cloze', 'fill-blank-reading'].includes(part.type) && !part.audio) renderAuthReadingReview(part);
+    else if (part.type === 'definition-match') renderDefinitionMatch(part);
     else if (part.type === 'conversation-choice') renderConversationChoice(part);
     else if (part.type === 'story-fill') renderStoryFill(part);
     else if (part.type === 'grammar-cloze') renderGrammarCloze(part);

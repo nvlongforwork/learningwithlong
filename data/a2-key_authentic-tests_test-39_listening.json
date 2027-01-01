@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. How did Stan and his dad get home from the concert?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "How was the concert, Stan? You look tired!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I am. It was great, but Dad and I got home really late."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Isn't there a train station near the concert hall?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "There is, but there are no trains after 10 o'clock. And the taxis were all busy, so we got a bus. It took so long! Next time I'll wait for a taxi!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What’s the girl forgotten?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Why are you back home so soon? You should be on your way to the swimming pool!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know, Dad. But I forgot something."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, do you need more money for the bus?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Thanks, but I've got enough. When I got to the pool, I looked for my swimming costume in my bag, but I only had my towel!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +84,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What will the boy do first after he gets home from school?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "We're going to stay with my cousins tomorrow."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Are you all ready to go?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Almost. Dad has to pick up the train tickets, and as soon as I get in after lessons I have to help make sandwiches for the journey."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Have you packed?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I've almost finished. I won't need many clothes and I can do it later tonight."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +121,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Where did the girl find her phone?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I couldn't find my phone for four days. I looked everywhere. I never take my phone to school, but I even looked in my classroom desk!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Bad luck!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was actually in the back of my dad's car. I saw it when he gave me a lift to school this morning."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Maybe it fell out of your bag!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, maybe."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Where are the two friends going to go first today?"
+            },
+            {
+              "speaker": "Man",
+              "text": "So, how about going to the museum before it gets too busy?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Maybe we could go to the castle before we go there? It's too sunny to be inside a museum right now."
+            },
+            {
+              "speaker": "Man",
+              "text": "Alright, but we've got to use our theatre tickets by today."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Let's do that after we finish visiting the museum."
+            },
+            {
+              "speaker": "Man",
+              "text": "Sure."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-39/part1.mp3",
@@ -201,6 +323,19 @@
           "answer": "25th June",
           "altAnswers": [
             "June 25th"
+          ],
+          "evidence": [
+            "We start on June 25th, but if you can't come then, there's another camp starting on July 16th, and the last one's on August 6th."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a man talking about a course for teenagers who are interested in working on the radio."
+            },
+            {
+              "speaker": "Man",
+              "text": "This year's Radio Camp is going to be at our radio station on 102 Golden Street. Our popular three-week summer camps are already getting full! We start on June 25th, but if you can't come then, there's another camp starting on July 16th, and the last one's on August 6th."
+            }
           ]
         },
         {
@@ -210,25 +345,61 @@
           "answer": "play",
           "altAnswers": [
             "plays"
+          ],
+          "evidence": [
+            "At camp, we'll teach you how to use radio equipment and to write a play for young actors."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "At camp, we'll teach you how to use radio equipment and to write a play for young actors."
+            }
           ]
         },
         {
           "num": 8,
           "label": "Meet world famous:",
           "prefix": "",
-          "answer": "band"
+          "answer": "band",
+          "evidence": [
+            "You'll meet the local journalist, Luke Berry, and a very well-known band who've just finished a world tour!"
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "This summer you won't learn how to write about the news. You'll meet the local journalist, Luke Berry, and a very well-known band who've just finished a world tour!"
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Each person receives:",
           "prefix": "",
-          "answer": "T-shirt"
+          "answer": "T-shirt",
+          "evidence": [
+            "Everyone gets a T-shirt to wear at camp."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "We'll tell you who it is when you join. Everyone gets a T-shirt to wear at camp."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Discount price: $",
           "prefix": "",
-          "answer": "238"
+          "answer": "238",
+          "evidence": [
+            "If you book before midnight, you'll get a discount! $476 is the usual price, but now it's half-price – $238."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "All you need to bring are your own snacks and some great ideas. And wear comfortable clothes like sneakers and shorts. If you book before midnight, you'll get a discount! $476 is the usual price, but now it's half-price – $238. To get this special offer, visit our website."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-39/part2.mp3",
@@ -380,7 +551,33 @@
             "It was the right size.",
             "It will be very useful."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a brother and sister talking about a present for their cousin, Ben. Why did the girl choose the bag?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you manage to get Ben's birthday present?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I wanted to get a towel he can use after swimming, but they were all very expensive. I thought about a football poster, but the ones in the shop were enormous and his room's small."
+            },
+            {
+              "speaker": "Boy",
+              "text": "What did you get?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "A bag! He hasn't got anything to put his sports kit in."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Great choice!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -390,7 +587,29 @@
             "He thinks it’s too expensive.",
             "He can borrow it from his friend."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boy talking to a friend about a computer game. Why doesn’t he buy it now?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "How about this computer game? It's £45."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I really loved playing it at my friend's house. But that's too much."
+            },
+            {
+              "speaker": "Girl",
+              "text": "But it's worth it! I borrowed it from my cousin and didn't want to give it back!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'd love to get it, and then we can play it for as long as we like. But I'll have to save up for it."
+            }
+          ]
         },
         {
           "num": 18,
@@ -400,7 +619,29 @@
             "in a forest",
             "on a mountain"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two friends talking together. Where are they?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "What a fantastic view! You can see all the way down the valley to the lake."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Look at the sheep we passed when we were near the farm! They look like white flowers from up here."
+            },
+            {
+              "speaker": "Girl",
+              "text": "You know, I wanted to stop when we came out of the wood, but I'm glad we kept going."
+            },
+            {
+              "speaker": "Boy",
+              "text": "So am I."
+            }
+          ]
         },
         {
           "num": 19,
@@ -410,7 +651,29 @@
             "enter a competition",
             "buy a magazine"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl, Kate, talking to her father. What’s Kate’s father going to do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Have you seen this advert, Dad?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Which advert? … No, I haven't. I hardly ever read magazines."
+            },
+            {
+              "speaker": "Girl",
+              "text": "It says one lucky reader and their family can win a trip to Canada to see where they film my favourite TV series. You have to be over eighteen to take part."
+            },
+            {
+              "speaker": "Man",
+              "text": "Then I'll put my name on the form. I'd love to visit Canada."
+            }
+          ]
         },
         {
           "num": 20,
@@ -420,7 +683,29 @@
             "He stayed at home.",
             "He visited a classmate."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about last weekend. What did the boy do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "How was your weekend? Did you buy that book you need for school?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I was going to, but Jack came to see me on Saturday. He was absent from school last week, so he needed to borrow my notes. It was too late to go out afterwards."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Never mind, I'm passing that shop later, so I can get it for you."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Thanks."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-39/part4.mp3",

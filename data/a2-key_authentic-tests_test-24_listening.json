@@ -18,7 +18,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What is Sarah going to buy for her mother’s birthday?"
+            },
+            {
+              "speaker": "M",
+              "text": "What are you doing after school today, Sarah?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m going to the shops to get something for Mum."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, don’t get her soap, because I’ve got her that."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. I think I’ll get her a scarf. She said she liked one in …"
+            },
+            {
+              "speaker": "M",
+              "text": "Michael has bought her that scarf."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh. OK. I’ll get her perfume then … again!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +59,41 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Where did Harry stay during the summer holidays?"
+            },
+            {
+              "speaker": "M",
+              "text": "I had an amazing summer holiday!"
+            },
+            {
+              "speaker": "F",
+              "text": "Really? Where did you go?"
+            },
+            {
+              "speaker": "M",
+              "text": "I went to the mountains. There wasn’t much snow at that time of year, but there was a lot to do."
+            },
+            {
+              "speaker": "F",
+              "text": "Did you stay in your grandparents’ house in the mountains?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, that’s too small for all of us. We thought about staying at the mountain hotel, but it was too expensive."
+            },
+            {
+              "speaker": "F",
+              "text": "So you didn’t stay in a hotel?"
+            },
+            {
+              "speaker": "M",
+              "text": "Well, yes and no. We stayed in a castle which is now a hotel. It was a wonderful old building."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +104,41 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. How much are the plane tickets?"
+            },
+            {
+              "speaker": "F",
+              "text": "OK, so now I’ve just got to pay for our tickets. Can you give me my card?"
+            },
+            {
+              "speaker": "M",
+              "text": "Here you are. How much are they?"
+            },
+            {
+              "speaker": "F",
+              "text": "They’re not expensive. They’re £90 for the four of us."
+            },
+            {
+              "speaker": "M",
+              "text": "£19? That is cheap!"
+            },
+            {
+              "speaker": "F",
+              "text": "No, £90 pounds."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh. I think that’s quite expensive."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, it’s a long journey."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +149,49 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What is Holly waiting for?"
+            },
+            {
+              "speaker": "M",
+              "text": "What’s the matter, Holly? You look cold."
+            },
+            {
+              "speaker": "F",
+              "text": "I am. I’m very cold."
+            },
+            {
+              "speaker": "M",
+              "text": "Why?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’ve been outside in the cold for 30 minutes."
+            },
+            {
+              "speaker": "M",
+              "text": "Are you waiting for a bus?"
+            },
+            {
+              "speaker": "F",
+              "text": "What? No! I’m waiting for a lift from a friend. But she hasn’t come."
+            },
+            {
+              "speaker": "M",
+              "text": "What does she drive?"
+            },
+            {
+              "speaker": "F",
+              "text": "She doesn’t drive anything. She’s got a motorbike. She sometimes gives me a lift on the back."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, if she comes, you will be even colder."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +202,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What time does the film start?"
+            },
+            {
+              "speaker": "F",
+              "text": "Come on! We’re going to be late!"
+            },
+            {
+              "speaker": "M",
+              "text": "No, we’re not. We’ve got lots of time. It’s only quarter to three."
+            },
+            {
+              "speaker": "F",
+              "text": "But the film starts at quarter past three and it takes half an hour to get to the cinema."
+            },
+            {
+              "speaker": "M",
+              "text": "It starts at quarter to four."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh."
+            },
+            {
+              "speaker": "M",
+              "text": "We can walk there and get drinks and sweets before it starts."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-24/part1.mp3",
@@ -246,31 +416,80 @@
           "num": 6,
           "label": "Cost: £",
           "prefix": "",
-          "answer": "15"
+          "answer": "15",
+          "evidence": [
+            "The trip costs £15 but everything at the park is free."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling students about a school trip."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. Can you listen for a few minutes? I want to tell you about the next school trip. Every year, we go to the Water Park in the town. This year, we ‘re going on 21st June. That’s a Saturday. The trip costs £15 but everything at the park is free."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Give money to: Mr",
           "prefix": "",
-          "answer": "Bell"
+          "answer": "Bell",
+          "evidence": [
+            "Give your money to the geography teacher, Mr Bell, that’s B-E-L-L."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "You must pay before the end of next week. Give your money to the geography teacher, Mr Bell, that’s B-E-L-L."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Leave at:",
           "prefix": "",
-          "answer": "8.30"
+          "answer": "8.30",
+          "evidence": [
+            "On the day of the trip, the buses leave the school at half past eight and we return to the school at 4.30 – half past four."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "On the day of the trip, the buses leave the school at half past eight and we return to the school at 4.30 – half past four."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Return at:",
           "prefix": "",
-          "answer": "4.30"
+          "answer": "4.30",
+          "evidence": [
+            "On the day of the trip, the buses leave the school at half past eight and we return to the school at 4.30 – half past four."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "On the day of the trip, the buses leave the school at half past eight and we return to the school at 4.30 – half past four."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Bring:",
           "prefix": "",
-          "answer": "lunch"
+          "answer": "lunch",
+          "evidence": [
+            "But you must bring your lunch or you won’t have anything to eat."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "So that’s everything. Oh, no, sorry. One more thing. I said everything is free – that’s all the rides and the pools. But you must bring your lunch or you won’t have anything to eat. Thank you."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-24/part2.mp3",
@@ -478,7 +697,17 @@
             "Exercises 1, 4 and 5 on page 80",
             "Exercises 1, 2, 3 and 4 on page 80"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to her class. What History homework must the students do this evening?"
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Can you all look at page 80 in your History book? I’d like you to do Exercises 1 to 4 on that page. I don’t want you to do the last exercise, number 5 on page 80. We’re going to look at that tomorrow. We’ll go through the exercises tomorrow morning. OK. Any questions?"
+            }
+          ]
         },
         {
           "num": 17,
@@ -488,7 +717,53 @@
             "He has put his books in his school bag.",
             "He has had breakfast."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boy, William, talking to his mother. What has he done this morning?"
+            },
+            {
+              "speaker": "F",
+              "text": "Are you nearly ready for school, William?"
+            },
+            {
+              "speaker": "M",
+              "text": "Nearly."
+            },
+            {
+              "speaker": "F",
+              "text": "Have you cleaned your teeth yet?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, I haven’t."
+            },
+            {
+              "speaker": "F",
+              "text": "Have you put all your books in your school bag?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, I’m going to do that now."
+            },
+            {
+              "speaker": "F",
+              "text": "So what have you done?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’ve had breakfast."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Well, quickly, do the other things. It’s time to go."
+            },
+            {
+              "speaker": "M",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 18,
@@ -498,7 +773,57 @@
             "Her train didn’t go all the way.",
             "Her train didn’t come yesterday."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a teacher talking to one of his students called Grace. Why wasn’t she at school yesterday?"
+            },
+            {
+              "speaker": "M",
+              "text": "Grace! There you are!"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, Sir. Sorry I didn’t come to school yesterday."
+            },
+            {
+              "speaker": "M",
+              "text": "That’s OK. Your mother phoned and said you couldn’t come."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I’m sorry, Sir. It was the train."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, I see. You missed the train."
+            },
+            {
+              "speaker": "F",
+              "text": "No, I got on the train but it stopped at Newton. There was an accident further on, at Barton."
+            },
+            {
+              "speaker": "M",
+              "text": "So what happened?"
+            },
+            {
+              "speaker": "F",
+              "text": "They said we couldn’t go on. So I called my mother and she said to come home."
+            },
+            {
+              "speaker": "M",
+              "text": "But the trains are running again today?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes."
+            },
+            {
+              "speaker": "M",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 19,
@@ -508,7 +833,45 @@
             "There won’t be any rain.",
             "It will be sunny and hot."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a father talking to his daughter, Anna. What will the weather be like tomorrow?"
+            },
+            {
+              "speaker": "F",
+              "text": "Dad, have you seen anything about the weather tomorrow?"
+            },
+            {
+              "speaker": "M",
+              "text": "What do you mean?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, is it going to be hot or cold, sunny or raining?"
+            },
+            {
+              "speaker": "M",
+              "text": "It’s sunny and hot now."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, but will it be tomorrow? I want to go to the park with Lily."
+            },
+            {
+              "speaker": "M",
+              "text": "Let me check my phone. OK, well it says, ‘Cloudy. Light rain.’"
+            },
+            {
+              "speaker": "F",
+              "text": "OK. I can still go if I take my coat."
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, I think so."
+            }
+          ]
         },
         {
           "num": 20,
@@ -518,7 +881,45 @@
             "carry the plates",
             "take the glasses"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a mother talking to her son, George. What does she want him to do?"
+            },
+            {
+              "speaker": "F",
+              "text": "Can you help me here, George?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, OK."
+            },
+            {
+              "speaker": "F",
+              "text": "I can’t carry all this."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. What do you want me to take? The glasses?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, I’ll take the glasses."
+            },
+            {
+              "speaker": "M",
+              "text": "The plates?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, can you bring the knives and the forks?"
+            },
+            {
+              "speaker": "M",
+              "text": "OK."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-24/part4.mp3",

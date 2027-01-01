@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. How did Carrie hurt her leg?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi, Carrie. Are you OK?"
+            },
+            {
+              "speaker": "Carrie",
+              "text": "My leg hurts a bit, that’s all."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, you were in the running race yesterday and you nearly fell, didn’t you?"
+            },
+            {
+              "speaker": "Carrie",
+              "text": "Yes, but actually I hurt my leg when I was coming down the stairs at home."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Ouch! I hurt mine quite badly when I fell off my bike when we went cycling together."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Which backpack has the boy bought?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Is that a new backpack?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes. Remember I was looking at some online with one big pocket on the outside?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, and with a picture of a star."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, I saw this one in the market. It’s the same except it’s got two small pockets instead of one big one."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah. I might get one, too."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Where will Daisy have her birthday party?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Daisy, have you decided to have your birthday party in ‘your garden like last year?"
+            },
+            {
+              "speaker": "Daisy",
+              "text": "Mum said I should have it at the sports club because I want to invite a lot of my friends."
+            },
+            {
+              "speaker": "Boy",
+              "text": "But what about food? There isn’t a restaurant there."
+            },
+            {
+              "speaker": "Daisy",
+              "text": "Exactly, so, actually, Mum’s agreed to do the same as last year."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +125,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which job does Dylan’s dad do now?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I saw your dad at the hospital yesterday, Dylan. He was helping an old lady. Is he a doctor?"
+            },
+            {
+              "speaker": "Dylan",
+              "text": "He works at the hospital, but he drives an ambulance. He loves his job."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Has he always had that job?"
+            },
+            {
+              "speaker": "Dylan",
+              "text": "He was an office worker before. He did that fora long time, but he said it was boring."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What did they both do yesterday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It was great at the beach yesterday, wasn’t it? Why didn’t you come sailing?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I didn’t have enough time. I had to be home by four o’clock. But I loved going surfing."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That was the best thing for me, too. Shall we play beach volleyball next time?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, that’s one of my favourite sports!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-6/part1.mp3",
@@ -194,7 +312,16 @@
           "num": 6,
           "label": "Cost of trip: £",
           "prefix": "",
-          "answer": "5.60"
+          "answer": "5.60",
+          "evidence": [
+            "It’s five pounds sixty."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Please listen because I want to tell you about the next class trip. We’re going to a castle. You read about this one in Tedbury last week in your history lesson. Tell your parents they need to pay for the trip this week. It’s five pounds sixty."
+            }
+          ]
         },
         {
           "num": 7,
@@ -206,19 +333,46 @@
           "num": 8,
           "label": "Time bus leaves school: (a.m.)",
           "prefix": "",
-          "answer": "9:10"
+          "answer": "9:10",
+          "evidence": [
+            "Please get to school by eight fifty at the latest because the bus will go at ten past nine exactly."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "That’s three pounds for the ticket and the rest is for transport. This trip’s on a Saturday. We don’t want you to miss a school day, like a Friday. We’re going by bus. Please get to school by eight fifty at the latest because the bus will go at ten past nine exactly."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Bring:",
           "prefix": "",
-          "answer": "camera"
+          "answer": "camera",
+          "evidence": [
+            "You don’t need to bring paper or a pen, but you'll need a camera."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "You don’t need to bring paper or a pen, but you'll need a camera."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Name of special exhibition:",
           "prefix": "",
-          "answer": "Modana"
+          "answer": "Modana",
+          "evidence": [
+            "The one about cars has just finished and now there’s one about clothes that’s called Modana."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "If you haven’t got one, you can share with a friend. While we’re there, we’re going to see a special exhibition. The one about cars has just finished and now there’s one about clothes that’s called Modana. That’s M-O-D-A-N-A. It’s very interesting to see what people wore hundreds of years ago. Now, any questions... (fade)"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-6/part2.mp3",
@@ -362,7 +516,17 @@
             "the time",
             "the transport"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking about a trip. What has changed?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Right. You know the museum trip’s next Friday and you have to be at school at eight thirty because the bus departs at eight forty-five. The bus can’t leave any later because the traffic will be bad. I’d asked you all for ten pounds, but our group tickets are cheaper, so you only have to give me eight. OK?"
+            }
+          ]
         },
         {
           "num": 17,
@@ -372,7 +536,29 @@
             "in his brother’s bag",
             "in his house"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two students talking about a problem. Where's the boy's phone?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Why didn’t you text me to say you’d be late?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sorry, I couldn’t. I was secretly looking at my phone in chemistry, and Mrs Clements saw me, and took it and put it in her drawer. I can’t have it back until lunchtime."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Are you going home for lunch?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, because I’ve left my maths books in my brother’s backpack."
+            }
+          ]
         },
         {
           "num": 18,
@@ -382,7 +568,17 @@
             "He likes the colour.",
             "They’re in fashion."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a boy talking about buying some boots. Why did he buy the boots?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I got some new boots at the weekend. They’re the same as the ones that singer Jason Wright’s wearing in his latest video. How cool is that? The leather’s a bit hard and uncomfortable, but Mum says it’ll get softer when I wear them. They only have them in gold or brown. Mum made me have the brown ones!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -392,7 +588,17 @@
             "hungry",
             "tired"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl talking about playing tennis. How does she feel after playing?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "You’ll never guess what happened during my tennis match! We played doubles and the girl I was playing with never let me hit the ball. I’m so mad at her. I know I won’t be able to sleep tonight because I’ll be thinking about what to say to her tomorrow. I don’t even want to have supper now!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -402,7 +608,29 @@
             "He’s friendly.",
             "He’s famous."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about a new teacher. What do they like about the new teacher?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Have you seen our new music teacher, Mr Martinez?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "He smiles a lot, which is great."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And always wants to help you. I think he looks like that guy who plays for Manchester United."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Really? I don’t think so. Mr Martinez says he didn’t always get good grades at school and only became a teacher when he was forty."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-6/part4.mp3",

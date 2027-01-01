@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(1) [helped my friend Gill do the housework and washing a car is no easy task.",
+            "(1) But at least washing a car is better than picking up the rubbish."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What did Anastasia have to do yesterday?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hi Anastasia. You look tired. What did you do yesterday?"
+            },
+            {
+              "speaker": "F",
+              "text": "(1) [helped my friend Gill do the housework and washing a car is no easy task."
+            },
+            {
+              "speaker": "M",
+              "text": "I know. That’s why I only water the plants."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, that sounds more relaxing. I wish I had done that. (1) But at least washing a car is better than picking up the rubbish."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(2) I think I need to go to the dentist."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Where does the woman hurt?"
+            },
+            {
+              "speaker": "M",
+              "text": "Are you alright?"
+            },
+            {
+              "speaker": "F",
+              "text": "I don’t feel too good! Since lunch, actually."
+            },
+            {
+              "speaker": "M",
+              "text": "Have you got a headache again? Or was it the food? A bit too heavy?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, actually the food was not so good but that’s not it. (2) I think I need to go to the dentist. Something’s wrong. Anyway, I’d better take some medicine before I get a headache too."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +91,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(3) Actually it was going to be on 30\" November but now it’s on the 30\" of this month!",
+            "(3) Today’s the 13 October so in two weeks, right?"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. When is the event?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hi! The boss asked me to send invitations for the office dinner party. Are you coming?"
+            },
+            {
+              "speaker": "F",
+              "text": "That’s in November, right? I’m not sure if I can."
+            },
+            {
+              "speaker": "M",
+              "text": "(3) Actually it was going to be on 30\" November but now it’s on the 30\" of this month!"
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, OK. (3) Today’s the 13 October so in two weeks, right?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes! So is it ok with you now?"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +132,34 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(4) How about some football?",
+            "(4) I’m not watching another match!",
+            "(4) Sorry no basketball tonight."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What sport are they going to watch now?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m bored. Let’s watch something on TV."
+            },
+            {
+              "speaker": "M",
+              "text": "Well. It’s sports hour. (4) How about some football?"
+            },
+            {
+              "speaker": "F",
+              "text": "We watched Real Madrid play against Manchester United last night. (4) I’m not watching another match! Let’s watch a basketball game."
+            },
+            {
+              "speaker": "M",
+              "text": "(4) Sorry no basketball tonight. There’s volleyball or football now, so I guess the choice is made. But a great basketball game is on tomorrow. Let’s not miss it!"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +170,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(5) I paid just under £3.00 for a coffee!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. How much did the girl pay for her coffee?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Let’s go to that new café on the corner for some coffee!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "No way! I went last week. (5) I paid just under £3.00 for a coffee!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "You are joking! I paid £2.00 in London yesterday, and I thought that was too much!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "There’s the café by the cinema! My brother paid £1.00 for coffee ‘and a biscuit there. He said it’s really good."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-32/part1.mp3",
@@ -190,31 +323,84 @@
           "num": 6,
           "label": "Dates of courses: 20th June – 15th",
           "prefix": "",
-          "answer": "August"
+          "answer": "August",
+          "evidence": [
+            "(6) Courses start on the twentieth of June so you can choose any date that suits you until August the 15\"."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "Ior a number ora date or a time. Look at questions 6-10 now."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to a group of students about a summer course."
+            },
+            {
+              "speaker": "F",
+              "text": "Most students in this college study in Brighton Summer School during the summer holidays and really enjoy it. So I’m going to tell you a bit about their summer school. (6) Courses start on the twentieth of June so you can choose any date that suits you until August the 15\"."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Students must not be older than: (years old)",
           "prefix": "",
-          "answer": "twenty five"
+          "answer": "twenty five",
+          "evidence": [
+            "(7) Courses are available for students who are between eighteen and twenty five years old."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Most students choose courses in the middle of July as the weather’s better then. (7) Courses are available for students who are between eighteen and twenty five years old."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Any student can work as: an",
           "prefix": "",
-          "answer": "assistant"
+          "answer": "assistant",
+          "evidence": [
+            "(8) But to work there as an assistant during your studies you have to be at least twenty two."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "(8) But to work there as an assistant during your studies you have to be at least twenty two."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Students have to be good at:",
           "prefix": "",
-          "answer": "English"
+          "answer": "English",
+          "evidence": [
+            "You don’t need to be good at sports or other languages (9) but they need you to speak I good English."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "You don’t need to be good at sports or other languages (9) but they need you to speak I good English."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Send an email to: (@mail.com)",
           "prefix": "",
-          "answer": "jessyjones"
+          "answer": "jessyjones",
+          "evidence": [
+            "(10) If you’re interested, you need to email me at jessyjones @mail.com, that’s J-E-DOUBLE-S-Y-J-O-N-E-S, telling me why you’d like to go."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "That’s because all classes will be in English. Each day you'll get some homework and during your time there you’ll need to do two group projects, one each week. (10) If you’re interested, you need to email me at jessyjones @mail.com, that’s J-E-DOUBLE-S-Y-J-O-N-E-S, telling me why you’d like to go."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-32/part2.mp3",
@@ -248,7 +434,32 @@
             "from a colleague",
             "from the radio"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(11) Actually I saw an advert during my favourite TV programme, English Fun, the one we used to listen to on the radio."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "Look at questions 11-15 now. You have 20 seconds."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Monica talking to her brother Pierre about a website."
+            },
+            {
+              "speaker": "F",
+              "text": "I found out about a website that helps you improve your English."
+            },
+            {
+              "speaker": "M",
+              "text": "Who told you about it? Sarah from work?"
+            },
+            {
+              "speaker": "F",
+              "text": "(11) Actually I saw an advert during my favourite TV programme, English Fun, the one we used to listen to on the radio."
+            }
+          ]
         },
         {
           "num": 12,
@@ -258,7 +469,20 @@
             "funny.",
             "different."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(12) It’s funny you should say that, but the online radio shows are nothing like that."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "1 got tired of it. It got so boring."
+            },
+            {
+              "speaker": "F",
+              "text": "(12) It’s funny you should say that, but the online radio shows are nothing like that."
+            }
+          ]
         },
         {
           "num": 13,
@@ -268,7 +492,21 @@
             "his English teacher",
             "his cousin"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(13) Their clever advice has really helped me.",
+            "(13) We should tell Ms Jessica about it."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "(13) Their clever advice has really helped me."
+            },
+            {
+              "speaker": "M",
+              "text": "(13) We should tell Ms Jessica about it."
+            }
+          ]
         },
         {
           "num": 14,
@@ -278,7 +516,20 @@
             "1 hour",
             "1 hour and 30 minutes"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "On Friday I was on it for an hour and a half, (14) yesterday about three quarters of an hour and today maybe I’Il find an hour to read some articles."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "My cousin has a lesson with her today. So do you spend a lot of time on it?"
+            },
+            {
+              "speaker": "F",
+              "text": "On Friday I was on it for an hour and a half, (14) yesterday about three quarters of an hour and today maybe I’Il find an hour to read some articles."
+            }
+          ]
         },
         {
           "num": 15,
@@ -288,7 +539,28 @@
             "the videos",
             "the online teachers"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(15) The only way I’d read an article is if I were to watch some-thing about it."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Are there articles too?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, on different levels and some of them also have a video. If you are not sure about your English level, you can ask an online teacher."
+            },
+            {
+              "speaker": "M",
+              "text": "(15) The only way I’d read an article is if I were to watch some-thing about it. So I’m going to contact a teacher on the website and get started."
+            },
+            {
+              "speaker": "F",
+              "text": "Great!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-32/part3.mp3",
@@ -362,7 +634,28 @@
             "on a plane",
             "on a bus"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(16) But a flight home would be much faster and more comfortable than a train ride."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking. Where are they?"
+            },
+            {
+              "speaker": "M",
+              "text": "We were so lucky we got these last-minute tickets."
+            },
+            {
+              "speaker": "F",
+              "text": "Yeah. (16) But a flight home would be much faster and more comfortable than a train ride. We should have booked earlier, it was too expensive."
+            },
+            {
+              "speaker": "M",
+              "text": "It could be worse! Last time we had to catch a bus home. It took us I 9 hours to get back and we were too tired to go to work the next day. I"
+            }
+          ]
         },
         {
           "num": 17,
@@ -372,7 +665,22 @@
             "her son to stop playing football",
             "her son to finish school"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(17) I spoke to my friend Delilah, the doctor, and she seemed a bit I worried to me.",
+            "(17) Her son told her that he was interested in becoming a football player when he finishes school.",
+            "(17) I guess Delilah always hoped he would like to do I what she does."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a woman talking about her friend. What does her friend want?"
+            },
+            {
+              "speaker": "F",
+              "text": "(17) I spoke to my friend Delilah, the doctor, and she seemed a bit I worried to me. (17) Her son told her that he was interested in becoming a football player when he finishes school. He’s really good at football and his coach tells him he could play for an important team one day. (17) I guess Delilah always hoped he would like to do I what she does."
+            }
+          ]
         },
         {
           "num": 18,
@@ -382,7 +690,38 @@
             "The man had an accident.",
             "The man is a new driver."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(18) May I see your driving licence?",
+            "(18) I just got it last month.",
+            "(18) Well, that explains it."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a police officer talking to a man. What’s the problem?"
+            },
+            {
+              "speaker": "F",
+              "text": "Good morning Sir! (18) May I see your driving licence?"
+            },
+            {
+              "speaker": "M",
+              "text": "Of course. (18) I just got it last month."
+            },
+            {
+              "speaker": "F",
+              "text": "(18) Well, that explains it. Please stay away from motorways for some time. You almost had an accident back there."
+            },
+            {
+              "speaker": "M",
+              "text": "But I wasn’t going fast."
+            },
+            {
+              "speaker": "F",
+              "text": "Going fast is not the only reason why someone may have an accident. Have a good day!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -392,7 +731,22 @@
             "He may have to stop working.",
             "He should talk to his teacher."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(19) I know after your dad lost his job, you’ve been trying to help us by working in the cafe in the afternoons but I’m really worried about your school work.",
+            "(19) Your teacher has called us and she wanted us to tell her why you are always so tired.",
+            "(19) I explained but she said she wasn’t sure you should keep doing this and I think I agree with her."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a woman talking to her son about school. What is she telling him?"
+            },
+            {
+              "speaker": "F",
+              "text": "(19) I know after your dad lost his job, you’ve been trying to help us by working in the cafe in the afternoons but I’m really worried about your school work. (19) Your teacher has called us and she wanted us to tell her why you are always so tired. (19) I explained but she said she wasn’t sure you should keep doing this and I think I agree with her."
+            }
+          ]
         },
         {
           "num": 20,
@@ -402,7 +756,28 @@
             "He had trouble getting home.",
             "He was delayed at the office."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Actually, (20) my train was delayed so I didn’t get home until after 10."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two colleagues talking at the office. Why is the man tired?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hey Omar, you look really tired. Did you stay up late to finish the 'talk we had to prepare?"
+            },
+            {
+              "speaker": "M",
+              "text": "Actually, (20) my train was delayed so I didn’t get home until after 10. At least I did most of the work at the station and the rest on the train."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, you are done with it now. I still have to write another 200 words."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-32/part4.mp3",
@@ -521,23 +896,116 @@
       "answers": [
         {
           "person": "Dad",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "What did (21) your Dad get you?",
+            "(21) He bought me this."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Sophia talking to her friend about the presents that she got on her birthday. What did each person give her?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you have fun at your party Sophia?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I got so many great presents. I got this keyboard from my mum. She knew I had trouble typing on my old computer."
+            },
+            {
+              "speaker": "Boy",
+              "text": "What did (21) your Dad get you?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(21) He bought me this."
+            }
+          ]
         },
         {
           "person": "Grandpa",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "I did, but what (22) my grandpa got me is even better."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Now I can call and text all my friends."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That’s great but I thought you wanted a new laptop."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I did, but what (22) my grandpa got me is even better."
+            }
+          ]
         },
         {
           "person": "Sister",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "What about (23) your sister?",
+            "I know but (23) she arranged for us to see our favourite singer live."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "I can now carry my new tablet around more easily."
+            },
+            {
+              "speaker": "Boy",
+              "text": "What about (23) your sister? She was thinking about signing you up for music lessons."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know but (23) she arranged for us to see our favourite singer live."
+            }
+          ]
         },
         {
           "person": "Lucas",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "And what did (24) Lucas get you?",
+            "(24) This lovely golden heart to wear around my neck."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "And what did (24) Lucas get you?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(24) This lovely golden heart to wear around my neck."
+            }
+          ]
         },
         {
           "person": "Aunt",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "And it matches (25) your aunt’s present.",
+            "(25) I think I should try it on my middle finger."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Oh, it’s pretty. And it matches (25) your aunt’s present."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, it does. Oh... (25) I think I should try it on my middle finger."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, it’s better that way. You have one more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-32/part5.mp3",

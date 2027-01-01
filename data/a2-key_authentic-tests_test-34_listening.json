@@ -18,7 +18,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(1) Why don’t we go for a coffee?",
+            "(1) Good idea."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where will Ben and Sally go after school?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "Hi Sally. Would you like to go to the park after school?"
+            },
+            {
+              "speaker": "Sally",
+              "text": "It’s too cold today to be outside."
+            },
+            {
+              "speaker": "Ben",
+              "text": "We could go to see a film. The cinema will be nice and warm."
+            },
+            {
+              "speaker": "Sally",
+              "text": "I don’t have much money. (1) Why don’t we go for a coffee?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "(1) Good idea."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +59,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(2) What time are you going to the school sports day, Jim?",
+            "Look, (2) it opens at 11, but I want to help to get everything ready, so I will be there at 10 o’clock in the morning."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What time does the school sports day start?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(2) What time are you going to the school sports day, Jim?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Look, (2) it opens at 11, but I want to help to get everything ready, so I will be there at 10 o’clock in the morning."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I will go early with you, then. My first race is at 11.30."
+            },
+            {
+              "speaker": "Boy",
+              "text": "So, you can help me do some things before it opens."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, of course."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +100,41 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(3) I'll have a banana please.",
+            "(3) Ok, I'll get it ready for you."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What will Mary have for lunch?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Would you like a sandwich to take to school for lunch, Mary?"
+            },
+            {
+              "speaker": "Mary",
+              "text": "I like sandwiches, but today I would like something different."
+            },
+            {
+              "speaker": "Dad",
+              "text": "We still have some of the birthday cake that your mum made."
+            },
+            {
+              "speaker": "Mary",
+              "text": "No, thanks, I don’t want to get fat. (3) I'll have a banana please."
+            },
+            {
+              "speaker": "Dad",
+              "text": "(3) Ok, I'll get it ready for you. Do you want an apple, too?"
+            },
+            {
+              "speaker": "Mary",
+              "text": "No, thanks!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +145,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Excuse me, (4) are these shoes half price?",
+            "(4) That’s right, they’re in the sale."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. How muchare the shoes?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Excuse me, (4) are these shoes half price?"
+            },
+            {
+              "speaker": "Shop Assistant",
+              "text": "(4) That’s right, they’re in the sale. Everything on that shelf is £20."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh good. I'll have them and I'd like this scarf, too."
+            },
+            {
+              "speaker": "Shop Assistant",
+              "text": "Right. That will be another £5 for the scarf so that is £25 in total."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +182,34 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(5) It wasn’t raining, but it was very cold.",
+            "(5) I know.",
+            "(5) By the end of the game it was snowing, so I was quite happy when the match finished and we went for a hot shower."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What was the weather like on Friday?"
+            },
+            {
+              "speaker": "Narrator",
+              "text": "5) What was the weather like during the football match, on Friday?"
+            },
+            {
+              "speaker": "Boy 2",
+              "text": "(5) It wasn’t raining, but it was very cold."
+            },
+            {
+              "speaker": "Boy 1",
+              "text": "(5) I know. We didn’t have any sun all weekend, did we?"
+            },
+            {
+              "speaker": "Boy 2",
+              "text": "Right. (5) By the end of the game it was snowing, so I was quite happy when the match finished and we went for a hot shower."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-34/part1.mp3",
@@ -202,31 +349,84 @@
           "num": 6,
           "label": "Start to sell calendars in:",
           "prefix": "",
-          "answer": "December"
+          "answer": "December",
+          "evidence": [
+            "(6) We hope to finish it by November, so that we can sell it in early December."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "ora number or a date or a time. Look at questions 6-10 now. You have 10 seconds."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to a group of students about a school calendar."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Last year’s school calendar was very popular. Because of this, we are going to make another one, ready for next year. (6) We hope to finish it by November, so that we can sell it in early December."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Last date to enter competition:",
           "prefix": "",
-          "answer": "12th October"
+          "answer": "12th October",
+          "evidence": [
+            "(7) The final date to enter the competition is October 12\"."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "We have decided to include drawings, rather than photos, in next year’s calendar. This is because we think it will be more interesting and less expensive to make. If you would like to have your drawing in our calendar, you must enter it into our school competition. (7) The final date to enter the competition is October 12\"."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Front picture will be: in",
           "prefix": "",
-          "answer": "colour"
+          "answer": "colour",
+          "evidence": [
+            "The 12 inside pictures will be in black and white, and (8) the one on the front cover will be in colour, So (9) we need 13 pictures in total."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "We hoped it would be October 20\", but we had to change the date as we need to print it by early November. We will choose a different drawing for each month and the best of all will be put on the front cover. The 12 inside pictures will be in black and white, and (8) the one on the front cover will be in colour, So (9) we need 13 pictures in total."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Total number of pictures:",
           "prefix": "",
-          "answer": "13"
+          "answer": "13",
+          "evidence": [
+            "The 12 inside pictures will be in black and white, and (8) the one on the front cover will be in colour, So (9) we need 13 pictures in total."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "The 12 inside pictures will be in black and white, and (8) the one on the front cover will be in colour, So (9) we need 13 pictures in total."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Send your pictures to: Mrs",
           "prefix": "",
-          "answer": "Rivers"
+          "answer": "Rivers",
+          "evidence": [
+            "(10) Please send your drawings to Mrs."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "(10) Please send your drawings to Mrs. Rivers. That’s R-I-V-E-R-S. She works in the geography department."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-34/part2.mp3",
@@ -260,7 +460,33 @@
             "on a campsite",
             "in a guest house"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(11) I like the idea of staying on a farm, but not at a campsite.",
+            "(11) I know."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "11-15 now. You have 20 seconds."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Sarah talking to her friend Tom about a school trip."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "Hi Tom! Are you going on the trip next month?"
+            },
+            {
+              "speaker": "Tom",
+              "text": "I’m not sure, Sarah. (11) I like the idea of staying on a farm, but not at a campsite."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "(11) I know."
+            }
+          ]
         },
         {
           "num": 12,
@@ -270,7 +496,16 @@
             "will be a nice change.",
             "is better with families."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(12) I usually stay in a guest house or hotel when go on holiday with my parents."
+          ],
+          "script": [
+            {
+              "speaker": "Sarah",
+              "text": "(12) I usually stay in a guest house or hotel when go on holiday with my parents."
+            }
+          ]
         },
         {
           "num": 13,
@@ -280,7 +515,33 @@
             "cheap.",
             "free."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But (13) won’t it be expensive?",
+            "(13) No."
+          ],
+          "script": [
+            {
+              "speaker": "Sarah",
+              "text": "But this will be fun!"
+            },
+            {
+              "speaker": "Tom",
+              "text": "I don’t think I want to be with my classmates for a whole week!"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "I think that makes it more interesting, don’t you?"
+            },
+            {
+              "speaker": "Tom",
+              "text": "Maybe. But (13) won’t it be expensive?"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "(13) No."
+            }
+          ]
         },
         {
           "num": 14,
@@ -290,7 +551,24 @@
             "sunny",
             "cold"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Don’t worry, (14) it’s summer now."
+          ],
+          "script": [
+            {
+              "speaker": "Sarah",
+              "text": "It’ll be really cheap as we’re going in a group. The teachers are lucky. They don’t pay!"
+            },
+            {
+              "speaker": "Tom",
+              "text": "But, what if the weather’s bad?"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "Don’t worry, (14) it’s summer now."
+            }
+          ]
         },
         {
           "num": 15,
@@ -300,7 +578,45 @@
             "at a cafe",
             "in the farm"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "So, (15) where will we eat?",
+            "(15) No! /laughing] We’Il eat in the farm."
+          ],
+          "script": [
+            {
+              "speaker": "Sarah",
+              "text": "It’s not winter or spring, when it usually rains! I have heard the weather will be sunny these days."
+            },
+            {
+              "speaker": "Tom",
+              "text": "So, can we cook our own food ona fire outdoors?"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "Unfortunately, we aren’t allowed to."
+            },
+            {
+              "speaker": "Tom",
+              "text": "Why not?"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "Well, the campsite where we will stay belongs to the farm. So, we aren’t allowed to do what we like."
+            },
+            {
+              "speaker": "Tom",
+              "text": "So, (15) where will we eat? I don’t suppose there’s a cafe near"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "(15) No! /laughing] We’Il eat in the farm. Some people there will prepare food for us."
+            },
+            {
+              "speaker": "Tom",
+              "text": "Sounds good! Maybe I will come after all!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-34/part3.mp3",
@@ -394,7 +710,41 @@
             "the weather",
             "German food"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(16) I just didn’t enjoy the meals.",
+            "But (16) they only served German food, and I hate that."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a boy talking to his friend about his holiday. What didn’t he like?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hi Dave. How was your holiday? Did you have a good time?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Actually, I’m pleased to be back."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Wasn’t the weather good?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It was great and so was the hotel. (16) I just didn’t enjoy the meals."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Don’t you like Spanish food? I thought you did."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I do. But (16) they only served German food, and I hate that."
+            }
+          ]
         },
         {
           "num": 17,
@@ -404,7 +754,37 @@
             "Eating sweet food makes her ill.",
             "She wants to stay thin."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(17) You’ve got a problem with your stomach and there are some things you can’t eat, right?",
+            "(17) Yes, eggs and milk."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking in a restaurant. Why won’t the girl order something sweet?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Would you like a dessert?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I’d love one. But I have to be very careful."
+            },
+            {
+              "speaker": "Boy",
+              "text": "But you’re so thin! Oh, I forgot! (17) You’ve got a problem with your stomach and there are some things you can’t eat, right?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(17) Yes, eggs and milk. Only the bowl of fruit is OK."
+            },
+            {
+              "speaker": "Boy",
+              "text": "But that’s not your favourite, is it? So, I guess we'll just get the bill, then. /"
+            }
+          ]
         },
         {
           "num": 18,
@@ -414,7 +794,36 @@
             "The laptops were too expensive.",
             "The shop assistants weren’t polite."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(18) I’m not going in there, again!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear two teachers talking outside a shop. Why is the woman unhappy?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "(18) I’m not going in there, again! The shop assistants were ‘very polite, but even I know more about laptops than they do!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Well, my advice is, don’t get anything cheap."
+            },
+            {
+              "speaker": "Woman",
+              "text": "But they were all about the same price. They had nothing Iat a low price."
+            },
+            {
+              "speaker": "Man",
+              "text": "Look, I’ll take you somewhere where I know they'll be able to Ihelp."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Thanks."
+            }
+          ]
         },
         {
           "num": 19,
@@ -424,7 +833,20 @@
             "their colour",
             "their price"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(19) I’d like to return some trainers."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl speaking on the phone. What’s the problem with her trainers?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hello. (19) I’d like to return some trainers. They’re much lighter Iin colour than in the photo. It’s a pity, because they are at a low price and their size is exactly what I want. Until now, I’ve been very happy with everything I have ordered from your website. I suppose you can’t be lucky, all the time!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -434,7 +856,29 @@
             "It’s too full and heavy.",
             "It can’t fit in their father’s car."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(20) You always pack so much!",
+            "(20) I just hope that there is enough space left in dad’s car."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a boy talking to his sister. What’s the problem with his sister’s suitcase?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Don’t pack board games again. (20) You always pack so much! Look! MY suitcase is nearly empty! We always have to pay extra for your luggage when we fly, because your suitcase is too heavy!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "OK. My suitcase is very heavy again, but at least we won’t have to pay anything this time as we aren’t travelling by plane."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Right. (20) I just hope that there is enough space left in dad’s car."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-34/part4.mp3",
@@ -581,23 +1025,105 @@
       "answers": [
         {
           "person": "History",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "(21) Then I had an hour of History."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a boy talking to his friend about the lessons that he had today. How does he describe each lesson?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hi Tom, how was school today?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi! Well, my first lesson this morning was Art and our teacher talked to us about Pablo Picasso. I don’t really like Picasso’s work but I couldn’t believe how good some of his paintings were. (21) Then I had an hour of History."
+            }
+          ]
         },
         {
           "person": "Mathematics",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "(22) Did you have Mathematics today?",
+            "(22) Yes, but I didn’t understand most of the lesson."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I almost wanted to sleep."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, me too. (22) Did you have Mathematics today?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(22) Yes, but I didn’t understand most of the lesson."
+            }
+          ]
         },
         {
           "person": "Science",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "(23) Science and German.",
+            "Mrs Bright made us (23) wear special glasses so that we wouldn’t hurt our eyes.",
+            "(23) We had to be careful."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I never thought Maths is easy."
+            },
+            {
+              "speaker": "Girl",
+              "text": "What lessons did you have this afternoon?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(23) Science and German. Mrs Bright made us (23) wear special glasses so that we wouldn’t hurt our eyes. She put some things ina box and it suddenly made a big noise. (23) We had to be careful."
+            }
+          ]
         },
         {
           "person": "German",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "Later, I had (24) German.",
+            "(24) That’s really useful, isn’t it?",
+            "(24) Yes."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Later, I had (24) German. Our teacher made a list of all the words that we should know which will help mea lot."
+            },
+            {
+              "speaker": "Girl",
+              "text": "(24) That’s really useful, isn’t it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(24) Yes."
+            }
+          ]
         },
         {
           "person": "Geography",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "And the last lesson was (25) Geography."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "And the last lesson was (25) Geography. I always find Ithis lesson interesting. But I don’t like our new teacher. Miss Brown, our teacher last year, made us laugh all the time. You have one more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-34/part5.mp3",

@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(1) Maybe we should stay in.",
+            "(1) Ok, I’ll make sure I have enough snacks and drinks and I'll invite everyone for a games night at my house."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where will Murat meet his friends?"
+            },
+            {
+              "speaker": "F",
+              "text": "So Murat, have you decided what to do on your birthday? Are we meeting at the café?"
+            },
+            {
+              "speaker": "M",
+              "text": "Well, perhaps we could do something outdoors. How about the local pool?"
+            },
+            {
+              "speaker": "F",
+              "text": "The weather won’t be good on Sunday. (1) Maybe we should stay in."
+            },
+            {
+              "speaker": "M",
+              "text": "(1) Ok, I’ll make sure I have enough snacks and drinks and I'll invite everyone for a games night at my house. I’ll ask John from the café for some help, too."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(2) We could see that film about the family that lives alone in Alaska.",
+            "(2) Ok, yes, that’s a better idea than your first one."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What film will they see?"
+            },
+            {
+              "speaker": "F",
+              "text": "How about going to see a film?"
+            },
+            {
+              "speaker": "M",
+              "text": "Great idea! There’s that new movie about a train journey through Siberia."
+            },
+            {
+              "speaker": "F",
+              "text": "I was thinking of a nice love story."
+            },
+            {
+              "speaker": "M",
+              "text": "We saw one last week! (2) We could see that film about the family that lives alone in Alaska."
+            },
+            {
+              "speaker": "F",
+              "text": "(2) Ok, yes, that’s a better idea than your first one. Anyway, next time I choose!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +96,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(3) and then I saw these gloves.",
+            "(3) Hey!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What did the woman buy?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "lam so tired! I’ve spent all day trying to buy a present for mum!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you get something in the end? I usually buy her a scarf."
+            },
+            {
+              "speaker": "Girl",
+              "text": "She’s got loads of those! I wanted to buy her sunglasses but they were all too expensive... (3) and then I saw these gloves."
+            },
+            {
+              "speaker": "Boy",
+              "text": "(3) Hey! Those are nice! They will keep her really warm. She’s got a pair of sunglasses anyway!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +133,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(4) Lwas thinking a nice Italian pasta dish.",
+            "(4) No, pasta will be perfect, dear."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What’s for dinner?"
+            },
+            {
+              "speaker": "M",
+              "text": "Mmm... Something smells good!"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. I thought I’d do something different from the usual chicken dish I make for dinner."
+            },
+            {
+              "speaker": "M",
+              "text": "Please tell me you’re not making soup, are you? It’s too hot for soup!"
+            },
+            {
+              "speaker": "F",
+              "text": "(4) Lwas thinking a nice Italian pasta dish. How does that sound? Or would you rather I roasted some chicken?"
+            },
+            {
+              "speaker": "M",
+              "text": "(4) No, pasta will be perfect, dear."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +174,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I need to make a birthday cake tomorrow and (5) can’t turn on the oven."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What needs fixing in the kitchen?"
+            },
+            {
+              "speaker": "F",
+              "text": "Can you phone the Home Fix Company for me?"
+            },
+            {
+              "speaker": "M",
+              "text": "Sure. What’s the problem? Not that sink again?"
+            },
+            {
+              "speaker": "F",
+              "text": "Not this time. I need to make a birthday cake tomorrow and (5) can’t turn on the oven."
+            },
+            {
+              "speaker": "M",
+              "text": "Okay! Don’t worry. The number is on the fridge, isn’t it? I’ll phone now. Maybe they’ll give us a discount this time. It’s only a week since they came in for the sink."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-30/part1.mp3",
@@ -194,31 +331,80 @@
           "num": 6,
           "label": "Where: next to the",
           "prefix": "",
-          "answer": "playground"
+          "answer": "playground",
+          "evidence": [
+            "If you choose to get there by the underground (6): you'Il find the cinema on your left next to the playground."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a man telling people about a new cinema."
+            },
+            {
+              "speaker": "M",
+              "text": "Village Cinema is opening on the 1* of June and will stay open for: the summer till September 15\". So I am here to tell you everything you need to know about us. The cinema is located opposite Green Park at the corner of Oxford; and White Street. If you choose to get there by the underground (6): you'Il find the cinema on your left next to the playground."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Parking available at: (Car park)",
           "prefix": "",
-          "answer": "Williams"
+          "answer": "Williams",
+          "evidence": [
+            "If you get here by car, (7) you can park at the Williams car park about 5 /minutes’ walk from the cinema."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "If you get here by car, (7) you can park at the Williams car park about 5 /minutes’ walk from the cinema."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Last movie at weekends: at",
           "prefix": "",
-          "answer": "12.00"
+          "answer": "12.00",
+          "evidence": [
+            "On weekdays, films are shown from 6 to 11.00 pm and (8) on Saturdays and Sundays from 4 to 12.00 pm."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I, that’s spelt: W-I-DOUBLE L-I-A-M-S. Parking is £9.00. Programmes for the month can be picked up at the ticket office or Iviewed online at www.villagecinema.com. On weekdays, films are shown from 6 to 11.00 pm and (8) on Saturdays and Sundays from 4 to 12.00 pm."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Children’s tickets: £",
           "prefix": "",
-          "answer": "6.99"
+          "answer": "6.99",
+          "evidence": [
+            "(9) Tickets for children under the age of 12 cost £6.99."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Adult tickets cost £9.99. (9) Tickets for children under the age of 12 cost £6.99."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Phone number:",
           "prefix": "",
-          "answer": "5644300"
+          "answer": "5644300",
+          "evidence": [
+            "You can also buy group tickets for 10 for (10) For more information and special offers call us on 5644300."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "You can also buy group tickets for 10 for (10) For more information and special offers call us on 5644300. We’ll be happy to help."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-30/part2.mp3",
@@ -248,7 +434,28 @@
             "expensive.",
             "not fashionable."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(11) I know most people love jeans but I’d like something more comfortable, like this pair of trousers, maybe?"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Gustav talking to a shop assistant about some new clothes."
+            },
+            {
+              "speaker": "M",
+              "text": "Good morning! I’m looking for some new clothes."
+            },
+            {
+              "speaker": "F",
+              "text": "Certainly. Let me show you some jeans. They never go out of fashion. This is our most popular design."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, thanks. (11) I know most people love jeans but I’d like something more comfortable, like this pair of trousers, maybe?"
+            }
+          ]
         },
         {
           "num": 12,
@@ -258,7 +465,20 @@
             "blue",
             "brown"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(12) I find brown matches my shirts better."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "Of course. We have them in black and blue. Which one would you rather try on?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m afraid neither. (12) I find brown matches my shirts better."
+            }
+          ]
         },
         {
           "num": 13,
@@ -268,7 +488,16 @@
             "won’t fit Gustav.",
             "are not the right colour."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I see, (13) We’ve got these shorts in that colour."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I see, (13) We’ve got these shorts in that colour."
+            }
+          ]
         },
         {
           "num": 14,
@@ -278,7 +507,24 @@
             "£55",
             "£45"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(14) Oh sorry, 55 that is."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "But I’m not sure you could wear them with a shirt."
+            },
+            {
+              "speaker": "M",
+              "text": "That’s true but since they’re my size I’d like to try them on, please."
+            },
+            {
+              "speaker": "F",
+              "text": "Of course. You should also know that they’re on sale. They were 65 pounds but are now down to 45. (14) Oh sorry, 55 that is."
+            }
+          ]
         },
         {
           "num": 15,
@@ -288,7 +534,24 @@
             "on Saturday",
             "on Monday"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "Well, I have to go to work in the afternoon and on Fridays we always work late, (15) so it’Il have to be after the weekend."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I don’t carry that much with me but I guess I could come back on Saturday."
+            },
+            {
+              "speaker": "F",
+              "text": "Unfortunately we'll be closed then. So either later today or on Monday."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, I have to go to work in the afternoon and on Fridays we always work late, (15) so it’Il have to be after the weekend."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-30/part3.mp3",
@@ -358,7 +621,40 @@
             "by train",
             "on foot"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(16) Actually there were no problems on the underground!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two colleagues talking together. How did the woman come to work today?"
+            },
+            {
+              "speaker": "M",
+              "text": "You’re in early. Did you drive here today?"
+            },
+            {
+              "speaker": "F",
+              "text": "(16) Actually there were no problems on the underground!"
+            },
+            {
+              "speaker": "M",
+              "text": "That doesn’t happen often."
+            },
+            {
+              "speaker": "F",
+              "text": "I know. That’s why at first I was thinking about driving as usual."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, I walked here today. The streets were so busy I would never ‘ be here on time if I took the car."
+            },
+            {
+              "speaker": "F",
+              "text": "Lucky you! You live so close to the office..."
+            }
+          ]
         },
         {
           "num": 17,
@@ -368,7 +664,24 @@
             "some jewellery",
             "her handbag"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(17) I think I’ve dropped my wedding ring as I was taking off my gloves."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a woman talking to a man who works at a restaurant. What is the woman looking for?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hi. My family and I had lunch there an hour ago. We were sitting by the window. (17) I think I’ve dropped my wedding ring as I was taking off my gloves. Could you have a look? Oh, no need to... Sorry... I had taken it off and put it in my handbag while I was in the bathroom... I"
+            },
+            {
+              "speaker": "M",
+              "text": "That’s ok Madam. Have a good day."
+            }
+          ]
         },
         {
           "num": 18,
@@ -378,7 +691,20 @@
             "through practising on her own",
             "by watching cooking shows"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I had heard of a popular chef with his own YouTube channel (18) but what I realised after watching a few videos was that I had to do it on my own."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a woman talking about cooking. How did she become better at it?"
+            },
+            {
+              "speaker": "F",
+              "text": "While I was studying away from home, I needed to learn how to cook. My mum always said that if I needed help, she’d be there for me but her advice never seemed to work for me. I had heard of a popular chef with his own YouTube channel (18) but what I realised after watching a few videos was that I had to do it on my own. And that’s when I started to improve."
+            }
+          ]
         },
         {
           "num": 19,
@@ -388,7 +714,20 @@
             "watching sports",
             "helping out on a farm"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(19) She never used to come with me when I brushed and rode the horses so I got tired of being on my own."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a man talking about his hobbies. Which hobby has he stopped doing?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m so excited. Sandra has finally agreed to go to the farm with me on Sundays. It’s so much fun growing and picking fruit and vegetables. (19) She never used to come with me when I brushed and rode the horses so I got tired of being on my own. She only likes going to the stadium sometimes to watch our favourite team play. I"
+            }
+          ]
         },
         {
           "num": 20,
@@ -398,7 +737,20 @@
             "a place for drinks",
             "a bike shop"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Now, at the food and drinks department (20) a juice bar has just opened."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a man talking about a department store. What’s new at the department store?"
+            },
+            {
+              "speaker": "M",
+              "text": "Good morning everyone. The sales are on at our clothes depart-ment. Get your new swimming costume at 50% off. Now, at the food and drinks department (20) a juice bar has just opened. Taste their delicious drinks today. Finally, for those who want to buy a new bicycle or repair their old one, visit Tom’s Bikes on the second floor."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-30/part4.mp3",
@@ -509,23 +861,113 @@
       "answers": [
         {
           "person": "swimming pool",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "(21) The pool is open at weekends.",
+            "(21) No way!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Luis talking to his sister about some places they could go to. What problem is there in each place?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hey Luis! How about doing something this afternoon? Would you like to play tennis at the local court?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’d love to but it’s going to rain."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, let’s do something indoors. (21) The pool is open at weekends."
+            },
+            {
+              "speaker": "Boy",
+              "text": "(21) No way!"
+            }
+          ]
         },
         {
           "person": "café",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "There’s always (22) the cafe in Elm Square.",
+            "(22) It’s full of people!"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Last time I went there the water was green! I’m sure they haven’t cleaned it yet!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "There’s always (22) the cafe in Elm Square. Let’s go for a coffee."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That’s not a good idea on a Saturday! (22) It’s full of people!"
+            }
+          ]
         },
         {
           "person": "cinema",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "(23) I heard there’s a good film at the cinema.",
+            "(23) It’s £8 a ticket and I’ve got no money left."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "It will take ages to get a seat!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hey! (23) I heard there’s a good film at the cinema."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sorry, I can’t do that this week. (23) It’s £8 a ticket and I’ve got no money left."
+            }
+          ]
         },
         {
           "person": "park",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "Well, that leaves (24) the park, but I’m not sure it’s warm enough to spend so much time outside.",
+            "(24) We'd catch a cold."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "OK. Well, that leaves (24) the park, but I’m not sure it’s warm enough to spend so much time outside."
+            },
+            {
+              "speaker": "Boy",
+              "text": "(24) We'd catch a cold."
+            }
+          ]
         },
         {
           "person": "home",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "(25) Why don’t we stay in?",
+            "(25) Well, that’s not exciting at all, is it?"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "(25) Why don’t we stay in? I’ll make us some coffee and we can listen to music!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(25) Well, that’s not exciting at all, is it? You have one more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-30/part5.mp3",

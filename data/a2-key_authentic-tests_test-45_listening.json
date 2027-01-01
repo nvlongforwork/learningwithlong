@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What’s the subject of the girl’s geography project?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Isn't your geography project about forests?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It's only about one forest in South America. What's yours about?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, first I wanted to do something about oceans, but then I decided to do it on some of the largest deserts in the world."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Cool. I think it's amazing that plants and animals can live in places that have very little water."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Where do the two friends decide to go first?"
+            },
+            {
+              "speaker": "Nathan",
+              "text": "Hey Janine. Are you on your way to the cafeteria? They're serving that really good pasta dish today!"
+            },
+            {
+              "speaker": "Janine",
+              "text": "Oh, hey Nathan. Yeah, but first I have to pick up a book from the library. I need it before the next lesson."
+            },
+            {
+              "speaker": "Nathan",
+              "text": "You mean for our chemistry class that's after lunch? Then let's go get it, so we can have lunch together."
+            },
+            {
+              "speaker": "Janine",
+              "text": "Sure."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +84,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Why has the girl come home late?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Jessica, why are you home so late? Isn't basketball practice tomorrow after school?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "That's right, Dad. I had to stay after class to talk to Mrs Patterson about part of the history homework that I didn't really understand."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, that's alright then."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great. So now I need to call my classmates to give them the information."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +117,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Where has the boy already found some useful information about elephants?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Jonathan, what are you doing on the internet?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'm doing my homework, Mum. I'm looking for some information about elephants, but I haven't found anything I can use yet. Grandpa gave me a magazine with an article with some interesting facts, but that's all."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Well, we've got lots of books about animals. Have you checked any of those?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'll do that next."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +150,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What will the girl do for her friend’s birthday party?"
+            },
+            {
+              "speaker": "Man",
+              "text": "You're going to Jessie's birthday party soon, aren't you?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, she doesn't want anyone to give her gifts this year, Dad. Instead, she wants her friends to do different things for her party. I've got to take photos of everyone for her blog."
+            },
+            {
+              "speaker": "Man",
+              "text": "Will someone bake her a cake?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I think so. And someone else is going to play the guitar."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-45/part1.mp3",
@@ -186,13 +296,35 @@
           "num": 6,
           "label": "Name of tour guide: Jacob",
           "prefix": "",
-          "answer": "Jackster"
+          "answer": "Jackster",
+          "evidence": [
+            "Your tour guide's name is Jacob Jackster, that's spelled J-A-C-K-S-T-E-R."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling a group of students about a tour of a sports stadium."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK, class. Before we go inside the stadium, I just need to give you some information. Your tour today is starting from the café. It's just over there next to this entrance. Your tour guide's name is Jacob Jackster, that's spelled J-A-C-K-S-T-E-R."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Colour of guide’s T-shirt:",
           "prefix": "",
-          "answer": "yellow"
+          "answer": "yellow",
+          "evidence": [
+            "Your guide will always be easy to see because his is yellow."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "He'll be happy to answer questions today, or later by email, so write that down. Different members of staff wear different colour T-shirts. Your guide will always be easy to see because his is yellow."
+            }
+          ]
         },
         {
           "num": 8,
@@ -201,19 +333,46 @@
           "answer": "45",
           "altAnswers": [
             "forty-five"
+          ],
+          "evidence": [
+            "Your tour starts in 15 minutes and it will take 45 minutes, so I'll meet you back here in one hour."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "All other members of staff wear a red T-shirt. Your tour starts in 15 minutes and it will take 45 minutes, so I'll meet you back here in one hour."
+            }
           ]
         },
         {
           "num": 9,
           "label": "Free gift:",
           "prefix": "",
-          "answer": "scarf"
+          "answer": "scarf",
+          "evidence": [
+            "It's a scarf."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "OK? At the end of the tour you'll each get a present. It's a scarf."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Type of art at exhibition:",
           "prefix": "",
-          "answer": "drawings"
+          "answer": "drawings",
+          "evidence": [
+            "After the tour, I'll take you to a special exhibition, where you can see drawings."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "You can also buy things like a cap or a mug in the gift shop later. After the tour, I'll take you to a special exhibition, where you can see drawings. These are by one of the club's players, who is also a great artist."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-45/part2.mp3",
@@ -365,7 +524,21 @@
             "stay with a family member",
             "learn a new sport"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about their holiday plans. What does the girl hope to do this summer?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "What are your plans for the summer? I'm going to New York!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I'd love to go there! And I probably will 'cos my aunt's going to move there next year. We're going to Spain again. Dad's promised I can have riding lessons. That'll be fantastic! I've always dreamt of doing that. It's a pity Grandpa's not coming with us this summer."
+            }
+          ]
         },
         {
           "num": 17,
@@ -375,7 +548,17 @@
             "the library",
             "the park"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a teacher talking to her class. Where does she want them to go now?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "OK, I know I said we'd go to the library now but it's such a lovely day that it's better to be outside. You can sit on the grass and read your books. We'll have to come back when Class 3 go there for football practice. But before coming back to the classroom you can get a drink from the café."
+            }
+          ]
         },
         {
           "num": 18,
@@ -385,7 +568,33 @@
             "It’s not what they asked for.",
             "It’s badly cooked."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two friends talking in a café. What is the problem with their food?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are you enjoying this pizza?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Actually, I think it's disgusting."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I don't like it either. It's really dry. I think they forgot when it was time to take it out of the oven. I'm sorry now that I didn't choose the salad instead."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Me too. But at least it wasn't expensive."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That's true."
+            }
+          ]
         },
         {
           "num": 19,
@@ -395,7 +604,17 @@
             "She has to meet a classmate.",
             "She has to meet a family member."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl leaving a message for a friend. Why is she going to be late?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hi Josh. Sorry, I'll be a bit late for our tennis class. Mum's just called to tell me to go home after school. She can't get off work but the woman who lives next door has lost her keys and can't get in. We've got an extra set of keys at home. I've got to find them and let her in."
+            }
+          ]
         },
         {
           "num": 20,
@@ -405,7 +624,33 @@
             "find some sports equipment",
             "get some drinks"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a brother and sister talking about a picnic. What do they still need to do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi Janet, have we got everything we need for the picnic?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Almost. I've got some bottles of sparkling water and all the things for the sandwiches – the rolls and the cheese were on special offer."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Great! Do you want to play volleyball before we eat?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Sure! But where's the net? Oh, and the ball?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I think they're in the garage."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-45/part4.mp3",

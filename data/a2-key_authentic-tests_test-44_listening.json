@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What did the girl buy today?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Nice sweater!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Thanks, Dad. Actually, it's an old one. But I went shopping with Mum today, for some clothes."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Did you get anything nice? Didn't you need some shoes?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I didn't see any I liked, but I got this cool dress. I think I'll wear it for Tanya's barbecue party this afternoon."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Yeah. Maybe take a sweater, too – it'll be cold later."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What will the weather be like this afternoon?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I think it's going to rain – look at the sky, there are lots of dark clouds."
+            },
+            {
+              "speaker": "Boy",
+              "text": "It doesn't look good at the moment but it's going to stay dry."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great. We can still play football this afternoon."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, it's going to be really windy, so maybe not. But I'm sure it'll be sunny again tomorrow."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I hope so."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Where did the girl stay on her holiday?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "How was your holiday?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Very good. You know Dad loves camping, but Mum wanted to stay in a big hotel this time. Dad wasn't very happy about that, so we booked a guest house with a nice garden instead."
+            },
+            {
+              "speaker": "Boy",
+              "text": "So, was it better than a tent?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was actually. And the place only had two floors."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, I love camping."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which homework has the boy finished?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi, have you finished your homework?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I've done the maths – that was easy, and I've nearly finished science. What about you?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I started geography, but got bored, so did all the history exercise and I've almost finished the maths."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Shall we do our geography together at the library?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK, I'll bring my maths book too – we can check our answers."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +166,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What did the girl do at the weekend?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi, did you have a good weekend?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great, thanks. I wanted to go swimming, but there was a competition at the pool all weekend so I couldn't go in."
+            },
+            {
+              "speaker": "Boy",
+              "text": "So what did you do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I won a game of badminton that I played with my sister! And you went sailing. I love that."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'm going again next weekend – why don't you come?"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-44/part1.mp3",
@@ -206,13 +336,35 @@
           "num": 6,
           "label": "Factory famous for: (made of glass)",
           "prefix": "",
-          "answer": "bowls"
+          "answer": "bowls",
+          "evidence": [
+            "Glass factories often make things like glass animals but this one is well-known for its bowls."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling her students about a school trip to a glass factory."
+            },
+            {
+              "speaker": "Teacher",
+              "text": "Now listen everyone. The glass factory trip's on June the twenty-first. That's the same week as Sports Day, which is on the twenty-fifth. Glass factories often make things like glass animals but this one is well-known for its bowls."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Factory advert shows drawing of:",
           "prefix": "",
-          "answer": "dolphin"
+          "answer": "dolphin",
+          "evidence": [
+            "It's a dolphin."
+          ],
+          "script": [
+            {
+              "speaker": "Teacher",
+              "text": "I've got a lovely one for fruit. You've probably seen the drawing which the factory uses for its adverts. It's a dolphin."
+            }
+          ]
         },
         {
           "num": 8,
@@ -221,6 +373,15 @@
           "answer": "8.45",
           "altAnswers": [
             "eight forty-five"
+          ],
+          "evidence": [
+            "You'll need to be at school by eight thirty as the coach goes at eight forty-five."
+          ],
+          "script": [
+            {
+              "speaker": "Teacher",
+              "text": "But actually, I think it looks a bit like a cloud. You'll need to be at school by eight thirty as the coach goes at eight forty-five."
+            }
           ]
         },
         {
@@ -237,7 +398,16 @@
           "num": 10,
           "label": "Surname of teacher to contact:",
           "prefix": "",
-          "answer": "Stapely"
+          "answer": "Stapely",
+          "evidence": [
+            "For more information contact the new art teacher, Mr Stapely, who's planning everything."
+          ],
+          "script": [
+            {
+              "speaker": "Teacher",
+              "text": "We hope to arrive at the factory around nine forty-five. There's no need to take lunch – we'll have it there in the cafeteria, but please bring your notebooks and remember to leave your phones at home for the day. You can't take them into the factory. For more information contact the new art teacher, Mr Stapely, who's planning everything. That's spelled S-T-A-P-E-L-Y, if you want to find him on the school website."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-44/part2.mp3",
@@ -393,7 +563,33 @@
             "a musician",
             "a photographer"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about a visitor who gave a talk at their school. What is the visitor’s job?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "What did you think of today's speaker?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Fascinating. He has so many opportunities to travel. I'd love that."
+            },
+            {
+              "speaker": "Boy",
+              "text": "There are lots of jobs where people can travel. Photographer, for example."
+            },
+            {
+              "speaker": "Girl",
+              "text": "But he meets so many different people and shows them round really interesting places."
+            },
+            {
+              "speaker": "Boy",
+              "text": "He had great stories, not like the last speaker, that guy who played the violin – really boring."
+            }
+          ]
         },
         {
           "num": 17,
@@ -403,7 +599,29 @@
             "a famous musician",
             "an exciting journey"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking about a book. What is the girl reading about?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I love the picture of the lion on the cover of your book."
+            },
+            {
+              "speaker": "Girl",
+              "text": "It's great! The story's about a teenage girl who travelled across Africa on a motorbike. She saw lots of amazing animals."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I wouldn't be brave enough to do that."
+            },
+            {
+              "speaker": "Girl",
+              "text": "She says she's written several songs about her trip. Perhaps she'll be a well-known singer one day?"
+            }
+          ]
         },
         {
           "num": 18,
@@ -413,7 +631,17 @@
             "copy something into their books",
             "get ready to go home"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a teacher talking to her students. What does she want them to do?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "OK everyone, it's time to stop what you're doing. Frank, could you collect the books and put them on the shelf near the coats. And Milo, those pens should be on my desk. Everyone else, if you notice any bits of paper on the floor, put them in the bin. Then sit down and start your essays. And no copying!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -423,7 +651,33 @@
             "worried that she hasn’t written enough",
             "sure that her teacher will like it"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear two friends talking about some homework. How does the girl feel about her homework?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Have you done that geography project that Mrs Williams gave us for homework?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes. I watched a video online and used some of the points they talked about."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, I didn't think of doing that."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, I found out some things that I'm hoping Mrs Williams will enjoy. I wrote about half a page."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That's more than I did!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -433,7 +687,17 @@
             "They’re going to read it together.",
             "The writer is someone they probably know."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a teacher talking to his class about a book. Why is he talking to his class about the book?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "Can I have your attention, everyone? Look at this book. No, it doesn't belong to any of you. See the name on the cover? Does it look familiar? Mrs Lam was a teacher here, remember? Well, now she's an author. Isn't that interesting? If you'd like to read her book, ask your parents if you can get it."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-44/part4.mp3",

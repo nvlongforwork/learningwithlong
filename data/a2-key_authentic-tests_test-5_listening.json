@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. How will Luciana invite her friends to her birthday party?"
+            },
+            {
+              "speaker": "Astrid",
+              "text": "Luciana, are you going to email your friends to invite them to your birthday party?"
+            },
+            {
+              "speaker": "Luciana",
+              "text": "Or do you think I should phone them? Then I can find out quickly if they can come or not."
+            },
+            {
+              "speaker": "Astrid",
+              "text": "You’ll need a lot of time! Your sister sent her friends invitations by post – that was nice."
+            },
+            {
+              "speaker": "Luciana",
+              "text": "Your first idea’s best. I’ll do that."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 What does Charlie want to borrow from his brother, James?"
+            },
+            {
+              "speaker": "Charlie",
+              "text": "James, I’m going to the park to meet some friends. I’m going to wear my new jeans."
+            },
+            {
+              "speaker": "James",
+              "text": "Cool. Do you want to borrow my trainers, the ones that are a bit small for me now?"
+            },
+            {
+              "speaker": "Charlie",
+              "text": "Actually, I need some sunglasses... and you’ve got two pairs."
+            },
+            {
+              "speaker": "James",
+              "text": "OK, but make sure you bring them back."
+            },
+            {
+              "speaker": "Charlie",
+              "text": "OK. Thanks."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +88,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. How will Carol get to her dance class?"
+            },
+            {
+              "speaker": "Carol",
+              "text": "Dad, can you drive me to my dance class? It’s at six thirty."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh, I won’t be back from work until about seven. Sorry, Carol."
+            },
+            {
+              "speaker": "Carol",
+              "text": "OK, I’ll walk there with Tessa."
+            },
+            {
+              "speaker": "Dad",
+              "text": "... or take the bus?"
+            },
+            {
+              "speaker": "Carol",
+              "text": "That’s not so good for Tessa. There isn’t a bus stop near her house. Don’t worry, it’s not far."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +125,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which film do they decide to watch first?"
+            },
+            {
+              "speaker": "Aidan",
+              "text": "There are lots of good new films, like the one about a man who climbs Mount Everest."
+            },
+            {
+              "speaker": "Holly",
+              "text": "That sounds exciting. And there’s another new one about a dance competition."
+            },
+            {
+              "speaker": "Aidan",
+              "text": "Oh, yes. Or what about Zuta? It’s about life in the future."
+            },
+            {
+              "speaker": "Holly",
+              "text": "Let’s watch that next weekend when our cousins come. And the competition one now?"
+            },
+            {
+              "speaker": "Aidan",
+              "text": "Yeah, I think they’ll enjoy Zuta. PE tests"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +162,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Which T-shirt does the girl like best?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are you going to get that T-shirt with a picture of a surfboard on it?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I liked that one, I saw it in the shop, but I’ve just seen one with a dolphin on it in this magazine."
+            },
+            {
+              "speaker": "Boy",
+              "text": "But look at this website. The T-shirt with a picture of an island’s fantastic!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, but the one in the magazine’s my favourite."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-5/part1.mp3",
@@ -198,31 +320,76 @@
           "num": 6,
           "label": "What to write:",
           "prefix": "",
-          "answer": "story"
+          "answer": "story",
+          "evidence": [
+            "This time it’s a story."
+          ],
+          "script": [
+            {
+              "speaker": "Fabio",
+              "text": "Hi, it’s Fabio. Sorry you weren’t at school today. I hope you’re feeling better. I want to tell you about our homework for English. It’s much easier than our last homework when we had to write an advertisement. This time it’s a story."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Number of words:",
           "prefix": "",
-          "answer": "250"
+          "answer": "250",
+          "evidence": [
+            "I’ve already started mine and I’ve written one hundred words, but actually we’ve got to write two hundred and fifty, so I have to write some more."
+          ],
+          "script": [
+            {
+              "speaker": "Fabio",
+              "text": "We’ve got to write about a journey. Of course, it doesn’t have to be real. I’ve already started mine and I’ve written one hundred words, but actually we’ve got to write two hundred and fifty, so I have to write some more."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Remember to add:",
           "prefix": "",
-          "answer": "photo(graph)"
+          "answer": "photo(graph)",
+          "evidence": [
+            "We have to include a photo, but we don’t have to draw a map or anything like that."
+          ],
+          "script": [
+            {
+              "speaker": "Fabio",
+              "text": "We have to include a photo, but we don’t have to draw a map or anything like that."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Get ideas from: www. (.com)",
           "prefix": "",
-          "answer": "collatra"
+          "answer": "collatra",
+          "evidence": [
+            "If you need some ideas, look at this website: www dot collatra dot com."
+          ],
+          "script": [
+            {
+              "speaker": "Fabio",
+              "text": "If you need some ideas, look at this website: www dot collatra dot com."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Date to give to teacher:",
           "prefix": "",
-          "answer": "22nd May"
+          "answer": "22nd May",
+          "evidence": [
+            "Yeah, the twenty-second of May."
+          ],
+          "script": [
+            {
+              "speaker": "Fabio",
+              "text": "That’s C-O-double L-A-T-R-A. OK? One last thing, the date we’ve got to give it to the teacher. Let me look, I wrote it down. Yeah, the twenty-second of May. That’s good because it’s before my birthday on the twenty-fifth, so I’ll have no homework on my birthday!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-5/part2.mp3",
@@ -366,7 +533,33 @@
             "They’ve just watched a video about it.",
             "They’ve just listened to a talk about it."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about eating healthy food. Why are they talking about eating healthy food?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I like fried food, but when that doctor came into our biology lesson and explained about our hearts, I decided to eat more salads."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, he said most people don’t eat enough fresh food."
+            },
+            {
+              "speaker": "Girl",
+              "text": "We’re going to do the chapter in our textbook about healthy foods next lesson."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Instead of watching that video about cooking tasty, healthy food?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes."
+            }
+          ]
         },
         {
           "num": 17,
@@ -376,7 +569,17 @@
             "a woman who lives near him",
             "a teacher he knows"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boy talking about his history project. Who gave him some information about it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’ve finished my history project! My neighbour, Mrs Ashton, is eighty years old, so I wanted to ask her about my project, but she’s gone to the USA to visit her grandchildren. So I went and joined a group going round the museum. I asked the group leader loads of questions, and I found out everything I wanted to know!"
+            }
+          ]
         },
         {
           "num": 18,
@@ -386,7 +589,17 @@
             "to go on holiday",
             "to play a new sport"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a girl talking about her clothes. Why does she want to buy some new clothes?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "We stayed in a hotel near the beach this summer and there was a skateboard park. Some other kids there lent me their board and showed me how to skate. I’d really like to do that as a hobby, but I need some gloves. They’re important so that you don’t hurt yourself. I’m getting some special ones for my birthday."
+            }
+          ]
         },
         {
           "num": 19,
@@ -396,7 +609,17 @@
             "in the sports hall",
             "in the cafeteria"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a teacher talking about a problem. Where is there a problem?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Before you go and have your lunch break, can I just tell you that a pipe has broken, and there’s water coming out of it. You won’t be able to have your volleyball match inside today because there’s water all over the court. You'll have to play outside, but I’m sure that'll be fine."
+            }
+          ]
         },
         {
           "num": 20,
@@ -406,7 +629,29 @@
             "brushing them",
             "giving them food"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a brother and sister talking about their pet rabbit. What don't they like about having pets?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Have you given our rabbit something to eat this morning?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, little Doris seemed very hungry. She was making funny little noises, just like she was trying to say something to me."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, she does that when I’m getting the dirt out of her fur. There are hairs everywhere after that. It’s horrible."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I hate that, too."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-5/part4.mp3",

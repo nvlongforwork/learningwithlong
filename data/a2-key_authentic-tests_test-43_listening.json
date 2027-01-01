@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. When is the party?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are you coming to my birthday party?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, when is it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I wanted to have it this Saturday – the 16th – but my dad's away for work. So I chose next Saturday instead – that's the 23rd. My birthday's actually on the 20th but I don't mind."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great! Can't wait."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What time does the football match begin?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Aren't you playing football this afternoon?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, Dad, I'm going to get my things in a minute."
+            },
+            {
+              "speaker": "Dad",
+              "text": "But it's already half past two."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know, but we aren't playing till half past three today – our teacher can't get there till quarter past."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh, OK. We can leave home a bit later then."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +88,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Which T-shirt would the boy like?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I love the picture on that T-shirt, Mum."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Oh, is that a lion on the front?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I mean the other one, with the skateboard on it. It's over there, next to the one with the moon on it, look!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Yeah, I really like that. Shall we get it?"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +121,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. How much has the girl paid for each ticket?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I've got the tickets for the school concert!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Great – I'll give you the money tomorrow – 6.50, right?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "That's right. It's good that my dad booked them online because you have to pay more on the day of the concert – they're 8.75 then."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Two pounds twenty-five extra! That's a lot!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, it is."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Who did they have dinner with yesterday evening?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "It was great last night. I love it when someone else joins us for dinner."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah – it was nice to spend time with my classmate Ben!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "By the way, who was that who picked him up afterwards? Was it his dad?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Actually, it was his grandad."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-43/part1.mp3",
@@ -194,7 +312,20 @@
           "num": 6,
           "label": "Nature trip to:",
           "prefix": "",
-          "answer": "forest"
+          "answer": "forest",
+          "evidence": [
+            "But actually, the forest was even more popular."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to pupils about a school trip."
+            },
+            {
+              "speaker": "Man",
+              "text": "Right, I want to tell you about the school nature trip, which is on the 23rd of March. Now, when we asked you about the trip, a few people wanted to go to the river. But actually, the forest was even more popular."
+            }
+          ]
         },
         {
           "num": 7,
@@ -203,19 +334,46 @@
           "answer": "8:35",
           "altAnswers": [
             "eight thirty-five"
+          ],
+          "evidence": [
+            "Our coach will leave school at 8:45, so please get here no later than 8:35."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "And we haven't been before, so that's where we're going. Our coach will leave school at 8:45, so please get here no later than 8:35."
+            }
           ]
         },
         {
           "num": 8,
           "label": "Should wear:",
           "prefix": "",
-          "answer": "coat"
+          "answer": "coat",
+          "evidence": [
+            "You'll need a coat to keep warm."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "We don't want anyone to be late please. Now, you'll need to think about what to wear. You'll need a coat to keep warm."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Name of guide: Dan",
           "prefix": "",
-          "answer": "Pilsey"
+          "answer": "Pilsey",
+          "evidence": [
+            "His name's Dan Pilsey, and I'll spell that: P-I-L-S-E-Y, because I'd like you to read about him online before we go."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "If you wear shorts or anything like that, I think you'll be too cold. We'll have a guide. His name's Dan Pilsey, and I'll spell that: P-I-L-S-E-Y, because I'd like you to read about him online before we go. He made a great film about monkeys. You won't see any of those but try to find some of the horses which live in the area. Now, any questions?"
+            }
+          ]
         },
         {
           "num": 10,
@@ -385,7 +543,33 @@
             "get her something to drink",
             "help her with her homework"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a brother and sister talking. What does the girl want the boy to do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I'm hungry. Shall we ask Mum if we can have a pizza?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "OK, I've just got to finish my homework first."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Do you want help with it? I'm good at history."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Thanks, but it's not hard. Pass me my phone. I'll check my spelling, then I'll be ready. I'd love some juice if you're not doing anything..."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK, hold on a moment."
+            }
+          ]
         },
         {
           "num": 17,
@@ -395,7 +579,33 @@
             "work more quickly",
             "say more in class"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a girl talking to her teacher. What should the girl try to do in the future?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "What do I need to get better at next term, Mr Howard?"
+            },
+            {
+              "speaker": "Man",
+              "text": "You've worked very hard this term, Mary. Your homework's always been done on time."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Thank you."
+            },
+            {
+              "speaker": "Man",
+              "text": "And you always say something interesting when we're discussing things. But... sometimes it takes you a bit too long to finish an exercise."
+            },
+            {
+              "speaker": "Girl",
+              "text": "OK, I'll try to do something about that."
+            }
+          ]
         },
         {
           "num": 18,
@@ -405,7 +615,29 @@
             "for the size",
             "for the price"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a girl talking about her new bag. Why did she choose this bag?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Is that a new bag?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, do you like it? I wasn't sure about getting a green one."
+            },
+            {
+              "speaker": "Boy",
+              "text": "So, why did you get it?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was the only one left and the discount was great. The colour's not too bad, is it? Unfortunately, it's slightly too small for my books. Maybe it'll be OK for my swimming kit though."
+            }
+          ]
         },
         {
           "num": 19,
@@ -415,7 +647,33 @@
             "There aren’t enough pockets.",
             "She doesn’t like the colour."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl talking to her mother. Why does the girl want to give her jacket to her cousin?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Can I give my blue jacket to my cousin?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "The one with the tiny pockets?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "That's right, I've grown since I got it. Soon it'll look as if I've borrowed it from my little sister!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Don't you like the colour?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I do. But I'd like to get a new one, probably the same colour though."
+            }
+          ]
         },
         {
           "num": 20,
@@ -425,7 +683,21 @@
             "drawing a map",
             "using the internet"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a boy telling his mother about a geography lesson. What did he enjoy most about the lesson?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "How was geography today, Nick?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Good. We watched a video about deserts. That was OK. Then we worked in groups to find out all we could about one particular desert. Ours was the Sahara. I drew a map and the others looked online for information. It was fun and I felt really proud because what I did looked great."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-43/part4.mp3",

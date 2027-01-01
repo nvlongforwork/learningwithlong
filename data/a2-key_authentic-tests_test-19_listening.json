@@ -18,7 +18,41 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. When is Richard going to go shopping with his mother?"
+            },
+            {
+              "speaker": "M",
+              "text": "When can we go shopping after school, Mum? Can we go tomorrow?"
+            },
+            {
+              "speaker": "F",
+              "text": "Tomorrow? Let me see. That’s the 12th. No, I’m busy in the afternoon tomorrow."
+            },
+            {
+              "speaker": "M",
+              "text": "So can we go the next day? The … 13th?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m not sure. I’ll check later."
+            },
+            {
+              "speaker": "M",
+              "text": "But it’s Dad’s birthday on the 14th and I haven’t got him a present yet!"
+            },
+            {
+              "speaker": "F",
+              "text": "OK. We’ll go on the 13th."
+            },
+            {
+              "speaker": "M",
+              "text": "Thanks."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +63,41 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Where will Peter meet Mary?"
+            },
+            {
+              "speaker": "M",
+              "text": "Mary? Hi. Are you in town at the moment?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I’m with my parents in the park. We’re having a drink."
+            },
+            {
+              "speaker": "M",
+              "text": "Do you want to see the new film at Screens?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. I’m going with my parents later, actually. But we’re having something to eat first. We’re going to the new Italian restaurant."
+            },
+            {
+              "speaker": "M",
+              "text": "I know it. OK. What time will you finish your meal?"
+            },
+            {
+              "speaker": "F",
+              "text": "About 6.00."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. I’ll see you at the restaurant at 6.00 and then I’ll come with you to the cinema."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +108,49 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What time should Clare’s father call back?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hello. This is Clare Smith’s father."
+            },
+            {
+              "speaker": "F",
+              "text": "Hello, Mr Smith."
+            },
+            {
+              "speaker": "M",
+              "text": "Could I speak to Miss Wilson, please?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m afraid she’s teaching at the moment."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. I’ll call back in an hour at … um, 11.00?"
+            },
+            {
+              "speaker": "F",
+              "text": "She has a meeting with the headteacher then, Mr Smith. She should be free at 2.00."
+            },
+            {
+              "speaker": "M",
+              "text": "No, I’ve got a meeting then. What about 1 o’clock?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, that’s lunchtime but I think it’s OK."
+            },
+            {
+              "speaker": "M",
+              "text": "Fine. I’ll call then."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +161,45 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What was the weather like during Jane’s holiday?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hi. How are you?"
+            },
+            {
+              "speaker": "F",
+              "text": "Fine!"
+            },
+            {
+              "speaker": "M",
+              "text": "Did you have a good holiday?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, it was great."
+            },
+            {
+              "speaker": "M",
+              "text": "You don’t look very brown."
+            },
+            {
+              "speaker": "F",
+              "text": "No, it was cloudy all the time, but we did a lot of sightseeing and exploring."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, you missed all the rain here."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I heard. But it’s beautiful and sunny now!"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +210,45 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. How much is the bracelet?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m looking for something for my sister."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Does she wear earrings?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes. She wears the ones that go through the ears."
+            },
+            {
+              "speaker": "F",
+              "text": "Right. So these are £15."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, dear. That’s too expensive. Have you got anything around £10?"
+            },
+            {
+              "speaker": "F",
+              "text": "This necklace is £12."
+            },
+            {
+              "speaker": "M",
+              "text": "OK. And this bracelet?"
+            },
+            {
+              "speaker": "F",
+              "text": "That’s a bit more expensive. It’s £20."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-19/part1.mp3",
@@ -262,31 +448,80 @@
           "num": 6,
           "label": "Parents’ tickets: £ (each)",
           "prefix": "",
-          "answer": "2.50"
+          "answer": "2.50",
+          "evidence": [
+            "They are £2.50 each."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to a group of students about the School Fair."
+            },
+            {
+              "speaker": "M",
+              "text": "I want to say a few words about the School Fair. This year, it will be on Saturday 3rd July. You can get tickets for your parents from the office. They are £2.50 each."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Fair will be in: (Hall)",
           "prefix": "",
-          "answer": "North"
+          "answer": "North",
+          "evidence": [
+            "We think it will be raining on Saturday, so this year we will be in the North Hall."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Of course, the fair is free for you. We think it will be raining on Saturday, so this year we will be in the North Hall."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "What to do: games, (painting)",
           "prefix": "",
-          "answer": "face"
+          "answer": "face",
+          "evidence": [
+            "There are lots of games, including a bouncy castle, and there’s face painting, if you want to be a tiger or a cat for the afternoon."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Now, if you haven’t been to the fair before, perhaps you don’t know how much fun it is. There are lots of games, including a bouncy castle, and there’s face painting, if you want to be a tiger or a cat for the afternoon."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "What to buy: biscuits,",
           "prefix": "",
-          "answer": "cakes"
+          "answer": "cakes",
+          "evidence": [
+            "You can buy home-made biscuits and cakes."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "You can buy home-made biscuits and cakes."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Time of fair: 2.00–",
           "prefix": "",
-          "answer": "5.00"
+          "answer": "5.00",
+          "evidence": [
+            "So, buy the tickets this week and tell your parents that the fair opens at 2.00 and closes at 5.00."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "We always have wonderful cakes which parents give us to sell. So, buy the tickets this week and tell your parents that the fair opens at 2.00 and closes at 5.00. So, does anyone have any questions?"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-19/part2.mp3",
@@ -446,7 +681,29 @@
             "a model",
             "a board game"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear Eva talking to her friend Dan about something she has bought. What has she bought?"
+            },
+            {
+              "speaker": "M",
+              "text": "So what did you get, Eva?"
+            },
+            {
+              "speaker": "F",
+              "text": "It was so hard to choose a good present for my cousin. He’s only five, so I thought of getting him a model plane or a ship, but I’ve no idea what he’s interested in. Then I saw a board game, but I don’t know if he’s too young for it."
+            },
+            {
+              "speaker": "M",
+              "text": "It is difficult!"
+            },
+            {
+              "speaker": "F",
+              "text": "Finally, I decided on a pair of pyjamas with tigers on. He can change them for something if he doesn’t like them."
+            }
+          ]
         },
         {
           "num": 17,
@@ -456,7 +713,33 @@
             "a woman",
             "a house"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking about a painting. What’s the painting of?"
+            },
+            {
+              "speaker": "M",
+              "text": "What a lovely painting!"
+            },
+            {
+              "speaker": "F",
+              "text": "It’s beautiful, isn’t it? My grandfather knew the painter."
+            },
+            {
+              "speaker": "M",
+              "text": "So did he ask the painter to make the painting?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. My grandmother had to sit in the garden of their house for hours, she said. But it really looks like her, doesn’t it?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, it’s better than a photograph."
+            }
+          ]
         },
         {
           "num": 18,
@@ -466,7 +749,49 @@
             "Her friend took her Science book.",
             "Her friend won’t give back her Science book."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear Sarah talking to her father. Why is she angry?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m so angry!"
+            },
+            {
+              "speaker": "M",
+              "text": "Why? What’s the matter?"
+            },
+            {
+              "speaker": "F",
+              "text": "Zoe took my History book and she won’t give it back."
+            },
+            {
+              "speaker": "M",
+              "text": "Why did she take your book?"
+            },
+            {
+              "speaker": "F",
+              "text": "Um. Perhaps … because I took her Science book."
+            },
+            {
+              "speaker": "M",
+              "text": "Give back her book and she’ll give back your book."
+            },
+            {
+              "speaker": "F",
+              "text": "OK. But she has got to give my book back first."
+            },
+            {
+              "speaker": "M",
+              "text": "No! You start!"
+            },
+            {
+              "speaker": "F",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 19,
@@ -476,7 +801,37 @@
             "They lie on the beach and swim in the sea.",
             "Her father likes sightseeing."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear Molly talking to her friend Fred about her summer holidays. Why does her family always go to Italy?"
+            },
+            {
+              "speaker": "M",
+              "text": "So, you’re off to Italy again this year, Molly?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, three weeks in the sun."
+            },
+            {
+              "speaker": "M",
+              "text": "So do your family go there to sunbathe?"
+            },
+            {
+              "speaker": "F",
+              "text": "Well, we all love the sun and the warm sea, but we get bored lying on the beach. My mother and I prefer seeing the latest fashions in the wonderful clothes shops."
+            },
+            {
+              "speaker": "M",
+              "text": "And buying some of them, of course."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, some of the cheaper things, yes!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -486,7 +841,37 @@
             "French",
             "German"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about the next term at school. What subject is the boy going to start?"
+            },
+            {
+              "speaker": "F",
+              "text": "Are you looking forward to next term?"
+            },
+            {
+              "speaker": "M",
+              "text": "I don’t know. I’m a bit worried about a new subject."
+            },
+            {
+              "speaker": "F",
+              "text": "Are you going to start a new subject?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes. It’s a new language. The teacher said we could choose between Spanish, French and German."
+            },
+            {
+              "speaker": "F",
+              "text": "Really! I’m doing Spanish. It’s great."
+            },
+            {
+              "speaker": "M",
+              "text": "I chose French, but now I think it was a mistake. Perhaps German is easier."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-19/part4.mp3",

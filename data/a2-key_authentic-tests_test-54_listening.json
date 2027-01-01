@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where will the friends meet tonight?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Are you still free to go to see the film tonight?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Of course. But I'm not sure where the cinema is. Is it near the sports centre?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "It's not that one. Let's meet somewhere you know. How about Brown's Bookshop?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Remember I'm new to the town. Can you come to the bus station? I know where that is!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What did Sally eat at the restaurant?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Hi Sally, did you have a good meal at the restaurant yesterday?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I did, the food was great!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Did you have a pizza or the pasta? I usually have a pizza."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, I thought about pizza. The salads looked really good too, but I chose the pasta and it wasn't a mistake."
+            },
+            {
+              "speaker": "Man",
+              "text": "Great! I'm really glad you enjoyed it."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What job is Tom’s sister doing this summer?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Is your sister home from college for the holidays?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes. She's got a summer job."
+            },
+            {
+              "speaker": "Woman",
+              "text": "At the beach café?"
+            },
+            {
+              "speaker": "Man",
+              "text": "That was last summer. She's working for a hotel, driving guests to and from the airport. She earns more than working as a waitress. She found out about the job from her friend who's a receptionist at the hotel."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Sounds brilliant."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What exercise is the woman going to do now?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Hi, Chris, where are you going?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "To the sports centre. I really need to do some exercise. I'm running in a race next month, so I have to get fit."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, how long have you been a member?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I'm not, but anyone can use the pool there. Only members can use the gym equipment. You should come with me."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +162,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What’s Philip wearing?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, look, there's Philip. Let's go and say hello."
+            },
+            {
+              "speaker": "Woman",
+              "text": "That's not him, is it? He never wears a suit!"
+            },
+            {
+              "speaker": "Man",
+              "text": "He's got an appointment this morning, that's why he's wearing it. He certainly looks different without his usual jeans and T-shirt."
+            },
+            {
+              "speaker": "Woman",
+              "text": "I know. I hope he's got some shorts or something to change into later, it's going to be really hot this afternoon."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-54/part1.mp3",
@@ -201,25 +323,65 @@
           "answer": "8",
           "altAnswers": [
             "eight"
+          ],
+          "evidence": [
+            "I've booked the hall from seven o'clock in the evening, so we'll have time to prepare things before the guests arrive at eight."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Maria leaving a message for Bill with details of Tom’s birthday party."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hi, Bill, it's Maria. Here are the final details for Tom's birthday party on Saturday. I've booked the hall from seven o'clock in the evening, so we'll have time to prepare things before the guests arrive at eight."
+            }
           ]
         },
         {
           "num": 7,
           "label": "Address: 26 (Road)",
           "prefix": "",
-          "answer": "Ludlow"
+          "answer": "Ludlow",
+          "evidence": [
+            "The address of the hall is 26 Ludlow Road."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "If everyone comes, there will be thirty of us at the party. The address of the hall is 26 Ludlow Road."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Food: (and cake)",
           "prefix": "",
-          "answer": "snacks"
+          "answer": "snacks",
+          "evidence": [
+            "Now, I know we talked about serving hot food at the party, but I think people will be happy just to have some snacks."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I'll spell that: L-U-D-L-O-W – then you'll be able to find it easily. Now, I know we talked about serving hot food at the party, but I think people will be happy just to have some snacks."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Type of music:",
           "prefix": "",
-          "answer": "pop"
+          "answer": "pop",
+          "evidence": [
+            "I think pop music will be better than jazz for people to dance to."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I hope you agree. Ann is bringing a cake and I'm happy to buy the other food. Are you still OK to get the music ready? I think pop music will be better than jazz for people to dance to. I'll give you my mobile number, you might need to contact me on Saturday. It's 0-double 7-1, 2-6-5-7, 3-1-5. Please phone me if you think we need anything else."
+            }
+          ]
         },
         {
           "num": 10,
@@ -373,7 +535,33 @@
             "Walking’s boring.",
             "Cycling’s dangerous."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about exercise. What do they agree?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I'm trying to do more exercise. I walk a lot, but it's not very interesting."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Other activities are definitely more fun! I enjoy cycling."
+            },
+            {
+              "speaker": "Man",
+              "text": "I get a bit worried on a bike – there aren't many safe places to cycle nearby."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Really? Well, have you tried running? You can do it anywhere, so it's not difficult."
+            },
+            {
+              "speaker": "Man",
+              "text": "I'm probably not fit enough!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -383,7 +571,17 @@
             "a journalist",
             "a cook"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a woman talking about jobs. What did she want to be when she was younger?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I really enjoy my job – I've been a journalist for nearly ten years now, and I sell my stories to different newspapers. I mainly write about chefs and cooking. But I had different plans when I was a teenager and wanted to be a painter. However, I realised most artists don't earn much money, so I decided on something different."
+            }
+          ]
         },
         {
           "num": 18,
@@ -393,7 +591,29 @@
             "to an exhibition",
             "to a film"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two friends talking about going out. Where do they agree to go?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "What would you like to do for your birthday?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Well, I go to the movies every week, so I'd prefer to do something different. I love listening to classical music, particularly pianists."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Great! Let's look online for something with piano music."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK. I'd like to see the new collection at the art museum too, but I can do that on my own."
+            }
+          ]
         },
         {
           "num": 19,
@@ -403,7 +623,33 @@
             "The people are nice.",
             "The office is near her home."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a woman talking to her friend about finding a new job. Why does the woman want the job?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I've just been to an interview for an office job. I really like the place, even though it's quite a long way from my house."
+            },
+            {
+              "speaker": "Man",
+              "text": "How was it?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Well, it's just temporary, so the work mightn't be very interesting, but I like the staff, so I think it'll be fun."
+            },
+            {
+              "speaker": "Man",
+              "text": "Do you think you'll get the job?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I hope so!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -413,7 +659,33 @@
             "She got an exciting job.",
             "She found a new place to live."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a woman talking to her brother on the phone. Why is the woman happy?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hi, Jake!"
+            },
+            {
+              "speaker": "Man",
+              "text": "You sound happy. Did you get that great job?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Not sure yet. But while I was coming back from the interview, I started chatting to a lovely woman. I said I was looking for a flat in the area."
+            },
+            {
+              "speaker": "Man",
+              "text": "And did she know somewhere?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yeah. I went to see it, it's perfect, and I'm moving in next week!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-54/part4.mp3",

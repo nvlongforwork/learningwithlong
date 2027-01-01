@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where’s the girl going this afternoon?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Are you coming shopping with me and Mom this afternoon?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "To buy your new skateboard? I’d love to, but I’m meeting my classmate Susan. We’re going to see that new Japanese cartoon."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK, no problem, Mom can help me choose a skateboard."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And Mom wants to go to the new café in Bridge Street."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Great! They sell fantastic cakes!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Which is the boy's new desk?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mum’s bought me a desk for my bedroom, Aunt Barbara!"
+            },
+            {
+              "speaker": "Aunt",
+              "text": "Yes. She was looking at one online with four drawers. Did she get that one?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mine’s got two drawers on the left and three shelves on the right."
+            },
+            {
+              "speaker": "Aunt",
+              "text": "That’s good – you’ve got lots of books and things. Can I go upstairs and look at it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sure!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. How will they get to their tennis class?"
+            },
+            {
+              "speaker": "Boy 1",
+              "text": "Are we going to go to our tennis class by bike today? The weather’s good."
+            },
+            {
+              "speaker": "Boy 2",
+              "text": "Yes, it’s sunny but not too hot. But I’ve got a problem with my back wheel, so I’d prefer to go by bus."
+            },
+            {
+              "speaker": "Boy 1",
+              "text": "Or we could walk. It’s not far."
+            },
+            {
+              "speaker": "Boy 2",
+              "text": "Good idea. My dad says he'll fix my bike next weekend."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +125,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which woman is Laura’s new English teacher?"
+            },
+            {
+              "speaker": "Laura",
+              "text": "Mum, you see the woman outside the bookshop? That’s my new English teacher."
+            },
+            {
+              "speaker": "Mum",
+              "text": "The woman with long dark hair? She looks like your Aunt Suzanna."
+            },
+            {
+              "speaker": "Laura",
+              "text": "But Aunt Suzanna’s got blonde hair! Anyway, it’s the other woman, with short dark hair and glasses."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Oh, she looks really friendly!"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What might Harry do if it rains on Saturday?"
+            },
+            {
+              "speaker": "Katie",
+              "text": "Hi, Harry, are you going to go running on Saturday to practise for the school race?"
+            },
+            {
+              "speaker": "Harry",
+              "text": "Possibly, but it might rain. If it does, I don’t want to be outside."
+            },
+            {
+              "speaker": "Katie",
+              "text": "What about playing badminton in the sports hall?"
+            },
+            {
+              "speaker": "Harry",
+              "text": "I like badminton, but my friends don’t. We all like volleyball, and that’s good exercise, too, so I’ll think about that."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-1/part1.mp3",
@@ -194,19 +312,46 @@
           "num": 6,
           "label": "Day club will meet:",
           "prefix": "",
-          "answer": "Thursdays"
+          "answer": "Thursdays",
+          "evidence": [
+            "Because there’s the sports club on Wednesdays, the music club will be on Thursdays."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Now, I want to tell you about a new school music club. It’ll begin on the fifteenth of September and there will be classes once a week until December the eighteenth. Let me check the day... Because there’s the sports club on Wednesdays, the music club will be on Thursdays."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Time: from (to 5 p.m.)",
           "prefix": "",
-          "answer": "4:20"
+          "answer": "4:20",
+          "evidence": [
+            "Your last lessons finish at ten to four and you can have a break before the music club because it starts at twenty past four and ends at five o’clock."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "It’ll be after school. Your last lessons finish at ten to four and you can have a break before the music club because it starts at twenty past four and ends at five o’clock."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Teacher’s name: Mr",
           "prefix": "",
-          "answer": "Taylor"
+          "answer": "Taylor",
+          "evidence": [
+            "His name’s Mr Taylor."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Here’s some information about the teacher. His name’s Mr Taylor."
+            }
+          ]
         },
         {
           "num": 9,
@@ -218,7 +363,16 @@
           "num": 10,
           "label": "Place:",
           "prefix": "",
-          "answer": "library"
+          "answer": "library",
+          "evidence": [
+            "It’s going to be in the library."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I’ll spell that for you T-A-Y-L-O-R. You don’t know him because he’s new. If your parents would like to phone him, he’s happy for me to give you his phone number. It’s zero-double seven-nine, three-eight-six, five-two-one. Oh, you need to know where to go for the club. It’s going to be in the library. Use the doors next to the art room because the other doors won’t be open then."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-1/part2.mp3",
@@ -334,7 +488,33 @@
             "something to eat",
             "something to read"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about shopping. What did the boy buy yesterday?"
+            },
+            {
+              "speaker": "Female",
+              "text": "I’m glad I got the school book I wanted yesterday."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yes, my mum had already bought that and a new magazine for me. Everyone thinks the gloves I got yesterday are cool, too."
+            },
+            {
+              "speaker": "Girl",
+              "text": "The T-shirt I liked was really colourful!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "But nearly one hundred pounds!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know. Let’s buy some snacks now. We can eat them during break at school."
+            }
+          ]
         },
         {
           "num": 17,
@@ -344,7 +524,29 @@
             "She was in a competition.",
             "She arrived back late from holiday."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a teacher talking to a student called Lyn. Why didn’t Lyn come to school yesterday?"
+            },
+            {
+              "speaker": "Lyn",
+              "text": "Mr Jones, could I ask you about the tennis match on Saturday?"
+            },
+            {
+              "speaker": "Mr Jones",
+              "text": "Of course, Lyn. You missed class yesterday. Do you feel better?"
+            },
+            {
+              "speaker": "Lyn",
+              "text": "Oh, I wasn’t ill. We were camping in Switzerland for a week and our flight was cancelled on Sunday. We flew on Monday instead."
+            },
+            {
+              "speaker": "Mr Jones",
+              "text": "Oh, OK. So, next Saturday’s really important. If we win, we'll win the championship!"
+            }
+          ]
         },
         {
           "num": 18,
@@ -354,7 +556,17 @@
             "by watching videos",
             "by practising by himself"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a boy talking about surfing. How did he learn to surf?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "When I started surfing, I went to the beach with friends and tried and tried, but I didn’t seem to improve. Then, I saw that someone was organising lessons, but they were on Fridays when I play football. In the end, I found a website with a famous surfer showing people the best way to learn. That’s what helped me."
+            }
+          ]
         },
         {
           "num": 19,
@@ -364,7 +576,17 @@
             "English",
             "biology"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a girl talking about her day at school. Which subject did she like best?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "School was great today. First, we had a lesson about oceans and the average water temperature in each one. But the most interesting lesson was about bees – how they live together and how they develop from eggs to adults. In another lesson, we read part of a novel and, for homework, we can write either a story or an article."
+            }
+          ]
         },
         {
           "num": 20,
@@ -374,7 +596,33 @@
             "There were noises in the street.",
             "They were excited about going on holiday."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two brothers talking about last night. Why did they both sleep badly?"
+            },
+            {
+              "speaker": "Jake",
+              "text": "I’m tired this morning. I didn’t sleep well."
+            },
+            {
+              "speaker": "Nathan",
+              "text": "Neither did I. Let’s ask Dad to turn down the heating in our room."
+            },
+            {
+              "speaker": "Jake",
+              "text": "Yes, that was the problem. I can hear him outside. I thinking he’s packing the car so that we are ready to go camping."
+            },
+            {
+              "speaker": "Nathan",
+              "text": "I can hear Mum playing music downstairs. Let’s ask her about the heating."
+            },
+            {
+              "speaker": "Jake",
+              "text": "Yeah."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-1/part4.mp3",

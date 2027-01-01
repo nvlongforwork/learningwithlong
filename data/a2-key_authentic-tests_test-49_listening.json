@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where is the cup now?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I can't find my favourite cup anywhere, Joe. Do you know where it is?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Look in the cupboard. That's where it usually is."
+            },
+            {
+              "speaker": "Woman",
+              "text": "I did. And on the shelf next to the cupboard."
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, sorry, I think I left it by the sink when I finished the washing-up."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Thanks."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Who will Sally meet at the station?"
+            },
+            {
+              "speaker": "Man",
+              "text": "My sister's arriving at the station at six. Can you pick her up, Sally?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Of course. Is it your younger sister – the one with long black hair?"
+            },
+            {
+              "speaker": "Man",
+              "text": "No, the older one – you haven't met her yet."
+            },
+            {
+              "speaker": "Woman",
+              "text": "I think you showed me her photo. Does she have short hair?"
+            },
+            {
+              "speaker": "Man",
+              "text": "That's her – she's blonde."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What did the man learn to do at the beach?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "How was your trip?"
+            },
+            {
+              "speaker": "Man",
+              "text": "It was brilliant. I really enjoyed swimming – the sea was so warm."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Lucky you!"
+            },
+            {
+              "speaker": "Man",
+              "text": "And I met some great people who showed me how to play volleyball, I've not done it before. And it was great to see surfing. I'd love to learn, and I think I'll have lessons next year."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +125,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Where are they going to meet?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Do you want to go to the cinema this evening and see that film?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "OK. And we could go and eat something first."
+            },
+            {
+              "speaker": "Man",
+              "text": "All right. Why don't I wait for you outside the bookshop at about six?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I'll come and find you there when I finish work. Then we can go and look for a restaurant before the film."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What didn’t the man buy?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Did you get everything for our ski trip? Did you find some nice new gloves?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Not the ones I wanted, but these warm ones were on sale. Sunglasses weren't in the sale, but I liked these so much I got them."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Cool. And did you get a scarf?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I don't think I need a new one. The one I've already got is fine."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-49/part1.mp3",
@@ -199,19 +317,50 @@
             "six thirty",
             "half past six",
             "half past 6"
+          ],
+          "evidence": [
+            "We usually arrive back at the club at 5, but this time we'll return at six thirty in the evening."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a woman talking to sailing club members about a trip."
+            },
+            {
+              "speaker": "Woman",
+              "text": "For the next trip, we'll sail round to Southway Point and back. It's on the 19th of July, and we'll leave at 8 in the morning, but please note this trip is longer than usual. We usually arrive back at the club at 5, but this time we'll return at six thirty in the evening."
+            }
           ]
         },
         {
           "num": 7,
           "label": "Name of café for lunch:",
           "prefix": "",
-          "answer": "Sky"
+          "answer": "Sky",
+          "evidence": [
+            "This year, we'll go to a café called Sky – there are pictures of clouds on the walls, it's lovely!"
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "We'll sail all morning and stop for lunch in Eastley harbour. This year, we'll go to a café called Sky – there are pictures of clouds on the walls, it's lovely!"
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Bring:",
           "prefix": "",
-          "answer": "swimsuit"
+          "answer": "swimsuit",
+          "evidence": [
+            "You should bring a swimsuit because if the weather's good, we'll dive off the boat."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "You should bring a swimsuit because if the weather's good, we'll dive off the boat."
+            }
+          ]
         },
         {
           "num": 9,
@@ -220,13 +369,31 @@
           "answer": "18",
           "altAnswers": [
             "eighteen"
+          ],
+          "evidence": [
+            "I know we took 20 people last time, but this time the boat's smaller, so we can only take 18."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "We have lots of towels, so there's no need for you to bring one. I know we took 20 people last time, but this time the boat's smaller, so we can only take 18."
+            }
           ]
         },
         {
           "num": 10,
           "label": "Secretary’s name: Ms",
           "prefix": "",
-          "answer": "Harcourt"
+          "answer": "Harcourt",
+          "evidence": [
+            "The cost of the trip is £10 per person and if you want to go, give your name to Ms Harcourt, our new club secretary."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "The cost of the trip is £10 per person and if you want to go, give your name to Ms Harcourt, our new club secretary. I'll spell her surname – H-A-R-C-O-U-R-T. She's here every morning."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-49/part2.mp3",
@@ -370,7 +537,33 @@
             "Jen’s taken a photo of him.",
             "Jen’s had a conversation with him."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a woman, Jen, telling her friend about her favourite singer, Mikey. What’s just happened?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I've just seen Mikey – my favourite singer!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Wow, Jen, you've been to his concert?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "The tickets were too expensive for me, unfortunately, so I waited outside the theatre."
+            },
+            {
+              "speaker": "Man",
+              "text": "Did you get a chance to speak to him?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "He waved and I got a picture, but that's all. I shouted hello, but he didn't hear me. He was in a hurry."
+            }
+          ]
         },
         {
           "num": 17,
@@ -380,7 +573,29 @@
             "He was hungry.",
             "He was tired."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a man, Alex, talking to a friend about a tennis competition. Why didn’t Alex do well in the competition?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hi Alex, how was the tennis competition?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I didn't play very well – I went to bed really late the night before."
+            },
+            {
+              "speaker": "Woman",
+              "text": "It's horrible playing when you don't have enough energy. I remember once I didn't eat all day and then I played a match."
+            },
+            {
+              "speaker": "Man",
+              "text": "I know it's really important to have plenty to eat and drink before a competition."
+            }
+          ]
         },
         {
           "num": 18,
@@ -390,7 +605,29 @@
             "Don’t visit the museum today.",
             "Don’t buy tickets too late."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two people talking at a tourist information centre. What advice does the man give the woman?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "What can you tell me about the National Museum? I'd like to go there this afternoon."
+            },
+            {
+              "speaker": "Man",
+              "text": "Well, there's always so much going on at the museum. The exhibitions are all worth visiting. But don't spend money on tickets now."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Why's that?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Tomorrow's the only day in August when you won't have to pay. And that offer even includes the special exhibitions."
+            }
+          ]
         },
         {
           "num": 19,
@@ -400,7 +637,29 @@
             "play sport",
             "go shopping"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear two friends talking about what they did at the weekend. What didn’t the woman do at the weekend?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Did you play basketball this weekend, Katy?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I couldn't. I'd hurt my leg. But I watched an amazing game on TV on Sunday afternoon."
+            },
+            {
+              "speaker": "Man",
+              "text": "I saw that too. So, were you at home all weekend?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "No. I had a great time in town with a friend on Saturday morning. I got myself some great new trainers. They're really smart."
+            }
+          ]
         },
         {
           "num": 20,
@@ -410,7 +669,17 @@
             "turn the heating on",
             "move some furniture"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a man talking to his friend about his new flat. What’s he going to do now?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Thanks for helping me move in, the apartment's looking great. I'm glad we decided to put the bookcase in the corner. It didn't look right next to the door. I'm not sure about the colour of the walls, but I can change that later. It's really cold in here though, so I've got to do something about that immediately."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-49/part4.mp3",

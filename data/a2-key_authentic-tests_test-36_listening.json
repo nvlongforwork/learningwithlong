@@ -18,7 +18,34 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(1) What are we going to do now that your bike is broken?",
+            "Or (1) maybe we could walk.",
+            "(1) Good idea!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. How will they get to school?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(1) What are we going to do now that your bike is broken?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "We will have to take the bus to go to school."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Or (1) maybe we could walk. It’s not too far."
+            },
+            {
+              "speaker": "Boy",
+              "text": "(1) Good idea! My dad says he'll fix my bike next week."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +56,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(2) Hi Billy!",
+            "(2) We found a very modern hotel that had a family room for all of us."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Where did Bill and his family stay on holiday?"
+            },
+            {
+              "speaker": "Jill",
+              "text": "(2) Hi Billy! How was your holiday? Did you enjoy camping?"
+            },
+            {
+              "speaker": "Billy",
+              "text": "Actually, there was a big storm when we arrived and the chil-dren were too scared to sleep in the tent."
+            },
+            {
+              "speaker": "Jill",
+              "text": "Oh no! So, what did you do? Did you stay in a guest-house near the farm?"
+            },
+            {
+              "speaker": "Billy",
+              "text": "(2) We found a very modern hotel that had a family room for all of us. It was so nice, with such a good restaurant and pool, that we booked in for the whole week. There weren’t any guest-houses available in the area."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +93,35 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(3) Do you know what time the next coach to Glasgow leaves?",
+            "Unfortunately (3) they told us that it has been cancelled because the driver is sick.",
+            "(3) There’s usually another one at 12.15, but that has been delayed because of a problem with the engine.",
+            "(3) Don’t worry!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What time does the earliest coach to Glasgow leave?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Good morning. (3) Do you know what time the next coach to Glasgow leaves? I think there is one leaving at 11.45, isn’t there?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Unfortunately (3) they told us that it has been cancelled because the driver is sick. (3) There’s usually another one at 12.15, but that has been delayed because of a problem with the engine."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh no! I need to be in Glasgow before 2pm. I have an impor- /tant school project there."
+            },
+            {
+              "speaker": "Girl",
+              "text": "(3) Don’t worry! The 12.15 will actually leave at 12.30, so you'll /have plenty of time to get there on time."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +132,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(4) Have you seen the changes to the timetable for today’s lessons?",
+            "(4) I think that today we have Maths, first."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which subject will they study first today?"
+            },
+            {
+              "speaker": "Oliver",
+              "text": "Hi Maria. (4) Have you seen the changes to the timetable for today’s lessons?"
+            },
+            {
+              "speaker": "Maria",
+              "text": "No, aren’t we having History first?"
+            },
+            {
+              "speaker": "Oliver",
+              "text": "(4) I think that today we have Maths, first."
+            },
+            {
+              "speaker": "Maria",
+              "text": "Oh, and when will we have History, then?"
+            },
+            {
+              "speaker": "Oliver",
+              "text": "After Chinese, which is the second lesson for today."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +173,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(5) Your job at the hotel must be very difficult at times, dad.",
+            "(5) Sometimes yes, but it’s very unusual."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What is Kate’s dad’s job?"
+            },
+            {
+              "speaker": "Kate",
+              "text": "(5) Your job at the hotel must be very difficult at times, dad. Are there many problems with customers and guests?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Only a few people have problems with our staff; especially with our waiters and waitresses."
+            },
+            {
+              "speaker": "Kate",
+              "text": "What about the receptionists, dad? Do they ever have any problems with guests?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "(5) Sometimes yes, but it’s very unusual. If there’s a problem I’m called from my office and I have to go and see what is happening. But I don’t mind that, it’s my job."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-36/part1.mp3",
@@ -194,31 +331,86 @@
           "num": 6,
           "label": "Date of sports day:",
           "prefix": "",
-          "answer": "14th June"
+          "answer": "14th June",
+          "evidence": [
+            "(6) We have changed the day of our sports day this year.",
+            "(6) The new date will be Friday, June 14\"."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "ora number or a date or a time. Look at questions 6-10 now."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher talking to students about a sports day."
+            },
+            {
+              "speaker": "Man",
+              "text": "(6) We have changed the day of our sports day this year. This is because we want to include swimming events and our new swim-ming pool won’t be ready until June 4\". (6) The new date will be Friday, June 14\"."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Events list next to:",
           "prefix": "",
-          "answer": "library"
+          "answer": "library",
+          "evidence": [
+            "(7) Please put your name on the events list, if you would like to take part.",
+            "(7) The list will be put on the wall beside the library (8) until Thursday."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "I think this will be much better for everybody. I hope that all of you will be interested in doing something for our sports day. (7) Please put your name on the events list, if you would like to take part. (7) The list will be put on the wall beside the library (8) until Thursday."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "List open until:",
           "prefix": "",
-          "answer": "Thursday"
+          "answer": "Thursday",
+          "evidence": [
+            "(7) The list will be put on the wall beside the library (8) until Thursday."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "(7) The list will be put on the wall beside the library (8) until Thursday."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "For more info ask: Miss",
           "prefix": "",
-          "answer": "Pink"
+          "answer": "Pink",
+          "evidence": [
+            "(9) If you have any questions, Miss Pink, that’s P_I N_K, our sports teacher, will be available to answer them during lunch break, on Monday."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "(9) If you have any questions, Miss Pink, that’s P_I N_K, our sports teacher, will be available to answer them during lunch break, on Monday."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Sport race for teachers:",
           "prefix": "",
-          "answer": "cycling"
+          "answer": "cycling",
+          "evidence": [
+            "However, (10) this year we will also have one more new event."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "We will have many of our usual events, such as a volleyball match and, of course, a football match. However, (10) this year we will also have one more new event. This is a cycling race in which teachers can take part. It will be at the end of the day, before prizes are given to the winners of each race. I hope to see you all there!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-36/part2.mp3",
@@ -252,7 +444,30 @@
             "receive a text message.",
             "remember Tim’s party."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(11) Hi Sarah.",
+            "(11) For next weekend?",
+            "(11) So you didn’t, then."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Tim talking to his friend, Sarah, about a party he’s going to have."
+            },
+            {
+              "speaker": "Tim",
+              "text": "(11) Hi Sarah. Did you get my text message about the party?"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "(11) For next weekend?"
+            },
+            {
+              "speaker": "Tim",
+              "text": "(11) So you didn’t, then."
+            }
+          ]
         },
         {
           "num": 12,
@@ -262,7 +477,37 @@
             "a lot of people.",
             "very few people."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(12) Jack said we could go to his house.",
+            "(12) Yes, but (13) it’s quite far from here and it’s not as large as yours."
+          ],
+          "script": [
+            {
+              "speaker": "Tim",
+              "text": "It’s going to be a week later. I forgot we have exams next week!"
+            },
+            {
+              "speaker": "Sarah",
+              "text": "Right! So, where’s your party going to be? Your house?"
+            },
+            {
+              "speaker": "Tim",
+              "text": "No. My parents will be at home the night I want my party."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "Oh no! So what will we do, Tim?"
+            },
+            {
+              "speaker": "Tim",
+              "text": "(12) Jack said we could go to his house. Well, at least we can invite all our friends."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "(12) Yes, but (13) it’s quite far from here and it’s not as large as yours."
+            }
+          ]
         },
         {
           "num": 13,
@@ -272,7 +517,16 @@
             "likes Jack’s house.",
             "wants more people at the party."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(12) Yes, but (13) it’s quite far from here and it’s not as large as yours."
+          ],
+          "script": [
+            {
+              "speaker": "Sarah",
+              "text": "(12) Yes, but (13) it’s quite far from here and it’s not as large as yours."
+            }
+          ]
         },
         {
           "num": 14,
@@ -282,7 +536,16 @@
             "continue the party after midnight",
             "invite a lot of friends"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(14) Jack also said that because he lives in a quiet area, the party must finish at midnight."
+          ],
+          "script": [
+            {
+              "speaker": "Tim",
+              "text": "I know. (14) Jack also said that because he lives in a quiet area, the party must finish at midnight."
+            }
+          ]
         },
         {
           "num": 15,
@@ -292,7 +555,36 @@
             "More people usually come.",
             "He prefers the windows to be closed."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(15) That’s why I prefer parties in the winter."
+          ],
+          "script": [
+            {
+              "speaker": "Tim",
+              "text": "He will have problems with his neighbours if it doesn’t."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "That’s a pity. It was great last time when your party finished at three in the morning."
+            },
+            {
+              "speaker": "Tim",
+              "text": "(15) That’s why I prefer parties in the winter. The doors and win-dows are closed. Now it’s summer; everyone will hear the noise from I the music and dancing."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "I suppose so. Can’t we close the windows?"
+            },
+            {
+              "speaker": "Tim",
+              "text": "Actually, I thought I would have the party in the garden. This way the guests will have more space."
+            },
+            {
+              "speaker": "Sarah",
+              "text": "That sounds great! I"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-36/part3.mp3",
@@ -374,7 +666,46 @@
             "do the shopping",
             "take the shopping list with him"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(16) Thanks for doing the shopping, Ben!",
+            "(16) Didn’t you make a shopping list?",
+            "(16) Yes, but I left it on a table at home!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a woman talking to her son, Ben. What did Ben forget to do?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "(16) Thanks for doing the shopping, Ben!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "No problem, mum. I like to help when I can."
+            },
+            {
+              "speaker": "Woman",
+              "text": "I hope you didn’t forget anything!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I got everything I remembered. Milk, bread, vegetables, and ‘the newspaper."
+            },
+            {
+              "speaker": "Woman",
+              "text": "(16) Didn’t you make a shopping list?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(16) Yes, but I left it on a table at home!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Well, let’s hope everything’s here!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -384,7 +715,41 @@
             "She got up too late.",
             "The train left at a different time."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(17) I missed the train!",
+            "(17) I actually got up earlier than usual."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking. Why did the girl miss her train?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi Jackie. What’s the matter? You look upset."
+            },
+            {
+              "speaker": "Girl",
+              "text": "(17) I missed the train!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Didn’t you hear your alarm clock, again?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I did. (17) I actually got up earlier than usual. But they changed the timetable so I was on the wrong platform."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh no! Didn’t you try and run to get the train?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was too late to do anything when I found out."
+            }
+          ]
         },
         {
           "num": 18,
@@ -394,7 +759,21 @@
             "He didn’t feel very well.",
             "He went to hospital."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(18) I saw an ambulance at Mr Brown’s house yesterday evening but I spoke to his daughter after the ambulance left.",
+            "(18) His leg was making him feel awful, so she thought it was broken."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a girl talking about her neighbour. What happened to Mr Brown last night?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(18) I saw an ambulance at Mr Brown’s house yesterday evening but I spoke to his daughter after the ambulance left. He wasn’t as bad as they thought at first, so he didn’t need to go to hospital. (18) His leg was making him feel awful, so she thought it was broken. Luckily it wasn’t. He was just in pain."
+            }
+          ]
         },
         {
           "num": 19,
@@ -404,7 +783,21 @@
             "He failed in a driving test.",
             "He wasn’t able to use a computer."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(19) Unfortunately, Mario didn’t pass his driving test.",
+            "(19) It’s a pity; he can drive really well."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a man talking about his son, Mario. What problem did Mario have?"
+            },
+            {
+              "speaker": "Man",
+              "text": "(19) Unfortunately, Mario didn’t pass his driving test. His Eng-lish isn’t good enough. Or, not as good as mine, at least. He speaks English quite well, but his vocabulary isn’t good enough to under-stand some instructions. So he couldn’t answer all the questions on the computer test. (19) It’s a pity; he can drive really well."
+            }
+          ]
         },
         {
           "num": 20,
@@ -414,7 +807,47 @@
             "walking in the countryside",
             "waiting for a train"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(20) If you look on the map, we’re just here.",
+            "But (20) we passed that lake only two minutes ago.",
+            "(20) You were going so fast that I didn’t see it.",
+            "(20) If we’re going the right way, we'll drive past the train station soon."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a husband and wife talking. What are they doing?"
+            },
+            {
+              "speaker": "Man",
+              "text": "(20) If you look on the map, we’re just here."
+            },
+            {
+              "speaker": "Woman",
+              "text": "No, we’re not. There aren’t any mountains around here."
+            },
+            {
+              "speaker": "Man",
+              "text": "But (20) we passed that lake only two minutes ago."
+            },
+            {
+              "speaker": "Woman",
+              "text": "(20) You were going so fast that I didn’t see it."
+            },
+            {
+              "speaker": "Man",
+              "text": "Well, we’ll go on a bit further, then. (20) If we’re going the right way, we'll drive past the train station soon."
+            },
+            {
+              "speaker": "Woman",
+              "text": "I hope you’re right. But I think we’re lost."
+            },
+            {
+              "speaker": "Man",
+              "text": "Well, let’s see if you’re right!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-36/part4.mp3",
@@ -569,23 +1002,115 @@
       "answers": [
         {
           "person": "coach station",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Then we all had to meet some of the teachers at (21) the coach station which was very dirty."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Marcus talking to his Aunt Paula about a school trip. What problems did he have on his trip?"
+            },
+            {
+              "speaker": "Paula",
+              "text": "How was your school trip, Marcus?"
+            },
+            {
+              "speaker": "Marcus",
+              "text": "It wasn’t very good. First, all students met at the school. It Iwas so hot there yesterday. Then we all had to meet some of the teachers at (21) the coach station which was very dirty."
+            }
+          ]
         },
         {
           "person": "museum",
-          "answer": "H"
+          "answer": "H",
+          "evidence": [
+            "But (22) was the museum interesting, at least?",
+            "(22) Quite the opposite, actually."
+          ],
+          "script": [
+            {
+              "speaker": "Marcus",
+              "text": "And then we all went by coach to a museum in the city centre."
+            },
+            {
+              "speaker": "Paula",
+              "text": "Were the roads very busy? Was there too much traffic, as usual?"
+            },
+            {
+              "speaker": "Marcus",
+              "text": "No, but we couldn’t open the windows; it was 30 degrees yesterday so it was much too hot inside."
+            },
+            {
+              "speaker": "Paula",
+              "text": "Oh dear! But (22) was the museum interesting, at least?"
+            },
+            {
+              "speaker": "Marcus",
+              "text": "(22) Quite the opposite, actually."
+            }
+          ]
         },
         {
           "person": "cafe",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "Oh yes, (23) they have a big cafe there, don’t they?",
+            "(23) Yes and it wasn’t expensive but there were so many people that there was nowhere to sit."
+          ],
+          "script": [
+            {
+              "speaker": "Marcus",
+              "text": "I didn’t enjoy it at all. It was very big but it was full of old things that I don’t like. Then we went to the cafe to buy some lunch."
+            },
+            {
+              "speaker": "Paula",
+              "text": "Oh yes, (23) they have a big cafe there, don’t they?"
+            },
+            {
+              "speaker": "Marcus",
+              "text": "(23) Yes and it wasn’t expensive but there were so many people that there was nowhere to sit."
+            }
+          ]
         },
         {
           "person": "shop",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "(24) Did you look in the museum shop?",
+            "(24) Yes, that wasn’t boring, but they were asking too much money for everything."
+          ],
+          "script": [
+            {
+              "speaker": "Paula",
+              "text": "(24) Did you look in the museum shop? They have nice books in there."
+            },
+            {
+              "speaker": "Marcus",
+              "text": "(24) Yes, that wasn’t boring, but they were asking too much money for everything."
+            }
+          ]
         },
         {
           "person": "car park",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "Yes, but (25) we had to walk half a kilometre to get to the car park."
+          ],
+          "script": [
+            {
+              "speaker": "Paula",
+              "text": "You must have been happy to get back on the coach and come home."
+            },
+            {
+              "speaker": "Marcus",
+              "text": "Yes, but (25) we had to walk half a kilometre to get to the car park."
+            },
+            {
+              "speaker": "Paula",
+              "text": "Oh dear! You have one more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-36/part5.mp3",

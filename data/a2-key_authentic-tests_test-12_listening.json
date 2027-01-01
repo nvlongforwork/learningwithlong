@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1 Which is the boy’s bedroom?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "What’s your bedroom like?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, when you go into the room, my bed’s along the wall on the left. And opposite that, is my desk, with a chair of course."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And is there a bookcase or anything?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It’s too small for that. I have a wardrobe for my clothes, but that’s not in my room, it’s actually in the hall outside."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 What does the girl want to buy?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Can I help?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, I need something to take to a music festival. Is this one any good?"
+            },
+            {
+              "speaker": "Man",
+              "text": "It’s excellent. It’s made of special stuff, so you’ll stay completely dry, even when it’s pouring with rain. Also, it doesn’t let light in, so it’ll still be dark inside. You can sleep, even when it’s bright and sunny outside."
+            },
+            {
+              "speaker": "Girl",
+              "text": "That sounds perfect! I’ll take the green one."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +84,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3 What did the man do on his holiday?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "How was your holiday?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Amazing! I’ve been skiing before, but this was my first time snowboarding."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Was it easier than skiing?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes, I think it was and very different. The snow was perfect and the mountains were so beautiful. I’d even like to go back to the same place for a walking holiday when the snow’s gone."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Cool!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +121,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 What does the boy’s mother do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi Mum, how was work?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Quite good today, thanks. I did a job for an engineer. She’s just finished building a petrol station, and she wanted me to take some pictures of it."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, that’s unusual!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "And my second customer was a musician. He wanted a photo of him with his guitar for his website."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, nice one! You meet lots of interesting people as a photographer."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5 What does the girl want to do with her friends?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "What do you want to do for your birthday this year?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, not something that’s planned. Like ice skating – that was cool when I was 11. Now I’m nearly 14, it’s different."
+            },
+            {
+              "speaker": "Dad",
+              "text": "OK. Why not invite some friends around and watch a few music videos?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "That’s a good idea. Unless Susie decides to sing all the songs! She never knows the words!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-12/part1.mp3",
@@ -203,25 +321,61 @@
           "answer": "1.45",
           "altAnswers": [
             "quarter to two"
+          ],
+          "evidence": [
+            "And then you’ll need to be at reception at one forty-five, so please be quick after lunch!"
+          ],
+          "script": [
+            {
+              "speaker": "Mark",
+              "text": "Welcome everybody to your weekend at Longnor Activity Centre. I’m the manager; my name’s Mark. If you need me, my number is 07302 874 266. I’m here to help. You’ll have lunch soon, and that will finish about one thirty-five. And then you’ll need to be at reception at one forty-five, so please be quick after lunch!"
+            }
           ]
         },
         {
           "num": 8,
           "label": "First activity:",
           "prefix": "",
-          "answer": "climbing"
+          "answer": "climbing",
+          "evidence": [
+            "But, actually, you’re going to start with climbing today instead."
+          ],
+          "script": [
+            {
+              "speaker": "Mark",
+              "text": "We’ve had to change our timetable – you were told that the first activity after lunch is cycling. But, actually, you’re going to start with climbing today instead."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Place for supper: (Lake)",
           "prefix": "",
-          "answer": "Fairbourne"
+          "answer": "Fairbourne",
+          "evidence": [
+            "I’ll tell you where we’re going, so you can look online and see what a beautiful place it is – it’s called Fairbourne Lake."
+          ],
+          "script": [
+            {
+              "speaker": "Mark",
+              "text": "And after that it’s tennis. And then this evening, we’re going out for a picnic supper. I’ll tell you where we’re going, so you can look online and see what a beautiful place it is – it’s called Fairbourne Lake."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "What to take: a",
           "prefix": "",
-          "answer": "towel"
+          "answer": "towel",
+          "evidence": [
+            "But please don’t forget a towel, because it is possible to swim there."
+          ],
+          "script": [
+            {
+              "speaker": "Mark",
+              "text": "That’s F-A-I-R-B-O-U-R-N-E. It takes about 40 minutes to get there on foot. For some reason, people often seem to lose their phone at the lake, so it’s better to leave yours in your room. But please don’t forget a towel, because it is possible to swim there."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-12/part2.mp3",
@@ -377,7 +531,33 @@
             "choosing which email address they want to have",
             "discussing unusual email addresses"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16 You will hear two classmates talking. What are they doing?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Most people’s email address is just their first name and last name. That’s so boring! My brother doesn’t use his name at all – he’s banana.face@yesmail.com!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Seriously? That’s strange! My cousin does that too. She calls herself chocolatebiscuit@zmail.com!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Wow!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "You should get a crazy email too – maybe bigfootballfan@something.com"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’m not sure that’s for me!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -387,7 +567,33 @@
             "how people can make sure they aren’t late",
             "why it’s important to arrive at the right time"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17 You will hear a teacher talking to a boy who is late for a lesson. What is the teacher talking about?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sorry I’m late. My mum couldn’t find"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "I don’t need to know that. You need to always be here at the correct time, so the lesson can start on time."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’m sorry."
+            },
+            {
+              "speaker": "Teacher",
+              "text": "If one person’s late, we all have to stop. So please, I don’t mind how you do it, but make sure you’re always on time."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK."
+            }
+          ]
         },
         {
           "num": 18,
@@ -397,7 +603,33 @@
             "A friend lent it to him.",
             "He borrowed it from the library."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a boy telling his classmate about a book he is reading. How did he get the book?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I’m reading that book – The Explorer – it’s brilliant!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, did you find it in the school library?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I looked there, but someone had already taken it out. A friend offered to lend me his copy, but not until he’s finished it. That won’t be for a couple of weeks. So in the end I just got myself one from the bookshop."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Can I borrow it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sure."
+            }
+          ]
         },
         {
           "num": 19,
@@ -407,7 +639,29 @@
             "which cat videos were the funniest",
             "why cats can be funnier than other animals"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You will hear two friends discussing videos they have just watched. What are they talking about?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Those videos were so funny! Especially the cat jumping into the air when its owner’s phone rang!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I laughed more at that other one, the one with the cat and dog dancing together."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, that wasn’t as funny as the one with the cat watching the baby rabbits."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, I loved that one, too! Probably funnier than all the others we’ve seen."
+            }
+          ]
         },
         {
           "num": 20,
@@ -417,7 +671,17 @@
             "saying how she feels about the biology exam",
             "telling a story about a mistake that the teacher made"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20 You will hear a girl telling her parents about a lesson. What is she doing?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "It was brilliant in Biology today. The teacher gave us all a sheet and said ‘Use this to revise for the exam’. So I looked at mine – it was the actual exam paper. She’d given us the wrong sheet! But then she realised and took them all back. She was really nice about it and said ‘Oh, I’m so sorry’!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-12/part4.mp3",

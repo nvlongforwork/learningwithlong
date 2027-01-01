@@ -18,7 +18,38 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "The one standing next to him, (1) the man with a beard.",
+            "(1) Oh, the other one not wearing glasses?",
+            "(1) Yes, that’s him."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Who is the woman’s teacher?"
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, look Tom! It’s my English teacher over there. I hope he doesn’t come this way."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, you mean that man with no hair?"
+            },
+            {
+              "speaker": "F",
+              "text": "No silly! The one standing next to him, (1) the man with a beard."
+            },
+            {
+              "speaker": "M",
+              "text": "(1) Oh, the other one not wearing glasses?"
+            },
+            {
+              "speaker": "F",
+              "text": "(1) Yes, that’s him. I haven't finished my project yet. I think he'll be mad if he sees me here."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +60,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "I told your mother I would, as (2) I was going to the pet shop for Ricky’s biscuits.",
+            "Ok Ill call him and then (2) I’ll take Ricky for a walk."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Which pet does the man have?"
+            },
+            {
+              "speaker": "M",
+              "text": "Oh dear! I forgot to buy food for your fish. I told your mother I would, as (2) I was going to the pet shop for Ricky’s biscuits."
+            },
+            {
+              "speaker": "F",
+              "text": "I think John is going back to the store in the afternoon to get a new bed for his cat. Maybe he could help you."
+            },
+            {
+              "speaker": "M",
+              "text": "Ok Ill call him and then (2) I’ll take Ricky for a walk."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +93,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(3) Well, I guess I’ll have the burger, if you don’t mind."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What is the woman going to order?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m so hungry! I’m going for a sausage and some chips! The burger here is great, too!"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m ona diet! I really shouldn't be eating fast food but I’m so tired of eating salad."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh come on! Have the same as me. It’s delicious."
+            },
+            {
+              "speaker": "F",
+              "text": "(3) Well, I guess I’ll have the burger, if you don’t mind."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(4) Well, something for our summer holidays with stripes would be perfect for now."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 What will the woman buy today?"
+            },
+            {
+              "speaker": "M",
+              "text": "Can I help you Madam?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes. I would like to buy a shirt for my husband."
+            },
+            {
+              "speaker": "M",
+              "text": "For work, Madam? Or do you want something for the summer?"
+            },
+            {
+              "speaker": "F",
+              "text": "(4) Well, something for our summer holidays with stripes would be perfect for now. But I'm definitely coming back for work clothes in the autumn as I see you have wonderful shirts of all sorts."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +165,43 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(5) What about Friday?",
+            "(5) I'm not sure as I have to work late.",
+            "(5) Don't worry.",
+            "(5) Ok then."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. When will they go to the festival?"
+            },
+            {
+              "speaker": "F",
+              "text": "So when are we going to the festival? Monday could be ok for both of us."
+            },
+            {
+              "speaker": "M",
+              "text": "It is but the festival is on until Sunday."
+            },
+            {
+              "speaker": "F",
+              "text": "(5) What about Friday? I guess it will be less crowded than Saturday."
+            },
+            {
+              "speaker": "M",
+              "text": "(5) I'm not sure as I have to work late."
+            },
+            {
+              "speaker": "F",
+              "text": "(5) Don't worry. I can pick you up any time you finish."
+            },
+            {
+              "speaker": "M",
+              "text": "(5) Ok then."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-26/part1.mp3",
@@ -194,31 +333,84 @@
           "num": 6,
           "label": "Price: £",
           "prefix": "",
-          "answer": "4,200"
+          "answer": "4,200",
+          "evidence": [
+            "She bought it for £5,600, she was asking for £4,800 but as no one’s been interested in it, (6) she’ll give it to you for £4,200."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "ora number or a date or a time. Look at questions 6-10 now."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a man leaving his friend a message about a car."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi Emir! It’s Samuel here. Remember you asked me to look for a good car for you? Well, I think I have found one. The ad was on the college notice board outside the library and I met the woman selling it at the cafeteria. The car she’s selling is really cheap. She bought it for £5,600, she was asking for £4,800 but as no one’s been interested in it, (6) she’ll give it to you for £4,200."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Bought: 13th",
           "prefix": "",
-          "answer": "August"
+          "answer": "August",
+          "evidence": [
+            "(7) She bought it on the 13\" of August last year and she wants it gone by Ithe 30\" of the month."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "The car’s quite new. She’s only had it for almost a year. (7) She bought it on the 13\" of August last year and she wants it gone by Ithe 30\" of the month."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Phone number:",
           "prefix": "",
-          "answer": "675509872"
+          "answer": "675509872",
+          "evidence": [
+            "She says (8) you can call her on 675509872."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "She says (8) you can call her on 675509872."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Email address: (@mail.com)",
           "prefix": "",
-          "answer": "sophieturner"
+          "answer": "sophieturner",
+          "evidence": [
+            "If she doesn’t answer, (9) try emailing her at sophieturner@mail.com."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I think you should call her soon or she'll sell it to someone else at this price. If she doesn’t answer, (9) try emailing her at sophieturner@mail.com."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "When to meet:",
           "prefix": "",
-          "answer": "evenings"
+          "answer": "evenings",
+          "evidence": [
+            "I(10) She’s free to meet in the evenings as she’s usually in class in the Imornings."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "That’s S-O-P-H-I-E-T-U-R-N-E-R. I(10) She’s free to meet in the evenings as she’s usually in class in the Imornings. I’m sure you'll find time that suits you both. Let me know what you think."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-26/part2.mp3",
@@ -252,7 +444,28 @@
             "go windsurfing",
             "go swimming"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(11) I loved swimming in the lake."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "11-15 now. You have 20 seconds."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Mona talking to her husband Ken about their holiday."
+            },
+            {
+              "speaker": "F",
+              "text": "I’m so happy I went with you on the camping trip."
+            },
+            {
+              "speaker": "M",
+              "text": "We really enjoyed it, didn’t we? (11) I loved swimming in the lake."
+            }
+          ]
         },
         {
           "num": 12,
@@ -262,7 +475,20 @@
             "excited",
             "unhappy"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Yeah, (12) I wasn’t sure I was going to like camping but now I know how exciting it is."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I didn’t even mind that we didn’t go windsurfing. Maybe next time we can go fishing too."
+            },
+            {
+              "speaker": "F",
+              "text": "Yeah, (12) I wasn’t sure I was going to like camping but now I know how exciting it is."
+            }
+          ]
         },
         {
           "num": 13,
@@ -272,7 +498,24 @@
             "boiled eggs",
             "fried fish"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(13) But having egg for breakfast every day was a bit boring."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "It makes me unhappy thinking we didn’t do it sooner."
+            },
+            {
+              "speaker": "M",
+              "text": "I knew you’d love it. Wasn’t it fun having barbecues? And the day we bought fish and fried it? Amazing!"
+            },
+            {
+              "speaker": "F",
+              "text": "(13) But having egg for breakfast every day was a bit boring."
+            }
+          ]
         },
         {
           "num": 14,
@@ -282,7 +525,16 @@
             "some medicine.",
             "less food."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(14) And you should remember to pack a jacket and a sweater too."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Yeah, we should think of something else next time. (14) And you should remember to pack a jacket and a sweater too."
+            }
+          ]
         },
         {
           "num": 15,
@@ -292,7 +544,36 @@
             "walking in the countryside",
             "swimming in the lake"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(15) I know but how would you sing when we were around the fire if you were sick?"
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "I was afraid you’d catch a cold."
+            },
+            {
+              "speaker": "F",
+              "text": "It’s ok. I always take some medicine with us just to be sure."
+            },
+            {
+              "speaker": "M",
+              "text": "(15) I know but how would you sing when we were around the fire if you were sick? What a special night, even better than the day we swam in the lake."
+            },
+            {
+              "speaker": "F",
+              "text": "I loved the long walks we went on in the countryside."
+            },
+            {
+              "speaker": "M",
+              "text": "They were OK."
+            },
+            {
+              "speaker": "F",
+              "text": "I can’t wait to do it again!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-26/part3.mp3",
@@ -366,7 +647,24 @@
             "He spent time with his family.",
             "He went to work."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "I woke up early because I had to finish that project for work (16) but my daughter wanted me to drive her into town to meet her friends."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear two friends talking about the weekend. What di the man do on Saturday?"
+            },
+            {
+              "speaker": "F",
+              "text": "So did you have fun at the weekend?"
+            },
+            {
+              "speaker": "M",
+              "text": "Well, Saturday was busy. I woke up early because I had to finish that project for work (16) but my daughter wanted me to drive her into town to meet her friends. I thought I had some time to go to the supermarket but then Sarah called me and said we shouldn’t be late for lunch."
+            }
+          ]
         },
         {
           "num": 17,
@@ -376,7 +674,36 @@
             "He was on a business trip.",
             "He was on holiday."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(17) Wendy called in sick Iand I had to go to our store in Brighton."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boss talking to an employee about work. Why didn’t the man come to the office yesterday?"
+            },
+            {
+              "speaker": "M",
+              "text": "Mrs Gibbs, can I talk to you about the meeting?"
+            },
+            {
+              "speaker": "F",
+              "text": "Of course, Sam. You missed it yesterday. Are you feeling better?"
+            },
+            {
+              "speaker": "M",
+              "text": "Oh that isn’t the reason I wasn’t here. (17) Wendy called in sick Iand I had to go to our store in Brighton."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, why didn’t George go?"
+            },
+            {
+              "speaker": "M",
+              "text": "Actually, he’s in Greece for the summer. Anyway..."
+            }
+          ]
         },
         {
           "num": 18,
@@ -386,7 +713,20 @@
             "She got a sailing teacher.",
             "She practised a lot."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(18) I tried and tried and after a couple of months I sailed a boat on my own."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a woman talking about sailing. How did she learn to sail?"
+            },
+            {
+              "speaker": "F",
+              "text": "When I said I wanted to learn how to sail, my friends got really excited and said we’d go on sailing trips together... John told me about a YouTube sailing channel. Anna suggested taking lessons but I as they were expensive, I didn’t. (18) I tried and tried and after a couple of months I sailed a boat on my own."
+            }
+          ]
         },
         {
           "num": 19,
@@ -396,7 +736,20 @@
             "the new advertisement",
             "her new project"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(19) He asked me to think of a person to star in the ad."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a woman talking about her day at work. What did she like best?"
+            },
+            {
+              "speaker": "F",
+              "text": "Work was great today! First, we had a meeting where our boss talked to us about the company’s future plans. We are making an advertisement about our new smart phone these days and he’s really happy about it. (19) He asked me to think of a person to star in the ad. How exciting! I’m going to meet a celebrity. That's why I love this job."
+            }
+          ]
         },
         {
           "num": 20,
@@ -406,7 +759,32 @@
             "It was quite noisy.",
             "The seats were uncomfortable."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(20) Those kids didn’t stop laughing out loud."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about a flight. Why didn't they rest?"
+            },
+            {
+              "speaker": "M",
+              "text": "What a flight! I can’t believe we are back from our holiday."
+            },
+            {
+              "speaker": "F",
+              "text": "Me too. It felt like a long time till we landed. (20) Those kids didn’t stop laughing out loud."
+            },
+            {
+              "speaker": "M",
+              "text": "I’m sure their parents felt really uncomfortable, especially when the girl sat in my seat."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, I don’t know about you but I need some sleep."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-26/part4.mp3",
@@ -529,23 +907,128 @@
       "answers": [
         {
           "person": "Daniel",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "So what does (21) Daniel want to do?",
+            "(21) He loves the sea."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Tyler talking to his sister Sandra about the sports his friends want to try. What sport does each friend want to do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hey Sandra, today my friends and I talked about which sports we'd be interested in."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And what do you want to do, Tyler?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "You know how much I like horses, so I’d love to learn how to ride."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great! So what does (21) Daniel want to do?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(21) He loves the sea."
+            }
+          ]
         },
         {
           "person": "Barbara",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "And (22) Barbara likes winter sports.",
+            "Well, (22) Hasan could teach her how to snowboard."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "His uncle has a boat and he’s asked him to teach him how to sail."
+            },
+            {
+              "speaker": "Girl",
+              "text": "That’s nice. I thought he’d like to surf."
+            },
+            {
+              "speaker": "Boy",
+              "text": "No, he’s scared. And (22) Barbara likes winter sports. She usually skis on the mountains but she’s thinking of trying something a bit different."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, (22) Hasan could teach her how to snowboard."
+            }
+          ]
         },
         {
           "person": "Hasan",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "(23) I guess and I could teach him how to ride a bike."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "(23) I guess and I could teach him how to ride a bike."
+            }
+          ]
         },
         {
           "person": "Ingrid",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "What about (24) Ingrid?",
+            "(24) It was table tennis, wasn’t it?"
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "That’s what he wants."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Good idea. What about (24) Ingrid? Does she still want to learn how to play tennis?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Sandra, she never wanted to play tennis."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, right. (24) It was table tennis, wasn’t it?"
+            }
+          ]
         },
         {
           "person": "Charles",
-          "answer": "A"
+          "answer": "A",
+          "evidence": [
+            "Yes, and she’s going to start practising with (25) Charles.",
+            "Well, (25) he’s meeting his friends at the park tonight to skate."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "Yes, and she’s going to start practising with (25) Charles."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, and does he want to try anything new?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, (25) he’s meeting his friends at the park tonight to skate."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great! You have one more minute. TEST 3 ‘Part 1"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-26/part5.mp3",

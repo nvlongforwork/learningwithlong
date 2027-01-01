@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1 Which is Nick’s band?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "What’s Nick’s band like?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Brilliant! He’s the singer, and he plays the guitar as well."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Who plays the piano?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, I don’t know the guy’s name, but it’s actually a keyboard, not a piano. And there’s this other guy on another keyboard. That’s for the drums."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh really? I didn’t know you could do that!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 What is in the fridge?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hi Dad."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Hi love. Look, I’m in the shop. Can you go and look in the fridge and tell me what food we have?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "One second… OK, we’ve got mushrooms… and a box of eggs."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Can you open and check it’s full?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "The box of eggs? OK. Oh, there are none left. And the milk bottle’s nearly empty too. Can you get some more?"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3 How does the boy’s mother want him to travel home?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mum! I’m getting the bus into town now with three friends."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Well, if you get a taxi, won’t that be quicker? And if you share the cost, it might be cheaper, too."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Well, maybe you’re right."
+            },
+            {
+              "speaker": "Mum",
+              "text": "And afterwards, why don’t you come all the way back on foot? I’m not paying for a taxi both ways!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK Mum, but it’s too far to walk. I’ll get the bus home!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 Which platform does the train to London leave from?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Excuse me, I’m looking for the London train."
+            },
+            {
+              "speaker": "Man",
+              "text": "It’s platform seven if you want the train that’s arriving from London. Or do you mean you are travelling to London?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Exactly I’m on my way to London."
+            },
+            {
+              "speaker": "Man",
+              "text": "That train goes from platform one, in seven minutes. It’s usually from eleven, but that’s closed until it’s repaired."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great, thank you."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +166,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5 Where is the boy’s pencil case now?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mum, is my pencil case in the kitchen?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "It’s usually in your jacket pocket."
+            },
+            {
+              "speaker": "Boy",
+              "text": "No. We were in the car, so maybe it fell out of my jacket pocket and is still there."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Oh yes! I saw it on the back seat. I’ll leave the car key on the kitchen table. Can you go out and get it yourself?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-13/part1.mp3",
@@ -206,31 +336,76 @@
           "num": 6,
           "label": "Date:",
           "prefix": "",
-          "answer": "June 5"
+          "answer": "June 5",
+          "evidence": [
+            "I said June the fourth, didn’t I?"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Hi, I’ve got some details about our cinema visit on Saturday. The film’s called Sam’s Adventure. Yeah… oh! I think I told you the wrong date. I said June the fourth, didn’t I?"
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Cinema: The (Cinema)",
           "prefix": "",
-          "answer": "Mercia"
+          "answer": "Mercia",
+          "evidence": [
+            "The only cinema where it’s on is called the Mercia Cinema."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Well, sorry, it’s not, it’s the fifth. I hope that’s still OK. The only cinema where it’s on is called the Mercia Cinema."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Address: (Street)",
           "prefix": "",
-          "answer": "Green"
+          "answer": "Green",
+          "evidence": [
+            "It’s on the other side of town, on Green Street, which is next to Park Street, where all the shops are."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "I’ll spell that; it’s M-E-R-C-I-A. I’ve never been before, so I didn’t know exactly where it was. It’s on the other side of town, on Green Street, which is next to Park Street, where all the shops are."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Time to meet:",
           "prefix": "",
-          "answer": "3.10"
+          "answer": "3.10",
+          "evidence": [
+            "I don’t want to watch them, so shall we see each other there at ten past three?"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Let’s meet there, at the cinema. It says the film starts at two fifty-five, but there’ll be all those boring adverts first. I don’t want to watch them, so shall we see each other there at ten past three?"
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Length of film: (minutes)",
           "prefix": "",
-          "answer": "75"
+          "answer": "75",
+          "evidence": [
+            "Well this one’s only seventy-five."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "Oh, and you know how most films are about a hundred minutes long? Well this one’s only seventy-five. It’s really short! So we’ll have time to do something else afterwards. See you!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-13/part2.mp3",
@@ -366,7 +541,29 @@
             "ask her some questions in French",
             "explain what some French words mean"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16 You will hear a girl talking to her father about studying French. What does she want him to do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Dad, I’ve got my French speaking exam next week. I need someone to ask me stuff in French so I can practise."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Oh. What do you want to talk about?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "About films I like. My favourite actors. And if I watch films in French. That kind of thing."
+            },
+            {
+              "speaker": "Dad",
+              "text": "OK, I can do that for you. But you probably know more French vocabulary than I can remember."
+            }
+          ]
         },
         {
           "num": 17,
@@ -376,7 +573,33 @@
             "what kind of weather is best for swimming",
             "how the water temperature makes them feel"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17 You will hear two friends talking at a swimming pool. What are they talking about?"
+            },
+            {
+              "speaker": "Man 1",
+              "text": "Arrgghh! The water’s really cold! It’s horrible!"
+            },
+            {
+              "speaker": "Man 2",
+              "text": "Yeah. Don’t pools always have to be between 25 and 30 degrees or something like that?"
+            },
+            {
+              "speaker": "Man 1",
+              "text": "I don’t know. But swimming in cold water’s no fun. And this is freezing."
+            },
+            {
+              "speaker": "Man 2",
+              "text": "It’s the same if it’s too hot. You quickly get too exhausted to swim. Shall we just get out?"
+            },
+            {
+              "speaker": "Man 1",
+              "text": "OK. Let’s ask for our money back."
+            }
+          ]
         },
         {
           "num": 18,
@@ -386,7 +609,17 @@
             "how the pupils knew what the answers were",
             "if one pupil copied the other one’s homework"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a maths teacher talking to two pupils. What is she surprised about?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "I’ve checked everyone’s maths homework. Tom and Layla, you both got the same questions right. And when you got one wrong, both of you had exactly the same wrong answer. That shouldn’t be possible. Did one of you look at the other person’s work and write down the same answer? I need to hear the truth."
+            }
+          ]
         },
         {
           "num": 19,
@@ -396,7 +629,17 @@
             "how much fun she had",
             "how many people came to watch"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You will hear a girl talking about the school play that she has been in. What is she surprised about?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I was in the school play this term. All my friends and my family promised to come and watch me. And they did. It was great fun to see them when I was on stage. It was a long show. I had no idea, that performing is such hard work. At the end of each show, I just wanted to sleep!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -406,7 +649,33 @@
             "how he’s studying for his exams",
             "which subjects are the most difficult"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20 You will hear a boy called Adam talking to a teacher. What is he explaining?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "Adam, how can I help?"
+            },
+            {
+              "speaker": "Adam",
+              "text": "Well, Miss, there are exams next week. I need to start studying for them, but I always think that I might not do well."
+            },
+            {
+              "speaker": "Teacher",
+              "text": "But exams aren’t scary."
+            },
+            {
+              "speaker": "Adam",
+              "text": "Maybe not, but what if forget an important date in history, or write grammes instead of kilograms in physics?"
+            },
+            {
+              "speaker": "Teacher",
+              "text": "Well, if you do, it doesn’t matter. Just relax! If you’re nervous, you can’t think clearly in an exam."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-13/part4.mp3",

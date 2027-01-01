@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What are they going to have for lunch?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Pete, would you like some pasta for lunch today?"
+            },
+            {
+              "speaker": "Pete",
+              "text": "There’s some pizza left... We didn’t eat it all last night."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Don’t you want something different? I can make make a salad if you don’t want pasta."
+            },
+            {
+              "speaker": "Pete",
+              "text": "I’m fine with the same as last night."
+            },
+            {
+              "speaker": "Mum",
+              "text": "OK then. Lunch won’t be long."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Which family are Emily's new neighbours?"
+            },
+            {
+              "speaker": "Emily",
+              "text": "A new family has moved into the flat next to us. I met them yesterday."
+            },
+            {
+              "speaker": "Sean",
+              "text": "What are they like?"
+            },
+            {
+              "speaker": "Emily",
+              "text": "Great. There’s the grandma, she’s really friendly, and two children, about my age, I think."
+            },
+            {
+              "speaker": "Sean",
+              "text": "Like you and your brother?"
+            },
+            {
+              "speaker": "Emily",
+              "text": "Just girls. Their dad’s a photographer and their mum’s a teacher."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +92,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What was Oscar doing when Isabel phoned him?"
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Hi, Oscar, it’s Isabel."
+            },
+            {
+              "speaker": "Oscar",
+              "text": "Oh, hi. How are you? Listen, I can’t talk for long, sorry."
+            },
+            {
+              "speaker": "Isabel",
+              "text": "No problem. Are you having your dinner?"
+            },
+            {
+              "speaker": "Oscar",
+              "text": "I’m helping my dad move the furniture in my bedroom. And then we’re going to paint the walls."
+            },
+            {
+              "speaker": "Isabel",
+              "text": "Wow! Don’t worry, I’ll send you a text later. Have fun painting!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,25 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Why didn't Niesha go to the party?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi, Niesha, why didn’t you go to Jack’s party on Saturday? Were you sick?"
+            },
+            {
+              "speaker": "Niesha",
+              "text": "I was when I missed the sports day at school, but I missed the party because we were driving back from holiday. ’ Boy: Did you visit your aunt – the one who’s a chef?"
+            },
+            {
+              "speaker": "Niesha",
+              "text": "Yes, we had amazing dinners every night!"
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +158,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Where's Oliver's phone now?"
+            },
+            {
+              "speaker": "Oliver",
+              "text": "Have you seen my mobile anywhere?"
+            },
+            {
+              "speaker": "Poppy",
+              "text": "I think it was on the kitchen table earlier."
+            },
+            {
+              "speaker": "Oliver",
+              "text": "I’ve used it since then... did I put it on the desk afterwards?"
+            },
+            {
+              "speaker": "Poppy",
+              "text": "You often leave it on the sofa when you’re watching TV."
+            },
+            {
+              "speaker": "Oliver",
+              "text": "Ah, I was right. Look – I couldn’t see it because of the books."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-2/part1.mp3",
@@ -198,19 +320,46 @@
           "num": 6,
           "label": "Animal to draw:",
           "prefix": "",
-          "answer": "tiger"
+          "answer": "tiger",
+          "evidence": [
+            "It’s difficult to draw a monkey because they move so much, so you’re going to draw a tiger."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Hi. Today you’re going to do your project. It’s called Helping because it’s about what people do to look after animals. First, you’re going to do a drawing. It’s difficult to draw a monkey because they move so much, so you’re going to draw a tiger."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Time to give animals water: (a.m.)",
           "prefix": "",
-          "answer": "10:45"
+          "answer": "10:45",
+          "evidence": [
+            "MSE 1s:2 Water is very important for our animals, and at ten forty-five you’re going to go with our staff to give some animals their water."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "MSE 1s:2 Water is very important for our animals, and at ten forty-five you’re going to go with our staff to give some animals their water."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Name of baby lion:",
           "prefix": "",
-          "answer": "Sohatu"
+          "answer": "Sohatu",
+          "evidence": [
+            "He’s called Sohatu."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "Then, at eleven thirty, you’ll see our youngest animal. He’s really beautiful; he’s a baby lion. He’s called Sohatu."
+            }
+          ]
         },
         {
           "num": 9,
@@ -219,13 +368,31 @@
           "answer": "37",
           "altAnswers": [
             "thirty-seven"
+          ],
+          "evidence": [
+            "Some dolphins can live to be sixty years old, but our oldest dolphin is thirty-seven."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "I’ll spell that for you, so you can find out more about him on our website. It’s S-O-H-A-T-U. After that, you’ll see the dolphins. Some dolphins can live to be sixty years old, but our oldest dolphin is thirty-seven."
+            }
           ]
         },
         {
           "num": 10,
           "label": "Get free:",
           "prefix": "",
-          "answer": "poster"
+          "answer": "poster",
+          "evidence": [
+            "At the end of the day, we'll give you a present – a poster."
+          ],
+          "script": [
+            {
+              "speaker": "Woman",
+              "text": "He’s about one hundred kilos and two metres long. At the end of the day, we'll give you a present – a poster. You can also go to the shop and buy perhaps a T-shirt or a toy."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-2/part2.mp3",
@@ -345,7 +512,25 @@
             "a member of her family",
             "a teacher"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a girl, Teresa, talking to her friend. Who’s Teresa waiting for?"
+            },
+            {
+              "speaker": "Steve",
+              "text": "Hi Teresa, why are you waiting outside the school gates?"
+            },
+            {
+              "speaker": "Teresa",
+              "text": "My aunt’s picking me up today because we’re going into the centre to buy some birthday presents. Steve; Do you think she’d take my brother? She knows him. He’s in your class. He’s talking to Mr Harrison, the new sports coach, over there."
+            },
+            {
+              "speaker": "Teresa",
+              "text": "Let’s ask her. That’s her car."
+            }
+          ]
         },
         {
           "num": 17,
@@ -355,7 +540,17 @@
             "to give her some news",
             "to say sorry for something"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a boy phoning his mother. Why is he phoning her?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Mum, I’m still at school at the moment. If it’s OK with you, I’d like to go to Frank’s house after school because we want to work on our science project together. All right? And Frank’s mum’s said I can have dinner with them too. I hope you haven’t already cooked something for me."
+            }
+          ]
         },
         {
           "num": 18,
@@ -365,7 +560,29 @@
             "They’ll check on the internet.",
             "They’ll look at a poster."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear two friends talking about a new café. How will they find out where the new cafe is?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Let’s go to that new café after school. Do you know where it is?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I tried to go online earlier to find out, but the wi-fi wasn’t working. Isn’t there a big notice about it on the wall in the library?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "You’re right, let’s go and read it. Has anyone in our class been to the café yet?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Sophia has."
+            }
+          ]
         },
         {
           "num": 19,
@@ -375,7 +592,33 @@
             "The weather’s good.",
             "They know the guide."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You hear a girl and her dad talking about a boat tour. Why do they decide to go on the boat tour today?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "How about going on a boat tour today?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes! I don’t mind that the weather’s a bit cloudy."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Uncle Pablo works for the tour company and he’s telling tourists about the history of the town when they’re on the boat today!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I'd love to hear him!"
+            },
+            {
+              "speaker": "Dad",
+              "text": "Me too. I’ll book our tickets online. It isn’t cheaper, but it’s more convenient."
+            }
+          ]
         },
         {
           "num": 20,
@@ -385,7 +628,33 @@
             "help the school secretary",
             "help another student"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a boy, Hugo, talking to his teacher. What must Hugo do first?"
+            },
+            {
+              "speaker": "Male",
+              "text": "Hugo, are you free after my lesson?"
+            },
+            {
+              "speaker": "Hugo",
+              "text": "Yes, would you like me to take these books to the library for you?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Thank you, but actually, Mrs Spencer, who works in the office, needs a pupil to take some boxes to the computer room."
+            },
+            {
+              "speaker": "Hugo",
+              "text": "OK, fine."
+            },
+            {
+              "speaker": "Man",
+              "text": "Thank you. I’ve got to show Year 6 how to upload their projects."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-2/part4.mp3",

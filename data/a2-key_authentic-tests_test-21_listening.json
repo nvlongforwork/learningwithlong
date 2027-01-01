@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Where will Eva go at the weekend?"
+            },
+            {
+              "speaker": "M",
+              "text": "What are you going to do at the weekend, Eva? Are you going to the beach as usual?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, actually, I’m not. It’s too cold. But I am going swimming."
+            },
+            {
+              "speaker": "M",
+              "text": "Are you going to the pool in the park?"
+            },
+            {
+              "speaker": "F",
+              "text": "No. My grandparents live near a river. We’re going there."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,45 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. How much are the coach tickets?"
+            },
+            {
+              "speaker": "M",
+              "text": "Have you got the tickets?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I bought them online."
+            },
+            {
+              "speaker": "M",
+              "text": "I’ll pay you for mine. How much were they?"
+            },
+            {
+              "speaker": "F",
+              "text": "£26.30"
+            },
+            {
+              "speaker": "M",
+              "text": "That’s expensive!"
+            },
+            {
+              "speaker": "F",
+              "text": "That’s for the two tickets. You only pay me half!"
+            },
+            {
+              "speaker": "M",
+              "text": "So, £13 …"
+            },
+            {
+              "speaker": "F",
+              "text": "£13.30."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +100,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Who is Helen going to the basketball match with?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m going to go to the sports centre this afternoon. Do you want to come?"
+            },
+            {
+              "speaker": "M",
+              "text": "Maybe. Are you going to watch the basketball match there with your sister?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, she doesn’t like basketball. My mother doesn’t like it, either."
+            },
+            {
+              "speaker": "M",
+              "text": "So who are you going to go with?"
+            },
+            {
+              "speaker": "F",
+              "text": "My grandmother. She was a very good player in the past."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +137,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Where did the story of the film take place?"
+            },
+            {
+              "speaker": "M",
+              "text": "That was wonderful!"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, it was great. I usually prefer love stories, but it was really exciting!"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, the plane accident at the beginning and then all the animals and insects …"
+            },
+            {
+              "speaker": "F",
+              "text": "I loved the end, when they finally got out of the jungle."
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, and their friends were waiting for them."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +174,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. How is David going to his grandparents?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’m going to stay with my grandparents next week."
+            },
+            {
+              "speaker": "F",
+              "text": "That’s nice. Do they live near you?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, it’s about 20 kilometres."
+            },
+            {
+              "speaker": "F",
+              "text": "Ah, so you can’t cycle there then?"
+            },
+            {
+              "speaker": "M",
+              "text": "Not really. There’s a bus, but I’m going by train so I can take my bicycle. I like cycling in their area."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-21/part1.mp3",
@@ -220,25 +358,65 @@
           "num": 7,
           "label": "Leave at:",
           "prefix": "",
-          "answer": "8.30"
+          "answer": "8.30",
+          "evidence": [
+            "Now, we will leave the school at 8.30 on that day, so don’t be late."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a teacher telling students about a school trip."
+            },
+            {
+              "speaker": "M",
+              "text": "Good afternoon, everyone. I’ve got some information for you all about the school trip in a few weeks. We’ve got the date now – it will be Wednesday 31st August. That’s the 31st. Now, as you know, we are going to Newtown Zoo. Tell your parents that’s Newtown: N-E- W-T-O-W-N. Now, we will leave the school at 8.30 on that day, so don’t be late."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Travel: by",
           "prefix": "",
-          "answer": "bus"
+          "answer": "bus",
+          "evidence": [
+            "So this time we are going by bus all the way."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "For this trip, we aren’t going by train because it’s too expensive. So this time we are going by bus all the way."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Price: £",
           "prefix": "",
-          "answer": "10"
+          "answer": "10",
+          "evidence": [
+            "The price is 10 pounds, but that includes lunch and drinks."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "The price is 10 pounds, but that includes lunch and drinks."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Bring:",
           "prefix": "",
-          "answer": "umbrella"
+          "answer": "umbrella",
+          "evidence": [
+            "It’s August, so the weather should be fine, but still bring an umbrella just in case it rains, please."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "So please don’t bring food. But there is something which you should bring. It’s August, so the weather should be fine, but still bring an umbrella just in case it rains, please."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-21/part2.mp3",
@@ -406,7 +584,17 @@
             "get his or her mother or father to send a letter about sports day",
             "get both parents to sign the letter"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to her class. What must each student do this evening?"
+            },
+            {
+              "speaker": "F",
+              "text": "OK. Now, as you know, it’s the school sports day next week. You have all the information about the day, but I’m giving you a letter now which we need your parents to sign. It’s very important because it says that you can travel to the stadium. So please, ask your mother or your father to sign the letter this evening and bring the signed letter back to me tomorrow."
+            }
+          ]
         },
         {
           "num": 17,
@@ -416,7 +604,37 @@
             "It’s raining.",
             "It’s sunny."
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a father talking to his daughter, Julia, on the phone. What’s the weather like at Julia’s summer camp?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hello, Julia. How are you?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’m fine. Nice to talk to you, Dad."
+            },
+            {
+              "speaker": "M",
+              "text": "Are you having a nice time?"
+            },
+            {
+              "speaker": "F",
+              "text": "It’s OK, but we can’t do much because the weather’s not very good."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh, dear. It’s lovely and sunny here. Is it snowing there?"
+            },
+            {
+              "speaker": "F",
+              "text": "Don’t be silly! It’s warm, but it’s raining really hard."
+            }
+          ]
         },
         {
           "num": 18,
@@ -426,7 +644,49 @@
             "It’s in the set of books.",
             "It fell on the floor."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a teacher talking to one of his students called Molly. What happened to Molly’s homework?"
+            },
+            {
+              "speaker": "M",
+              "text": "Did you forget to do your homework last night, Molly?"
+            },
+            {
+              "speaker": "F",
+              "text": "No, Sir."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, you haven’t given me your homework yet."
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I have, Sir."
+            },
+            {
+              "speaker": "M",
+              "text": "But look, I haven’t got it."
+            },
+            {
+              "speaker": "F",
+              "text": "I put it on your desk before the break."
+            },
+            {
+              "speaker": "M",
+              "text": "How strange! I’ve checked twice and it isn’t in this set of books."
+            },
+            {
+              "speaker": "F",
+              "text": "It’s here, Sir. On the floor under your desk."
+            },
+            {
+              "speaker": "M",
+              "text": "Ah, thank you!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -436,7 +696,41 @@
             "He has won a prize for one of his robots.",
             "He has received an email about his robots."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a boy, Harry, talking about his hobby. What has he just heard?"
+            },
+            {
+              "speaker": "F",
+              "text": "You look very happy! Have you won a prize with your robots?"
+            },
+            {
+              "speaker": "M",
+              "text": "Not exactly. You know that story which I sent in to Future Science magazine?"
+            },
+            {
+              "speaker": "F",
+              "text": "The one about the robots which start to have feelings?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes."
+            },
+            {
+              "speaker": "F",
+              "text": "Well?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’ve just got an email to say that they are going to put the story in the magazine."
+            },
+            {
+              "speaker": "F",
+              "text": "That’s wonderful. Well done!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -446,7 +740,37 @@
             "get the washing from the line",
             "put the garden chairs away"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a man talking to his daughter, Sue. What does he want her to do?"
+            },
+            {
+              "speaker": "M",
+              "text": "Could you give me a hand, Sue?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’ll help when I’ve finished this email!"
+            },
+            {
+              "speaker": "M",
+              "text": "I need you to help now!"
+            },
+            {
+              "speaker": "F",
+              "text": "Why?"
+            },
+            {
+              "speaker": "M",
+              "text": "Because it’s raining. The washing on the line is getting wet. Can you bring it in while I put the garden chairs in the garage?"
+            },
+            {
+              "speaker": "F",
+              "text": "Fine!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-21/part4.mp3",

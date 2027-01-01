@@ -18,7 +18,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(1) Actually it's Tuesday.",
+            "Well, I can’t on Wednesdays, as I’m working late, (1) so tonight is probably best."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What day will they meet?"
+            },
+            {
+              "speaker": "F",
+              "text": "How about dinner sometime this week? There's a great new restaurant in town."
+            },
+            {
+              "speaker": "M",
+              "text": "Good idea. What’s today? Thursday? Because I think I've got an appointment with the dentist."
+            },
+            {
+              "speaker": "F",
+              "text": "(1) Actually it's Tuesday. So is tonight good for you then?"
+            },
+            {
+              "speaker": "M",
+              "text": "Well, I can’t on Wednesdays, as I’m working late, (1) so tonight is probably best. I'll call you later..."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +55,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(2) So that’s £140 rather than £180, Madam."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. How much does the woman pay for the ticket?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hello. Do you have cheap tickets for Paris for tomorrow?"
+            },
+            {
+              "speaker": "M",
+              "text": "The cheapest is £104, Madam, but I’m afraid they’re all sold out."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh well, I guess I’ll have to pay the standard price of £180, then."
+            },
+            {
+              "speaker": "M",
+              "text": "Actually, we have a special offer of a £40 discount this week. (2) So that’s £140 rather than £180, Madam. Now, if you would just..."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +91,28 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(3) If anyone needs my help they call me and I come right away from my office."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. What job does the man do?"
+            },
+            {
+              "speaker": "M",
+              "text": "Well, my job at the hotel is very difficult at times. Sometimes the customers have problems with our staff; especially with our waiters and waitresses."
+            },
+            {
+              "speaker": "F",
+              "text": "What about the receptionists, then? Do they ever have any problems with the guests?"
+            },
+            {
+              "speaker": "M",
+              "text": "Sometimes yes, but not that often. (3) If anyone needs my help they call me and I come right away from my office."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +123,42 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "But I think (4) there’s also a dance competition.",
+            "(4) So what about now?",
+            "(4) Yes."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What are they watching tonight?"
+            },
+            {
+              "speaker": "M",
+              "text": "What's on TV tonight?"
+            },
+            {
+              "speaker": "F",
+              "text": "There’s a new film about the life of a famous doctor."
+            },
+            {
+              "speaker": "M",
+              "text": "That sounds really interesting. But I think (4) there’s also a dance competition."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh, yes. What about The Men in Blue? It’s a film about the lives of police officers."
+            },
+            {
+              "speaker": "M",
+              "text": "Let’s watch that next Saturday online, when Jin is here. (4) So what about now? The competition?"
+            },
+            {
+              "speaker": "F",
+              "text": "(4) Yes. I think Jin will love The Men in Blue."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +169,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(5) Look how great the clouds look in the sky!",
+            "(5) Well, it looks like it's going to rain in a few minutes so no clear sky today."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What is the weather like now?"
+            },
+            {
+              "speaker": "M",
+              "text": "(5) Look how great the clouds look in the sky!"
+            },
+            {
+              "speaker": "F",
+              "text": "They do look nice but I prefer the sun. It makes me happy!"
+            },
+            {
+              "speaker": "M",
+              "text": "(5) Well, it looks like it's going to rain in a few minutes so no clear sky today."
+            },
+            {
+              "speaker": "F",
+              "text": "I hope so. It hasn't rained in a while and the trees need some water. It'll be sunny at the weekend anyway."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-28/part1.mp3",
@@ -190,31 +323,80 @@
           "num": 6,
           "label": "Meet at entrance:",
           "prefix": "",
-          "answer": "8.50"
+          "answer": "8.50",
+          "evidence": [
+            "(6) Please make sure you are all at the hotel entrance at 10 to 9."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a tour guide talking to a group of tourists about their plans for the day."
+            },
+            {
+              "speaker": "M",
+              "text": "Good morning, everyone. I’m John, your tour guide. Tomorrow we are going to leave at 9.00 am. (6) Please make sure you are all at the hotel entrance at 10 to 9."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Bring:",
           "prefix": "",
-          "answer": "cameras"
+          "answer": "cameras",
+          "evidence": [
+            "(7) But don’t forget your cameras."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "The bus will pick us up from there. I will have all your tickets and you can leave your passports behind. (7) But don’t forget your cameras."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Cost of lunch: £",
           "prefix": "",
-          "answer": "9.95"
+          "answer": "9.95",
+          "evidence": [
+            "(8) There is a good set menu for £9.95."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "We will go to the Palace first. Then, we will have an early lunch at a nice restaurant in Hyde Park, next to the lake. (8) There is a good set menu for £9.95."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "More information on: www. (.com)",
           "prefix": "",
-          "answer": "shopspots"
+          "answer": "shopspots",
+          "evidence": [
+            "(9) For the best shops in London visit www.shopspots.com."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "If you want a drink, you can have anything you like for £2.50 at the nearby cafe. Then, in the afternoon, we will go to the I London Eye and the British Museum. After that, you are free to go shopping until 8.00pm. (9) For the best shops in London visit www.shopspots.com."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Meet at the end of: (Street)",
           "prefix": "",
-          "answer": "Piccadilly"
+          "answer": "Piccadilly",
+          "evidence": [
+            "I(10) At 8.00 we will meet again at the end of Piccadilly Street to return to the hotel for dinner."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "That’s spelt S-H-O-P-S-P-O-T-S. I(10) At 8.00 we will meet again at the end of Piccadilly Street to return to the hotel for dinner. That’s P-I-DOUBLE C-A-D-I-DOUBLE L-Y: Street. I hope you enjoy your day..."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-28/part2.mp3",
@@ -244,7 +426,28 @@
             "1st June",
             "3rd June"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(11) Yeah, now that it’s on the 3%."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "For each question, choose the correct answer. Look at questions 11-15 now. You have 20 seconds."
+            },
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Amir talking to his colleague Sarah about a company event."
+            },
+            {
+              "speaker": "M",
+              "text": "Hi Sarah, you are coming to the dinner party, aren’t you?"
+            },
+            {
+              "speaker": "F",
+              "text": "(11) Yeah, now that it’s on the 3%."
+            }
+          ]
         },
         {
           "num": 12,
@@ -254,7 +457,28 @@
             "her black dress",
             "a new blouse and a skirt"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(12) Why not the blouse with the brown suit?"
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "My daughter’s birthday is on the 29\" of May so she’s having her party on the 1° of June."
+            },
+            {
+              "speaker": "M",
+              "text": "Oh ok, what are you wearing? Not your little black dress again."
+            },
+            {
+              "speaker": "F",
+              "text": "Maybe my new blouse and a skirt?"
+            },
+            {
+              "speaker": "M",
+              "text": "(12) Why not the blouse with the brown suit?"
+            }
+          ]
         },
         {
           "num": 13,
@@ -264,7 +488,16 @@
             "free aeroplane tickets",
             "a new project at work"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(13) I talked to Mr Larson and he told me he was giving away plane tickets to the employee of the month."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "We'll see. Now, I've got some great news! (13) I talked to Mr Larson and he told me he was giving away plane tickets to the employee of the month."
+            }
+          ]
         },
         {
           "num": 14,
@@ -274,7 +507,32 @@
             "her mum",
             "her kids"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(14) It’ll just be me and my husband."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "I could take John to Paris."
+            },
+            {
+              "speaker": "M",
+              "text": "I hope you get them. Booking that appointment with Gin Sanders was quite a success."
+            },
+            {
+              "speaker": "F",
+              "text": "I know. So are you taking the kids to the party?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, I asked my mum to look after them."
+            },
+            {
+              "speaker": "F",
+              "text": "Me too. (14) It’ll just be me and my husband."
+            }
+          ]
         },
         {
           "num": 15,
@@ -284,7 +542,16 @@
             "to make some calls",
             "to chat with employees"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(15) I will get to the office at 7.00 as Mr Larson wants me totalkto: the others first."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Great! You have to be there by 8.00 to take some photographs. (15) I will get to the office at 7.00 as Mr Larson wants me totalkto: the others first. I suggested calling them the night before but he said no."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-28/part3.mp3",
@@ -358,7 +625,33 @@
             "a family member",
             "a friend"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Hi Ann, (16) why are you waiting outside the office building?",
+            "(16) My husband is picking me up today because I need him to drive me to the dentist in the city centre."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a woman talking to a colleague. Who is she waiting for?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hi Ann, (16) why are you waiting outside the office building?"
+            },
+            {
+              "speaker": "F",
+              "text": "(16) My husband is picking me up today because I need him to drive me to the dentist in the city centre."
+            },
+            {
+              "speaker": "M",
+              "text": "I see. Do you think you could take my friend Fay with you, too? She’s meeting someone from the office in Oxford Street."
+            },
+            {
+              "speaker": "F",
+              "text": "Yeah, why not?"
+            }
+          ]
         },
         {
           "num": 17,
@@ -368,7 +661,20 @@
             "to invite her to his colleague’s house",
             "to say sorry for not coming home"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(17) And his wife said you and the kids could come along later in the evening so that all of us can have some dinner together."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a man phoning his wife. Why is he phoning her?"
+            },
+            {
+              "speaker": "M",
+              "text": "Hi Sheila. I’m still at work at the moment. If it’s ok with you, I’d like to go to Paul’s house after work because we want to work on our project together. Ok? (17) And his wife said you and the kids could come along later in the evening so that all of us can have some dinner together."
+            }
+          ]
         },
         {
           "num": 18,
@@ -378,7 +684,33 @@
             "They’ll ask a friend.",
             "They’ll look at a magazine."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(18) I wonder how much this car is.",
+            "(18) Their manager gave an interview to “Car Wheels”, I'll get it from the shop."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a couple talking about a new car. How will they find out how much it costs?"
+            },
+            {
+              "speaker": "F",
+              "text": "(18) I wonder how much this car is."
+            },
+            {
+              "speaker": "M",
+              "text": "I’ve already been on the company’s website but there was no information on it. Maybe we could call your friend John, He knows everything about cars."
+            },
+            {
+              "speaker": "F",
+              "text": "I guess but wouldn’t it be better to ask the car company?"
+            },
+            {
+              "speaker": "M",
+              "text": "I know... (18) Their manager gave an interview to “Car Wheels”, I'll get it from the shop."
+            }
+          ]
         },
         {
           "num": 19,
@@ -388,7 +720,33 @@
             "It’s less crowded.",
             "The weather will be better."
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "Maybe there’s a discount (19) on_ weekday tours.",
+            "No, there is no discount, but I guess (19) it’ll be easier to get around when the streets aren’t so busy."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear two friends talking about a group tour. Why will they book a Monday tour?"
+            },
+            {
+              "speaker": "F",
+              "text": "How about going on that group tour to the city centre today?"
+            },
+            {
+              "speaker": "M",
+              "text": "You know I like to relax on Sundays. Plus today it’s too hot to be outside all day."
+            },
+            {
+              "speaker": "F",
+              "text": "What about tomorrow then? Maybe there’s a discount (19) on_ weekday tours."
+            },
+            {
+              "speaker": "M",
+              "text": "No, there is no discount, but I guess (19) it’ll be easier to get around when the streets aren’t so busy."
+            }
+          ]
         },
         {
           "num": 20,
@@ -398,14 +756,27 @@
             "be with a colleague",
             "talk to the secretary"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(20) I'll be there as soon as I finish with Sean, the new guy."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a woman calling her boss. What does she need to do first?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hi Mr Johnson. Your secretary told me you need me to come and meet you at the airport to welcome the Japanese business people. (20) I'll be there as soon as I finish with Sean, the new guy. Iam showing him around the building in 20 minutes. I'll tell your secretary to call you to let you know I’m leaving. Thanks."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-28/part4.mp3",
       "script": [
         {
           "speaker": "Narrator",
-          "text": "/16 You will hear a woman talking to a colleague. Who is she waiting for?"
+          "text": "16. You will hear a woman talking to a colleague. Who is she waiting for?"
         },
         {
           "speaker": "M",
@@ -425,7 +796,11 @@
         },
         {
           "speaker": "Narrator",
-          "text": "17. You will hear a man phoning his wife. Why is he phoning her? /M: Hi Sheila. I’m still at work at the moment. If it’s ok with you, I’d like to go to Paul’s house after work because we want to work on our project together. Ok? (17) And his wife said you and the kids could come along later in the evening so that all of us can have some dinner together."
+          "text": "17. You will hear a man phoning his wife. Why is he phoning her?"
+        },
+        {
+          "speaker": "M",
+          "text": "Hi Sheila. I’m still at work at the moment. If it’s ok with you, I’d like to go to Paul’s house after work because we want to work on our project together. Ok? (17) And his wife said you and the kids could come along later in the evening so that all of us can have some dinner together."
         },
         {
           "speaker": "Narrator",
@@ -517,23 +892,117 @@
       "answers": [
         {
           "person": "Tuesday",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "(21) Tuesday was nice too.",
+            "(21) Yes, it wasn’t as hot as Monday but there weren’t any clouds I in the sky."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Richard talking to Anya about the weather this week. What was the weather like each day of the week?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Wasn't the weather strange this week? I can’t believe it was so hot on Monday that we went to the lake for a boat ride."
+            },
+            {
+              "speaker": "Girl",
+              "text": "(21) Tuesday was nice too."
+            },
+            {
+              "speaker": "Boy",
+              "text": "(21) Yes, it wasn’t as hot as Monday but there weren’t any clouds I in the sky."
+            }
+          ]
         },
         {
           "person": "Wednesday",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "It was nothing like (22) Wednesday, was it?",
+            "No, (22) there was so much wind we couldn’t stand outside."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "It was nothing like (22) Wednesday, was it?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "No, (22) there was so much wind we couldn’t stand outside."
+            }
+          ]
         },
         {
           "person": "Thursday",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "And (23) Thursday was even worse.",
+            "I wouldn’t mind some light rain but (23) there was thunder all day."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "I didn’t even go to basketball practice."
+            },
+            {
+              "speaker": "Girl",
+              "text": "And (23) Thursday was even worse."
+            },
+            {
+              "speaker": "Boy",
+              "text": "That’s right. I wouldn’t mind some light rain but (23) there was thunder all day."
+            }
+          ]
         },
         {
           "person": "Friday",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "But (24) Friday was much better.",
+            "Maybe for you but (24) I couldn’t see where I was going."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "But (24) Friday was much better."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Maybe for you but (24) I couldn’t see where I was going."
+            }
+          ]
         },
         {
           "person": "weekend",
-          "answer": "D"
+          "answer": "D",
+          "evidence": [
+            "Who would have thought the weather would change so much on (25) Saturday, then?",
+            "When I woke up and looked out of the window (25) could not believe everything was white."
+          ],
+          "script": [
+            {
+              "speaker": "Boy",
+              "text": "It made it really hard to ride a bike."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Who would have thought the weather would change so much on (25) Saturday, then?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I know. When I woke up and looked out of the window (25) could not believe everything was white."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Let’s hope the weather gets better next week."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I wouldn’t mind if it stayed as it is. No school for me... You have 1 more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-28/part5.mp3",

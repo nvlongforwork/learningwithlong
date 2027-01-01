@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. Who is the boy’s sister?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Is that your sister over there?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Do you mean the girl with long black hair? No – my sister's got black hair too, but it's a lot shorter than that."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, right."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Look – there's my sister! She's standing next to the girl with blonde hair. That's her best friend, Elsie."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. Why didn’t the girl go to the school dance?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I didn't see you at the school dance! Don't tell me you stayed home to study?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I worked really hard, because I wanted to go! Science was especially difficult – my brain was full of facts – it almost hurt."
+            },
+            {
+              "speaker": "Boy",
+              "text": "So, then...?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, my mum was giving me a lift to school when the engine suddenly stopped. And it didn't start again!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +84,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Where’s the girl going first?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "See you later, Dad!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Oh, bye – are you going out now? The film doesn't start until six o'clock."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I know, but Suzy's mum's taking us for a burger in town and then she's giving us a lift to the cinema. We're going to get the bus back. I'll be home about half past eight, is that OK?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes – have fun!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +117,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which programme will the two friends watch together?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Let's watch the programme about the wild bears living in the forest."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I've already seen it – I loved the music to that show – when the bears are happy the music is too!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Then how about that new one, where people have to bake cakes and stuff? They're like amazing artists!"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Oh, that's an even better idea than watching the music channel."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +150,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Where will the girl go tomorrow?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Dad, can I go to the cinema tomorrow?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Actually, you've got something more important to do than watch a film. You borrowed some library books for a reason."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yeah, tomorrow's the last day I'll be able to collect the different types of leaves for my biology homework. At least I've read about them, and know what to look for."
+            },
+            {
+              "speaker": "Man",
+              "text": "Good."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-42/part1.mp3",
@@ -186,19 +296,50 @@
           "num": 6,
           "label": "Name of hotel: The",
           "prefix": "",
-          "answer": "Stafford"
+          "answer": "Stafford",
+          "evidence": [
+            "It's called the Stafford – I'll spell that for you: S-T-A-double F-O-R-D."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a girl called Sophia leaving a message for her friend."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Hi, it's Sophia. I'm so happy you're coming on holiday with me and my family! Dad says come to our house at quarter to two. We don't need to leave until quarter past, so you don't have to come at one thirty like we said before. Your mum asked about the hotel. It's called the Stafford – I'll spell that for you: S-T-A-double F-O-R-D."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Not available at hotel:",
           "prefix": "",
-          "answer": "bikes"
+          "answer": "bikes",
+          "evidence": [
+            "It's got a swimming pool which looks great, but there aren't any bikes to borrow."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "It's got a swimming pool which looks great, but there aren't any bikes to borrow."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "For journey, bring:",
           "prefix": "",
-          "answer": "book"
+          "answer": "book",
+          "evidence": [
+            "But why don't you bring a book?"
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "The journey's three hours. Remember my mum's making some snacks for us, and I've got some games I can bring. But why don't you bring a book?"
+            }
+          ]
         },
         {
           "num": 9,
@@ -208,6 +349,15 @@
           "altAnswers": [
             "clouds",
             "cloudy"
+          ],
+          "evidence": [
+            "I know it's raining at the moment, but I saw on TV that it's going to be cloudy while we're there."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "We might get bored. I know it's raining at the moment, but I saw on TV that it's going to be cloudy while we're there. The battery is very low on my phone, so if you want to call me back now, ring my sister's phone: it's 0-double 7-6, 3-2-1-4. See you soon!"
+            }
           ]
         },
         {
@@ -350,7 +500,17 @@
             "They should do more exercise.",
             "They’ve got more time to study."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a teacher talking to his students. What does he tell them?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I realise most of you are busy practising for sports day, so you don't have much spare time at the moment, and I want to support you as much as I can. So, we'll have a maths test this term as usual, but I'll give you longer to prepare for it. The new details are on the board."
+            }
+          ]
         },
         {
           "num": 17,
@@ -360,7 +520,25 @@
             "explaining how to cook a dish",
             "deciding what they’re going to eat"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a girl, Emily, talking to her mum in the kitchen. What’s Emily’s mum doing?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Mom, what's for supper?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Good question! I just got back from the mall. I'd rather not go to the store. Let's see what we have in the cupboard. Erm ... there're eggs and flour, oil, six tomatoes. I'll make pasta with tomato sauce."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Awesome. I'll help you."
+            }
+          ]
         },
         {
           "num": 18,
@@ -370,7 +548,29 @@
             "She’s a receptionist.",
             "She’s a shop assistant."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a girl talking to her friend Dan. What job does Dan’s mum do?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Dan, I saw your mum at the museum yesterday, wearing a staff uniform. I didn't realise she works there."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah... she started working in the gift shop a couple of months ago, but now she shows people round the museum."
+            },
+            {
+              "speaker": "Girl",
+              "text": "She was standing by the reception, where visitors buy tickets."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Probably waiting for her next tour group. She loves working there."
+            }
+          ]
         },
         {
           "num": 19,
@@ -380,7 +580,29 @@
             "go to the train station",
             "buy some stamps"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a mother and daughter talking together. What will they do today?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "How's Grandma – is she getting better?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "She's just phoned, actually. The nurses said she's well enough to go home."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Great. Have you got any stamps so I can send her a card?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "No, but that's a great idea. Let's get some now. When you write, tell her we'll visit soon. I'll book the train tickets online tonight."
+            }
+          ]
         },
         {
           "num": 20,
@@ -390,7 +612,29 @@
             "do a sport",
             "have a meal"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear two friends talking about something they did together at the weekend. What did they do together?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did you have a good time?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I did. I've never been in a little boat like that before! I'm glad we could practise together before we took part in the race."
+            },
+            {
+              "speaker": "Boy",
+              "text": "It was strange being on the water amongst so many big buildings. I'm used to doing it on a lake in the mountains."
+            },
+            {
+              "speaker": "Girl",
+              "text": "It's a shame we forgot our picnic!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-42/part4.mp3",

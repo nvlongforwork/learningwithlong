@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What temperature will the woman use to cook the cake?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "I'm going to put the cake in the cooker now. The temperature's at one hundred and forty degrees. Is that enough?"
+            },
+            {
+              "speaker": "Man",
+              "text": "That's a bit low. I think a hundred and eighty is better."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Why don't I put it in at a hundred and sixty because I think a hundred and eighty is too hot?"
+            },
+            {
+              "speaker": "Man",
+              "text": "All right. I hope it's good!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. What did Clara hurt when she played tennis?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Hi, Clara, do you want to play tennis?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Sorry, I played yesterday, and I hurt myself, so I can't play today."
+            },
+            {
+              "speaker": "Man",
+              "text": "Your foot again? You had problems with that last week as well."
+            },
+            {
+              "speaker": "Woman",
+              "text": "No, I hit my leg with my racket when I was playing. My arms are stronger than I think!"
+            },
+            {
+              "speaker": "Man",
+              "text": "I hope you feel better soon."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +88,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Which photo did the man take?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "These photos are great."
+            },
+            {
+              "speaker": "Man",
+              "text": "Thanks. But they're not all mine. Just the one of the flowers. I'm choosing one to put on the wall in my new apartment. I like the boat picture best."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Oh, I prefer the one of the birds."
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes, it's nice. I've tried to take photos of birds before, but I wasn't quick enough."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +121,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. Which was the woman’s favourite present?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Wow, you got lots of birthday presents!"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, I'm lucky. Mum usually gets me a book because I love reading. But not this time because the one I really like isn't available yet."
+            },
+            {
+              "speaker": "Man",
+              "text": "OK, but that jumper looks nice."
+            },
+            {
+              "speaker": "Woman",
+              "text": "It is, but I'm not sure about the colour. Anyway, this bag from my sister's the perfect size. Just what I wanted."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +154,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. What did Tom lose?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hi, Tom. You look sad."
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes, I can't find my mobile. I took it to Mark's party last night. I thought it was in my bag with my wallet when I left, but it wasn't."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Is this it? It was under my jacket when I was leaving. I thought it might be yours!"
+            },
+            {
+              "speaker": "Man",
+              "text": "Wow – thank you!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-52/part1.mp3",
@@ -190,25 +304,65 @@
           "num": 6,
           "label": "Day:",
           "prefix": "",
-          "answer": "Friday"
+          "answer": "Friday",
+          "evidence": [
+            "We usually play on Tuesday, but we're playing later in the week, on Friday."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a phone message about going to play a hockey match."
+            },
+            {
+              "speaker": "Man",
+              "text": "Hi, Sarah, it's Tom. I just wanted to give you some details about next week's hockey match against a new team called Tigers. We usually play on Tuesday, but we're playing later in the week, on Friday."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Name of village:",
           "prefix": "",
-          "answer": "Ledbury"
+          "answer": "Ledbury",
+          "evidence": [
+            "The village is called Ledbury, that's spelled: L-E-D-B-U-R-Y."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "That's when everyone's available next week. We're going to their village for the match. I don't think you've been there before, but it's a good place to play. The village is called Ledbury, that's spelled: L-E-D-B-U-R-Y."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Travel to village by:",
           "prefix": "",
-          "answer": "car"
+          "answer": "car",
+          "evidence": [
+            "Sorry, but there's no bus that goes to the village, so you will need a car."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "Write that down because it's not easy to get there, and you'll need to find it on a map. Sorry, but there's no bus that goes to the village, so you will need a car."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Take:",
           "prefix": "",
-          "answer": "drinks"
+          "answer": "drinks",
+          "evidence": [
+            "Oh, can you pick up some drinks for the match?"
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "We can go together. Oh, can you pick up some drinks for the match?"
+            }
+          ]
         },
         {
           "num": 10,
@@ -217,6 +371,15 @@
           "answer": "8.45",
           "altAnswers": [
             "20.45"
+          ],
+          "evidence": [
+            "Meeting at eight p.m. should give us enough time to practise before we start playing at eight forty-five."
+          ],
+          "script": [
+            {
+              "speaker": "Man",
+              "text": "I've got all the equipment we need, and Sally's bringing fruit for after the match. Please don't be late. Meeting at eight p.m. should give us enough time to practise before we start playing at eight forty-five. We'll be home before ten, tired, but happy we won, I hope! See you next week."
+            }
           ]
         }
       ],
@@ -345,7 +508,33 @@
             "something to wear",
             "something to read"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a man and a woman talking about going shopping. What will they buy?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Are you ready to go into town?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Yes, do you want to try on the coat that you saw last week?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I'd rather go another day... I'd like to go to the bookshop. There's a book I want."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Great, I'll come with you to get the financial magazine I like. Shall we pick up a pizza for dinner?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Hmmm... I'll cook instead."
+            }
+          ]
         },
         {
           "num": 17,
@@ -355,7 +544,17 @@
             "to ask to borrow something",
             "to invite her for a meal"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear a woman leaving a message for a friend. Why is the woman phoning her friend?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Hi, Stephanie! I was going to come round to your place this afternoon. I've got that book I agreed to lend you, but guess what? My car's not working, so I'll have to wait for it to be repaired this afternoon. I'm going to the theatre after dinner tonight, so we'll have to meet another time. I hope that's OK – sorry!"
+            }
+          ]
         },
         {
           "num": 18,
@@ -365,7 +564,33 @@
             "a neighbour",
             "an old school friend"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a man telling his sister about meeting someone yesterday. Who did he see in town?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Did you have fun in town?"
+            },
+            {
+              "speaker": "Man",
+              "text": "I only went for a newspaper, but do you remember Michael?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "The man you live next door to?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Not that Michael – the one who was in my class when I was a kid? We were best mates. He was in the shop and we had a good chat. He's got an amazing job as a pilot."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Cool!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -375,7 +600,33 @@
             "to the river",
             "to the beach"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear two friends making plans for the day. Where do they decide to go?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "What a hot day for a picnic! Shall we go to the woods? It'll be cooler under the trees."
+            },
+            {
+              "speaker": "Man",
+              "text": "Can't we go someplace where we can go swimming too?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Oh, but remember, I'm not a good swimmer. I don't feel safe in the river."
+            },
+            {
+              "speaker": "Man",
+              "text": "How about the seaside? It's not dangerous there, and we can watch people sailing."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Oh, OK."
+            }
+          ]
         },
         {
           "num": 20,
@@ -385,7 +636,17 @@
             "Today is a national holiday.",
             "They are painting it."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a city tour guide giving a talk. Why is the museum closed now?"
+            },
+            {
+              "speaker": "Man",
+              "text": "This is the National Museum. I'm afraid we won't be able to go inside today, which is a pity because it's just been painted and looks lovely. You'll notice some roads are closed too – that's because an important visitor's arriving today – the Queen! She's here on holiday and is having a private tour of the museum, so we can't go in."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-52/part4.mp3",

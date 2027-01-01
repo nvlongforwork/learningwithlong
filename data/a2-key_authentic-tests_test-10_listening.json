@@ -18,7 +18,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1 Which man is the girl’s French teacher?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Do you know who Mr Perry is, my French teacher?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I don’t think so. Is he the one with the beard and glasses?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "That’s Mr Hamswell, the maths teacher. No, my French teacher hasn’t got a beard, but he wears glasses – really small ones."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh yes, I know. He helps with our hockey practice sometimes. He’s really funny!"
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +51,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2 What is the boy going to do?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Oh, Jim! I don’t think you can wear a football shirt to play tennis, can you?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It’s fine, Mum, everyone does."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Oh, OK then. Well come on, I’ll give you a lift to the sports club, because it’s getting late. If I don’t, you’ll have to run to get there on time!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh Mum, sorry, can you wait a minute? I haven’t got my racket."
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +84,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3 Which bike was the woman riding?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I’ve just seen a woman riding a really strange bike!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Was it with big fat wheels?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "No, one wheel was bigger than the other."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, you mean the front one was small?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "The front one was much bigger than the back one. And the seat is above it! Really high up. Probably very difficult to ride!"
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +121,29 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4 Which game is the boy playing?"
+            },
+            {
+              "speaker": "Mum",
+              "text": "What game are you playing?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "It’s called Yesterday. I’m the good guy. This dinosaur’s the bad guy. I have to catch him. Then we can become friends. And I can ride him like a horse and we race across the island."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Oh, you’re not playing the game with cars today?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Actually, I like that better. I’ll play that car race game tomorrow."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +154,33 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5 How are the people going to travel?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "How are we going to get to the cinema? I don’t really want to walk if it’s going to rain."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Well, a taxi’s expensive."
+            },
+            {
+              "speaker": "Boy",
+              "text": "And if we go by bus, we have to change buses, and that takes ages. Or maybe we should just walk actually."
+            },
+            {
+              "speaker": "Girl",
+              "text": "OK, that sounds alright. Are you ready?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah. Let’s go."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-10/part1.mp3",
@@ -194,13 +312,31 @@
           "num": 6,
           "label": "Time to meet:",
           "prefix": "",
-          "answer": "3.15"
+          "answer": "3.15",
+          "evidence": [
+            "So let’s say at three fifteen, OK?"
+          ],
+          "script": [
+            {
+              "speaker": "Jemima",
+              "text": "Hi Lisa, it’s Jemima. It’s awesome that you’re coming to stay with me for the night, so here are some details. OK, I’ve invited you to come on November 22nd. I hope that’s still OK. So, when can we meet? Well, I have basketball practice until five past three. So let’s say at three fifteen, OK?"
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Place to meet: by the (near the park)",
           "prefix": "",
-          "answer": "chemist"
+          "answer": "chemist",
+          "evidence": [
+            "There’s a chemist next to the park – can you wait for me there?"
+          ],
+          "script": [
+            {
+              "speaker": "Jemima",
+              "text": "And we need to meet somewhere cars can wait, so not the station, because it’s too busy. There’s a chemist next to the park – can you wait for me there?"
+            }
+          ]
         },
         {
           "num": 8,
@@ -212,13 +348,31 @@
           "num": 9,
           "label": "What to bring: a",
           "prefix": "",
-          "answer": "toothbrush"
+          "answer": "toothbrush",
+          "evidence": [
+            "Oh – don’t forget your toothbrush this time."
+          ],
+          "script": [
+            {
+              "speaker": "Jemima",
+              "text": "My mum’ll pick us up. I’ll give you her phone number: it’s 0 7 9 0 5 9 6 5 4 double 3. You can call her if you need to. What else? Oh – don’t forget your toothbrush this time."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Possible film to watch:",
           "prefix": "",
-          "answer": "Kazoom"
+          "answer": "Kazoom",
+          "evidence": [
+            "There’s one called Kazoom."
+          ],
+          "script": [
+            {
+              "speaker": "Jemima",
+              "text": "I’m not lending you mine! But you can borrow a towel when you’re here. Oh – and maybe we can watch a movie. There’s one called Kazoom. I’ll spell that so you can look online and tell me if you want to see it: K-A-Z-double O-M. Let me know what you think. Bye!"
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-10/part2.mp3",
@@ -366,7 +520,29 @@
             "how the film ends",
             "when they last saw the film"
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16 You will hear a girl and her father talking about what’s on TV. What have they forgotten?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Dad, do you remember this film?"
+            },
+            {
+              "speaker": "Dad",
+              "text": "I was just thinking about that. I think so, but I’m not sure."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Me neither. If we have seen it, we’ll probably remember soon. I certainly recognise the main actor. That’s Mark Smith."
+            },
+            {
+              "speaker": "Dad",
+              "text": "Maybe because you’ve seen him in something else. Shall we just watch it anyway? It’s only two hours long and I don’t mind seeing it. Well, or seeing it again!"
+            }
+          ]
         },
         {
           "num": 17,
@@ -376,7 +552,29 @@
             "finish some of it as soon as possible",
             "check when the teacher wants it"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17 You will hear a boy talking to his mother about his homework. What does she think he should so?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Oh, I’ve got so much homework, it’s unbelievable!"
+            },
+            {
+              "speaker": "Mum",
+              "text": "Well, if you know which homework you need to hand in to the teacher first, why don’t you complete that immediately? And after you’ve done that, give yourself a break and have some time off."
+            },
+            {
+              "speaker": "Boy",
+              "text": "OK, that sounds sensible I suppose."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Anything less urgent can be done another day."
+            }
+          ]
         },
         {
           "num": 18,
@@ -386,7 +584,17 @@
             "It was hard to work the cooker.",
             "She cooked the cake for too long."
           ],
-          "answer": 2
+          "answer": 2,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18 You will hear a girl telling her classmate about a cake she made. What was the problem with the cake?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I thought I’d make a cake. Mum has showed me how to use the oven loads of times. I mixed everything up, flour, sugar, eggs, lemons, you know. Then I put it in the oven to bake, but the thing is I didn’t take it out soon enough. So, it looked a tiny bit burnt. It didn’t matter though, the taste was fine!"
+            }
+          ]
         },
         {
           "num": 19,
@@ -396,7 +604,29 @@
             "how fast he was speaking",
             "how clearly he explained things"
           ],
-          "answer": 1
+          "answer": 1,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19 You will hear a boy who has just watched a video of himself. What was he surprised about?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "In geography, we all gave a talk, and I just watched the video of me."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Was it strange, seeing yourself onscreen?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Not really, but I had no idea I was talking so quickly. The teacher said that, to explain things better, I should speak slowly and clearly."
+            },
+            {
+              "speaker": "Mum",
+              "text": "Well, you can try to do that next time!"
+            }
+          ]
         },
         {
           "num": 20,
@@ -406,7 +636,29 @@
             "He isn’t interested in acting.",
             "He doesn’t have enough time."
           ],
-          "answer": 0
+          "answer": 0,
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20 You will hear two classmates talking about a school play. Why doesn’t the boy want to be in the play?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Didn’t you want to be in the school play again Jonas? I thought you liked acting!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Yeah, I do. It’s just that all my friends are into different stuff. None of them’ll be in it. That’s why I decided not to."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Right. For me, being in a play just involves too much time."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Actually, it’s only once a week."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-10/part4.mp3",

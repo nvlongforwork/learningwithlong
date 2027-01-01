@@ -18,7 +18,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(1) I start at half-past-eleven."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "1. What time does Mary start work today?"
+            },
+            {
+              "speaker": "M",
+              "text": "How about going to the cinema later?"
+            },
+            {
+              "speaker": "F",
+              "text": "I'd love to but I’m working nights this week. (1) I start at half-past-eleven."
+            },
+            {
+              "speaker": "M",
+              "text": "Well, we could go to the early film. It finishes at ten thirty, and it’s only a ten-minute drive from work."
+            },
+            {
+              "speaker": "F",
+              "text": "If I’m at work by 11.00pm, then yes. That gives me half an hour to get changed before I start work."
+            }
+          ]
         },
         {
           "num": 2,
@@ -29,7 +54,35 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(2) Today is our last meeting with the teacher!",
+            "The great thing is that (2) I’m missing Friday’s Maths class!",
+            "(2) So the big day is tomorrow, then?",
+            "(2) No."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "2. When is the school play?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Hi Sue! Is everything ready for the play?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes! (2) Today is our last meeting with the teacher! The great thing is that (2) I’m missing Friday’s Maths class!"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Lucky you! (2) So the big day is tomorrow, then? Is it playing on Sunday too?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(2) No. Only tomorrow. I hope you can come! Wish me luck!"
+            }
+          ]
         },
         {
           "num": 3,
@@ -40,7 +93,32 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(3) We found a very modern hotel that had a room for all four of us."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "3. Where did Shivrang and his friends stay on holiday?"
+            },
+            {
+              "speaker": "F",
+              "text": "Hi Shivrang! Did you enjoy camping?"
+            },
+            {
+              "speaker": "M",
+              "text": "Actually, there was a big storm when we arrived and we couldn’t sleep in the tent."
+            },
+            {
+              "speaker": "F",
+              "text": "Oh no! So, did you stay in a guest-house?"
+            },
+            {
+              "speaker": "M",
+              "text": "(3) We found a very modern hotel that had a room for all four of us. A guest-house would be cheaper but there weren’t any available ‘in the area."
+            }
+          ]
         },
         {
           "num": 4,
@@ -51,7 +129,37 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(4) What about going to the beach?",
+            "(4) Ok, good idea."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "4. What are they going to do tomorrow?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "Shall we meet the others at the skatepark tomorrow?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "You know I love going there but it’s going to be too hot tomorrow to do something outdoors."
+            },
+            {
+              "speaker": "Boy",
+              "text": "We could play basketball in the sports centre."
+            },
+            {
+              "speaker": "Girl",
+              "text": "I still think it will be too hot. (4) What about going to the beach?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(4) Ok, good idea. I’ll borrow my brother’s surfboard."
+            }
+          ]
         },
         {
           "num": 5,
@@ -62,7 +170,36 @@
             "Hình B",
             "Hình C"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(5) Look!"
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "5. Where was the woman’s phone?"
+            },
+            {
+              "speaker": "M",
+              "text": "What’s wrong, dear?"
+            },
+            {
+              "speaker": "F",
+              "text": "I’ve lost my phone, Liam. I think I left it on the kids’ bookshelf this morning."
+            },
+            {
+              "speaker": "Mi",
+              "text": "(5) Look! Here it is. Mary must have taken it again and left it on the sofa. Shall I put it back on the bookshelf?"
+            },
+            {
+              "speaker": "F",
+              "text": "Please leave it on the little table in our bedroom and I'll take it with me when I get ready."
+            },
+            {
+              "speaker": "M",
+              "text": "OK, fine."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-29/part1.mp3",
@@ -194,31 +331,80 @@
           "num": 6,
           "label": "Don’t:",
           "prefix": "",
-          "answer": "run"
+          "answer": "run",
+          "evidence": [
+            "When you hear the bell, get up from your desks (6) but you mustn’t run anywhere."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear a manager talking to his colleagues about fire practice."
+            },
+            {
+              "speaker": "M",
+              "text": "Hello everyone. Now this will take just a minute. As you know tomorrow we are having a fire practice so today I need to tell you what to do. When you hear the bell, get up from your desks (6) but you mustn’t run anywhere."
+            }
+          ]
         },
         {
           "num": 7,
           "label": "Go to the closest: fire",
           "prefix": "",
-          "answer": "exit"
+          "answer": "exit",
+          "evidence": [
+            "Then, (7) follow the arrows to the nearest fire exit."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Leave all your things behind... yes, that includes bags, phones, everything. Then, (7) follow the arrows to the nearest fire exit."
+            }
+          ]
         },
         {
           "num": 8,
           "label": "Get out of the:",
           "prefix": "",
-          "answer": "building"
+          "answer": "building",
+          "evidence": [
+            "There will be no talking, (8) just move out of the building quickly and quietly."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "You will not have time to wait for friends or pick things up. There will be no talking, (8) just move out of the building quickly and quietly."
+            }
+          ]
         },
         {
           "num": 9,
           "label": "Meeting point for 2nd floor: the",
           "prefix": "",
-          "answer": "gym"
+          "answer": "gym",
+          "evidence": [
+            "(9) Floor Two, go to the gym."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Do not use the lifts, take the stairs instead. Now I am going to tell you where the main meeting points are. Everyone on Floor One goes to the park opposite the main building. (9) Floor Two, go to the gym."
+            }
+          ]
         },
         {
           "num": 10,
           "label": "Time practice ends:",
           "prefix": "",
-          "answer": "1.15"
+          "answer": "1.15",
+          "evidence": [
+            "(10) Now, the practice will be tomorrow between 9-1.15!"
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Floor Three, go to the car park behind the gym. OK. Got that? (10) Now, the practice will be tomorrow between 9-1.15! Remember, we'll continue to work from 2 to the end of the day as usual."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-29/part2.mp3",
@@ -248,7 +434,28 @@
             "by car",
             "by bus"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(11) It’s a 10-minute walk and if it rains, I take the bus."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Linda talking to her friend Alex about her new job."
+            },
+            {
+              "speaker": "F",
+              "text": "Alex, I’m so excited. I started my new job on Monday."
+            },
+            {
+              "speaker": "M",
+              "text": "Congratulations! So do you drive there every day?"
+            },
+            {
+              "speaker": "F",
+              "text": "No need. (11) It’s a 10-minute walk and if it rains, I take the bus."
+            }
+          ]
         },
         {
           "num": 12,
@@ -258,7 +465,20 @@
             "the hours",
             "his colleagues"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(12) Now you have left the office, I have no one to talk to."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "There’s a bus stop just outside the office."
+            },
+            {
+              "speaker": "M",
+              "text": "You’re lucky! I spend so much time and money driving to work, but that’s not my problem. (12) Now you have left the office, I have no one to talk to."
+            }
+          ]
         },
         {
           "num": 13,
@@ -268,7 +488,20 @@
             "£19,500",
             "£25,500"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "£19,500 was good (13) but £22,500 is better and I save another £3,000 as I’m closer to home."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Everyone’s so boring."
+            },
+            {
+              "speaker": "F",
+              "text": "I know, That’s one of the main reasons I left and the money, of course. £19,500 was good (13) but £22,500 is better and I save another £3,000 as I’m closer to home."
+            }
+          ]
         },
         {
           "num": 14,
@@ -278,7 +511,20 @@
             "writing emails",
             "going to meetings"
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(14) I do but I also have to be with the manager when he’s in a meeting."
+          ],
+          "script": [
+            {
+              "speaker": "M",
+              "text": "Do you still answer calls and send emails?"
+            },
+            {
+              "speaker": "F",
+              "text": "(14) I do but I also have to be with the manager when he’s in a meeting."
+            }
+          ]
         },
         {
           "num": 15,
@@ -288,7 +534,32 @@
             "talk to his boss",
             "work with Linda"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(15) I think I’d better do what you did."
+          ],
+          "script": [
+            {
+              "speaker": "F",
+              "text": "It’s tiring but so much better than sitting at my desk all day."
+            },
+            {
+              "speaker": "M",
+              "text": "Well Linda, I’d love to do that. I wish Ms Pearce would give us something new to work on."
+            },
+            {
+              "speaker": "F",
+              "text": "Why don’t you talk to her?"
+            },
+            {
+              "speaker": "M",
+              "text": "She’d never change her mind. (15) I think I’d better do what you did."
+            },
+            {
+              "speaker": "F",
+              "text": "I couldn’t agree more..."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-29/part3.mp3",
@@ -358,7 +629,20 @@
             "the middle",
             "the end"
           ],
-          "answer": 1
+          "answer": 1,
+          "evidence": [
+            "(16) During the next half hour everything seemed to go a bit slower as the actor tried to show us how life in African villages is."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "16. You will hear a man talking about a film. Which part didn’t he enjoy?"
+            },
+            {
+              "speaker": "M",
+              "text": "Well, the film I watched last night was really interesting! The main actor’s opening words were brilliant. (16) During the next half hour everything seemed to go a bit slower as the actor tried to show us how life in African villages is. Probably it also felt that way because of the music. But towards the end it just kept getting better and better..."
+            }
+          ]
         },
         {
           "num": 17,
@@ -368,7 +652,33 @@
             "It was boring.",
             "It was horrible."
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(17) I think it was really interesting.",
+            "(17) Normal shows seem awful to me..."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "17. You will hear two friends talking about a festival. What did the woman think of it?"
+            },
+            {
+              "speaker": "M",
+              "text": "I think that art festival we went to yesterday was really terrible. I can’t believe you made me agree to go."
+            },
+            {
+              "speaker": "F",
+              "text": "Really? (17) I think it was really interesting. We saw things we’d never seen before, like that street artist."
+            },
+            {
+              "speaker": "M",
+              "text": "I guess it may be interesting for you because you love art."
+            },
+            {
+              "speaker": "F",
+              "text": "Well, what can I say? (17) Normal shows seem awful to me..."
+            }
+          ]
         },
         {
           "num": 18,
@@ -378,7 +688,32 @@
             "to buy something",
             "to eat something"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "Your mother is going to wait for us outside the department store at 4 and (18) the play is on at 5."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "18. You will hear a couple talking about a trip to town. Why are they going to town?"
+            },
+            {
+              "speaker": "F",
+              "text": "Are you ready to leave?"
+            },
+            {
+              "speaker": "M",
+              "text": "I just need to have a snack before going. Driving makes me hungry."
+            },
+            {
+              "speaker": "F",
+              "text": "Ok, but don’t be late! Your mother is going to wait for us outside the department store at 4 and (18) the play is on at 5. That doesn’t leave us much time."
+            },
+            {
+              "speaker": "M",
+              "text": "Don’t worry we'll be on time."
+            }
+          ]
         },
         {
           "num": 19,
@@ -388,7 +723,20 @@
             "The time of the match has changed.",
             "Practice is going to be longer today."
           ],
-          "answer": 2
+          "answer": 2,
+          "evidence": [
+            "(19) I know we usually finish practice around 4, but since this is our last one before the match we’ll probably stay until 5 or more."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "19. You will hear a coach talking to his players. What is he telling them?"
+            },
+            {
+              "speaker": "M",
+              "text": "Listen carefully everyone! The match against the Tigers is tomor-row at 7; not 6 as our last game. The Tigers are a stronger team than the Captains so I need you to do your best. (19) I know we usually finish practice around 4, but since this is our last one before the match we’ll probably stay until 5 or more."
+            }
+          ]
         },
         {
           "num": 20,
@@ -398,7 +746,21 @@
             "a friend from work",
             "his assistant"
           ],
-          "answer": 0
+          "answer": 0,
+          "evidence": [
+            "(20) You must have met my neighbour, Mary.",
+            "So I was at Antonio’s Italian restaurant last night and (20) I saw her with my cousin, Roger."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "20. You will hear a man talking to his friend about his neighbour. Who is his neighbour going out with?"
+            },
+            {
+              "speaker": "M",
+              "text": "(20) You must have met my neighbour, Mary. She used to work with James in town. She was his assistant before moving here. So I was at Antonio’s Italian restaurant last night and (20) I saw her with my cousin, Roger. I hadn’t seen him since our aunt invited us to her new place. Anyway, they’ve been seeing each other for some time now. I’ll tell you more about it at work."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-29/part4.mp3",
@@ -513,23 +875,125 @@
       "answers": [
         {
           "person": "Sebastian",
-          "answer": "F"
+          "answer": "F",
+          "evidence": [
+            "Did you hear about (21) Sebastian?",
+            "(21) Yes, he fell off his bike and broke his arm."
+          ],
+          "script": [
+            {
+              "speaker": "Narrator",
+              "text": "You will hear Jennifer talking to Jin about how their friends were feeling this weekend. What problem did each friend have?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "I guess I was lucky. I was just feeling a bit down after a busy week."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I know. Did you hear about (21) Sebastian?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(21) Yes, he fell off his bike and broke his arm."
+            }
+          ]
         },
         {
           "person": "Olivia",
-          "answer": "C"
+          "answer": "C",
+          "evidence": [
+            "And (22) Olivia is hurt, too.",
+            "Yes, she tried to carry some heavy boxes and now (22) she can’t walk without her back hurting."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "He was in a lot of pain and now he can’t write. Luckily, he didn’t break his back or his leg."
+            },
+            {
+              "speaker": "Boy",
+              "text": "And (22) Olivia is hurt, too."
+            },
+            {
+              "speaker": "Girl",
+              "text": "Yes, she tried to carry some heavy boxes and now (22) she can’t walk without her back hurting."
+            }
+          ]
         },
         {
           "person": "Matthew",
-          "answer": "B"
+          "answer": "B",
+          "evidence": [
+            "And I think (23) Matthew had a temperature.",
+            "(23) No, just for the cold."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "At least she didn’t break anything like Sebastian."
+            },
+            {
+              "speaker": "Boy",
+              "text": "And I think (23) Matthew had a temperature."
+            },
+            {
+              "speaker": "Girl",
+              "text": "He didn’t but the doctor said he should have some soup."
+            },
+            {
+              "speaker": "Boy",
+              "text": "Did his stomach hurt?"
+            },
+            {
+              "speaker": "Girl",
+              "text": "(23) No, just for the cold."
+            }
+          ]
         },
         {
           "person": "Aisha",
-          "answer": "G"
+          "answer": "G",
+          "evidence": [
+            "What about (24) Aisha?",
+            "(24) She had to go to the dentist and now she’s in less pain."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "What about (24) Aisha?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "(24) She had to go to the dentist and now she’s in less pain."
+            }
+          ]
         },
         {
           "person": "Jin",
-          "answer": "E"
+          "answer": "E",
+          "evidence": [
+            "(25) Aren’t you feeling any better Jin?",
+            "(25) Some of the medicine hurt my stomach."
+          ],
+          "script": [
+            {
+              "speaker": "Girl",
+              "text": "That’s good to hear. (25) Aren’t you feeling any better Jin?"
+            },
+            {
+              "speaker": "Boy",
+              "text": "I thought I was getting better but I’m still sick."
+            },
+            {
+              "speaker": "Girl",
+              "text": "You don’t look like you still have a cold."
+            },
+            {
+              "speaker": "Boy",
+              "text": "I don’t. (25) Some of the medicine hurt my stomach. Now I can’t eat anything. You have 1 more minute."
+            }
+          ]
         }
       ],
       "audio": "https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/ket-authentic-tests/test-29/part5.mp3",
