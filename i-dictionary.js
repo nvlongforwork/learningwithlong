@@ -4271,7 +4271,8 @@ function shuffle(arr) {
     return a;
 }
 function imgUrl(path) { return path.indexOf('http') === 0 ? path : IMG_BASE + path; }
-function normAns(s) { return String(s).replace(/[\u2018\u2019\u02BC\u0060\u00B4]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase(); }
+// British and American spellings count as the same answer (window.ukUsCanon in app.js: colour = color, centre = center …)
+function normAns(s) { var v = String(s).replace(/[\u2018\u2019\u02BC\u0060\u00B4]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase(); return window.ukUsCanon ? window.ukUsCanon(v) : v; }
 function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 function hintHtml(w, size) {
     if (w.img) return '<img src="' + imgUrl(w.img) + '" style="width:' + size + ';height:' + size + ';object-fit:contain">';

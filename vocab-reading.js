@@ -23,7 +23,8 @@
     const reviewMark = () => data.reviewMark || 80;
     const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
     const moduleName = () => (data && data.moduleName) || 'Vocabulary for Reading';
-    const norm = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]+$/g, '').replace(/\s+/g, ' ').trim();
+    // British and American spellings count as the same answer (window.ukUsCanon in app.js)
+    const norm = s => { const v = String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]+$/g, '').replace(/\s+/g, ' ').trim(); return window.ukUsCanon ? window.ukUsCanon(v) : v; };
     const cur = () => data.exercises[state.cur];
     const es = () => state.ex[state.cur];
     const lastIdx = () => data.exercises.length - 1;
