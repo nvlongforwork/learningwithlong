@@ -69,15 +69,27 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at the instructions for Part One. For each question, choose the correct picture. Look at question one, 1 How will they get to school?"
+          "text": "For each question, choose the correct picture."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "1. How will they get to school?"
         },
         {
           "speaker": "Girl",
-          "text": "(1) What are we going to do now that your bike is broken? (1) maybe we could walk. It’s not too far."
+          "text": "(1) What are we going to do now that your bike is broken?"
         },
         {
           "speaker": "Boy",
-          "text": "(1) Good idea! My dad says he'll fix my bike next week.,"
+          "text": "We will have to take the bus to go to school."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Or (1) maybe we could walk. It’s not too far."
+        },
+        {
+          "speaker": "Boy",
+          "text": "(1) Good idea! My dad says he'll fix my bike next week."
         },
         {
           "speaker": "Narrator",
@@ -89,7 +101,7 @@
         },
         {
           "speaker": "Billy",
-          "text": "Actually, there was a big storm when we arrived and the chil- dren were too scared to sleep in the tent."
+          "text": "Actually, there was a big storm when we arrived and the chil-dren were too scared to sleep in the tent."
         },
         {
           "speaker": "Jill",
@@ -97,7 +109,7 @@
         },
         {
           "speaker": "Billy",
-          "text": "(2) We found a very modern hotel that had a family room for all of us. It was so nice, with such a good restaurant and pool, that Iwe booked in for the whole week. There weren’t any guest-houses available in the area."
+          "text": "(2) We found a very modern hotel that had a family room for all of us. It was so nice, with such a good restaurant and pool, that we booked in for the whole week. There weren’t any guest-houses available in the area."
         },
         {
           "speaker": "Narrator",
@@ -105,7 +117,7 @@
         },
         {
           "speaker": "Boy",
-          "text": "Good morning, (3) Do you know what time the next coach to Glasgow leaves? I think there is one leaving at 11.45, isn’t there?"
+          "text": "Good morning. (3) Do you know what time the next coach to Glasgow leaves? I think there is one leaving at 11.45, isn’t there?"
         },
         {
           "speaker": "Girl",
@@ -113,15 +125,15 @@
         },
         {
           "speaker": "Boy",
-          "text": "Oh no! I need to be in Glasgow before 2pm. I have an impor- tant school project there."
+          "text": "Oh no! I need to be in Glasgow before 2pm. I have an impor- /tant school project there."
         },
         {
           "speaker": "Girl",
-          "text": "(3) Don’t worry! The 12.15 will actually leave at 12.30, so you'll have plenty of time to get there on time."
+          "text": "(3) Don’t worry! The 12.15 will actually leave at 12.30, so you'll /have plenty of time to get there on time."
         },
         {
           "speaker": "Narrator",
-          "text": "4 Which subject will they study first today?"
+          "text": "4. Which subject will they study first today?"
         },
         {
           "speaker": "Oliver",
@@ -144,6 +156,10 @@
           "text": "After Chinese, which is the second lesson for today."
         },
         {
+          "speaker": "Narrator",
+          "text": "5. What is Kate’s dad’s job?"
+        },
+        {
           "speaker": "Kate",
           "text": "(5) Your job at the hotel must be very difficult at times, dad. Are there many problems with customers and guests?"
         },
@@ -157,7 +173,7 @@
         },
         {
           "speaker": "Dad",
-          "text": "(5) Sometimes yes, but it’s very unusual. If there’s a problem, I'm called from my office and I have to go and see what is happening. But I don’t mind that, it’s my job."
+          "text": "(5) Sometimes yes, but it’s very unusual. If there’s a problem I’m called from my office and I have to go and see what is happening. But I don’t mind that, it’s my job."
         }
       ]
     },
@@ -209,11 +225,15 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Two. For each question, write the correct answer in the gap. Write one word or a number or a date or a time. Look at questions 6-10 now. You have 10 seconds. You will hear a teacher talking to students about a sports day."
+          "text": "ora number or a date or a time. Look at questions 6-10 now."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "You will hear a teacher talking to students about a sports day."
         },
         {
           "speaker": "Man",
-          "text": "(6) We have changed the day of our sports day this year. This is because we want to include swimming events and our new swim- ming pool won’t be ready until June 4\". (6) The new date will be Friday, June 14\", I think this will be much better for everybody. I hope that all of you will be interested in doing something for our sports day. (7) Please put your name on the events list, if you would like to take part. (7) The list will be put on the wall beside the library (8) until Thursday. (9) If you have any questions, Miss Pink, that’s P_I N_K, our sports teacher, will be available to answer them during lunch break, on Monday. We will have many of our usual events, such as a volleyball match and, of course, a football match. However, (10) this year we will also have one more new event. This is a cycling race in which teachers can take part. It will be at the end of the day, before prizes are given to the winners of each race. I hope to see you all there! ‘"
+          "text": "(6) We have changed the day of our sports day this year. This is because we want to include swimming events and our new swim-ming pool won’t be ready until June 4\". (6) The new date will be Friday, June 14\". I think this will be much better for everybody. I hope that all of you will be interested in doing something for our sports day. (7) Please put your name on the events list, if you would like to take part. (7) The list will be put on the wall beside the library (8) until Thursday. (9) If you have any questions, Miss Pink, that’s P_I N_K, our sports teacher, will be available to answer them during lunch break, on Monday. We will have many of our usual events, such as a volleyball match and, of course, a football match. However, (10) this year we will also have one more new event. This is a cycling race in which teachers can take part. It will be at the end of the day, before prizes are given to the winners of each race. I hope to see you all there!"
         }
       ]
     },
@@ -279,7 +299,11 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Three. For each question, choose the correct answer. Look at questions 11-15 now. You have 20 seconds. You will hear Tim talking to his friend, Sarah, about a party he’s going to have. (11) Hi Sarah. Did you get my text message about the party?"
+          "text": "You will hear Tim talking to his friend, Sarah, about a party he’s going to have."
+        },
+        {
+          "speaker": "Tim",
+          "text": "(11) Hi Sarah. Did you get my text message about the party?"
         },
         {
           "speaker": "Sarah",
@@ -311,15 +335,15 @@
         },
         {
           "speaker": "Tim",
-          "text": "I know. (14) Jack also said that because he lives in a quiet area, the party must finish at midnight. He will have problems with his - neighbours if it doesn’t."
+          "text": "I know. (14) Jack also said that because he lives in a quiet area, the party must finish at midnight. He will have problems with his neighbours if it doesn’t."
         },
         {
           "speaker": "Sarah",
-          "text": "That's a pity. It was great last time when your party finished at three in the morning."
+          "text": "That’s a pity. It was great last time when your party finished at three in the morning."
         },
         {
           "speaker": "Tim",
-          "text": "(15) That’s why I prefer parties in the winter. The doors and win- dows are closed. Now it’s summer; everyone will hear the noise from the music and dancing."
+          "text": "(15) That’s why I prefer parties in the winter. The doors and win-dows are closed. Now it’s summer; everyone will hear the noise from I the music and dancing."
         },
         {
           "speaker": "Sarah",
@@ -331,7 +355,7 @@
         },
         {
           "speaker": "Sarah",
-          "text": "That sounds great! I linciny aeieiga tam I I"
+          "text": "That sounds great! I"
         }
       ]
     },
@@ -397,7 +421,7 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Four. For each question, choose the correct answer. 16 You will hear a woman talking to her son, Ben. What did Ben forget to do?"
+          "text": "16. You will hear a woman talking to her son, Ben. What did Ben forget to do?"
         },
         {
           "speaker": "Woman",
@@ -413,11 +437,11 @@
         },
         {
           "speaker": "Boy",
-          "text": "I got everything I remembered. Milk, bread, vegetables, and the newspaper."
+          "text": "I got everything I remembered. Milk, bread, vegetables, and ‘the newspaper."
         },
         {
           "speaker": "Woman",
-          "text": "(16) Didn't you make a shopping list?"
+          "text": "(16) Didn’t you make a shopping list?"
         },
         {
           "speaker": "Boy",
@@ -425,11 +449,11 @@
         },
         {
           "speaker": "Woman",
-          "text": "Well, let's hope everything's here!"
+          "text": "Well, let’s hope everything’s here!"
         },
         {
           "speaker": "Narrator",
-          "text": "17 You will hear two friends talking. Why did the girl miss her train?"
+          "text": "17. You will hear two friends talking. Why did the girl miss her train?"
         },
         {
           "speaker": "Boy",
@@ -445,7 +469,7 @@
         },
         {
           "speaker": "Girl",
-          "text": "Yes, I did. (17) I actually got up earlier than usual. But the changed the timetable so I was on the wrong platform."
+          "text": "Yes, I did. (17) I actually got up earlier than usual. But they changed the timetable so I was on the wrong platform."
         },
         {
           "speaker": "Boy",
@@ -457,31 +481,31 @@
         },
         {
           "speaker": "Narrator",
-          "text": "18 You will hear a girl talking about her neighbour. What happened to Mr Brown last night?"
+          "text": "18. You will hear a girl talking about her neighbour. What happened to Mr Brown last night?"
         },
         {
           "speaker": "Girl",
-          "text": "(18) I saw an ambulance at Mr Brown’s house yesterday evening but I spoke to his daughter after the ambulance left. He wasn’t as bad as they thought at first, so he didn’t need to go to I hospital. (18) His leg was making him feel awful, so she thought it was broken. Luckily it wasn’t. He was just in pain."
+          "text": "(18) I saw an ambulance at Mr Brown’s house yesterday evening but I spoke to his daughter after the ambulance left. He wasn’t as bad as they thought at first, so he didn’t need to go to hospital. (18) His leg was making him feel awful, so she thought it was broken. Luckily it wasn’t. He was just in pain."
         },
         {
           "speaker": "Narrator",
-          "text": "19 You will hear a man talking about his son, Mario. What problem did Mario have?"
+          "text": "19. You will hear a man talking about his son, Mario. What problem did Mario have?"
         },
         {
           "speaker": "Man",
-          "text": "(19) Unfortunately, Mario didn’t pass his driving test. His Eng- I lish isn’t good enough. Or, not as good as mine, at least. He speaks English quite well, but his vocabulary isn’t good enough to under- stand some instructions. So he couldn’t answer all the questions on the computer test. (19) It’s a pity; he can drive really well. Now listen agaii"
+          "text": "(19) Unfortunately, Mario didn’t pass his driving test. His Eng-lish isn’t good enough. Or, not as good as mine, at least. He speaks English quite well, but his vocabulary isn’t good enough to under-stand some instructions. So he couldn’t answer all the questions on the computer test. (19) It’s a pity; he can drive really well."
         },
         {
           "speaker": "Narrator",
-          "text": "20 You will hear a husband and wife talking. What are they doing?"
+          "text": "20. You will hear a husband and wife talking. What are they doing?"
         },
         {
           "speaker": "Man",
-          "text": "(20) If you look on the map, we're just here."
+          "text": "(20) If you look on the map, we’re just here."
         },
         {
           "speaker": "Woman",
-          "text": "No, we're not. There aren’t any mountains around here."
+          "text": "No, we’re not. There aren’t any mountains around here."
         },
         {
           "speaker": "Man",
@@ -493,15 +517,15 @@
         },
         {
           "speaker": "Man",
-          "text": "Well, we'll go on a bit further, then. (20) If we're going the right way, we'll drive past the train station soon."
+          "text": "Well, we’ll go on a bit further, then. (20) If we’re going the right way, we'll drive past the train station soon."
         },
         {
           "speaker": "Woman",
-          "text": "I hope you're right. But I think we’re lost."
+          "text": "I hope you’re right. But I think we’re lost."
         },
         {
           "speaker": "Man",
-          "text": "Well, let’s see if you're right! Part 5S"
+          "text": "Well, let’s see if you’re right!"
         }
       ]
     },
@@ -568,7 +592,7 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Five. For each question, choose the correct answer. Look at questions 21-25 now. You have 15 seconds. You will hear Marcus talking to his Aunt Paula about a school tri What problems did he have on his trip?"
+          "text": "You will hear Marcus talking to his Aunt Paula about a school trip. What problems did he have on his trip?"
         },
         {
           "speaker": "Paula",
@@ -576,7 +600,7 @@
         },
         {
           "speaker": "Marcus",
-          "text": "It wasn’t very good. First, all students met at the school. It was so hot there yesterday. Then we all had to meet some of the teacners at (22) the coach station which was very dirty. And then we all went by coach to a museum in the city centre."
+          "text": "It wasn’t very good. First, all students met at the school. It Iwas so hot there yesterday. Then we all had to meet some of the teachers at (21) the coach station which was very dirty. And then we all went by coach to a museum in the city centre."
         },
         {
           "speaker": "Paula",
@@ -620,7 +644,7 @@
         },
         {
           "speaker": "Paula",
-          "text": "Oh dear! I You have one more minute."
+          "text": "Oh dear! You have one more minute."
         }
       ]
     }
