@@ -38,6 +38,7 @@
 - app.js: copy / cut / paste blocked and counted (cheat columns) while `isTestActive()` — every module: tests, Listening Dictation, Vocabulary games (`dictExerciseActive`), Vocabulary for Reading / Listening (`vsAttemptActive`). Before 2026-12-31 paste was not blocked in the Vocabulary games and Vocabulary for Reading/Listening
 - Text dragged from another window onto an answer box (`drop` on input/textarea) = paste: blocked + counted; drag-and-drop games inside the page are untouched
 - Ctrl / Alt / Windows (Cmd) keys: during a test every key press with Ctrl, Alt or Meta (and the keys alone, Alt keyup too) is ignored (`MODIFIER_KEYS`). In full screen, Chrome/Edge on a computer also get `navigator.keyboard.lock()` (`lockSystemKeys()` after `requestFullscreen`, `unlockSystemKeys()` in `exitFullscreen`) so Windows key, Alt+Tab, Ctrl+W, Esc reach the page instead of the system (Esc must be held to leave full screen). Not in Safari/Firefox/phones; Ctrl+Alt+Del and Win+L can never be blocked. Teacher mode: no lock
+- Violation popups (`handleViolation`: "Cảnh báo!" and "Vi phạm quá nhiều lần!") have `allowEscapeKey: false` + `allowOutsideClick: false`: holding Esc to leave full screen sends repeated Esc presses that used to close the warning at once, so students never saw it (the violation was still counted). "Quay lại làm bài" re-enters full screen
 - Ctrl+C/X/A/S/P/U keys blocked; right-click blocked; text selection off (`.test-no-select`) on the test views, the Vocabulary overlay and `#vs-root`; answer boxes stay typable
 
 ## Answer Review Restriction

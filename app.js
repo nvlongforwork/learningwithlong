@@ -2280,7 +2280,8 @@ function handleViolation() {
             icon: 'error',
             confirmButtonText: 'Đã hiểu',
             confirmButtonColor: '#ef4444',
-            allowOutsideClick: false
+            allowOutsideClick: false,
+            allowEscapeKey: false   // Esc is often still held (leaving full screen) and would close it unseen
         }).then(() => {
             violationDialogOpen = false;
             forceAutoSubmit = true;
@@ -2296,11 +2297,12 @@ function handleViolation() {
     } else {
         Swal.fire({
             title: 'Cảnh báo!',
-            html: `<p style="font-size:20px">Không được chuyển tab hoặc thoát ứng dụng trong khi làm bài!<br>Lần vi phạm: <b>${tabSwitchCount}/${MAX_TAB_SWITCHES}</b></p>`,
+            html: `<p style="font-size:20px">Không được chuyển tab, thoát toàn màn hình hoặc thoát ứng dụng trong khi làm bài!<br>Lần vi phạm: <b>${tabSwitchCount}/${MAX_TAB_SWITCHES}</b></p>`,
             icon: 'warning',
             confirmButtonText: 'Quay lại làm bài',
             confirmButtonColor: '#f59e0b',
-            allowOutsideClick: false
+            allowOutsideClick: false,
+            allowEscapeKey: false   // holding Esc to leave full screen used to close this warning at once, unseen
         }).then(() => {
             violationDialogOpen = false;
             enterFullscreen();
