@@ -85,7 +85,11 @@
         },
         {
           "speaker": "M",
-          "text": "(1) Oh, the other one not wearing glasses? F; (1) Yes, that’s him. I haven't finished my project yet. I think he'll be mad if he sees me here."
+          "text": "(1) Oh, the other one not wearing glasses?"
+        },
+        {
+          "speaker": "F",
+          "text": "(1) Yes, that’s him. I haven't finished my project yet. I think he'll be mad if he sees me here."
         },
         {
           "speaker": "Narrator",
@@ -315,7 +319,11 @@
         },
         {
           "speaker": "M",
-          "text": "Yeah, we should think of something else next time. (14) And you should remember to pack a jacket and a sweater too. I was afraid you’d catch a cold. F; It’s ok. I always take some medicine with us just to be sure."
+          "text": "Yeah, we should think of something else next time. (14) And you should remember to pack a jacket and a sweater too. I was afraid you’d catch a cold."
+        },
+        {
+          "speaker": "F",
+          "text": "It’s ok. I always take some medicine with us just to be sure."
         },
         {
           "speaker": "M",
@@ -405,7 +413,11 @@
         },
         {
           "speaker": "M",
-          "text": "Well, Saturday was busy. I woke up early because I had to finish that project for work (16) but my daughter wanted me to drive her I into town to meet her friends. I thought I had some time to go to the supermarket but then Sarah called me and said we shouldn’t be late for lunch. |17 You will hear a boss talking to an employee about work. Why I didn’t the man come to the office yesterday?"
+          "text": "Well, Saturday was busy. I woke up early because I had to finish that project for work (16) but my daughter wanted me to drive her I into town to meet her friends. I thought I had some time to go to the supermarket but then Sarah called me and said we shouldn’t be late for lunch. |"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "17 You will hear a boss talking to an employee about work. Why I didn’t the man come to the office yesterday?"
         },
         {
           "speaker": "M",
@@ -417,19 +429,35 @@
         },
         {
           "speaker": "M",
-          "text": "Oh that isn’t the reason I wasn’t here. (17) Wendy called in sick: and I had to go to our store in Brighton.: |F: Oh, why didn’t George go?"
+          "text": "Oh that isn’t the reason I wasn’t here. (17) Wendy called in sick: and I had to go to our store in Brighton.:"
+        },
+        {
+          "speaker": "F",
+          "text": "Oh, why didn’t George go?"
         },
         {
           "speaker": "M",
-          "text": "Actually, he’s in Greece for the summer. Anyway..:. 18 You will hear a woman talking about sailing. How did she learn to sail?"
+          "text": "Actually, he’s in Greece for the summer. Anyway..:."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "18 You will hear a woman talking about sailing. How did she learn to sail?"
         },
         {
           "speaker": "F",
-          "text": "When I said I wanted to learn how to sail, my friends got really excited and said we’d go on sailing trips together.. John told me about a YouTube sailing channel. Anna suggested taking lessons but as they were expensive, I didn’t. (18) I tried and tried and after a couple of months I sailed a boat on my own. 19 You will hear a woman talking about her day at work. What did she like best?"
+          "text": "When I said I wanted to learn how to sail, my friends got really excited and said we’d go on sailing trips together.. John told me about a YouTube sailing channel. Anna suggested taking lessons but as they were expensive, I didn’t. (18) I tried and tried and after a couple of months I sailed a boat on my own."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "19 You will hear a woman talking about her day at work. What did she like best?"
         },
         {
           "speaker": "F",
-          "text": "Work was great today! First, we had a meeting where our boss talked to us about the company’s future plans. We are making an advertisement about our new smart phone these days and he’s really happy about it. (19) He asked me to think of a person to star in the ad. How exciting! I’m going to meet a celebrity. That's why love this job. 20 You will hear two friends talking about a flight. Why didn't they rest?"
+          "text": "Work was great today! First, we had a meeting where our boss talked to us about the company’s future plans. We are making an advertisement about our new smart phone these days and he’s really happy about it. (19) He asked me to think of a person to star in the ad. How exciting! I’m going to meet a celebrity. That's why love this job."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "20 You will hear two friends talking about a flight. Why didn't they rest?"
         },
         {
           "speaker": "M",
@@ -512,7 +540,71 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Five. For each question, choose the correct answer. Look at questions 21-25 now. You have 15 seconds. You will hear Tyler talking to his sister Sandra about the sports his friends want to try. What sport does each friend want to do? B: Hey Sandra, today my friends and I talked about which sports we’d be interested in. G: And what do you want to do, Tyler? B: You know how much I like horses, so I’d love to learn how to ride. G: Great! So what does (21) Daniel want to do? B: (21) He loves the sea. His uncle has a boat and he’s asked him to teach him how to sail. G: That’s nice. I thought he’d like to surf. B: No, he’s scared. And (22) Barbara likes winter sports. She usually skis on the mountains but she’s thinking of trying something a bit different. G: Well, (22) Hasan could teach her how to snowboard. B: (23) I guess and I could teach him how to ride a bike. That’s what he wants. G: Good idea. What about (24) Ingrid? Does she still want to learn how to play tennis? B: Sandra, she never wanted to play tennis. G: Oh, right. (24) It was table tennis, wasn’t it? B: Yes, and she’s going to start practising with (25) Charles. G: Oh, and does he want to try anything new? B: Well, (25) he’s meeting his friends at the park tonight to skate. G: Great! You have one more minute."
+          "text": "Now look at Part Five. For each question, choose the correct answer. Look at questions 21-25 now. You have 15 seconds. You will hear Tyler talking to his sister Sandra about the sports his friends want to try. What sport does each friend want to do?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Hey Sandra, today my friends and I talked about which sports we’d be interested in."
+        },
+        {
+          "speaker": "Girl",
+          "text": "And what do you want to do, Tyler?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "You know how much I like horses, so I’d love to learn how to ride."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Great! So what does (21) Daniel want to do?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "(21) He loves the sea. His uncle has a boat and he’s asked him to teach him how to sail."
+        },
+        {
+          "speaker": "Girl",
+          "text": "That’s nice. I thought he’d like to surf."
+        },
+        {
+          "speaker": "Boy",
+          "text": "No, he’s scared. And (22) Barbara likes winter sports. She usually skis on the mountains but she’s thinking of trying something a bit different."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Well, (22) Hasan could teach her how to snowboard."
+        },
+        {
+          "speaker": "Boy",
+          "text": "(23) I guess and I could teach him how to ride a bike. That’s what he wants."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Good idea. What about (24) Ingrid? Does she still want to learn how to play tennis?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Sandra, she never wanted to play tennis."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Oh, right. (24) It was table tennis, wasn’t it?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Yes, and she’s going to start practising with (25) Charles."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Oh, and does he want to try anything new?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Well, (25) he’s meeting his friends at the park tonight to skate."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Great! You have one more minute."
         }
       ]
     }

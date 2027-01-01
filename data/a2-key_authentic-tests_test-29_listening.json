@@ -85,7 +85,27 @@
         },
         {
           "speaker": "F",
-          "text": "If I’m at work by 11.00pm, then yes. That gives me half an hour to get changed before I start work. 2 When is the school play? B: Hi Sue! Is everything ready for the play? G: Yes! (2) Today is our last meeting with the teacher! The great thing is that (2) I’m missing Friday’s Maths class! B: Lucky you! (2) So the big day is tomorrow, then? Is it playingon Sunday too? G: (2) No. Only tomorrow. I hope you can come! Wish me luck!"
+          "text": "If I’m at work by 11.00pm, then yes. That gives me half an hour to get changed before I start work."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "2 When is the school play?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Hi Sue! Is everything ready for the play?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes! (2) Today is our last meeting with the teacher! The great thing is that (2) I’m missing Friday’s Maths class!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Lucky you! (2) So the big day is tomorrow, then? Is it playingon Sunday too?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "(2) No. Only tomorrow. I hope you can come! Wish me luck!"
         },
         {
           "speaker": "Narrator",
@@ -105,7 +125,35 @@
         },
         {
           "speaker": "M",
-          "text": "(3) We found a very modern hotel that had a room for all four of us. A guest-house would be cheaper but there weren’t any available; ) in the area. i i 4 Whatare they going to do tomorrow? B: Shall we meet the others at the skatepark tomorrow? 1 G: You know I love going there but it’s going to be too hot tomorrow: to do something outdoors. B: We could play basketball in the sports centre. 1 G: I still think it will be too hot. (4) What about going to the beach?: B: (4) Ok, good idea. I’ll borrow my brother’s surfboard.: 1 5 Where was the woman’s phone?:"
+          "text": "(3) We found a very modern hotel that had a room for all four of us. A guest-house would be cheaper but there weren’t any available; ) in the area. i i"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "4 Whatare they going to do tomorrow?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Shall we meet the others at the skatepark tomorrow?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "You know I love going there but it’s going to be too hot tomorrow: to do something outdoors."
+        },
+        {
+          "speaker": "Boy",
+          "text": "We could play basketball in the sports centre."
+        },
+        {
+          "speaker": "Girl",
+          "text": "I still think it will be too hot. (4) What about going to the beach?:"
+        },
+        {
+          "speaker": "Boy",
+          "text": "(4) Ok, good idea. I’ll borrow my brother’s surfboard.:"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "5 Where was the woman’s phone?"
         },
         {
           "speaker": "M",
@@ -365,11 +413,19 @@
         },
         {
           "speaker": "M",
-          "text": "Don’t worry we’ll be on time. 19 You will hear a coach talking to his players. What is he telling them?"
+          "text": "Don’t worry we’ll be on time."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "19 You will hear a coach talking to his players. What is he telling them?"
         },
         {
           "speaker": "M",
-          "text": "Listen carefully everyone! The match against the Tigers is tomor- row at 7; not 6 as our last game. The Tigers are a stronger team than the Captains so I need you to do your best. (19) I know we usually finish practice around 4, but since this is our last one before the match we’ll probably stay until 5 or more. 20 You will hear a man talking to his friend about his neighbour. Who is his neighbour going out with?"
+          "text": "Listen carefully everyone! The match against the Tigers is tomor- row at 7; not 6 as our last game. The Tigers are a stronger team than the Captains so I need you to do your best. (19) I know we usually finish practice around 4, but since this is our last one before the match we’ll probably stay until 5 or more."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "20 You will hear a man talking to his friend about his neighbour. Who is his neighbour going out with?"
         },
         {
           "speaker": "M",
@@ -440,7 +496,63 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Five. For each question, choose the correct answer. Look at questions 21-25 now. You have 15 seconds. You will hear Jennifer talking to Jin about how their friends were feeling this weekend. What problem did each friend have? G: I guess I was lucky. I was just feeling a bit down after a busy week. B: I know. Did you hear about (21) Sebastian? G: (21) Yes, he fell off his bike and broke his arm. He was ina lot of pain and now he can’t write. Luckily, he didn’t break his back or his leg. B: And (22) Olivia is hurt, too. G: Yes, she tried to carry some heavy boxes and now (22) she can’t walk without her back hurting. At least she didn’t break anything like Sebastian. B: And I think (23) Matthew had a temperature. G: He didn’t but the doctor said he should have some soup. B: Did his stomach hurt?! G: (23) No, just for the cold. What about (24) Aisha? B: (24) She had to go to the dentist and now she’s in less pain. G: That’s good to hear. (25) Aren’t you feeling any better Jin? B: I thought I was getting better but I’m still sick. G: You don't look like you still have a cold. B: I don’t. (25) Some of the medicine hurt my stomach. Now I can’t eat anything. You have 1 more minute."
+          "text": "Now look at Part Five. For each question, choose the correct answer. Look at questions 21-25 now. You have 15 seconds. You will hear Jennifer talking to Jin about how their friends were feeling this weekend. What problem did each friend have?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I guess I was lucky. I was just feeling a bit down after a busy week."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I know. Did you hear about (21) Sebastian?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "(21) Yes, he fell off his bike and broke his arm. He was ina lot of pain and now he can’t write. Luckily, he didn’t break his back or his leg."
+        },
+        {
+          "speaker": "Boy",
+          "text": "And (22) Olivia is hurt, too."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes, she tried to carry some heavy boxes and now (22) she can’t walk without her back hurting. At least she didn’t break anything like Sebastian."
+        },
+        {
+          "speaker": "Boy",
+          "text": "And I think (23) Matthew had a temperature."
+        },
+        {
+          "speaker": "Girl",
+          "text": "He didn’t but the doctor said he should have some soup."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Did his stomach hurt?!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "(23) No, just for the cold. What about (24) Aisha?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "(24) She had to go to the dentist and now she’s in less pain."
+        },
+        {
+          "speaker": "Girl",
+          "text": "That’s good to hear. (25) Aren’t you feeling any better Jin?"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I thought I was getting better but I’m still sick."
+        },
+        {
+          "speaker": "Girl",
+          "text": "You don't look like you still have a cold."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I don’t. (25) Some of the medicine hurt my stomach. Now I can’t eat anything. You have 1 more minute."
         }
       ]
     }

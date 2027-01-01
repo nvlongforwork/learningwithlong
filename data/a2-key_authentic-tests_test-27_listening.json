@@ -73,7 +73,11 @@
         },
         {
           "speaker": "F",
-          "text": "I’m feeling really hungry! What’s for dinner tonight? |M: You ate all that food at lunch! You can’t be hungry!"
+          "text": "I’m feeling really hungry! What’s for dinner tonight?"
+        },
+        {
+          "speaker": "M",
+          "text": "You ate all that food at lunch! You can’t be hungry!"
         },
         {
           "speaker": "F",
@@ -81,7 +85,7 @@
         },
         {
           "speaker": "M",
-          "text": "Ok, I guess it wasn’t a lot. How about pasta? 3"
+          "text": "Ok, I guess it wasn’t a lot. How about pasta?"
         },
         {
           "speaker": "Narrator",
@@ -291,7 +295,55 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Three. For each question, choose the correct answer. Look at questions 11-15 now. You have 20 seconds. You will hear Mei talking to her friend Haruto about an art exhibition. G: Hi Haruto. I went to an art exhibition yesterday! B: Did you go with your mum? I know she loves art. Or was it a class trip? G: Neither, (11) my friend Paul who lives next door asked me to go with him and his family. B: Didn’t it rain on Saturday? G: I thought it would but no. (12) There were clouds in the sky but it was warm. B: I don’t really like exhibitions. Some paintings look strange. G: (13) know but I think the paintings were better than the photographs. But what was really special were the videos. B: You’d never see me going to an art exhibition any day soon! G: You know I'd do anything to avoid finishing my project. I was not keen on the idea. (14) I usually find such events a bit boring but since it was about modern art I thought I’d give it a try. B: So any plans for next week? I know it’s your birthday. G: Well, I wanted us to watch Lee Jones sing live at the local park but then (15) I heard of an art and music festival at the nearby town. B: (15) Sounds better than the singing competition we took part in last week.."
+          "text": "Now look at Part Three. For each question, choose the correct answer. Look at questions 11-15 now. You have 20 seconds. You will hear Mei talking to her friend Haruto about an art exhibition."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Hi Haruto. I went to an art exhibition yesterday!"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Did you go with your mum? I know she loves art. Or was it a class trip?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Neither, (11) my friend Paul who lives next door asked me to go with him and his family."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Didn’t it rain on Saturday?"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I thought it would but no. (12) There were clouds in the sky but it was warm."
+        },
+        {
+          "speaker": "Boy",
+          "text": "I don’t really like exhibitions. Some paintings look strange."
+        },
+        {
+          "speaker": "Girl",
+          "text": "(13) know but I think the paintings were better than the photographs. But what was really special were the videos."
+        },
+        {
+          "speaker": "Boy",
+          "text": "You’d never see me going to an art exhibition any day soon!"
+        },
+        {
+          "speaker": "Girl",
+          "text": "You know I'd do anything to avoid finishing my project. I was not keen on the idea. (14) I usually find such events a bit boring but since it was about modern art I thought I’d give it a try."
+        },
+        {
+          "speaker": "Boy",
+          "text": "So any plans for next week? I know it’s your birthday."
+        },
+        {
+          "speaker": "Girl",
+          "text": "Well, I wanted us to watch Lee Jones sing live at the local park but then (15) I heard of an art and music festival at the nearby town."
+        },
+        {
+          "speaker": "Boy",
+          "text": "(15) Sounds better than the singing competition we took part in last week.."
         }
       ]
     },
@@ -381,7 +433,11 @@
         },
         {
           "speaker": "F",
-          "text": "I did but the car park was far and there was traffic all day. 17 You will hear a couple talking at a restaurant. Why won’t the woman order a drink?"
+          "text": "I did but the car park was far and there was traffic all day."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "17 You will hear a couple talking at a restaurant. Why won’t the woman order a drink?"
         },
         {
           "speaker": "M",
@@ -401,7 +457,11 @@
         },
         {
           "speaker": "M",
-          "text": "Are you serious? That’s great news. (17) I can't wait to be a dad! 18 You will hear two friends talking outside a shop. Why is the man unhappy?"
+          "text": "Are you serious? That’s great news. (17) I can't wait to be a dad!"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "18 You will hear two friends talking outside a shop. Why is the man unhappy?"
         },
         {
           "speaker": "M",
@@ -413,11 +473,19 @@
         },
         {
           "speaker": "M",
-          "text": "I know but did you see the prices? I couldn’t buy anything in that shop, anyway. 19 You will hear a woman talking on the phone.: f What is wrong with the dress?"
+          "text": "I know but did you see the prices? I couldn’t buy anything in that shop, anyway."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "19 You will hear a woman talking on the phone.: f What is wrong with the dress?"
         },
         {
           "speaker": "F",
-          "text": "Good morning. I’d like to return a dress. (19) I need a bigger size E. I'm afraid. Other than that, it’s great. I thought that, since it was; y cheap it wouldn’t look good on me or the colour wouldn't be like f the picture but it was ok. Anyway, is it still available? i i f 20 You will hear a man talking to his wife about her handbag. What is the problem?;!"
+          "text": "Good morning. I’d like to return a dress. (19) I need a bigger size E. I'm afraid. Other than that, it’s great. I thought that, since it was; y cheap it wouldn’t look good on me or the colour wouldn't be like f the picture but it was ok. Anyway, is it still available? i i f"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "20 You will hear a man talking to his wife about her handbag. What is the problem?"
         },
         {
           "speaker": "M",
@@ -492,7 +560,59 @@
       "script": [
         {
           "speaker": "Narrator",
-          "text": "Now look at Part Five. For each question, choose the correct answer. i t Look at questions 21-25 now. You have 15 seconds. F You will hear Angela talking to her friend Liam about some films: 4 she’s watched. What does she say about each film? PN B: Hi Angela, have you watched any good films these days? I’d love: N to rent a DVD tonight. i¢ G: You should get Lost and Found. It’s amazing. Ithas some great: F songs, too.? ¢ B: What about (21) Happy Place? I've heard it’s really good.: N G: Well, (21) the film isn’t anything special, but the actors are great,: y especially the young girl. iF B: I see. Didn’t you also watch (22) Kids Rock? i p G: I did. (22) I really enjoyed it except for the last part. It was really strange. 5 B: Oh, ok. Klaus suggested watching (23) Dangerous People.; N G: You could, but you know (23) I think adventure films are horrible.: F B: That’s because you’re scared to watch something new. But you: N watched (24) Sunny Summer too. Isn’t that an adventure film? ic G: Yes, but (24) it will have you laughing all day. The star is so funny.: F Oh, I almost forgot.. The (25) Pop Star is on. i v B: Not another teen comedy.. iP G: Well, (25) it’s not the usual love story. It’s a clever film with lots: T of exciting facts about the singer’s life. B: Hm, that doesn’t sound boring!; F i N i"
+          "text": "Now look at Part Five. For each question, choose the correct answer. i t Look at questions 21-25 now. You have 15 seconds. F You will hear Angela talking to her friend Liam about some films: 4 she’s watched. What does she say about each film? PN"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Hi Angela, have you watched any good films these days? I’d love: N to rent a DVD tonight. i¢"
+        },
+        {
+          "speaker": "Girl",
+          "text": "You should get Lost and Found. It’s amazing. Ithas some great: F songs, too.? ¢"
+        },
+        {
+          "speaker": "Boy",
+          "text": "What about (21) Happy Place? I've heard it’s really good.: N"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Well, (21) the film isn’t anything special, but the actors are great,: y especially the young girl. iF"
+        },
+        {
+          "speaker": "Boy",
+          "text": "I see. Didn’t you also watch (22) Kids Rock? i p"
+        },
+        {
+          "speaker": "Girl",
+          "text": "I did. (22) I really enjoyed it except for the last part. It was really strange."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Oh, ok. Klaus suggested watching (23) Dangerous People.; N"
+        },
+        {
+          "speaker": "Girl",
+          "text": "You could, but you know (23) I think adventure films are horrible.: F"
+        },
+        {
+          "speaker": "Boy",
+          "text": "That’s because you’re scared to watch something new. But you: N watched (24) Sunny Summer too. Isn’t that an adventure film? ic"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Yes, but (24) it will have you laughing all day. The star is so funny.: F Oh, I almost forgot.. The (25) Pop Star is on. i v"
+        },
+        {
+          "speaker": "Boy",
+          "text": "Not another teen comedy.. iP"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Well, (25) it’s not the usual love story. It’s a clever film with lots: T of exciting facts about the singer’s life."
+        },
+        {
+          "speaker": "Boy",
+          "text": "Hm, that doesn’t sound boring!; F i N i"
         },
         {
           "speaker": "F",
