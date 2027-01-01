@@ -42,6 +42,11 @@
 - Violation popups (`handleViolation`: "Cảnh báo!" and "Vi phạm quá nhiều lần!") have `allowEscapeKey: false` + `allowOutsideClick: false`: holding Esc to leave full screen sends repeated Esc presses that used to close the warning at once, so students never saw it (the violation was still counted). "Quay lại làm bài" re-enters full screen
 - Ctrl+C/X/A/S/P/U keys blocked; right-click blocked; text selection off (`.test-no-select`) on the test views, the Vocabulary overlay and `#vs-root`; answer boxes stay typable
 
+## Anti-spam (one rule for the whole app, teacher's rule 2027-01-02)
+- Two answers chosen less than 2 s apart = spam: the second click is refused and a "Chậm lại!" popup with a 5-second countdown blocks answering ("Bạn chọn đáp án quá nhanh. Hãy suy nghĩ kỹ trước khi chọn."). Teacher mode: no limit
+- `checkAntiSpam()` / `resetAntiSpam()` in app.js (also `window.`): every material (Starters/Movers/Flyers, KET…C1, Compact, MOET, Authentic), every answer click (ABC, conversation choice + shared options, story title, grammar cloze, match persons, drag/letter/colour slots, workbook letters, quiz). Reset when a test opens. Before 2027-01-02 it was only for a2-key/b1/b2/c1 with a 10 s gap and 15–30 s lock
+- Vocabulary games (i-dictionary.js) call `window.checkAntiSpam`: Quiz, True/False, Matching swap, Anagram submit, Type the Answer, Irregular Verbs check (not the 3-times retype drills); reset at `startTimer()`. Vocabulary for Reading/Listening keep their own checker with the same 2 s / 5 s rule
+
 ## Answer Review Restriction
 - Students must score >= 80% to view answers ("Xem lại bài làm")
 - If score < 80%, the review button is disabled and a lock message is shown

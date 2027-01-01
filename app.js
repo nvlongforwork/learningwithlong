@@ -2571,63 +2571,48 @@ let studentsData = null;
 let listeningStartTime = null;
 let listeningAudioPlayed = {};
 
-// Anti-spam: prevent rapid random answer clicking
+// Anti-spam (same rule everywhere, teacher's rule 2027-01-02): two answers chosen less than 2 s apart = spam.
+// The second click is refused and a 5-second "think first" popup blocks answering. Teacher mode: no limit.
+// Used by every test type here and by the Vocabulary games (window.checkAntiSpam in i-dictionary.js).
 let lastAnswerTime = 0;
-let spamWaitUntil = 0; // timestamp when student can next answer
-let spamPenaltySec = 15; // current penalty (starts 15s, max 30s)
-const ANTI_SPAM_MATERIALS = ['a2-key', 'b1-preliminary', 'b2-first', 'c1-advanced'];
+let spamWaitUntil = 0; // timestamp when the student can answer again
+const SPAM_GAP_MS = 2000, SPAM_LOCK_MS = 5000;
+function showSpamPopup() {
+    let remainSec = Math.max(1, Math.ceil((spamWaitUntil - Date.now()) / 1000));
+    Swal.fire({
+        title: 'Chậm lại!',
+        html: `Bạn chọn đáp án quá nhanh.<br>Hãy suy nghĩ kỹ trước khi chọn.<br><span id="spam-countdown" style="font-size:28px;color:#ef4444;font-weight:700">${remainSec}</span> <span style="font-size:20px">giây</span>`,
+        icon: 'warning',
+        showConfirmButton: false,
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        didOpen: () => {
+            const el = document.getElementById('spam-countdown');
+            const iv = setInterval(() => {
+                remainSec = Math.ceil((spamWaitUntil - Date.now()) / 1000);
+                if (el) el.textContent = Math.max(0, remainSec);
+                if (remainSec <= 0) { clearInterval(iv); Swal.close(); }
+            }, 250);
+        }
+    });
+}
 function checkAntiSpam() {
     if (isTeacherMode) return true;
-    if (!ANTI_SPAM_MATERIALS.includes(currentMaterialId)) return true;
     const now = Date.now();
-    // If currently in penalty period
-    if (now < spamWaitUntil) {
-        let remainSec = Math.ceil((spamWaitUntil - now) / 1000);
-        Swal.fire({
-            title: 'Chậm lại!',
-            html: `Bạn cần suy nghĩ kĩ hơn trước khi chọn đáp án.<br><span id="spam-countdown" style="font-size:28px;color:#ef4444;font-weight:700">${remainSec}</span> <span style="font-size:20px;color:#ef4444;font-weight:600">giây</span>`,
-            icon: 'warning',
-            showConfirmButton: false,
-            allowOutsideClick: false,
-            allowEscapeKey: false,
-            didOpen: () => {
-                const el = document.getElementById('spam-countdown');
-                const iv = setInterval(() => {
-                    remainSec--;
-                    if (el) el.textContent = remainSec;
-                    if (remainSec <= 0) { clearInterval(iv); Swal.close(); }
-                }, 1000);
-            }
-        });
-        return false;
-    }
-    // Check if too fast (< 10 seconds since last answer)
-    if (lastAnswerTime > 0 && (now - lastAnswerTime) < 10000) {
-        spamWaitUntil = now + spamPenaltySec * 1000;
-        spamPenaltySec = Math.min(30, spamPenaltySec + 5);
-        lastAnswerTime = now;
-        let remainSec = spamPenaltySec - 5;
-        Swal.fire({
-            title: 'Chậm lại!',
-            html: `Bạn cần suy nghĩ kĩ hơn trước khi chọn đáp án.<br><span id="spam-countdown" style="font-size:28px;color:#ef4444;font-weight:700">${remainSec}</span> <span style="font-size:20px;color:#ef4444;font-weight:600">giây</span>`,
-            icon: 'warning',
-            showConfirmButton: false,
-            allowOutsideClick: false,
-            allowEscapeKey: false,
-            didOpen: () => {
-                const el = document.getElementById('spam-countdown');
-                const iv = setInterval(() => {
-                    remainSec--;
-                    if (el) el.textContent = remainSec;
-                    if (remainSec <= 0) { clearInterval(iv); Swal.close(); }
-                }, 1000);
-            }
-        });
+    if (now < spamWaitUntil) { showSpamPopup(); return false; }
+    if (lastAnswerTime > 0 && (now - lastAnswerTime) < SPAM_GAP_MS) {
+        spamWaitUntil = now + SPAM_LOCK_MS;
+        lastAnswerTime = 0; // after the wait, the next answer is free
+        window.spamLockCount = (window.spamLockCount || 0) + 1;
+        showSpamPopup();
         return false;
     }
     lastAnswerTime = now;
     return true;
 }
+function resetAntiSpam() { lastAnswerTime = 0; spamWaitUntil = 0; window.spamLockCount = 0; }
+window.checkAntiSpam = checkAntiSpam;
+window.resetAntiSpam = resetAntiSpam;
 
 async function loadStudents() {
     if (studentsData) return studentsData;
@@ -2793,7 +2778,7 @@ function openListeningTest(data, title) {
     listeningCanReview = false;
     selectedBank = null;
     listeningAudioPlayed = {};
-    lastAnswerTime = 0; spamWaitUntil = 0; spamPenaltySec = 15;
+    resetAntiSpam();
 
     data.parts.forEach((part, i) => {
         if (part.type === 'drag-match') {
@@ -3932,7 +3917,7 @@ function openReadingTest(data, title) {
     gapChecked = {};
     readingAudioPlayed = {};
     window._writingScores = null;
-    lastAnswerTime = 0; spamWaitUntil = 0; spamPenaltySec = 15;
+    resetAntiSpam();
 
     data.parts.forEach((part, i) => {
         if (part.type === 'definition-match') {
@@ -4294,6 +4279,7 @@ function renderConversationChoice(part) {
 
 function selectConvSharedOption(optIdx) {
     if (readingSubmitted) return;
+    if (!checkAntiSpam()) return;
     const answers = readingAnswers[activeReadingPart];
     let targetIdx = -1;
     for (let k = 0; k < answers.length; k++) {
@@ -4306,6 +4292,7 @@ function selectConvSharedOption(optIdx) {
 // --- Part 3: Story Fill ---
 function selectStoryTitle(optIdx) {
     if (readingSubmitted) return;
+    if (!checkAntiSpam()) return;
     readingAnswers[activeReadingPart].title = optIdx;
     if (fullTestMode) renderFullTestPart();
     else renderStoryFill(readingData.parts[activeReadingPart]);
@@ -6205,7 +6192,7 @@ function openFullTest(lisData, readData, title) {
     ftSubmitted = false;
     ftCanReview = false;
     listeningAudioPlayed = {};
-    lastAnswerTime = 0; spamWaitUntil = 0; spamPenaltySec = 15;
+    resetAntiSpam();
     ftStartTime = Date.now();
     selectedBank = null;
 

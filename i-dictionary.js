@@ -4047,6 +4047,7 @@ function startTimer() {
     stopTimer();
     dictRun++;
     if (window.resetViolationCounts) window.resetViolationCounts();   // each attempt starts with 0 violations
+    if (window.resetAntiSpam) window.resetAntiSpam();
     dictTimerSeconds = 0;
     dictTimerStart = Date.now();
     dictTimerInterval = setInterval(function() {
@@ -4771,6 +4772,7 @@ function renderQuiz(words, container) {
         container.querySelectorAll('.vocab-opt').forEach(function(btn) {
             btn.onclick = function() {
                 if (answered) return;
+                if (window.checkAntiSpam && !window.checkAntiSpam()) return;
                 answered = true;
                 var isCorrect = btn.dataset.word === q.w;
                 if (isCorrect) { correct++; playSfx('correct'); } else { wrong++; playSfx('wrong'); }
@@ -4886,6 +4888,10 @@ function renderMatching(words, container) {
         bindImgClicks();
 
         function doSwap() {
+            if (window.checkAntiSpam && !window.checkAntiSpam()) {
+                [selectedWord, selectedImg].forEach(function(x) { if (x) { x.style.borderColor = '#e2e8f0'; x.style.background = 'white'; } });
+                selectedWord = null; selectedImg = null; return;
+            }
             var wordRow = selectedWord.closest('.match-row');
             var imgRow = selectedImg.closest('.match-row');
             if (wordRow === imgRow) {
@@ -5051,6 +5057,7 @@ function renderAnagram(words, container) {
 
         function doSubmit() {
             if (answered) return;
+            if (window.checkAntiSpam && !window.checkAntiSpam()) return;
             var typed = normAns(typeInput.value);
             if (typed) {
                 if (typed === normAns(q.w)) {
@@ -5230,6 +5237,7 @@ function renderVerbForms(words, container, mode) {
         function next() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, again); }
         function check() {
             if (answered) return;
+            if (normAns(in2.value) && normAns(in3.value) && window.checkAntiSpam && !window.checkAntiSpam()) return;
             if (!normAns(in2.value) || !normAns(in3.value)) { fb.innerHTML = '<span style="color:#f59e0b">\u0110i\u1ec1n c\u1ea3 V2 v\u00e0 V3</span>'; (normAns(in2.value) ? in3 : in2).focus(); return; }
             var ok2 = okIn(in2.value, q.v2), ok3 = okIn(in3.value, q.v3);
             mark(in2, ok2); mark(in3, ok3);
@@ -5363,6 +5371,7 @@ function renderTypeAnswer(words, container) {
         function next() { current++; if (current < questions.length) showQ(); else resultPopup(correct, questions.length, function() { renderTypeAnswer(words, container); }); }
         function checkAnswer() {
             if (answered) return;
+            if (window.checkAntiSpam && !window.checkAntiSpam()) return;
             var ans = normAns(input.value);
             if (!ans) return;
             if (ans === normAns(q.w)) {
@@ -5432,7 +5441,9 @@ function renderTrueFalse(words, container) {
         var done = false;
         container.querySelectorAll('.tf-btn').forEach(function(btn) {
             btn.onclick = function() {
-                if (done) return; done = true;
+                if (done) return;
+                if (window.checkAntiSpam && !window.checkAntiSpam()) return;
+                done = true;
                 var userAnswer = btn.dataset.answer === 'true';
                 var isCorrect = userAnswer === q.correct;
                 if (isCorrect) { correct++; playSfx('correct'); } else { wrong++; playSfx('wrong'); }
