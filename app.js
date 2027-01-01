@@ -5022,7 +5022,7 @@ function renderReadingMatchPersons(part) {
                 <div class="mt-2 flex gap-2 flex-wrap">`;
             ['A', 'B', 'C'].forEach(letter => {
                 const isSelected = answers[i].toUpperCase() === letter;
-                html += `<button onclick="readingAnswers[${activeReadingPart}][${i}]='${letter}';reRenderReading()" class="px-4 py-2 rounded-lg font-bold transition-all ${isSelected ? 'bg-turtle-500 text-white shadow-md' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'}">${letter}</button>`;
+                html += `<button onclick="if(!readingSubmitted){if(!checkAntiSpam())return;readingAnswers[${activeReadingPart}][${i}]='${letter}';reRenderReading()}" class="px-4 py-2 rounded-lg font-bold transition-all ${isSelected ? 'bg-turtle-500 text-white shadow-md' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'}">${letter}</button>`;
             });
             html += `</div></div>`;
         }
@@ -5389,6 +5389,7 @@ function clickWorkbookLetterSlot(rowIdx) {
         return;
     }
     if (!selectedBank || selectedBank.type !== 'letter') return;
+    if (!checkAntiSpam()) return;
     answers[rowIdx] = selectedBank.value;
     selectedBank = null;
     reRenderReading();
