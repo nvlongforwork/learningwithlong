@@ -4331,18 +4331,48 @@ function ttsWarn(msg) {
 }
 var TTS_NO_SUPPORT = 'Thi\u1EBFt b\u1ECB/tr\u00ECnh duy\u1EC7t n\u00E0y kh\u00F4ng \u0111\u1ECDc \u0111\u01B0\u1EE3c ti\u1EBFng Anh. N\u1EBFu b\u1EA1n m\u1EDF link trong Zalo/Facebook/Messenger, h\u00E3y b\u1EA5m <b>\u22EE</b> \u2192 <b>M\u1EDF b\u1EB1ng tr\u00ECnh duy\u1EC7t</b> (Chrome ho\u1EB7c Safari).';
 var TTS_FAILED = 'Kh\u00F4ng ph\u00E1t \u0111\u01B0\u1EE3c \u00E2m thanh. H\u00E3y ki\u1EC3m tra \u00E2m l\u01B0\u1EE3ng, t\u1EAFt ch\u1EBF \u0111\u1ED9 im l\u1EB7ng (iPhone: g\u1EA1t c\u00F4ng t\u1EAFc b\u00EAn h\u00F4ng), ho\u1EB7c m\u1EDF b\u1EB1ng Chrome/Safari.';
+// Recorded audio first: every vocabulary word/phrase has an mp3 (Kokoro, British voice, 2027-01-02) named by
+// vocabAudioKey(text). Many school/home computers have no English voice for speechSynthesis, so the speaker
+// button stayed silent with no error. The browser voice is only used when the mp3 is missing or cannot play.
+var VOCAB_AUDIO_BASE = 'https://raw.githubusercontent.com/nvlongforwork/learningwithlong-media/main/audio/vocabulary/';
+function vocabAudioKey(t) {
+    var h = 0x811c9dc5;
+    for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    return ('0000000' + h.toString(16)).slice(-8);
+}
+var vocabAudio = null, vocabAudioSeq = 0;
 function speak(word) {
     if (!word) return;
+    word = String(word);
+    var seq = ++vocabAudioSeq;
+    try {
+        if (typeof speechSynthesis !== 'undefined' && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel();
+        if (!vocabAudio) vocabAudio = new Audio();
+        var a = vocabAudio;
+        a.pause();
+        var fellBack = false;
+        var fallback = function() { if (fellBack || seq !== vocabAudioSeq) return; fellBack = true; speakTts(word); };
+        a.onerror = fallback;
+        a.src = VOCAB_AUDIO_BASE + vocabAudioKey(word) + '.mp3';
+        var p = a.play();
+        if (p && p.catch) p.catch(function(e) { if (e && e.name === 'AbortError') return; fallback(); });
+    } catch (e) { speakTts(word); }
+}
+function speakTts(word) {
     if (typeof speechSynthesis === 'undefined' || typeof SpeechSynthesisUtterance === 'undefined') { ttsWarn(TTS_NO_SUPPORT); return; }
     var synth = speechSynthesis;
     var u = new SpeechSynthesisUtterance(String(word));
     u.lang = 'en-GB'; u.rate = 0.9;
     var v = ttsVoice || ttsPickVoice();
     if (v) { u.voice = v; u.lang = v.lang; }
+    var started = false;
+    u.onstart = function() { started = true; };
     u.onerror = function(e) {
         var err = e && e.error;
         if (err && err !== 'interrupted' && err !== 'canceled') ttsWarn(TTS_FAILED);
     };
+    // some computers accept speak() but have no voice at all: nothing starts and no error comes
+    setTimeout(function() { if (!started && !synth.speaking) ttsWarn(TTS_FAILED); }, 2500);
     ttsUtter = u; // keep a reference so the browser does not drop it early
     var busy = synth.speaking || synth.pending;
     if (busy) synth.cancel();
